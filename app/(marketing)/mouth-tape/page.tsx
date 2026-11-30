@@ -3,7 +3,8 @@
 import { useState, useMemo, useEffect } from 'react';
 import Link from 'next/link';
 import Script from 'next/script';
-import { Button } from '@/components/ui/button';
+import { Button, buttonVariants } from '@/components/ui/button';
+import { cn } from '@/lib/utils';
 import { Badge } from '@/components/ui/badge';
 import { Input } from '@/components/ui/input';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
@@ -143,8 +144,9 @@ export default function MouthTapeHub() {
 
           <div className="flex flex-col sm:flex-row gap-3 lg:items-center">
             <div>
-              <div className="text-xs font-medium uppercase tracking-widest mb-1.5 text-muted-foreground">SEARCH</div>
+              <label htmlFor="mouth-tape-search" className="block text-xs font-medium uppercase tracking-widest mb-1.5 text-muted-foreground">SEARCH</label>
               <Input
+                id="mouth-tape-search"
                 placeholder="Search name or benefit..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
@@ -153,9 +155,9 @@ export default function MouthTapeHub() {
             </div>
 
             <div>
-              <div className="text-xs font-medium uppercase tracking-widest mb-1.5 text-muted-foreground">SORT</div>
+              <label htmlFor="mouth-tape-sort" className="block text-xs font-medium uppercase tracking-widest mb-1.5 text-muted-foreground">SORT</label>
               <Select value={sortBy} onValueChange={(v) => setSortBy(v as SortOption)}>
-                <SelectTrigger className="w-full sm:w-48 h-10">
+                <SelectTrigger id="mouth-tape-sort" aria-label="Sort mouth tape listings" className="w-full sm:w-48 h-10">
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>
@@ -256,8 +258,8 @@ export default function MouthTapeHub() {
           <div className="rounded-2xl border bg-card p-7">
             <h3 className="font-semibold text-xl tracking-tight">Still not sure which to try?</h3>
             <p className="text-muted-foreground mt-1.5">The quiz matches listing tags such as beard, side sleeper, or sensitive skin. It is not a test result.</p>
-            <Link href="/quiz" className="inline-block mt-4">
-              <Button>Take the Sleep Quiz →</Button>
+            <Link href="/quiz" className={cn(buttonVariants(), 'mt-4')}>
+              Take the Sleep Quiz →
             </Link>
           </div>
         </div>

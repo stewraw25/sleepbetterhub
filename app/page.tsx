@@ -11,7 +11,8 @@ export const metadata: Metadata = pageMeta({
   path: '/',
   absoluteTitle: true,
 });
-import { Button } from '@/components/ui/button';
+import { buttonVariants } from '@/components/ui/button';
+import { cn } from '@/lib/utils';
 import { ProductCard } from '@/components/ProductCard';
 import { Newsletter } from '@/components/Newsletter';
 import { allProducts } from '@/lib/products';
@@ -40,15 +41,11 @@ export default function Home() {
               </p>
 
               <div className="flex flex-col sm:flex-row gap-3">
-                <Link href="/mouth-tape">
-                  <Button size="lg" className="group h-12 px-8 text-base">
-                    Explore Mouth Tape Hub <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-0.5 transition" />
-                  </Button>
+                <Link href="/mouth-tape" className={cn(buttonVariants({ size: 'lg' }), 'group h-12 px-8 text-base')}>
+                  Explore Mouth Tape Hub <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-0.5 transition" />
                 </Link>
-                <Link href="/quiz">
-                  <Button size="lg" variant="outline" className="h-12 px-8 text-base">
-                    Take the 2-Minute Sleep Quiz
-                  </Button>
+                <Link href="/quiz" className={cn(buttonVariants({ size: 'lg', variant: 'outline' }), 'h-12 px-8 text-base')}>
+                  Take the 2-Minute Sleep Quiz
                 </Link>
               </div>
               <p className="mt-3 text-xs text-muted-foreground">Free • No email required • Instant personalized recommendations</p>
@@ -101,8 +98,8 @@ export default function Home() {
           </div>
 
           <div className="mt-6 text-center md:hidden">
-            <Link href="/mouth-tape">
-              <Button variant="outline">Browse the full comparison →</Button>
+            <Link href="/mouth-tape" className={cn(buttonVariants({ variant: 'outline' }))}>
+              Browse the full comparison →
             </Link>
           </div>
         </div>
@@ -121,11 +118,11 @@ export default function Home() {
                 A comparison of the strips people actually ask about, with safety notes and a clear label when a shop button is not an affiliate link.
               </p>
               <div className="flex gap-3">
-                <Link href="/mouth-tape">
-                  <Button size="lg">Compare Top Mouth Tapes</Button>
+                <Link href="/mouth-tape" className={cn(buttonVariants({ size: 'lg' }))}>
+                  Compare Top Mouth Tapes
                 </Link>
-                <Link href="/quiz">
-                  <Button size="lg" variant="outline">Is it right for you?</Button>
+                <Link href="/quiz" className={cn(buttonVariants({ size: 'lg', variant: 'outline' }))}>
+                  Is it right for you?
                 </Link>
               </div>
               <p className="mt-4 text-xs text-muted-foreground">Featured: Dream Recovery, SomniFix, Hostage Tape, MyoTape &amp; more</p>
@@ -174,11 +171,11 @@ export default function Home() {
                 <span className="font-medium text-foreground">Listed from £2,099 (was £2,499 on 24 Nov 2026)</span> • Confirm the current price on Eight Sleep’s site
               </p>
               <div className="flex gap-3">
-                <Link href="/reviews/eight-sleep-pod-6">
-                  <Button size="lg">Read Full Review</Button>
+                <Link href="/reviews/eight-sleep-pod-6" className={cn(buttonVariants({ size: 'lg' }))}>
+                  Read Full Review
                 </Link>
-                <Link href="/go/eight-sleep-pod-6" target="_blank" rel={SPONSORED_REL}>
-                  <Button size="lg" variant="outline">Shop Eight Sleep UK</Button>
+                <Link href="/go/eight-sleep-pod-6" target="_blank" rel={SPONSORED_REL} className={cn(buttonVariants({ size: 'lg', variant: 'outline' }))}>
+                  Shop Eight Sleep UK
                 </Link>
               </div>
               <p className="mt-3 text-xs text-muted-foreground">
@@ -255,16 +252,16 @@ export default function Home() {
       <section className="section border-y bg-primary text-primary-foreground">
         <div className="container text-center">
           <div className="max-w-xl mx-auto">
-            <div className="uppercase text-xs tracking-[3px] opacity-75 mb-3">TWO-MINUTE QUIZ</div>
+            <div className="uppercase text-xs tracking-[3px] mb-3 text-primary-foreground">TWO-MINUTE QUIZ</div>
             <h2 className="text-4xl font-semibold tracking-tighter mb-4">Is mouth taping right for you?</h2>
-            <p className="text-primary-foreground/90 text-lg mb-8">
+            <p className="text-primary-foreground text-lg mb-8">
               Answer a few honest questions about your sleep, breathing, and lifestyle. 
               Get instant personalized product recommendations + actionable next steps.
             </p>
-            <Link href="/quiz">
-              <Button size="lg" variant="secondary" className="px-10 h-12 text-base">Start the Free Sleep Quiz →</Button>
+            <Link href="/quiz" className={cn(buttonVariants({ size: 'lg', variant: 'secondary' }), 'px-10 h-12 text-base')}>
+              Start the Free Sleep Quiz →
             </Link>
-            <p className="text-xs opacity-70 mt-4">Takes about two minutes. No email.</p>
+            <p className="text-xs mt-4 text-primary-foreground">Takes about two minutes. No email.</p>
           </div>
         </div>
       </section>
