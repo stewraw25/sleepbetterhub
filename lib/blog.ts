@@ -1,4 +1,5 @@
 import { round7Posts } from './round7-posts';
+import { round9Posts } from './round9-posts';
 
 export type BlogPost = {
   slug: string;
@@ -856,7 +857,7 @@ This is not a cabin-light test we ran.
 - [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) lists an eye mask after you have already made the room as dark and quiet as you can. A hotel room is still a room: close the curtains, cover a clock or a bright LED if you can, and use a mask if light is still a problem.
 - [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) says light can be detected through the eyelids, and that lined curtains and a blackout blind come first at home. In a hotel you often cannot change the curtains. That is the usual reason a travel mask is worth packing. They also name shift workers sleeping in daylight, which is a similar light problem.
 
-The NHS also publishes separate advice on [jet lag](https://www.nhs.uk/conditions/jet-lag/). This page does not repeat that as a product pitch. A mask can only block light. It does not reset a body clock.
+The NHS also publishes separate advice on [jet lag](https://www.nhs.uk/conditions/jet-lag/). This site’s [jet lag guide](/blog/jet-lag-uk) follows that page. A mask can only block light. It does not reset a body clock.
 
 ## What to look for in a travel mask
 
@@ -887,7 +888,7 @@ For hotel heat, see [cooling sleep masks](/blog/cooling-sleep-mask) and [hot sle
       },
       {
         q: 'Will a sleep mask help with jet lag?',
-        a: 'It can block cabin or hotel light. It does not treat jet lag. The NHS has separate jet lag advice. Use that, not a shop title, if the body clock is the problem.',
+        a: 'It can block cabin or hotel light. It does not treat jet lag. This site now has a short guide that follows the NHS jet lag page. Use that, not a shop title, if the body clock is the problem.',
       },
       {
         q: 'Should I pack a contoured mask or a flat one?',
@@ -1308,7 +1309,7 @@ Times are examples, not prescriptions. Move them to fit the time you actually ha
 5. **Do the same short wind-down most nights.** A wash, stretching, reading on paper, or another calm activity is enough. This site has not ranked a wind-down, and it does not sell a “sleep stack” as a routine. Notes on supplements, which are not part of this routine, are on the [supplements page](/blog/sleep-supplements-stack-2026) and come with the usual caution: they are not a treatment for insomnia, and you should speak to a GP or pharmacist before you take one.
 6. **If you are still awake, get up.** Sit somewhere dim and do something quiet until you feel sleepy, then go back to bed. That is the NHS advice, not a productivity tip.
 
-Caffeine late in the day, alcohol as a way to fall asleep, and a heavy meal right before bed are the usual things people drop first. This page does not add a new rule of hours, because the right cut-off varies, and this site has not tested one.
+Caffeine late in the day, alcohol as a way to fall asleep, and a heavy meal right before bed are the usual things people drop first. This page does not add a new rule of hours, because official NHS pages do not all give the same cut-off. The longer attributed note is [caffeine and sleep](/blog/caffeine-and-sleep). [How much sleep do I need](/blog/how-much-sleep-do-i-need) sets out the NHS 7 to 9 hours figure for most healthy adults, which is not a target this site sets.
 
 ## When a routine is not enough
 
@@ -3214,4 +3215,5 @@ Mouth tape, a supplement, or a new gadget is not a habit-change plan, and none o
     ],
   },
   ...round7Posts,
+  ...round9Posts,
 ];

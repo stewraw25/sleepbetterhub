@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Newsletter } from '@/components/Newsletter';
 import { ContactEmail } from '@/components/ContactEmail';
 import { pageMeta } from '@/lib/seo';
+import { Breadcrumbs } from '@/components/Breadcrumbs';
 
 export const metadata: Metadata = pageMeta({
   title: 'About and how we research',
@@ -13,7 +14,8 @@ export const metadata: Metadata = pageMeta({
 export default function AboutPage() {
   return (
     <div className="container max-w-3xl py-12">
-      <h1 className="text-4xl font-semibold tracking-tighter">About SleepBetterHub</h1>
+      <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'About', path: '/about' }]} />
+      <h1 className="mt-6 text-4xl font-semibold tracking-tighter">About SleepBetterHub</h1>
       <p className="mt-3 text-xl text-muted-foreground">
         UK-focused guides to mouth tape, sleep masks, earplugs, pillows, and other sleep products.
         This site has not tested the products it lists.
@@ -32,11 +34,13 @@ export default function AboutPage() {
         <p>
           When a page mentions a product, it is a buying note, not a review and not a wear test.
           This site has not worn, installed, swallowed, or lab-tested the products it lists, and it
-          does not publish star ratings or a tester-panel score.
+          does not publish star ratings or a tester-panel score. The full note is on the{' '}
+          <Link href="/how-we-research">how we research</Link> page. The rules for corrections, and
+          what we will not claim, are in the <Link href="/editorial-policy">editorial policy</Link>.
         </p>
-        <p>In practice, a listing note is written like this:</p>
+        <p>In short, a listing note is written like this:</p>
         <ul>
-          <li>We open the shop page, usually an Amazon UK product page, and write down the date.</li>
+          <li>We open the shop page, usually an Amazon UK product page or a brand site, and write down the date.</li>
           <li>We record the buy-box price that day, and the list price if the page showed one, plus whether it said in stock.</li>
           <li>We quote what the title, the material or care field, the seller, and the safety text actually said, including when two fields on the same page disagree.</li>
           <li>If a later check of that page is blocked, the older dated figure stays, and the page says so.</li>
@@ -61,10 +65,25 @@ export default function AboutPage() {
             <a href="https://www.nhs.uk/symptoms/snoring/">NHS snoring</a>
           </li>
           <li>
+            <a href="https://www.nhs.uk/every-mind-matters/mental-health-issues/sleep/">NHS Every Mind Matters: sleep problems</a>, including the 7 to 9 hours figure for most healthy adults
+          </li>
+          <li>
+            <a href="https://www.nhs.uk/conditions/jet-lag/">NHS jet lag</a>
+          </li>
+          <li>
+            <a href="https://www.nhs.uk/conditions/sleep-apnoea/">NHS sleep apnoea</a>
+          </li>
+          <li>
+            <a href="https://www.sleepfoundation.org/how-sleep-works/how-much-sleep-do-we-really-need">The Sleep Foundation: how much sleep adults need</a>, and other Sleep Foundation pages named on the guides that quote them
+          </li>
+          <li>
             <a href="https://thesleepcharity.org.uk/adults/sleep-environment/">The Sleep Charity: sleep environment</a>, including the 16-18°C (60-65°F) bedroom figure used on this site
           </li>
           <li>
             <a href="https://www.nhs.uk/best-start-in-life/baby/baby-basics/newborn-and-baby-sleeping-advice-for-parents/safe-sleep-advice-for-babies/">NHS safe sleep advice for babies</a>, and the Lullaby Trust, on pages about children’s rooms
+          </li>
+          <li>
+            Official or specialist pages named on particular guides, including the Health and Safety Executive on shift work, Ofgem on unit rates, Energy Saving Trust, Electrical Safety First, the Royal Hospital for Children on weighted blankets, and Which? on duvet tog
           </li>
         </ul>
         <p>
@@ -110,7 +129,7 @@ export default function AboutPage() {
         <p>
           The byline on every guide is the SleepBetterHub editorial team. There is no doctor on staff
           to name. If a page describes a product, it should say whether that detail came from the
-          listing or from a public source. If you want a correction, use the email link below.
+          listing or from a public source. If you want a correction, use the email link below, or read the <Link href="/editorial-policy">editorial policy</Link>.
         </p>
       </div>
 

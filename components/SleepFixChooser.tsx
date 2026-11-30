@@ -59,6 +59,8 @@ const CHOICES: Choice[] = [
       { href: '/blog/what-tog-duvet', label: 'What tog duvet do I need?', note: 'Match the tog to the room.' },
       { href: '/blog/weighted-blankets-uk', label: 'Weighted blankets', note: 'Safety notes first; not a treatment.' },
       { href: '/blog/hot-water-bottle-vs-electric-blanket', label: 'Hot water bottle vs electric blanket', note: 'Running costs from Ofgem and Energy Saving Trust figures.' },
+      { href: '/blog/how-much-sleep-do-i-need', label: 'How much sleep do I need?', note: 'The NHS 7 to 9 hours figure, not a target this site sets.' },
+      { href: '/blog/caffeine-and-sleep', label: 'Caffeine and sleep', note: 'What NHS pages actually say about cut-offs.' },
       { href: '/blog/blackout-curtains-uk', label: 'Blackout curtains and blinds', note: 'When the window is the light source.' },
     ],
   },
@@ -78,7 +80,7 @@ const CHOICES: Choice[] = [
       { href: '/guides/bedroom-environment', label: 'Bedroom environment', note: 'Light, sound, and temperature.' },
       { href: '/blog', label: 'All guides', note: 'The full list.' },
       { href: '/search', label: 'Search the site', note: 'Type a product, brand, or topic.' },
-      { href: '/about#how-we-research', label: 'How we research', note: 'Products are not tested here.' },
+      { href: '/how-we-research', label: 'How we research', note: 'Products are not tested here.' },
     ],
   },
 ];
