@@ -5,7 +5,8 @@ import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import Image from 'next/image';
 import { Menu, Moon, Sun, Search } from 'lucide-react';
-import { Button } from '@/components/ui/button';
+import { Button, buttonVariants } from '@/components/ui/button';
+import { cn } from '@/lib/utils';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { useTheme } from 'next-themes';
 
@@ -101,10 +102,8 @@ export function Navbar() {
             <Moon className="absolute h-4 w-4 rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
           </Button>
 
-          <Link href="/quiz" className="hidden md:inline-flex">
-            <Button size="sm">
-              Take the Quiz
-            </Button>
+          <Link href="/quiz" className={cn(buttonVariants({ size: 'sm' }), 'hidden md:inline-flex')}>
+            Take the Quiz
           </Link>
 
           {/* Mobile Menu */}
@@ -127,8 +126,8 @@ export function Navbar() {
                     {link.label}
                   </Link>
                 ))}
-                <Link href="/quiz" onClick={() => setIsOpen(false)}>
-                  <Button className="w-full mt-4">Take the Sleep Quiz</Button>
+                <Link href="/quiz" onClick={() => setIsOpen(false)} className={cn(buttonVariants(), 'mt-4 w-full')}>
+                  Take the Sleep Quiz
                 </Link>
                 <div className="pt-4 border-t">
                   <form onSubmit={handleSearch} className="flex gap-2">
