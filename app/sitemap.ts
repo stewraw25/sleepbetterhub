@@ -40,7 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}/blog/${post.slug}`,
     lastModified: new Date(post.updated || post.date),
     changeFrequency: 'monthly',
-    priority: ['mouth-tape-vs-nasal-strips-for-snoring', 'best-pillow-for-side-sleepers', 'what-tog-duvet', 'best-sleep-mask-for-side-sleepers', 'best-sleep-mask-uk', 'best-earplugs-for-side-sleepers', 'contoured-sleep-mask', 'silk-sleep-mask', 'best-sleep-mask-for-travel', 'best-earplugs-uk', 'white-noise-machines-uk', 'blackout-curtains-uk', 'is-mouth-tape-safe', 'bedtime-routine-uk'].includes(post.slug) ? 0.9 : 0.7,
+    priority: ['mouth-tape-vs-nasal-strips-for-snoring', 'best-pillow-for-side-sleepers', 'what-tog-duvet', 'best-sleep-mask-for-side-sleepers', 'best-sleep-mask-uk', 'best-earplugs-for-side-sleepers', 'contoured-sleep-mask', 'silk-sleep-mask', 'best-sleep-mask-for-travel', 'best-earplugs-uk', 'white-noise-machines-uk', 'blackout-curtains-uk', 'is-mouth-tape-safe', 'bedtime-routine-uk', 'how-to-wash-a-sleep-mask', 'best-bedroom-temperature-uk', 'shift-worker-daytime-sleep', 'sleeping-with-a-partner-who-snores', 'kids-blackout-and-night-lights', 'sleep-guides-for-us-readers'].includes(post.slug) ? 0.9 : 0.7,
   }));
 
   return [...staticPages, ...productPages, ...blogPages];

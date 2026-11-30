@@ -54,6 +54,520 @@ export function getAllPosts(): BlogPost[] {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'how-to-wash-a-sleep-mask',
+    title: 'How to Wash a Sleep Mask',
+    excerpt: 'Follow the care label in the pack. What three UK silk-mask listings said about washing on 30 November 2026, and how to dry a mask before the next night. Not a laundry test.',
+    content: `Follow the care label that arrives in the pack. That label, not a blog rule, is what the maker wrote for the mask you actually bought. This site has not washed these masks for a test.
+
+The picture at the top is a dim bedroom. It is not a photograph of a sleep mask being washed.
+
+**Affiliate disclosure.** Three Amazon UK silk-mask links below use our Associates tag. The care fields and prices were read on those product pages on 30 November 2026 and will change. Confirm the care line on the listing, and on the pack, before you wash.
+
+## Why the label comes first
+
+Silk, foam, cotton, and gel masks are not the same job in the sink. A rule that works for one can spoil another. If the pack says hand wash only, do not put it in the machine to “be sure”. If it says machine wash, use the cycle and temperature the pack allows, not a hotter one.
+
+A damp mask should not go back on your face for the night. Let it dry fully. If the elastic has gone, or the fabric smells musty after a wash, replace it.
+
+For how to choose a mask in the first place, start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). Fabric is a separate choice on the [silk sleep mask](/blog/silk-sleep-mask) page.
+
+## What three silk listings said on 30 November 2026
+
+These are the care fields on the pages that were opened that day, not a wash test, and not a ranking.
+
+- [Aosun silk sleep mask, black](https://www.amazon.co.uk/dp/B0C7GPGR19?tag=stewraw25-21). The care field says hand wash only. The title says 22-momme 100% pure mulberry silk; the material field lists cotton and silk. Buy box £9.02, against a £12.99 list price. Sold by CAITLIN LOUISE LIMITED. In stock.
+- [OLESILK sleep mask, navy](https://www.amazon.co.uk/dp/B07QKSCMGS?tag=stewraw25-21). The care field says hand wash only. The title says 100% natural mulberry silk. A bullet says “natural 19mm premium silk on both sides”; that is the listing’s wording. Buy box £12.74, against a £14.99 list price. Sold by MZT EU. In stock.
+- [Slip silk contour sleep mask, Lovely Lashes](https://www.amazon.co.uk/dp/B09CLHKX26?tag=stewraw25-21). The care field says machine wash. The title says 100% pure mulberry 22 momme; the material field lists cotton, polyurethane, and silk. Buy box £51.00, against a £62.05 list price. Sold by Discovered Brands. In stock.
+
+The pack that arrives can still differ from the listing. If they disagree, follow the pack, or ask the seller before you wash a dearer mask.
+
+## Other mask types, in brief
+
+This site has not run laundry tests on foam, cotton, or gel masks either.
+
+- **A removable cover.** If the mask has one, wash the cover as the pack says and let the inner pad dry out of the wash if the pack tells you to keep it dry.
+- **Foam or moulded cups.** Many of these are wiped or hand washed. Do not assume a machine cycle is safe.
+- **A cooling or gel pack.** Some are not meant to go in the wash at all. Read that pack twice.
+
+The [contoured](/blog/contoured-sleep-mask), [weighted](/blog/weighted-sleep-mask), [cooling](/blog/cooling-sleep-mask), and [travel](/blog/best-sleep-mask-for-travel) guides are about shape and use, not about washing.
+
+If you wear [lash extensions](/blog/sleep-masks-for-lash-extensions), follow the technician’s aftercare as well as the mask label. This page is not beauty advice.
+
+## A simple habit
+
+Wash the mask often enough that the strap and the face fabric stay clean. Let it dry fully, then store it somewhere dry, not in a sealed damp pouch. Pack a spare if you travel, so you are not wearing a wet mask the same night you washed it.
+
+This page is not medical advice.`,
+    category: 'Guides',
+    readTime: '8 min',
+    date: '2026-11-30',
+    author: 'SleepBetterHub Editorial Team',
+    image: '/images/hero-bedroom.jpg',
+    imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask being washed.',
+    seoTitle: 'How to Wash a Sleep Mask',
+    seoDescription: 'How to wash a sleep mask in the UK: follow the pack, plus care notes from three Amazon silk listings checked on 30 November 2026. Not a laundry test.',
+    tags: ['sleep masks', 'care', 'washing', 'silk', 'hygiene'],
+    faqs: [
+      {
+        q: 'Can I put a silk sleep mask in the washing machine?',
+        a: 'Only if the pack, and the listing you bought, say you can. Two silk masks checked on Amazon UK on 30 November 2026 said hand wash only (Aosun and OLESILK). The Slip contour listing said machine wash. Follow the pack that arrives, not a blog rule.',
+      },
+      {
+        q: 'How often should I wash a sleep mask?',
+        a: 'Often enough that the fabric against your face stays clean. This site has not set a schedule, because use and skin vary. Let it dry fully before the next night.',
+      },
+      {
+        q: 'Can I wash a sleep mask with lash extensions in mind?',
+        a: 'Wash the mask according to its own label. For the lashes, follow the technician’s aftercare. This site does not give beauty advice and has not tested a mask over extensions.',
+      },
+      {
+        q: 'What if the elastic or the fabric is going?',
+        a: 'Replace the mask. A stretched strap or a musty fabric will not get better in the wash.',
+      },
+    ],
+  },
+  {
+    slug: 'best-bedroom-temperature-uk',
+    title: 'Best Bedroom Temperature in the UK',
+    excerpt: 'The Sleep Charity currently advises a bedroom at about 16–18°C. What that guide means in a UK home, how it relates to duvet tog, and when a child’s room is different. Not a heating test.',
+    content: `The Sleep Charity currently advises a bedroom at about 16 to 18°C. That is a guide for a typical adult bedroom, not a medical rule, and not a promise that a set temperature will make you sleep.
+
+The picture at the top is a dim bedroom. It is not a photograph of a thermostat.
+
+This page has no shop buttons. It explains the published range and how it sits with other choices already covered on this site: the duvet, the window, and a slightly cooler room.
+
+## What the published advice actually says
+
+- [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) says an ideal bedroom is around 16 to 18°C. A room over 24°C is likely to make you restless. A room of about 12°C makes it harder to fall asleep. When the weather is hot, they say to use a lower tog, or just a cotton sheet. Young children and older people may need the room a little warmer. A room thermometer is more useful than guessing.
+- [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may sleep more easily in a room that is quiet, dark and cool. Temperature and a window, if it is safe to open, sit on the same list as a dark room and a quieter one.
+
+This site has not measured bedrooms for this article, and it does not quote a heating cost.
+
+## How to use the range in a UK home
+
+1. Check the actual room, not the hall. A thermometer on the bedside side of the room is more useful than the thermostat downstairs.
+2. Match the [duvet tog](/blog/what-tog-duvet) to the season and the room, rather than heating the room to suit a heavy duvet. The tog guide on this site already uses the same Sleep Charity figures.
+3. If you run hot, read [hot sleepers](/blog/hot-sleepers-temperature-solutions) as well. A cooler room still comes before a “cooling” product.
+4. Keep the room dark as well as cool. See [blackout curtains and blinds](/blog/blackout-curtains-uk). A bright summer morning can wake you even when the temperature is in range.
+
+A slightly cooler room with a suitable tog can be more comfortable than a warm room and a heavy duvet. That is a practical pairing, not a medical claim.
+
+## Children, older people, and babies
+
+The Sleep Charity notes that young children and older people may need the room a little warmer than 16 to 18°C. Do not run an adult “cool bedroom” plan for a baby without checking infant advice.
+
+The [Lullaby Trust](https://www.lullabytrust.org.uk/baby-safety/baby-product-information/dress-your-baby-for-sleep/) says a baby’s room should be about 16 to 20°C, and that you should follow the sleep-bag maker’s tog guide for that room. [NHS Start for Life](https://www.nhs.uk/best-start-in-life/baby/baby-basics/newborn-and-baby-sleeping-advice-for-parents/safe-sleep-advice-for-babies/) publishes a separate scale for baby sleeping bags. Use those pages, not this one, for a baby. There is a longer note on [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights).
+
+## Shift work and warm weather
+
+A bedroom that is comfortable at night can feel too warm after a summer night shift, or in a flat that holds heat. Darken the room first, then look at the temperature you actually have, then the tog. The [daytime sleep guide for shift workers](/blog/shift-worker-daytime-sleep) covers the order.
+
+If you are in the United States, the same Celsius range is about 61 to 64°F. Shop links and curtain sizes on this site are still UK. See [sleep guides for US readers](/blog/sleep-guides-for-us-readers).
+
+If sleep problems last, or you snore with pauses, choking, or daytime sleepiness, speak to a GP. This page is not medical advice.`,
+    category: 'Guides',
+    readTime: '8 min',
+    date: '2026-11-30',
+    author: 'SleepBetterHub Editorial Team',
+    image: '/images/hero-bedroom.jpg',
+    imageAlt: 'A dim bedroom. This is not a photograph of a thermostat or a thermometer.',
+    seoTitle: 'Best Bedroom Temperature in the UK',
+    seoDescription: 'The Sleep Charity advises a UK bedroom at about 16–18°C. What that means, how tog fits, and when a child’s room is different. Not a heating test.',
+    tags: ['bedroom', 'temperature', 'UK', 'tog', 'sleep hygiene'],
+    faqs: [
+      {
+        q: 'What is the best bedroom temperature in the UK?',
+        a: 'The Sleep Charity currently advises about 16 to 18°C for a typical adult bedroom. A room over 24°C is likely to make you restless, and about 12°C makes it harder to fall asleep. That is a guide, not a medical rule.',
+      },
+      {
+        q: 'Should I heat the room to suit a 13.5 tog duvet?',
+        a: 'Usually it is better to match the duvet tog to the room you have. The Sleep Charity suggests a lower tog, or a cotton sheet, when the weather is hot. See the duvet tog guide on this site.',
+      },
+      {
+        q: 'Is 16 to 18°C safe for a baby?',
+        a: 'Do not use an adult bedroom plan for a baby. The Lullaby Trust says a baby’s room should be about 16 to 20°C, and NHS Start for Life gives a separate sleeping-bag scale. Use those pages.',
+      },
+      {
+        q: 'How do I know the room is actually 16 to 18°C?',
+        a: 'The Sleep Charity says a room thermometer is more useful than guessing. Check the bedroom itself, not only the hall thermostat.',
+      },
+    ],
+  },
+  {
+    slug: 'shift-worker-daytime-sleep',
+    title: 'Daytime Sleep for Shift Workers',
+    excerpt: 'Darken the room first if you are sleeping after a night shift. Then add a mask if light is still a problem, and think about noise and temperature. Not a roster plan or a medical guide.',
+    content: `For daytime sleep after a night shift, darken the room first. A mask only covers the eyes. Blackout at the window does more, because getting up still means walking into a bright room. Then add a mask if light is still getting in, and think about noise and temperature.
+
+The picture at the top is a dim bedroom. It is not a photograph of a shift.
+
+This page has no shop buttons at the top. Links further down go to other guides on this site. Some of those pages have Amazon UK buttons that use our Associates tag.
+
+## What the published advice actually says
+
+- [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) names shift workers who are trying to sleep in daylight as a reason for an eye mask, after the room is as dark as the curtains allow. They also say light can be detected through the eyelids, so well-lined curtains and a blackout blind come first.
+- [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may sleep more easily in a room that is quiet, dark and cool. The practical list includes a regular schedule where you can keep one, winding down, a silent phone, curtains fully closed, and an eye mask if light is still a problem.
+
+This is not a work-roster plan, and it is not medical advice. It does not treat shift-work sleep disorder, and this site has not tested a daytime-sleep setup.
+
+## A practical order
+
+1. **The window.** Start with [blackout curtains and blinds](/blog/blackout-curtains-uk). Close the curtains fully. Cover leftover glass if a short drop leaves a band of light.
+2. **Small lights.** Cover a clock or a standby light. Put the phone face down, or out of easy reach.
+3. **A mask, if light remains.** Use [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). If you sleep on your side, also read the [side-sleeper mask guide](/blog/best-sleep-mask-for-side-sleepers).
+4. **Noise.** Daytime is often louder than night. See [earplugs](/blog/best-earplugs-uk) and [white noise machines](/blog/white-noise-machines-uk).
+5. **Temperature.** A room that is fine at midnight can be warm at ten in the morning. The Sleep Charity advises about [16 to 18°C](/blog/best-bedroom-temperature-uk) for a typical adult bedroom.
+
+Caffeine late in a night shift can make it harder to sleep afterwards. That is the same everyday caution already used on the [sleep hygiene](/blog/sleep-hygiene-2026) and [bedtime routine](/blog/bedtime-routine-uk) pages, not a medical protocol.
+
+## Keep the wind-down, even in the morning
+
+A short, repeatable wind-down still helps when your “bedtime” is after breakfast. Dim the lights you can, avoid a bright phone in bed, and use the same order each time you get in. The [habits](/blog/building-sleep-habits-that-stick) page is about that kind of consistency, not about a perfect roster.
+
+If you live with other people, agree the dark room and the noise plan in daylight, not at the bedroom door after a shift. [Sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores) is a different problem, but the same earplugs and sound-machine pages apply to leftover noise.
+
+If sleep problems last, or you snore with pauses, choking, or daytime sleepiness, speak to a GP. This page is not medical advice.`,
+    category: 'Guides',
+    readTime: '8 min',
+    date: '2026-11-30',
+    author: 'SleepBetterHub Editorial Team',
+    image: '/images/hero-bedroom.jpg',
+    imageAlt: 'A dim bedroom. This is not a photograph of a shift worker or a clocking-in room.',
+    seoTitle: 'Daytime Sleep for Shift Workers',
+    seoDescription: 'How to set up daytime sleep after a night shift: blackout first, then a mask, plus noise and temperature. Not a roster plan or medical advice.',
+    tags: ['shift work', 'daytime sleep', 'blackout', 'sleep mask', 'routine'],
+    faqs: [
+      {
+        q: 'Should shift workers use a sleep mask in the day?',
+        a: 'The Sleep Charity names shift workers trying to sleep in daylight as a reason for an eye mask, after the room is as dark as the curtains allow. Darken the window first, then add a mask if light is still a problem.',
+      },
+      {
+        q: 'Is blackout more important than a mask for daytime sleep?',
+        a: 'Usually, yes at home. A mask only covers the eyes. If you get up, you still walk into a bright room. Well-lined curtains or a blackout blind do more of the job.',
+      },
+      {
+        q: 'What about noise and heat after a night shift?',
+        a: 'Daytime is often louder and warmer than night. Earplugs or a steady sound can help with noise. The Sleep Charity advises about 16 to 18°C for a typical adult bedroom. This is not a roster plan.',
+      },
+      {
+        q: 'Is this a treatment for shift-work sleep disorder?',
+        a: 'No. This page is about darkening the room and the usual sleep-environment steps. If sleep problems last, speak to a GP.',
+      },
+    ],
+  },
+  {
+    slug: 'sleeping-with-a-partner-who-snores',
+    title: 'Sleeping Next to Someone Who Snores',
+    excerpt: 'Earplugs and a steady sound can make the night more tolerable for the person listening. They do not treat the snoring. See a GP if there are pauses, choking, or daytime sleepiness.',
+    content: `Earplugs and a steady sound can make the night more tolerable for the person who is listening. They do not treat the snoring. If the snorer stops breathing, gasps or chokes, or is very sleepy by day, they should see a GP. Those signs can be sleep apnoea, which can be serious if it is not treated.
+
+The picture at the top is a dim bedroom. It is not a photograph of a couple, and it is not a product shot.
+
+This page has no shop buttons at the top. Links further down go to other guides on this site. Some of those pages have Amazon UK buttons that use our Associates tag.
+
+## What the published advice actually says
+
+- The [NHS snoring page](https://www.nhs.uk/symptoms/snoring/) is written for the person who snores. It lists ordinary changes first, and says to see a GP if those changes do not help, if snoring is having a big impact, or if you feel sleepy in the day, your breathing stops and starts, or you gasp or choke in your sleep. The page was last reviewed on 4 August 2023, as already noted on this site.
+- [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may sleep more easily in a room that is quiet, dark and cool. If noise is the problem, earplugs are the first item on that list. The same list also names background sound: rainfall, gentle music, or white noise.
+- [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) says most people need a quiet bedroom, and that some people sleep better with a steady sound, such as white noise, than with silence. Foam earplugs are the thing they name for noise that still gets in.
+
+This site does not diagnose sleep apnoea, and it has not tested earplugs or machines against snoring.
+
+## For the person who is listening
+
+Start with [how to choose earplugs in the UK](/blog/best-earplugs-uk). If you sleep on your side, also read [earplugs for side sleepers](/blog/best-earplugs-for-side-sleepers), because the shape in the ear still matters when one ear is on the pillow.
+
+A [white noise machine](/blog/white-noise-machines-uk) is a different option on the same NHS list: it adds a steady sound to the room, rather than blocking sound at the ear. Some people use one, some use the other, and some use both. Keep the sound at a comfortable level. This site has not set a decibel limit.
+
+None of this treats the person who snores. A second room, for some nights, is sometimes the practical answer. That is a household choice, not medical advice.
+
+Do not put adult earplugs in a child’s ears because an adult snores. See [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights).
+
+## For the person who snores
+
+The NHS page is the starting point, not a shop button. Side sleeping, weight, smoking, alcohol, and sleeping pills are the everyday points already listed there. Products that aim to hold the mouth closed or open the nose — including mouth tape and nasal strips — have their own safety notes. Start with [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring) and [is mouth tape safe](/blog/is-mouth-tape-safe). Do not treat those products as a treatment for suspected sleep apnoea.
+
+Light and heat are separate. A darker, cooler room can still help both of you settle, but it will not stop snoring. See [blackout curtains](/blog/blackout-curtains-uk) and [bedroom temperature](/blog/best-bedroom-temperature-uk).
+
+If the warning signs above are present, see a GP. This page is not medical advice.`,
+    category: 'Guides',
+    readTime: '8 min',
+    date: '2026-11-30',
+    author: 'SleepBetterHub Editorial Team',
+    image: '/images/hero-bedroom.jpg',
+    imageAlt: 'A dim bedroom. This is not a photograph of earplugs or a couple sleeping.',
+    seoTitle: 'Sleeping Next to Someone Who Snores',
+    seoDescription: 'If your partner snores: earplugs and white noise for the listener, and when the snorer should see a GP. Not a treatment for snoring or sleep apnoea.',
+    tags: ['snoring', 'earplugs', 'white noise', 'partners', 'sleep environment'],
+    faqs: [
+      {
+        q: 'What helps if my partner snores?',
+        a: 'Earplugs or a steady background sound can make the night more tolerable for the person listening. They do not treat the snoring. If the snorer has pauses, choking, or daytime sleepiness, the NHS route is a GP.',
+      },
+      {
+        q: 'Should I use earplugs or a white noise machine?',
+        a: 'They are different options on the same NHS list. Earplugs reduce sound at the ear. A machine adds a steady sound to the room. This site has not ranked them, and it has not tested them against snoring.',
+      },
+      {
+        q: 'Can mouth tape fix my partner’s snoring so I can sleep?',
+        a: 'Mouth tape is a choice for the person who snores, only if they can already breathe through their nose, and it is not a treatment for sleep apnoea. Read the safety notes on this site first. It is not a fix you apply to someone else.',
+      },
+      {
+        q: 'When should a snorer see a GP?',
+        a: 'The NHS snoring page says to see a GP if ordinary changes do not help, if snoring is having a big impact, or if there is daytime sleepiness, breathing that stops and starts, or gasping or choking in sleep.',
+      },
+    ],
+  },
+  {
+    slug: 'kids-blackout-and-night-lights',
+    title: 'Kids’ Bedrooms: Blackout and Night Lights',
+    excerpt: 'A darker bedroom and a low night light can help a child settle. Do not use an adult sleep mask, mouth tape, or earplugs on a baby. Keep cords and speakers out of reach.',
+    content: `A darker bedroom and a low night light can help a child settle. Do not use an adult sleep mask, mouth tape, or earplugs on a baby or young child unless a clinician has told you to. Do not put a sound machine in a cot, or where a child can pull a cable.
+
+The picture at the top is a dim bedroom. It is not a photograph of a child’s room, and it is not a product shot.
+
+**Affiliate disclosure.** A few Amazon UK links later on this page use our Associates tag. Those prices were read on 30 November 2026 and will change. This is not a shop-first page, and this site has not tested a night light or a curtain in a nursery.
+
+## What the published advice actually says
+
+- [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may sleep more easily in a room that is quiet, dark and cool. That list is written for adults, but a dark, calm room is also the usual starting point for a child’s bedroom.
+- [NHS Start for Life](https://www.nhs.uk/best-start-in-life/baby/baby-basics/newborn-and-baby-sleeping-advice-for-parents/safe-sleep-advice-for-babies/) publishes safe-sleep advice for babies, including room temperature and sleeping-bag tog. Use that page, not a shop listing, for a baby.
+- The [Lullaby Trust](https://www.lullabytrust.org.uk/baby-safety/baby-product-information/dress-your-baby-for-sleep/) says a baby’s room should be about 16 to 20°C, and that you should follow the sleep-bag maker’s tog guide. Overheating raises the risk of sudden infant death.
+- [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) says light can be detected through the eyelids, so well-lined curtains and a blackout blind come first for a dark room. Young children may need the room a little warmer than the adult 16 to 18°C guide.
+
+This site has not tested blackout fabric or night lights in a child’s room, and this is not a sleep-training plan.
+
+## Darken the window first
+
+The job is the same as on the adult [blackout curtains and blinds](/blog/blackout-curtains-uk) page: measure the recess and the overlap, and do not leave a band of glass uncovered. If you fit blinds, keep cords and loops out of a child’s reach, and follow the maker’s child-safety fittings.
+
+These three Amazon UK curtain listings were opened on 30 November 2026. They are room products, not “children’s” ranges, and this site has not installed them.
+
+- [PONY DANCE grey blackout curtains](https://www.amazon.co.uk/dp/B01CNV25VU?tag=stewraw25-21), two eyelet panels, each 117 cm wide by 137 cm drop (46 × 54 inch). Buy box £9.23, against a £12.98 list price. Sold by RYB HOME EU. In stock.
+- [Deconovo black thermal blackout curtains](https://www.amazon.co.uk/dp/B00VWMGLVM?tag=stewraw25-21), two panels, each 117 cm wide by 138 cm drop (46 × 54 inch). Buy box £9.24, against a £12.97 list price. Sold by Deconovo-Home. In stock.
+- [PONY DANCE white double-layer eyelet curtains](https://www.amazon.co.uk/dp/B07QGF8P8Q?tag=stewraw25-21), two panels, each 52 inches wide by 54 inches drop. Buy box £23.52, against a £30.95 list price. Sold by RYB HOME EU. In stock. The listing describes a full blackout lining; that is the maker’s claim.
+
+Confirm the size and the fittings on the day you buy. A short pair that fitted an adult bedroom window may not cover a different child’s window.
+
+## Night lights and sound
+
+A low night light in the room can be enough for a child who does not want full dark. Some sound machines are also sold with a coloured light. That does not make them a nursery product you should put in a cot.
+
+Two of the machines checked on 30 November 2026 include a light in the title or the bullets: [Color Noise](https://www.amazon.co.uk/dp/B093P2D8SS?tag=stewraw25-21) (£18.55, sold by Color Noise, in stock) and [Zello](https://www.amazon.co.uk/dp/B098XX32MB?tag=stewraw25-21) (£29.98, sold by Zello Sleep, in stock). This site has not tested those lights, and it does not repeat baby-sleep claims from listings. Keep any machine at a distance, out of reach, with the cable tucked away. See [white noise machines](/blog/white-noise-machines-uk) for the adult choosing notes.
+
+Do not use an adult [sleep mask](/blog/best-sleep-mask-uk), [earplugs](/blog/best-earplugs-uk), or mouth tape on a baby or young child unless a clinician who knows the case has said otherwise.
+
+If you are unsure about a baby’s sleep, use NHS Start for Life or speak to a health visitor, not a shop page. This page is not medical advice.`,
+    category: 'Guides',
+    readTime: '8 min',
+    date: '2026-11-30',
+    author: 'SleepBetterHub Editorial Team',
+    image: '/images/hero-bedroom.jpg',
+    imageAlt: 'A dim bedroom. This is not a photograph of a child’s room or a night light.',
+    seoTitle: 'Kids’ Blackout and Night Lights',
+    seoDescription: 'Blackout and night lights for a child’s bedroom, plus safety notes: no adult mask, tape or plugs on a baby, and keep cords out of reach. Not a sleep-training plan.',
+    tags: ['children', 'blackout', 'night light', 'baby sleep', 'bedroom'],
+    faqs: [
+      {
+        q: 'Can I put a sleep mask on a child?',
+        a: 'Do not use an adult sleep mask on a baby, and do not buy an adult mask for a child unless the listing says it is suitable and a clinician has not advised against it. Darken the window first.',
+      },
+      {
+        q: 'Are blackout curtains safe in a child’s room?',
+        a: 'Darkening the window is about the curtain or the blind, not an adult mask. If you fit blinds, keep cords and loops out of reach and follow the maker’s child-safety fittings. This site has not installed the listings named here.',
+      },
+      {
+        q: 'Can I use a white noise machine in a baby’s room?',
+        a: 'Do not put a speaker in a cot, and do not place a machine where a child can pull it down or tug a cable. This site has not tested a machine in a nursery and does not repeat baby-sleep claims from shop listings.',
+      },
+      {
+        q: 'How warm should a baby’s room be?',
+        a: 'The Lullaby Trust says about 16 to 20°C, and NHS Start for Life gives a separate sleeping-bag scale. Use those pages, not this one, for a baby.',
+      },
+    ],
+  },
+  {
+    slug: 'sleep-masks-for-lash-extensions',
+    title: 'Sleep Masks and Lash Extensions',
+    excerpt: 'A flat mask can press false lashes. A contour or cup-style mask leaves a gap over the eye. This site has not worn a mask over lash extensions and has not tested a lash-safe claim.',
+    content: `A flat sleep mask can press false lashes. A contour or cup-style mask leaves a gap over the eye, which is why people with extensions often look at that shape. This site has not worn a mask over lash extensions, and it has not tested a “lash-safe” or “Lovely Lashes” claim.
+
+The picture at the top is a dim bedroom. It is not a photograph of lashes or a mask.
+
+**Affiliate disclosure.** The shop link below goes to Amazon UK with our Associates tag. The price was read on 30 November 2026 and will change. Confirm the buy box before you pay.
+
+This is not beauty advice. Follow the lash technician’s aftercare for water, steam, and products around the eyes. A mask does not replace that advice.
+
+## Shape still comes first
+
+The [contoured sleep mask](/blog/contoured-sleep-mask) page explains the cups. The usual reason for that shape is pressure: a flat mask sits on the eyelids. Extensions sit on those same lids, so a cup that stands away from the eye is the typological match. A deep cup can still press the temple if you sleep on your side, so also read [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers) if that is how you lie.
+
+Silk is a fabric choice, not a shape. A silk cover on a flat mask can still press the lash. See [silk sleep masks](/blog/silk-sleep-mask) only after the shape is right.
+
+## One contour listing checked on 30 November 2026
+
+[Slip’s silk contour sleep mask, sold under the name Lovely Lashes](https://www.amazon.co.uk/dp/B09CLHKX26?tag=stewraw25-21), was opened as an Amazon UK product page that day. “Lovely Lashes” is the product name on that page, not a result this site has checked.
+
+The title says 100% pure mulberry 22 momme Slipsilk, with a contour shape. The material field lists cotton, polyurethane, and silk. The care field says machine wash. The age field says adult. Buy box £51.00, against a £62.05 list price. Sold by Discovered Brands. In stock.
+
+This site has not worn it, and it does not name a winner. Other contour listings already on this site — Manta, MyHalos, and Umisleep — are described on the contoured-mask guide, with prices last checked on 21 November 2026.
+
+If you buy any of them, use the return window to lie down in your usual position and notice the lid and the temple. Confirm the buy box on the day you pay.
+
+## Washing and the rest of the room
+
+Wash the mask according to its own label, not a beauty rule. Two other silk listings checked the same day said hand wash only. See [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask).
+
+A dark room still comes first. [Blackout curtains](/blog/blackout-curtains-uk) may mean you need the mask less often. The general chooser is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk).
+
+This page is not medical advice, and it is not a lash-extension aftercare guide.`,
+    category: 'Guides',
+    readTime: '8 min',
+    date: '2026-11-30',
+    author: 'SleepBetterHub Editorial Team',
+    image: '/images/hero-bedroom.jpg',
+    imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask or lash extensions.',
+    seoTitle: 'Sleep Masks and Lash Extensions',
+    seoDescription: 'How sleep mask shape matters if you have lash extensions, plus a dated note on one contour listing. Not a wear test and not beauty advice.',
+    tags: ['sleep masks', 'lash extensions', 'contoured', 'silk', 'eye mask'],
+    faqs: [
+      {
+        q: 'Can I wear a sleep mask with lash extensions?',
+        a: 'A contour or cup-style mask leaves a gap over the eye, which is why people with extensions often look at that shape. A flat mask can press the lashes. This site has not worn a mask over extensions and has not tested a lash-safe claim. Follow your technician’s aftercare.',
+      },
+      {
+        q: 'Is the Slip Lovely Lashes mask proven to protect extensions?',
+        a: 'No claim like that has been tested here. Lovely Lashes is the product name on the Amazon UK listing checked on 30 November 2026. The mask is a silk contour design. This site has not worn it.',
+      },
+      {
+        q: 'Is silk better for lash extensions?',
+        a: 'Silk is the fabric, not the shape. A silk flat mask can still press the lash. Choose a cup or contour first, then decide on fabric.',
+      },
+      {
+        q: 'How should I wash a mask if I have extensions?',
+        a: 'Follow the mask’s care label, and follow the technician’s aftercare for your lashes. Those are separate instructions.',
+      },
+    ],
+  },
+  {
+    slug: 'sleep-masks-and-migraines',
+    title: 'Sleep Masks and Migraines',
+    excerpt: 'A sleep mask is not a treatment for migraine. It only blocks light. If you get migraines, speak to a GP or pharmacist. This site has not tested a mask on people with migraine.',
+    content: `A sleep mask is not a treatment for migraine. It only blocks light. If you get migraines, speak to a GP or pharmacist. This site has not reviewed migraine treatments, and it has not tested a mask on people with migraine.
+
+The picture at the top is a dim bedroom. It is not a product shot, and it is not a photograph of someone with a headache.
+
+This page has no shop buttons. Links go to other guides on this site. Some of those pages have Amazon UK buttons that use our Associates tag.
+
+For symptoms, and for when to get help, start with the [NHS page on migraine](https://www.nhs.uk/conditions/migraine/). This site has not copied treatment advice from that page. Do not delay seeing a GP for a sudden, severe, or unusual headache, or for symptoms you have not had before.
+
+## What a mask can actually do
+
+[The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) says light can be detected through the eyelids, so the room needs to be dark if you are trying to stay asleep. [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may sleep more easily in a room that is quiet, dark and cool, and lists an eye mask if light is still a problem after the curtains are closed.
+
+Some people with migraine prefer a darker room, or a mask, during a quiet rest, because light bothers them. That can be a comfort choice. It is not a cure, and it is not a reason to skip clinical advice.
+
+A dark room still comes first. See [blackout curtains and blinds](/blog/blackout-curtains-uk). A mask is the portable extra step.
+
+## If you still want a mask for light
+
+Choose it the same way you would for any leftover light, not as a “migraine mask”. Start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). If a flat mask presses the eye, or you lie on your side, read [contoured sleep masks](/blog/contoured-sleep-mask) and [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers).
+
+This site does not recommend a mask as a migraine product, and it does not name a winner for that use. Do not use a mask if you cannot take it off yourself.
+
+A cooler, quieter room can also be part of settling in a dark space. See [bedroom temperature in the UK](/blog/best-bedroom-temperature-uk) and the [sleep hygiene](/blog/sleep-hygiene-2026) checklist. Those pages are not migraine treatment either.
+
+This page is not medical advice.`,
+    category: 'Guides',
+    readTime: '8 min',
+    date: '2026-11-30',
+    author: 'SleepBetterHub Editorial Team',
+    image: '/images/hero-bedroom.jpg',
+    imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask or a migraine treatment.',
+    seoTitle: 'Sleep Masks and Migraines',
+    seoDescription: 'A sleep mask is not a migraine treatment. What a mask can do (block light) and when to speak to a GP. Not a clinical test.',
+    tags: ['sleep masks', 'migraine', 'light', 'blackout', 'caution'],
+    faqs: [
+      {
+        q: 'Can a sleep mask help with migraines?',
+        a: 'A sleep mask is not a treatment for migraine. It only blocks light. Some people prefer a darker room or a mask during a quiet rest because light bothers them. That is comfort, not a cure. Speak to a GP or pharmacist about migraine.',
+      },
+      {
+        q: 'Should I buy a migraine sleep mask?',
+        a: 'This site does not recommend a mask as a migraine product and has not tested one on people with migraine. If you want a mask for leftover light, use the ordinary choosing guides on this site.',
+      },
+      {
+        q: 'Is a dark room enough instead of a mask?',
+        a: 'The Sleep Charity puts well-lined curtains and a blackout blind first, because light can be detected through the eyelids. A mask is the extra step if light is still a problem.',
+      },
+      {
+        q: 'When should I speak to a GP?',
+        a: 'If you get migraines, speak to a GP or pharmacist. Do not delay for a sudden, severe, or unusual headache, or for symptoms you have not had before. The NHS has a page on migraine.',
+      },
+    ],
+  },
+  {
+    slug: 'sleep-guides-for-us-readers',
+    title: 'Sleep Guides for US Readers',
+    excerpt: 'This site is written in UK English, and the shop links are Amazon UK in pounds. Choosing advice still applies in the United States. This page is a map, not a second copy of every UK guide.',
+    content: `This site is written in UK English, and the shop links and prices on product pages are Amazon UK, in pounds. Choosing advice — shape, fabric, a dark room, and the cautions about mouth tape — still applies if you are in the United States. This page is a map. It is not a second copy of every UK guide.
+
+The picture at the top is a dim bedroom. It is not a US or UK product shot.
+
+This page has no new shop buttons. Existing Amazon UK links on other pages use our Associates tag. Those buttons may not be the right checkout if you are buying in the United States, and this session has not opened Amazon.com pages.
+
+## What carries over
+
+The order of a sleep environment is the same: a dark, quiet, cool room first, then a mask, earplugs, or a sound machine if something is still getting in.
+
+- [How to choose a sleep mask](/blog/best-sleep-mask-uk) and [masks for side sleepers](/blog/best-sleep-mask-for-side-sleepers), plus the type pages for [contour](/blog/contoured-sleep-mask), [silk](/blog/silk-sleep-mask), [travel](/blog/best-sleep-mask-for-travel), and [washing a mask](/blog/how-to-wash-a-sleep-mask).
+- [Is mouth tape safe](/blog/is-mouth-tape-safe) and [mouth tape vs nasal strips](/blog/mouth-tape-vs-nasal-strips-for-snoring). The safety notes do not change at the border.
+- [Earplugs](/blog/best-earplugs-uk), [white noise](/blog/white-noise-machines-uk), and [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores). If the snorer has pauses, choking, or strong daytime sleepiness, they should see a doctor.
+- [Daytime sleep for shift workers](/blog/shift-worker-daytime-sleep) and a [simple bedtime routine](/blog/bedtime-routine-uk). The UK sources are named on those pages; the practical order still holds.
+
+Health pages cited on this site are often NHS or UK charity pages. They are the sources this site has actually used. For a clinical problem in the US, use your own clinician and local health pages as well.
+
+## What does not carry over
+
+- **Prices and shops.** Figures on this site are dated Amazon UK buy-box readings. They are not US dollar prices, and they are not a US stock check.
+- **Plugs and voltage.** A mains sound machine sold on Amazon UK is usually made for a UK socket and UK voltage. Do not assume it is the right appliance for a US outlet.
+- **Curtain sizes.** UK drops such as 54 inch, and widths sold as a pair of panels, may not match a US window. Measure yours. The [blackout](/blog/blackout-curtains-uk) advice about overlap still applies.
+- **Duvet tog.** Tog is the UK warmth rating used on the [tog guide](/blog/what-tog-duvet). US bedding often uses different labels. Match warmth to the room you have, not to a UK tog number on a pack you cannot buy.
+- **Bedroom temperature.** [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) advises about 16 to 18°C for a typical adult bedroom. That is about 61 to 64°F. See [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).
+
+If a US shop listing makes a medical or “clinically proven” claim, treat it the same way this site treats UK listings: as the seller’s wording, not as a test we ran.
+
+The [quiz](/quiz) still points to a product type, not to a US shop. This page is not medical advice.`,
+    category: 'Guides',
+    readTime: '8 min',
+    date: '2026-11-30',
+    author: 'SleepBetterHub Editorial Team',
+    image: '/images/hero-bedroom.jpg',
+    imageAlt: 'A dim bedroom. This is not a photograph of a US or UK product.',
+    seoTitle: 'Sleep Guides for US Readers',
+    seoDescription: 'A map of Sleep Better Hub for US readers: what carries over from the UK guides, and what does not (prices, plugs, tog, curtain sizes).',
+    tags: ['United States', 'US readers', 'sleep guides', 'buying advice'],
+    faqs: [
+      {
+        q: 'Can I use these sleep guides if I live in the US?',
+        a: 'Yes for choosing advice: shape, fabric, a dark room, and the safety notes. Shop links and prices are Amazon UK in pounds, so they may not be the right checkout in the United States.',
+      },
+      {
+        q: 'Do you have US prices or Amazon.com links?',
+        a: 'Not on this page, and this session has not opened Amazon.com listings. Existing buttons go to Amazon UK with our Associates tag.',
+      },
+      {
+        q: 'What is 16 to 18°C in Fahrenheit?',
+        a: 'About 61 to 64°F. That range comes from The Sleep Charity’s guide for a typical adult bedroom, not from a test this site ran.',
+      },
+      {
+        q: 'Can I use a UK sound machine in the US?',
+        a: 'Do not assume a mains machine sold for the UK is safe on a US outlet. Check the voltage and the plug, or buy a machine meant for your country.',
+      },
+    ],
+  },
+
+  {
     slug: 'contoured-sleep-mask',
     title: 'Contoured Sleep Masks: How to Choose a 3D or Cupped Mask',
     excerpt: 'A contoured or 3D sleep mask uses cups so the fabric does not sit on the eyelids. How that shape differs from a flat mask, when it helps a side sleeper, and how it relates to three UK listings last checked on 21 November 2026. This site has not worn them.',
@@ -136,7 +650,7 @@ Silk, cooling fabrics, extra weight, and packing size are separate choices. See 
     slug: 'silk-sleep-mask',
     title: 'Silk Sleep Masks: When the Fabric Matters, and When the Shape Does',
     excerpt: 'A silk sleep mask is a fabric choice, not a different kind of mask. How silk compares with other materials, why shape still comes first, and what this site has not tested. Not a wear test.',
-    content: `**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that use our Associates tag. This site has not worn a silk sleep mask for this article, and it does not quote a silk-mask price here.
+    content: `**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that use our Associates tag. This site has not worn a silk sleep mask for this article. The three Amazon UK prices below were read on 30 November 2026 and will change.
 
 The picture at the top is a dim bedroom. It is not a photograph of a silk sleep mask.
 
@@ -161,7 +675,15 @@ Read the material field, not only the title.
 - **Satin or silk-like.** These are often polyester with a smooth face. They can feel similar on the skin. They are not the same fibre.
 - **Cotton, polyester, foam, or a mix.** These are the materials already named on the three Amazon UK masks linked from this site’s other mask guides. On 21 November 2026, Manta’s material field said polyester. MyHalos used cotton in a short title and memory foam in the material field. Umisleep’s material field listed two fabrics. Those notes are on the [UK sleep mask guide](/blog/best-sleep-mask-uk). None of those three listings was chosen here as a silk mask.
 
-This page does not add a new silk listing, because this session has not fetched and checked a current Amazon UK silk-mask page. If you buy one, confirm the fibre, the shape, the return window, and the buy box on the day you pay.
+**Affiliate disclosure for the three listings below.** The shop links go to Amazon UK with our Associates tag. Prices were read off those product pages on 30 November 2026 and will change. Confirm the buy box before you pay. This site has not worn these masks.
+
+These were in stock on that day. The titles and the material fields do not always match, so both are quoted.
+
+- [Aosun silk sleep mask, black](https://www.amazon.co.uk/dp/B0C7GPGR19?tag=stewraw25-21). The title says 22-momme 100% pure mulberry silk. The material field lists cotton and silk, and a bullet mentions padding inside. The care field says hand wash only. The age field says adult. Buy box £9.02, against a £12.99 list price. Sold by CAITLIN LOUISE LIMITED. In stock.
+- [OLESILK sleep mask, navy](https://www.amazon.co.uk/dp/B07QKSCMGS?tag=stewraw25-21). The title says 100% natural mulberry silk. The material field says silk. A bullet says “natural 19mm premium silk on both sides”; that is the listing’s wording. The care field says hand wash only. The age field says adult. Buy box £12.74, against a £14.99 list price. Sold by MZT EU. In stock.
+- [Slip silk contour sleep mask, Lovely Lashes](https://www.amazon.co.uk/dp/B09CLHKX26?tag=stewraw25-21). The title says 100% pure mulberry 22 momme, with a contour shape. The material field lists cotton, polyurethane, and silk. The care field says machine wash. The age field says adult. Buy box £51.00, against a £62.05 list price. Sold by Discovered Brands. In stock. The contour shape is the reason this one also appears on the [lash extensions](/blog/sleep-masks-for-lash-extensions) page, not a lash test.
+
+If you buy one, still confirm the fibre, the shape, the care label in the pack, the return window, and the buy box on the day you pay. For washing, see [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask).
 
 ## How to choose if fabric is the reason you are looking
 
@@ -171,7 +693,7 @@ This page does not add a new silk listing, because this session has not fetched 
 4. Check care. Some silk listings say hand wash only. A machine-wash note is only as good as the label in the pack.
 5. Do not use a mask if you cannot take it off yourself, and do not buy an adult mask for a child unless the page says it is suitable.
 
-For packing a mask, see [sleep masks for travel](/blog/best-sleep-mask-for-travel). For heat, see [cooling sleep masks](/blog/cooling-sleep-mask) and the [hot sleepers](/blog/hot-sleepers-temperature-solutions) guide. This page is not medical advice.`,
+For packing a mask, see [sleep masks for travel](/blog/best-sleep-mask-for-travel). For heat, see [cooling sleep masks](/blog/cooling-sleep-mask) and the [hot sleepers](/blog/hot-sleepers-temperature-solutions) guide. For care, see [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask). This page is not medical advice.`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
@@ -200,7 +722,7 @@ For packing a mask, see [sleep masks for travel](/blog/best-sleep-mask-for-trave
       },
       {
         q: 'Which silk sleep mask do you recommend in the UK?',
-        a: 'This page does not name a winner, and it does not add a new silk listing, because a current Amazon UK silk-mask page has not been checked for this article. Use the shape advice on the UK sleep mask guide, then read the fibre and the return terms on the listing you are considering.',
+        a: 'This page does not name a winner. Three Amazon UK silk-mask listings were opened on 30 November 2026, with buy-box prices of £9.02, £12.74 and £51.00 that day. Use the shape advice on the UK sleep mask guide, then read the fibre, the care label, and the return terms on the listing you are considering.',
       },
     ],
   },
@@ -494,7 +1016,7 @@ This page is not medical advice. If noise is not the main problem, and you are s
     slug: 'white-noise-machines-uk',
     title: 'White Noise Machines: When a Steady Sound Helps, and When It Does Not',
     excerpt: 'NHS Every Mind Matters and The Sleep Charity both mention a steady background sound. How a white noise machine differs from an app or a fan, how loud is too loud, and what this site has not tested.',
-    content: `This page has no shop buttons. It explains a product type. If you later follow a link to a guide that has Amazon UK buttons, those buttons use our Associates tag.
+    content: `This page now includes three Amazon UK shop links, added after those product pages were opened on 30 November 2026. The links use our Associates tag. Prices will change. This site has not tested a machine.
 
 The picture at the top is a dim bedroom. It is not a photograph of a white noise machine.
 
@@ -513,7 +1035,7 @@ So a machine is an option after you have thought about the room, not a replaceme
 
 ## Machine, app, or fan
 
-- **A dedicated machine.** Usually sits on a bedside table, often with a physical volume knob and a few built-in sounds. It does not need you to leave a phone in the room. This site has not tested any model, and it does not quote a price, because a current UK listing has not been checked for this article.
+- **A dedicated machine.** Usually sits on a bedside table, often with a physical volume knob and a few built-in sounds. It does not need you to leave a phone in the room. This site has not tested any model. Three current UK listings, with prices read on 30 November 2026, are in the section below.
 - **A phone app.** Convenient, and easy to over-use. A bright screen at night works against the same NHS advice that says to keep the phone quiet and face down. If you use an app, set the sound first, then turn the screen off, and keep the phone out of easy reach if you can.
 - **A fan or existing household sound.** Some people already have a steady sound in the room. That can be enough. A fan also moves air, which is a temperature choice, not proof that “white noise” is what helped.
 
@@ -522,6 +1044,16 @@ None of these treats the person who snores. If the snoring comes with pauses, ch
 ## How loud is too loud
 
 This site has not taken a decibel reading in a bedroom. A cautious rule, which is not a lab limit from this page, is that the sound should be only as loud as you need to soften sudden noises, and not so loud that you have to raise your voice next to the machine. Keep it at some distance from the ear, not under a pillow, and not in a cot. If you already have tinnitus, or you find the hiss irritating, stop and speak to a clinician rather than turning it up.
+
+## Listings checked on 30 November 2026
+
+The shop links go to Amazon UK with our Associates tag. Prices will change. Confirm the buy box before you pay. This site has not tested these machines, and it does not repeat baby-sleep or “award” claims from a title as our own.
+
+- [Hotmoon Cocoon 2 white noise machine](https://www.amazon.co.uk/dp/B0CJCBHNCJ?tag=stewraw25-21). The title says 40 sounds, dual-speaker, mains power. The power field says corded electric. Buy box £24.22, against a £29.99 list price. Sold by DragonSmar-EU. In stock.
+- [Color Noise sound machine](https://www.amazon.co.uk/dp/B093P2D8SS?tag=stewraw25-21). The title says 25 soothing sounds and a 10-colour night light. The power field says corded electric. Buy box £18.55, against a £24.99 list price. Sold by Color Noise. In stock.
+- [Zello sound machine](https://www.amazon.co.uk/dp/B098XX32MB?tag=stewraw25-21). The listing describes 30 sounds, a 7-colour night light, and a rechargeable, battery-powered unit. The Amazon title includes the words “Award Winning”; that is the seller’s wording, not a prize this site has checked. Buy box £29.98. Sold by Zello Sleep. In stock.
+
+Do not put a speaker in a cot, and do not place a machine where a child can pull it down. There is a longer note on [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights). If the noise is a person snoring, see [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores).
 
 For leftover light, see [blackout curtains and blinds](/blog/blackout-curtains-uk) and the [UK sleep mask guide](/blog/best-sleep-mask-uk). For a wider routine, see the [sleep hygiene checklist](/blog/sleep-hygiene-2026). This page is not medical advice.`,
     category: 'Guides',
@@ -536,7 +1068,7 @@ For leftover light, see [blackout curtains and blinds](/blog/blackout-curtains-u
     faqs: [
       {
         q: 'Do white noise machines help you sleep?',
-        a: 'They can make sudden noises less noticeable, and both NHS Every Mind Matters and The Sleep Charity mention a steady background sound as an option. This site has not tested a machine and does not say white noise treats insomnia.',
+        a: 'They can make sudden noises less noticeable, and both NHS Every Mind Matters and The Sleep Charity mention a steady background sound as an option. This site has not tested a machine and does not say white noise treats insomnia. Three Amazon UK listings were opened on 30 November 2026, with buy-box prices of £24.22, £18.55 and £29.98 that day. This page does not name a winner.',
       },
       {
         q: 'Is a white noise app as good as a machine?',
@@ -560,7 +1092,7 @@ For leftover light, see [blackout curtains and blinds](/blog/blackout-curtains-u
     slug: 'blackout-curtains-uk',
     title: 'Blackout Curtains and Blinds: How to Darken a UK Bedroom',
     excerpt: 'The Sleep Charity says lined curtains and a blackout blind come before an eye mask, because light can be detected through the eyelids. How to darken a UK bedroom, and when a sleep mask is still the extra step.',
-    content: `This page has no shop buttons. It explains how to darken a bedroom. If you later follow a link to a mask guide that has Amazon UK buttons, those buttons use our Associates tag.
+    content: `This page now includes three Amazon UK shop links, added after those product pages were opened on 30 November 2026. The links use our Associates tag. Prices will change. This site has not installed these curtains.
 
 The picture at the top is a dim bedroom. It is not a photograph of a particular curtain or blind.
 
@@ -579,13 +1111,19 @@ A darker room is not a treatment for insomnia. If you are still awake for hours,
 5. **Film, shutters, or a travel blind.** These are options when you cannot change the rail, including in some rentals or hotel rooms. For a hotel, a [travel sleep mask](/blog/best-sleep-mask-for-travel) is often the extra step you can actually pack.
 6. **An eye mask.** Use one if light is still a problem after the window is dealt with. Start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). Side sleepers should also read the [side-sleeper mask guide](/blog/best-sleep-mask-for-side-sleepers).
 
-This page does not quote curtain or blind prices, because a current UK listing has not been checked for this article. Confirm measurements, including the recess and the overlap, before you buy. A short curtain that leaves a band of glass uncovered will not do what the pack promises.
+**Affiliate disclosure for the three listings below.** The shop links go to Amazon UK with our Associates tag. Prices were read off those product pages on 30 November 2026 and will change. Confirm the size, the fittings, and the buy box before you pay. This site has not installed these curtains.
+
+- [PONY DANCE grey blackout curtains](https://www.amazon.co.uk/dp/B01CNV25VU?tag=stewraw25-21), two eyelet panels, each 117 cm wide by 137 cm drop (46 × 54 inch). Buy box £9.23, against a £12.98 list price. Sold by RYB HOME EU. In stock.
+- [Deconovo black thermal blackout curtains](https://www.amazon.co.uk/dp/B00VWMGLVM?tag=stewraw25-21), two panels, each 117 cm wide by 138 cm drop (46 × 54 inch). The page describes the opacity as blackout. Buy box £9.24, against a £12.97 list price. Sold by Deconovo-Home. In stock.
+- [PONY DANCE white double-layer eyelet curtains](https://www.amazon.co.uk/dp/B07QGF8P8Q?tag=stewraw25-21), two panels, each 52 inches wide by 54 inches drop. Buy box £23.52, against a £30.95 list price. Sold by RYB HOME EU. In stock. The listing describes a full blackout lining; that is the maker’s claim, not a light test this site ran.
+
+Confirm measurements, including the recess and the overlap, before you buy. A short curtain that leaves a band of glass uncovered will not do what the pack promises.
 
 ## Shift work, summer mornings, and children
 
-The Sleep Charity names shift workers who are trying to sleep in daylight as a reason for an eye mask. The same people usually also need a better window covering, because a mask only covers the eyes, and getting up in the night still means walking into a bright room.
+The Sleep Charity names shift workers who are trying to sleep in daylight as a reason for an eye mask. The same people usually also need a better window covering, because a mask only covers the eyes, and getting up in the night still means walking into a bright room. There is a longer [daytime sleep guide for shift workers](/blog/shift-worker-daytime-sleep).
 
-In a child’s room, darkening the window is still about the curtains or the blind. Do not use an adult sleep mask on a baby, and do not buy an adult mask for a child unless the listing says it is suitable. If you are unsure about a baby’s sleep, use NHS Start for Life or speak to a health visitor, not a shop page.
+In a child’s room, darkening the window is still about the curtains or the blind. Do not use an adult sleep mask on a baby, and do not buy an adult mask for a child unless the listing says it is suitable. If you are unsure about a baby’s sleep, use NHS Start for Life or speak to a health visitor, not a shop page. There is a longer guide to [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights).
 
 For noise that remains after the room is dark, see [earplugs](/blog/best-earplugs-uk) and [white noise machines](/blog/white-noise-machines-uk). This page is not medical advice.`,
     category: 'Guides',
@@ -616,7 +1154,7 @@ For noise that remains after the room is dark, see [earplugs](/blog/best-earplug
       },
       {
         q: 'Are blackout curtains safe for a baby’s room?',
-        a: 'Darkening the window is about the curtain or the blind, not an adult sleep mask. Do not use an adult mask on a baby. Keep cords and chains out of reach, and follow the maker’s child-safety fittings. If you are unsure about a baby’s sleep, use NHS Start for Life or a health visitor.',
+        a: 'Darkening the window is about the curtain or the blind, not an adult sleep mask. Do not use an adult mask on a baby. Keep cords and chains out of reach, and follow the maker’s child-safety fittings. If you are unsure about a baby’s sleep, use NHS Start for Life or a health visitor. There is a longer children’s bedroom guide on this site. Three Amazon UK curtain listings were opened on 30 November 2026, with buy-box prices of £9.23, £9.24 and £23.52 that day. This page does not name a winner.',
       },
     ],
   },
@@ -2279,7 +2817,7 @@ Start ridiculously small. One consistent wake time for 14 days will move the nee
       },
       {
         q: 'What should shift workers do?',
-        a: 'The Sleep Charity names shift workers who are trying to sleep in daylight as a reason for an eye mask, after the room is as dark as the curtains allow. Darken the room first, then add a mask if light is still a problem. This is not a work-roster plan, and it is not medical advice.',
+        a: 'The Sleep Charity names shift workers who are trying to sleep in daylight as a reason for an eye mask, after the room is as dark as the curtains allow. Darken the room first, then add a mask if light is still a problem. There is a separate guide on this site to daytime sleep for shift workers. This is not a work-roster plan, and it is not medical advice.',
       },
       {
         q: 'Will a sleep mask or earplugs help a routine stick?',
