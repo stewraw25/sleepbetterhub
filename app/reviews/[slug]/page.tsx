@@ -14,6 +14,8 @@ import { getProductBySlug, allProducts, categoryLabels } from '@/lib/products';
 import { getInternalAffiliateLink, productShopLabel, SPONSORED_REL } from '@/lib/affiliates';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { JsonLd } from '@/components/JsonLd';
+import { faqJsonLd } from '@/lib/schema';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -140,6 +142,13 @@ export default async function ProductReviewPage({ params }: Props) {
                 </p>
               )}
 
+              {product.directAnswers && product.directAnswers.length > 0 && product.directAnswers.map((item) => (
+                <section key={item.q}>
+                  <h2>{item.q}</h2>
+                  <p>{item.a}</p>
+                </section>
+              ))}
+
               <h2>Pros</h2>
               <ul>
                 {product.pros.map((pro, i) => (
@@ -172,6 +181,21 @@ export default async function ProductReviewPage({ params }: Props) {
               <div className="mt-10">
                 <SafetyAlert />
               </div>
+            )}
+
+            {product.faqs && product.faqs.length > 0 && (
+              <section className="mt-10">
+                <h2 className="text-2xl font-semibold tracking-tight">Questions people ask</h2>
+                <div className="mt-4 space-y-5">
+                  {product.faqs.map((faq) => (
+                    <div key={faq.q}>
+                      <h3 className="font-semibold">{faq.q}</h3>
+                      <p className="mt-1 text-muted-foreground">{faq.a}</p>
+                    </div>
+                  ))}
+                </div>
+                <JsonLd data={faqJsonLd(product.faqs)} />
+              </section>
             )}
             {product.category === 'supplements' && <SupplementCaution className="mt-10 rounded-xl border bg-muted/30 p-5 text-sm text-muted-foreground" />}
 

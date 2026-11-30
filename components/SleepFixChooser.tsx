@@ -1,0 +1,147 @@
+'use client';
+
+import { useId, useState } from 'react';
+import Link from 'next/link';
+
+type Choice = {
+  id: string;
+  label: string;
+  intro: string;
+  links: { href: string; label: string; note: string }[];
+  caution?: string;
+};
+
+const CHOICES: Choice[] = [
+  {
+    id: 'light',
+    label: 'Light in the room',
+    intro: 'Published UK advice is to darken the room first, then add a mask if light still gets in. These guides stay on that order and do not name a winning mask.',
+    links: [
+      { href: '/blog/best-sleep-mask-uk', label: 'How to choose a sleep mask in the UK', note: 'Room first, then shape.' },
+      { href: '/blog/best-sleep-mask-for-side-sleepers', label: 'Sleep masks for side sleepers', note: 'If one eye is on the pillow.' },
+      { href: '/blog/blackout-curtains-uk', label: 'Blackout curtains and blinds', note: 'The room comes before a mask.' },
+      { href: '/blog/shift-worker-daytime-sleep', label: 'Daytime sleep for shift workers', note: 'When you need the room dark in daylight.' },
+    ],
+  },
+  {
+    id: 'noise',
+    label: 'Noise',
+    intro: 'NHS Every Mind Matters lists earplugs when noise is the problem. Steady sound is another option some people use. These pages are guides, not a hearing test.',
+    links: [
+      { href: '/blog/best-earplugs-for-side-sleepers', label: 'Earplugs for side sleepers', note: 'Including how a plug feels on your side.' },
+      { href: '/blog/best-earplugs-uk', label: 'Earplugs in the UK', note: 'A wider chooser.' },
+      { href: '/blog/white-noise-machines-uk', label: 'White noise machines', note: 'Steady sound, not a medical device claim.' },
+      { href: '/blog/sleeping-with-a-partner-who-snores', label: 'Sleeping next to someone who snores', note: 'For the person listening, not a snoring cure.' },
+    ],
+  },
+  {
+    id: 'mouth',
+    label: 'Mouth open, mouth breathing, or your own snoring',
+    intro: 'A strip is only worth considering if you can already breathe through your nose while you are awake. This is not a treatment for sleep apnoea, insomnia, or a blocked nose.',
+    caution: 'Snoring with pauses in breathing, choking, or daytime sleepiness belongs with a GP, not a shop button. The NHS has advice on snoring and sleep apnoea.',
+    links: [
+      { href: '/mouth-tape', label: 'Mouth tape hub', note: 'Types, safety notes, and listings.' },
+      { href: '/blog/is-mouth-tape-safe', label: 'Is mouth tape safe?', note: 'Who should not use it.' },
+      { href: '/blog/mouth-tape-vs-nasal-strips-for-snoring', label: 'Mouth tape vs nasal strips', note: 'Start with the nose if it is blocked.' },
+      { href: '/quiz', label: 'Mouth-tape quiz', note: 'A short path through those same cautions.' },
+    ],
+  },
+  {
+    id: 'room',
+    label: 'The bedroom is too warm, cold, or hard to darken',
+    intro: 'Temperature, light, and bedding sit together in the published UK bedroom advice. These guides cite those sources and dated shop listings. They are not a climate test.',
+    links: [
+      { href: '/guides/bedroom-environment', label: 'Bedroom environment', note: 'Darker, quieter, cooler, in one place.' },
+      { href: '/blog/best-bedroom-temperature-uk', label: 'Bedroom temperature in the UK', note: 'The Sleep Charity’s 16–18°C guide.' },
+      { href: '/blog/what-tog-duvet', label: 'What tog duvet do I need?', note: 'Match the tog to the room.' },
+      { href: '/blog/blackout-curtains-uk', label: 'Blackout curtains and blinds', note: 'When the window is the light source.' },
+    ],
+  },
+  {
+    id: 'pillow',
+    label: 'Pillow height or a stiff neck',
+    intro: 'A pillow should keep your head level with your spine in the position you actually sleep in. The guide explains a simple photo check. This site has not slept on the listings.',
+    links: [
+      { href: '/blog/best-pillow-for-side-sleepers', label: 'Pillows for side sleepers', note: 'Height first, then the listing notes.' },
+    ],
+  },
+  {
+    id: 'unsure',
+    label: 'I am not sure — show me the main guides',
+    intro: 'Start with the room and the published advice, then pick a product type. Search if you already have a name in mind. Nothing here is medical advice.',
+    links: [
+      { href: '/guides/bedroom-environment', label: 'Bedroom environment', note: 'Light, sound, and temperature.' },
+      { href: '/blog', label: 'All guides', note: 'The full list.' },
+      { href: '/search', label: 'Search the site', note: 'Type a product, brand, or topic.' },
+      { href: '/about#how-we-research', label: 'How we research', note: 'Products are not tested here.' },
+    ],
+  },
+];
+
+export function SleepFixChooser() {
+  const name = useId();
+  const [selected, setSelected] = useState<string | null>(null);
+  const choice = CHOICES.find((item) => item.id === selected) ?? null;
+
+  return (
+    <div className="mt-8">
+      <fieldset>
+        <legend className="text-xl font-semibold tracking-tight">What is getting in the way tonight?</legend>
+        <p className="mt-2 text-sm text-muted-foreground" id={`${name}-hint`}>
+          Pick one topic. The links that appear are guides already on this site. The chooser does not diagnose a problem, rank a product, or promise better sleep.
+        </p>
+        <div className="mt-4 grid gap-2" aria-describedby={`${name}-hint`}>
+          {CHOICES.map((item) => {
+            const inputId = `${name}-${item.id}`;
+            const isOn = selected === item.id;
+            return (
+              <div key={item.id}>
+                <input
+                  type="radio"
+                  id={inputId}
+                  name={name}
+                  value={item.id}
+                  checked={isOn}
+                  onChange={() => setSelected(item.id)}
+                  className="peer sr-only"
+                />
+                <label
+                  htmlFor={inputId}
+                  className="flex cursor-pointer rounded-xl border bg-card px-4 py-3 text-sm leading-snug peer-focus-visible:ring-2 peer-focus-visible:ring-ring peer-checked:border-primary peer-checked:bg-primary/5"
+                >
+                  {item.label}
+                </label>
+              </div>
+            );
+          })}
+        </div>
+      </fieldset>
+
+      <div className="mt-8" aria-live="polite">
+        {choice ? (
+          <section>
+            <h2 className="text-2xl font-semibold tracking-tight">{choice.label}</h2>
+            <p className="mt-3 text-muted-foreground">{choice.intro}</p>
+            {choice.caution ? (
+              <p className="mt-3 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-950 dark:border-amber-900 dark:bg-amber-950/40 dark:text-amber-100">
+                {choice.caution}
+              </p>
+            ) : null}
+            <ul className="mt-5 space-y-3">
+              {choice.links.map((link) => (
+                <li key={link.href} className="rounded-xl border p-4">
+                  <Link href={link.href} className="font-medium text-primary underline underline-offset-2">
+                    {link.label}
+                  </Link>
+                  <p className="mt-1 text-sm text-muted-foreground">{link.note}</p>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : (
+          <p className="text-sm text-muted-foreground">Choose a topic above to see the matching guides.</p>
+        )}
+      </div>
+    </div>
+  );
+}

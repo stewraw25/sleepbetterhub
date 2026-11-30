@@ -85,7 +85,7 @@ export function NavbarControls() {
         <Moon className="absolute h-4 w-4 rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
       </button>
 
-      <Link href="/quiz" className={cn(buttonVariants({ size: 'sm' }), 'hidden md:inline-flex')}>
+      <Link href="/quiz" prefetch={false} className={cn(buttonVariants({ size: 'sm' }), 'hidden md:inline-flex')}>
         Take the Quiz
       </Link>
 
@@ -110,6 +110,7 @@ export function NavbarControls() {
               <Link
                 key={link.href}
                 href={link.href}
+                prefetch={false}
                 className="text-lg font-medium"
                 onClick={() => setMenuOpen(false)}
               >
@@ -118,6 +119,7 @@ export function NavbarControls() {
             ))}
             <Link
               href="/quiz"
+              prefetch={false}
               onClick={() => setMenuOpen(false)}
               className={cn(buttonVariants(), 'mt-2 w-full')}
             >

@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/mouth-tape', priority: 0.95, changeFrequency: 'weekly' as const },
     { path: '/blog', priority: 0.8, changeFrequency: 'weekly' as const },
     { path: '/quiz', priority: 0.6, changeFrequency: 'monthly' as const },
+    { path: '/find', priority: 0.7, changeFrequency: 'monthly' as const },
     { path: '/about', priority: 0.4, changeFrequency: 'yearly' as const },
     { path: '/privacy', priority: 0.3, changeFrequency: 'yearly' as const },
     { path: '/cookies', priority: 0.3, changeFrequency: 'yearly' as const },

@@ -28,6 +28,7 @@ export function Footer() {
           <div className="font-medium mb-3">Explore</div>
           <ul className="space-y-2 text-muted-foreground">
             <li><Link href="/mouth-tape" className="hover:text-foreground">Mouth Tape Hub</Link></li>
+            <li><Link href="/find" className="hover:text-foreground">Find a guide</Link></li>
             <li><Link href="/quiz" className="hover:text-foreground">Sleep Assessment Quiz</Link></li>
             <li><Link href="/blog" className="hover:text-foreground">Sleep Guides &amp; Research</Link></li>
             <li><Link href="/blog/mouth-tape-vs-nasal-strips-for-snoring" className="hover:text-foreground">Tape vs Nasal Strips</Link></li>

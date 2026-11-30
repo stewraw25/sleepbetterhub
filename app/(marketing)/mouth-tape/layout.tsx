@@ -8,12 +8,20 @@ import { faqJsonLd } from '@/lib/schema';
 
 const FAQS = [
   {
+    q: 'What is the best mouth tape?',
+    a: 'There is not one best mouth tape. Choose by shape: a strip over the lips, a strip around the lips, or a vented strip. Then check whether the listing mentions a beard or a CPAP mask, and whether you can breathe through your nose while awake. This site does not rank a winner and has not tested the products.',
+  },
+  {
     q: 'What is the best mouth tape for sleeping?',
-    a: 'There is not one best mouth tape. Choose by shape: a strip over the lips, a strip around the lips, or a vented strip. Then check whether the listing is tagged for a beard or a CPAP mask, and whether you can already breathe through your nose while awake. This hub does not rank a winner, and this site has not tested the products. The beard, skin and hold buying guide on this site walks through the same designs in a choose-by-situation order.',
+    a: 'There is not one best mouth tape for sleeping. Start with the shape: over the lips, around the lips, or vented. Only try a strip if you can breathe through your nose while awake. This site does not rank a winner and has not tested overnight hold. See a GP if snoring comes with pauses, choking, or daytime sleepiness.',
   },
   {
     q: 'What is the best mouth tape for CPAP?',
-    a: 'Some listings, including Hostage Tape and SomniFix, say they are PAP-friendly or designed to work with a CPAP mask. SomniFix’s UK page says a vented strip can help reduce mouth leaks. Those are the makers’ claims. This site has not tested tape with a CPAP mask. Ask the clinician who prescribed the mask before you add a strip. Mouth tape is not a treatment for sleep apnoea.',
+    a: 'Some listings, including Hostage Tape and SomniFix, say they are PAP-friendly or designed to work with a CPAP mask. SomniFix’s UK page says a vented strip can help reduce mouth leaks. Those are the makers’ claims, not a test. Ask the clinician who prescribed the mask before you add a strip. Mouth tape is not a treatment for sleep apnoea.',
+  },
+  {
+    q: 'What is the best CPAP mouth tape?',
+    a: 'Some listings, including Hostage Tape and SomniFix, say they are PAP-friendly or designed to work with a CPAP mask. SomniFix’s UK page says a vented strip can help reduce mouth leaks. Those are the makers’ claims, not a test. Ask the clinician who prescribed the mask before you add a strip. Mouth tape is not a treatment for sleep apnoea.',
   },
   {
     q: 'Is mouth tape safe if I have sleep apnoea?',
@@ -91,6 +99,20 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
         </section>
 
         <section>
+          <h2 className="text-2xl font-semibold tracking-tight">What is the best mouth tape?</h2>
+          <p className="mt-3 text-muted-foreground">
+            There is not one best mouth tape. Choose by shape: a strip over the lips, a strip around the lips, or a vented strip. Then check whether the listing mentions a beard or a CPAP mask, and whether you can breathe through your nose while awake. This site does not rank a winner and has not tested the products.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-2xl font-semibold tracking-tight">What is the best mouth tape for sleeping?</h2>
+          <p className="mt-3 text-muted-foreground">
+            There is not one best mouth tape for sleeping. Start with the shape: over the lips, around the lips, or vented. Only try a strip if you can breathe through your nose while awake. This site does not rank a winner and has not tested overnight hold. See a GP if snoring comes with pauses, choking, or daytime sleepiness.
+          </p>
+        </section>
+
+        <section>
           <h2 className="text-2xl font-semibold tracking-tight">Who it may suit, and who should not use it</h2>
           <p className="mt-3 text-muted-foreground">
             Mouth tape is only worth considering if you can already breathe through your nose while you are awake. It does not treat sleep apnoea, insomnia, or a blocked nose. Do not use it if you cannot breathe through your nose, or if you have untreated sleep apnoea or another breathing disorder, unless a clinician who knows your case has said otherwise. This is not medical advice. The safety notes on each product page repeat this. There is also a standalone guide:{' '}
@@ -106,9 +128,9 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
         </section>
 
         <section>
-          <h2 className="text-2xl font-semibold tracking-tight">CPAP</h2>
+          <h2 className="text-2xl font-semibold tracking-tight">What is the best mouth tape for CPAP?</h2>
           <p className="mt-3 text-muted-foreground">
-            Some listings, including Hostage Tape and SomniFix, say they are PAP-friendly or designed to work with a CPAP mask. SomniFix’s UK page says a vented strip can help reduce mouth leaks. Those are the makers’ claims. This site has not tested tape with a CPAP mask. Ask the clinician who prescribed the mask before you add a strip.
+            Some listings, including Hostage Tape and SomniFix, say they are PAP-friendly or designed to work with a CPAP mask. SomniFix’s UK page says a vented strip can help reduce mouth leaks. Those are the makers’ claims, not a test. Ask the clinician who prescribed the mask before you add a strip. Mouth tape is not a treatment for sleep apnoea.
           </p>
         </section>
 

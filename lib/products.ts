@@ -29,6 +29,9 @@ export type Product = {
   seoDescription?: string;
   featured?: boolean;
   inStock?: boolean;
+  /** Visible H2s phrased as a question, with a 40-60 word direct answer. */
+  directAnswers?: { q: string; a: string }[];
+  faqs?: { q: string; a: string }[];
 };
 
 export const mouthTapeProducts: Product[] = [
@@ -117,6 +120,13 @@ export const mouthTapeProducts: Product[] = [
     seoDescription: 'A buying note on SomniFix mouth tape / sleep strips, sold on the brand’s UK site. This page is not a wear test, and this site does not publish a star rating.',
     featured: true,
     inStock: true,
+    directAnswers: [
+      { q: 'What is SomniFix?', a: 'SomniFix is a vented mouth strip sold on the brand’s UK site. The maker says the vent is a safety backup if the nose is blocked, and that the strip is designed to work with a CPAP mask. Those are the maker’s claims. Amazon UK was unavailable on 30 November 2026, so the button goes to the brand site.' },
+    ],
+    faqs: [
+      { q: 'What is SomniFix?', a: 'SomniFix is a vented mouth strip sold on the brand’s UK site. The maker says the vent is a safety backup if the nose is blocked, and that the strip is designed to work with a CPAP mask. Those are the maker’s claims. Amazon UK was unavailable on 30 November 2026, so the button goes to the brand site.' },
+      { q: 'What are SomniFix sleep strips?', a: 'SomniFix is a vented mouth strip sold on the brand’s UK site. The maker says the vent is a safety backup if the nose is blocked, and that the strip is designed to work with a CPAP mask. Those are the maker’s claims. Amazon UK was unavailable on 30 November 2026, so the button goes to the brand site.' },
+    ],
   },
   {
     id: 'p3',
@@ -530,6 +540,13 @@ export const allProducts: Product[] = [
     imageAlt: 'A made bed. This is not a photograph of the TEMPUR EASE mattress topper.',
     seoTitle: 'TEMPUR EASE Mattress Topper',
     inStock: true,
+    directAnswers: [
+      { q: 'Is this a Tempur-Pedic tripod or thermometer review?', a: 'This page is not a Tempur-Pedic tripod review, and it is not a review of a Tempur-Pedic thermometer or mouse pad. Those searches can land here because of the brand name. The notes below are about the TEMPUR EASE mattress topper, made from TEMPUR Adapt material. It is not the TEMPUR Adapt mattress. This site has not tested the topper.' },
+    ],
+    faqs: [
+      { q: 'Is this a Tempur-Pedic tripod review?', a: 'This page is not a Tempur-Pedic tripod review, and it is not a review of a Tempur-Pedic thermometer or mouse pad. Those searches can land here because of the brand name. The notes below are about the TEMPUR EASE mattress topper, made from TEMPUR Adapt material. It is not the TEMPUR Adapt mattress. This site has not tested the topper.' },
+      { q: 'Is this a Tempur-Pedic thermometer review?', a: 'This page is not a Tempur-Pedic tripod review, and it is not a review of a Tempur-Pedic thermometer or mouse pad. Those searches can land here because of the brand name. The notes below are about the TEMPUR EASE mattress topper, made from TEMPUR Adapt material. It is not the TEMPUR Adapt mattress. This site has not tested the topper.' },
+    ],
   },
   {
     id: 'm2',
@@ -1068,6 +1085,13 @@ export const allProducts: Product[] = [
     seoTitle: 'Apigenin 50mg: UK Listing Notes',
     seoDescription: 'Time Health apigenin 50mg, 120 capsules, Amazon UK price from 24 November 2026. This is a listing note, not a lab review, and not a treatment for insomnia.',
     inStock: true,
+    directAnswers: [
+      { q: 'What is apigenin for sleep?', a: 'This page is a buying note on a Time Health apigenin 50mg listing, not a lab review and not medical advice. Apigenin is sold as a food supplement. This site does not claim it treats insomnia or improves sleep. Speak to a GP or pharmacist before you take a supplement, and if you are pregnant, breastfeeding, or on other medicines.' },
+    ],
+    faqs: [
+      { q: 'What is apigenin for sleep?', a: 'This page is a buying note on a Time Health apigenin 50mg listing, not a lab review and not medical advice. Apigenin is sold as a food supplement. This site does not claim it treats insomnia or improves sleep. Speak to a GP or pharmacist before you take a supplement, and if you are pregnant, breastfeeding, or on other medicines.' },
+      { q: 'Does apigenin help you sleep?', a: 'This page is a buying note on a Time Health apigenin 50mg listing, not a lab review and not medical advice. Apigenin is sold as a food supplement. This site does not claim it treats insomnia or improves sleep. Speak to a GP or pharmacist before you take a supplement, and if you are pregnant, breastfeeding, or on other medicines.' },
+    ],
   },
   {
     id: 's3',
