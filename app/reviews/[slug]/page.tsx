@@ -110,6 +110,20 @@ export default async function ProductReviewPage({ params }: Props) {
 
             <div className="prose review-prose mt-8 max-w-none">
               <p className="text-lg text-foreground">{product.longDescription}</p>
+              <p className="mt-4 text-sm text-muted-foreground">
+                This listing sits in the{' '}
+                <Link href={categoryPath} className="text-primary underline underline-offset-2">{categoryLabels[product.category]}</Link>
+                {' '}section.
+                {product.category === 'mouth-tape' ? (
+                  <> Also see <Link href="/blog/is-mouth-tape-safe" className="text-primary underline underline-offset-2">is mouth tape safe</Link> and <Link href="/blog/mouth-tape-with-cpap" className="text-primary underline underline-offset-2">mouth tape with CPAP</Link>.</>
+                ) : null}
+                {product.slug === 'l-theanine-200mg' ? (
+                  <> A source for the buying note is the <a href="https://www.sleepfoundation.org/sleep-aids/l-theanine-for-sleep" className="text-primary underline underline-offset-2">Sleep Foundation L-theanine page</a>, opened on 30 November 2026.</>
+                ) : null}
+                {product.slug === 'tempur-pedic-adapt' ? (
+                  <> For darkening a room, see <Link href="/blog/blackout-curtains-uk" className="text-primary underline underline-offset-2">blackout curtains and blinds</Link>.</>
+                ) : null}
+              </p>
               {US_READER_NOTE_SLUGS.has(product.slug) ? <UsReaderNote /> : null}
               {product.slug === 'tempur-pedic-adapt' && (
                 <p>
@@ -248,7 +262,7 @@ export default async function ProductReviewPage({ params }: Props) {
 
               <div>
                 {product.category === 'mouth-tape' ? (
-                <Link href="/quiz" className="text-sm underline text-primary">Not sure tape is appropriate? Take the 2-minute quiz →</Link>
+                <Link href="/quiz" prefetch={false} className="text-sm underline text-primary">Not sure tape is appropriate? Take the 2-minute quiz →</Link>
               ) : null}
               </div>
             </div>

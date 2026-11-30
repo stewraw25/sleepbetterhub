@@ -25,7 +25,7 @@ export default function BeddingCategory() {
         </p>
         <p className="mt-3 text-sm max-w-prose">
           The cover itself is the <Link href="/reviews/eight-sleep-pod-6" className="text-primary underline underline-offset-2">Eight Sleep Pod 6 page</Link>.
-          For a normal pillow, use the <Link href="/blog/best-pillow-for-side-sleepers" className="text-primary underline underline-offset-2">side-sleeper pillow guide</Link>.
+          For ordinary bedding, see the <Link href="/blog/best-pillow-for-side-sleepers" className="text-primary underline underline-offset-2">side-sleeper pillow guide</Link>, <Link href="/blog/what-tog-duvet" className="text-primary underline underline-offset-2">what tog duvet do I need</Link>, <Link href="/blog/weighted-blankets-uk" className="text-primary underline underline-offset-2">weighted blankets</Link>, and <Link href="/blog/hot-water-bottle-vs-electric-blanket" className="text-primary underline underline-offset-2">hot water bottle vs electric blanket</Link>.
         </p>
       </div>
 

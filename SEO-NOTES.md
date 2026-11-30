@@ -2,6 +2,24 @@
 
 Weekly log for Sleep Better Hub (https://sleepmask.tech). Newest week first.
 
+## Round 8 (30 November 2026, evening)
+
+Search Console (3–30 November 2026, UK and US, `dataState=all`) was used to pick five query clusters where a page already on the site ranked about 8–30, or where off-topic queries were landing on an existing page. No new URLs were added, to avoid duplicates.
+
+1. UK sleep-mask / eye-mask / sleeping-mask cluster — deepened `/blog/best-sleep-mask-uk` with an H2 and FAQ, “What is the best eye mask for sleeping?”
+2. UK “sleep mask for side sleepers” — deepened `/blog/best-sleep-mask-for-side-sleepers` with that H2 and a matching FAQ.
+3. US “best l-theanine supplement for sleep” — buying-note H2/FAQ on `/reviews/l-theanine-200mg`. Also corrected the `linkNote` price typo (it had wrongly shown apigenin’s £18.26 / £21.49; the 30 November figures on that listing were £11.00 / £13.75).
+4. US Tempur-Pedic off-topic cluster (tripod, thermometer, mouse pad, blinds) — clarification widened on `/reviews/tempur-pedic-adapt`. No new product pages.
+5. US “dream recovery mouth tape” — H2/FAQ on `/reviews/dream-recovery`, plus safety and how-to copy softened (no invented age rule, no implied CPAP approval, no “feels invisible” test language).
+
+The Sleep Foundation pages opened on 30 November 2026 (temperature, mouth taping, L-theanine) were cited where a health-adjacent claim needed one of the brief’s source classes. Existing Sleep Charity citations were left in place. The Foundation’s 65–68°F range is recorded as different from The Sleep Charity’s 16–18°C; this site does not invent a third range.
+
+Internal links: Round 7 guides now appear on `/categories/gadgets` and `/guides/bedroom-environment` (and ordinary-bedding links on `/categories/bedding`). Blog posts show a child-to-hub line and prefer same-hub related posts. Review pages show a child-to-hub line too.
+
+Lighthouse (mobile, five live pages, before the Round 8 deploy): homepage performance 87 because of total-blocking-time, caused in part by a `/find` link on the homepage that was still being prefetched. That prefetch was turned off, along with footer `/find` and `/quiz` prefetches. The other four pages were already at 96–98 performance, with 100 for accessibility, best practices and SEO.
+
+Amazon Associates remains closed: tagged links were kept; no new commission claims. Pinterest was not re-asked. Nothing was bought.
+
 ## 30 November 2026 (late evening) — IndexNow, CPAP caution, and IndexNow, CPAP caution, and new bedroom guides
 
 IndexNow: the key file at `https://sleepmask.tech/dd8b3d7c0b16f48912a960da4da3f0af.txt` was already live. The live sitemap (then 86 URLs) was pinged by hand on 30 November 2026; IndexNow returned 200 OK. `GET /api/cron/indexnow` was added, protected with the existing `CRON_SECRET`. A GitHub Action example is in `scripts/indexnow-github-action.yml.example` (the current token cannot push `.github/workflows/`).

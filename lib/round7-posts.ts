@@ -21,6 +21,8 @@ Mouth tape is not listed among the other treatments on that NHS page. Those othe
 
 The [NHS snoring page](https://www.nhs.uk/symptoms/snoring/) also does not list mouth tape. It names a chin strap, a vestibular shield, and nasal strips or dilators. There is a longer note in the [mouth tape versus nasal strips](/blog/mouth-tape-vs-nasal-strips-for-snoring) guide.
 
+[The Sleep Foundation’s mouth-taping page](https://www.sleepfoundation.org/snoring/mouth-taping-for-sleep), opened on 30 November 2026 (it said it was updated 23 March 2026), says the purported benefits of mouth taping are mostly anecdotal, and that mouth taping should not be used by people with untreated sleep apnoea, chronic nasal congestion, or difficulty breathing through the nose. That is a general caution, not a clinic’s advice about your mask.
+
 ## What some makers say, and what this site has not checked
 
 Some listings on this site, including [Hostage Tape](/reviews/hostage-tape) and [SomniFix](/reviews/somnifix), say they are PAP-friendly or designed to work with a CPAP mask. SomniFix’s UK page says a vented strip can help reduce mouth leaks. Those are the makers’ claims, not a test. This site has not used either product with a CPAP mask, has not measured leaks, and has not ranked a “best CPAP mouth tape.”
@@ -38,7 +40,9 @@ The safety notes are repeated on the [is mouth tape safe?](/blog/is-mouth-tape-s
 
 Amazon UK’s SomniFix listing (B076CQ1NR8) was re-opened later on 30 November 2026 and was still currently unavailable. The SomniFix shop button on this site goes to the brand’s UK site and is not commissioned.
 
-This page does not promise better sleep, fewer leaks, or a replacement for a prescribed machine.`,
+This page does not promise better sleep, fewer leaks, or a replacement for a prescribed machine.
+
+This guide sits with the [mouth-tape hub](/mouth-tape). Related: [is mouth tape safe](/blog/is-mouth-tape-safe), [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring), and [mouth taping: benefits and risks](/blog/mouth-taping-benefits-risks).`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
@@ -99,7 +103,9 @@ These are Amazon UK product pages. The notes are what the page itself said. They
 
 Confirm the buy box, the seller, and the fit before you pay. This site has not compared battery life or comfort on a side-sleeper pillow.
 
-If the problem is a snorer in the same room, see [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores). Headphones will not treat the snoring.`,
+If the problem is a snorer in the same room, see [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores). Headphones will not treat the snoring.
+
+This guide sits with the [sleep gadgets](/categories/gadgets) notes. Related: [white noise machines](/blog/white-noise-machines-uk), [how to choose earplugs](/blog/best-earplugs-uk), and [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk).`,
     category: 'Guides',
     readTime: '6 min',
     date: '2026-11-30',
@@ -150,7 +156,9 @@ These are Amazon UK product pages. The notes are what the page itself said.
 
 Confirm the buy box and the features you actually want — a radio, a second alarm, or a sunset dim — before you pay. This site has not measured brightness or sound quality.
 
-Some clocks also play a steady sound. That overlaps with the [white noise machines](/blog/white-noise-machines-uk) guide; it is not a second treatment. Keep volume comfortable, and do not put a speaker in a cot.`,
+Some clocks also play a steady sound. That overlaps with the [white noise machines](/blog/white-noise-machines-uk) guide; it is not a second treatment. Keep volume comfortable, and do not put a speaker in a cot.
+
+This guide sits with the [sleep gadgets](/categories/gadgets) notes. Related: [sleep headphones and sleep buds](/blog/sleep-headphones-uk), [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk), and [a simple UK bedtime routine](/blog/bedtime-routine-uk).`,
     category: 'Guides',
     readTime: '6 min',
     date: '2026-11-30',
@@ -210,7 +218,9 @@ These are Amazon UK product pages for Silentnight adult blankets. The notes are 
 
 Confirm the weight, the size, and the maker’s instructions against the person who will use it, before you pay. The 10% figure above is the usual manufacturer instruction reported on the RHCG page, not a measurement from this site. A 9 kg blanket will be too heavy for some adults. This site has not weighed the listings or felt the fabric.
 
-If the room is simply cold, a suitable tog and a safe room temperature are the first job, not a heavier blanket.`,
+If the room is simply cold, a suitable tog and a safe room temperature are the first job, not a heavier blanket.
+
+This guide sits with the [bedroom environment](/guides/bedroom-environment) notes. Related: [what tog duvet do I need](/blog/what-tog-duvet), [hot water bottle vs electric blanket](/blog/hot-water-bottle-vs-electric-blanket), and [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
@@ -283,7 +293,9 @@ Two 2-litre bottles were in stock on Amazon UK on 30 November 2026:
 - [Vagabond 2L buttermilk ribbed hot water bottle](https://www.amazon.co.uk/dp/B01N3ACYWP?tag=stewraw25-21). The bullets say it is manufactured to exceed BS 1970:2012 and has a two-year manufacturer’s guarantee. Buy box £7.68. In stock.
 - [Revitale luxury 2L hot water bottle with soft plush cover, slate grey](https://www.amazon.co.uk/dp/B078RQHZPB?tag=stewraw25-21). Buy box £9.95, against a £11.99 list price. Sold by General Healthcare. In stock.
 
-Confirm the buy box before you pay. If the room is simply the wrong temperature all night, see [bedroom temperature](/blog/best-bedroom-temperature-uk) and [what tog duvet do I need](/blog/what-tog-duvet), rather than leaving an electric blanket on for hours as a substitute for a suitable duvet.`,
+Confirm the buy box before you pay. If the room is simply the wrong temperature all night, see [bedroom temperature](/blog/best-bedroom-temperature-uk) and [what tog duvet do I need](/blog/what-tog-duvet), rather than leaving an electric blanket on for hours as a substitute for a suitable duvet.
+
+This guide sits with the [bedroom environment](/guides/bedroom-environment) notes. Related: [what tog duvet do I need](/blog/what-tog-duvet), [weighted blankets](/blog/weighted-blankets-uk), and [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).`,
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',

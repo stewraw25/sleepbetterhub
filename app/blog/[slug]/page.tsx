@@ -45,11 +45,15 @@ export default async function BlogPost({ params }: Props) {
     notFound();
   }
 
-  const related = getPublishedPosts()
-    .filter((candidate) => candidate.slug !== post.slug && (
+  const hub = hubForPost(post.slug);
+  const others = getPublishedPosts().filter((candidate) => candidate.slug !== post.slug);
+  const sameHub = others.filter((candidate) => hubForPost(candidate.slug).id === hub.id);
+  const tagged = others.filter((candidate) =>
+    !sameHub.includes(candidate) && (
       candidate.category === post.category || candidate.tags.some((tag) => post.tags.includes(tag))
-    ))
-    .slice(0, 3);
+    ),
+  );
+  const related = [...sameHub, ...tagged].slice(0, 3);
 
   return (
     <article className="container max-w-3xl py-10">
@@ -59,7 +63,7 @@ export default async function BlogPost({ params }: Props) {
       <Breadcrumbs
         items={[
           { name: 'Home', path: '/' },
-          { name: hubForPost(post.slug).name, path: hubForPost(post.slug).path },
+          { name: hub.name, path: hub.path },
           { name: post.title, path: `/blog/${post.slug}` },
         ]}
       />
@@ -80,6 +84,12 @@ export default async function BlogPost({ params }: Props) {
       )}
 
       <BlogBody content={post.content} />
+
+      <p className="mt-10 text-sm text-muted-foreground">
+        This guide sits in the{' '}
+        <Link href={hub.path} className="text-primary underline underline-offset-2">{hub.name}</Link>
+        {' '}section.
+      </p>
 
       {post.faqs && post.faqs.length > 0 && (
         <section className="mt-12 border-t pt-8">
