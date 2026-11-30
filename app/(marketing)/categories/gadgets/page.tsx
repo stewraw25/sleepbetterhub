@@ -8,7 +8,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 
 export const metadata: Metadata = pageMeta({
   title: 'Sleep Trackers and Gadgets',
-  description: 'Oura Ring and Eight Sleep Pod reviews for people comparing sleep trackers and bed cooling in the UK.',
+  description: 'Sleep gadgets listed on this site, plus UK guides to sleep headphones, sunrise alarms, and what tracker numbers can and cannot tell you.',
   path: '/categories/gadgets',
 });
 
@@ -22,6 +22,11 @@ export default function GadgetsCategory() {
         <Link href="/categories" className="text-sm text-muted-foreground">← All Categories</Link>
         <h1 className="text-4xl tracking-tighter font-semibold mt-2">Sleep Trackers &amp; Gadgets</h1>
         <p className="text-muted-foreground mt-2 max-w-prose">Oura Ring and the Eight Sleep Pod are the gadgets listed here. This site has not tested them. Eight Sleep accessories are on their own page.</p>
+        <p className="mt-3 text-sm max-w-prose">
+          Related guides: <Link href="/blog/sleep-headphones-uk" className="text-primary underline underline-offset-2">sleep headphones and sleep buds</Link>,{' '}
+          <Link href="/blog/sunrise-alarm-clocks-uk" className="text-primary underline underline-offset-2">sunrise alarm clocks</Link>, and{' '}
+          <Link href="/blog/sleep-trackers-what-they-mean" className="text-primary underline underline-offset-2">what sleep-tracker numbers can mean</Link>.
+        </p>
         <UsReaderNote />
       </div>
 

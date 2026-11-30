@@ -226,7 +226,7 @@ export default function MouthTapeHub() {
           <div className="rounded-2xl border bg-card p-7">
             <h3 className="font-semibold text-xl tracking-tight">Still not sure which to try?</h3>
             <p className="text-muted-foreground mt-1.5">The quiz matches listing tags such as beard, side sleeper, or sensitive skin. It is not a test result.</p>
-            <Link href="/quiz" className={cn(buttonVariants(), 'mt-4')}>
+            <Link href="/quiz" prefetch={false} className={cn(buttonVariants(), 'mt-4')}>
               Take the Sleep Quiz →
             </Link>
           </div>

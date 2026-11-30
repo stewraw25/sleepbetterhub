@@ -6,7 +6,7 @@ import { hubs } from '@/lib/content-hubs';
 
 export const metadata: Metadata = pageMeta({
   title: 'Bedroom Environment Guides',
-  description: 'UK guides to a darker, quieter, cooler bedroom: temperature, blackout, earplugs, white noise, duvet tog, and a simple bedtime routine. Not a product test.',
+  description: 'UK guides to a darker, quieter, cooler bedroom: temperature, blackout, earplugs, white noise, duvet tog, weighted blankets, and a simple bedtime routine. Not a product test.',
   path: '/guides/bedroom-environment',
 });
 
@@ -26,6 +26,8 @@ const groups = [
     links: [
       { href: '/blog/what-tog-duvet', label: 'What tog duvet do I need?' },
       { href: '/blog/best-pillow-for-side-sleepers', label: 'Pillow for side sleepers' },
+      { href: '/blog/weighted-blankets-uk', label: 'Weighted blankets (UK)' },
+      { href: '/blog/hot-water-bottle-vs-electric-blanket', label: 'Hot water bottle vs electric blanket' },
     ],
   },
   {

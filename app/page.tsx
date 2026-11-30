@@ -47,11 +47,11 @@ export default function Home() {
                 <Link href="/quiz" prefetch={false} className={cn(buttonVariants({ size: 'lg', variant: 'outline' }), 'h-12 px-8 text-base')}>
                   Take the 2-Minute Sleep Quiz
                 </Link>
-                <Link href="/find" className={cn(buttonVariants({ size: 'lg', variant: 'outline' }), 'h-12 px-8 text-base')}>
+                <Link href="/find" prefetch={false} className={cn(buttonVariants({ size: 'lg', variant: 'outline' }), 'h-12 px-8 text-base')}>
                   Find a guide
                 </Link>
               </div>
-              <p className="mt-3 text-xs text-muted-foreground">Free • No email required • Instant personalized recommendations</p>
+              <p className="mt-3 text-xs text-muted-foreground">Free • No email required • A short quiz that points you to guides already on this site</p>
             </div>
 
             {/* Hero visual - contained, no overlap */}

@@ -142,6 +142,7 @@ This page has no shop buttons. It explains the published range and how it sits w
 
 - [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) says an ideal bedroom is around 16 to 18°C (60 to 65°F). A room over 24°C (71°F) is likely to make you restless. A room of about 12°C (53°F) makes it harder to fall asleep. When the weather is hot, they say to use a lower tog, or just a cotton sheet. Young children and elderly people may need the room a little warmer. A room thermometer is more useful than guessing.
 - [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may sleep more easily in a room that is quiet, dark and cool. Temperature and a window, if it is safe to open, sit on the same list as a dark room and a quieter one.
+- [The Sleep Foundation](https://www.sleepfoundation.org/bedroom-environment/best-temperature-for-sleep), opened on 30 November 2026 (the page said it was updated 11 July 2025), puts the best room temperature for sleep at about 65°F (18.3°C), and says most doctors recommend 65 to 68°F (15.6 to 20°C). That range is wider, and not the same, as The Sleep Charity’s 16 to 18°C (60 to 65°F). This site does not invent a third range. The figures it uses for a typical UK bedroom remain The Sleep Charity’s, with the NHS “cool room” advice alongside.
 
 This site has not measured bedrooms for this article, and it does not quote a heating cost.
 
@@ -1230,6 +1231,8 @@ This is not a trial we ran.
 
 If the aim is quieter snoring because your mouth falls open, the [mouth tape vs nasal strips](/blog/mouth-tape-vs-nasal-strips-for-snoring) guide follows NHS advice: a blocked nose is a reason to look at a [nasal strip or dilator](/categories/nasal) first, and a chin strap or a vestibular shield is what the NHS lists if your mouth falls open. Mouth tape has limited published evidence. It is not the NHS’s standard recommendation for snoring.
 
+[The Sleep Foundation’s mouth-taping page](https://www.sleepfoundation.org/snoring/mouth-taping-for-sleep), opened on 30 November 2026 (it said it was updated 23 March 2026), says the purported benefits of mouth taping are mostly anecdotal, as few studies have backed them up. It also says mouth taping should not be used by people with untreated sleep apnoea (the page uses the American spelling), chronic nasal congestion, or difficulty breathing through the nose. This site is not repeating a treatment claim. Those cautions match the ones already on this page.
+
 Snoring with pauses, choking, or daytime sleepiness belongs with a GP, not with a strip. Those symptoms can be a sign of sleep apnoea. Tape will not diagnose it and will not treat it.
 
 Some listings, including Hostage Tape and SomniFix, say they are PAP-friendly or designed to work with a CPAP mask. SomniFix’s UK page says a vented strip can help reduce mouth leaks. Those are the makers’ claims. This site has not tested tape with a CPAP mask. Ask the clinician who prescribed the mask before you add a strip.
@@ -1462,6 +1465,10 @@ There is not one best sleep mask. Start with the room, then the way you lie. A f
 
 There is not one best sleep mask in the UK. NHS Every Mind Matters lists an eye mask only after curtains are closed, the phone is silent, and clocks are out of view. Then pick a shape. A flat mask can press the eye on the pillow; a deep cup can press the temple. This site has not worn them.
 
+## What is the best eye mask for sleeping?
+
+There is not one best eye mask for sleeping. Shops use “sleep mask”, “eye mask”, “sleeping mask”, and sometimes “eye cover” for the same kind of product. Start with the room, then the shape. [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) lists an eye mask only after curtains, a silent phone, and clocks out of view. This site has not worn the listings and does not rank a winner.
+
 Side sleepers have a separate, longer page: [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers). Use that if the question is a cup digging into the temple, or light leaking in beside the nose when one eye is on the pillow. This page is the general chooser. For one type at a time, see [contoured sleep masks](/blog/contoured-sleep-mask), [silk sleep masks](/blog/silk-sleep-mask), [weighted sleep masks](/blog/weighted-sleep-mask), [sleep masks for travel](/blog/best-sleep-mask-for-travel), and [cooling sleep masks](/blog/cooling-sleep-mask). There is also a separate page on [sleep masks and migraines](/blog/sleep-masks-and-migraines); it is not a treatment guide. If the room is still bright, [blackout curtains and blinds](/blog/blackout-curtains-uk) come first.
 
 ## What the published advice actually says
@@ -1531,7 +1538,11 @@ The product notes, and the same three shop buttons, are also on the [sleep masks
       },
       {
         q: 'Is a sleep mask the same as an eye mask for sleeping?',
-        a: 'Yes. Shops use both names for a cover worn over the eyes at night. “Sleep mask” and “sleeping mask” are the usual product names. “Eye mask” is the phrase NHS Every Mind Matters and The Sleep Charity use. This page is about that product, not a face-cream mask.',
+        a: 'Yes. Shops use both names for a cover worn over the eyes at night. “Sleep mask” and “sleeping mask” are the usual product names. “Eye mask” is the phrase NHS Every Mind Matters and The Sleep Charity use. “Eye cover” is another search phrase for the same product. This page is about that product, not a face-cream mask.',
+      },
+      {
+        q: 'What is the best eye mask for sleeping?',
+        a: 'There is not one best eye mask for sleeping. Start with the room, then the shape. NHS Every Mind Matters lists an eye mask only after curtains, a silent phone, and clocks out of view. This site has not worn the listings and does not rank a winner.',
       },
       {
         q: 'Will a sleep mask or eye mask help me sleep?',
@@ -1565,9 +1576,13 @@ If you are reading this in the United States, the choosing advice still applies,
 
 This page is for side sleepers. The general chooser, including back sleepers, is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). If you are looking for the best sleep mask for side sleepers, start with the eye that is on the pillow, not with a silk claim. A flat mask presses that eye. A deep cup can press the temple instead, and then the mask is the thing keeping you awake. Light also leaks in beside the nose when the mask does not meet the bridge.
 
+## What is the best sleep mask for side sleepers?
+
+There is not one best sleep mask for side sleepers. If you sleep on your side, the mask has to block light at the nose without pressing the eye or the temple that is against the pillow. Darken the room first, then lie on your side for a minute before you decide. This site has not worn the listings here.
+
 ## What is the best sleep mask?
 
-There is not one best sleep mask for every sleeper. If you sleep on your side, the mask has to block light at the nose without pressing the eye or the temple that is against the pillow. Darken the room first, then lie on your side for a minute before you decide. This site has not worn the listings here.
+There is not one best sleep mask for every sleeper. The side-sleeper problem is the eye that is on the pillow. The general chooser for back sleepers as well is the [UK sleep mask guide](/blog/best-sleep-mask-uk). This site has not worn the listings here and does not rank a winner.
 
 ## What the published advice actually says
 
@@ -1642,6 +1657,11 @@ The notes on these three are on the [sleep masks page](/categories/sleep-masks).
     seoDescription: 'How to choose a sleep mask or eye mask for side sleeping in the UK, using NHS and Sleep Charity advice, with three Amazon prices from 30 November 2026.',
     tags: ['sleep mask', 'side sleepers', 'eye mask', 'blackout', 'buying guide'],
     faqs: [
+      {
+        q: 'What is the best sleep mask for side sleepers?',
+        a: 'There is not one best sleep mask for side sleepers. The mask has to block light at the nose without pressing the eye or the temple that is against the pillow. Darken the room first, then lie on your side for a minute before you decide. This site has not worn the listings here.',
+      },
+
       {
         q: 'What is the best sleep mask?',
         a: 'There is not one best sleep mask for every sleeper. If you sleep on your side, the mask has to block light at the nose without pressing the eye or the temple that is against the pillow. Darken the room first, then lie on your side for a minute before you decide. This site has not worn the listings here.',
