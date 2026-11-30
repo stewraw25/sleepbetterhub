@@ -45,7 +45,6 @@ export const metadata: Metadata = pageMeta({
   title: 'Best Mouth Tape UK: Types, CPAP, Safety',
   description: 'How to choose mouth tape in the UK: strip types, CPAP, beards, snoring, and safety notes. This is a comparison, not a test, and it does not rank a winner.',
   path: '/mouth-tape',
-  image: '/images/dream-recovery-tape.jpg',
 });
 
 export default function MouthTapeLayout({ children }: { children: React.ReactNode }) {

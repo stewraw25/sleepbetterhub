@@ -27,7 +27,6 @@ export async function generateMetadata({ params }: Props) {
     title: post.seoTitle || post.title,
     description,
     path: `/blog/${post.slug}`,
-    image: post.image,
     type: 'article',
   });
 }

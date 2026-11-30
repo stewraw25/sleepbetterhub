@@ -10,7 +10,6 @@ export const metadata: Metadata = pageMeta({
   title: 'Earplugs for Side Sleepers',
   description: 'UK earplugs checked on Amazon on 28 November 2026, for people who sleep on their side. NHS and Sleep Charity notes, not a wear test.',
   path: '/categories/earplugs',
-  image: '/images/hero-bedroom.jpg',
 });
 
 export default function EarplugsCategory() {

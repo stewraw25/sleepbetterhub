@@ -8,7 +8,6 @@ export const metadata: Metadata = pageMeta({
   title: 'Bedroom Environment Guides',
   description: 'UK guides to a darker, quieter, cooler bedroom: temperature, blackout, earplugs, white noise, duvet tog, and a simple bedtime routine. Not a product test.',
   path: '/guides/bedroom-environment',
-  image: '/images/hero-bedroom.jpg',
 });
 
 const groups = [

@@ -4,6 +4,13 @@ import { DEFAULT_SITE_URL, LEGACY_VERCEL_HOST, isProductionDeployment } from "./
 const NOINDEX = { key: "X-Robots-Tag", value: "noindex, nofollow" };
 
 const nextConfig: NextConfig = {
+  images: {
+    formats: ["image/avif", "image/webp"],
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920],
+  },
+  experimental: {
+    optimizePackageImports: ["lucide-react"],
+  },
   async headers() {
     return [
       // Preview deployments: never indexable.

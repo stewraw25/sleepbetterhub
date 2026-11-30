@@ -9,7 +9,6 @@ export const metadata: Metadata = pageMeta({
   title: 'Sleep Trackers and Gadgets',
   description: 'Oura Ring and Eight Sleep Pod reviews for people comparing sleep trackers and bed cooling in the UK.',
   path: '/categories/gadgets',
-  image: '/images/gadget-tracker.jpg',
 });
 
 export default function GadgetsCategory() {

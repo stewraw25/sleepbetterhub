@@ -38,13 +38,13 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_GB',
     url: siteUrl,
-    images: [{ url: '/images/hero-bedroom.jpg', width: 1200, height: 630, alt: 'A calm bedroom' }],
+    images: [{ url: '/og?title=' + encodeURIComponent('SleepBetterHub | Mouth Tape & Sleep Reviews') + '&path=/', width: 1200, height: 630, alt: 'SleepBetterHub' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'SleepBetterHub | Mouth Tape & Sleep Reviews',
     description: 'UK guides on mouth tape, nasal strips, pillows, duvet tog, sleep masks, and earplugs. This site has not tested the products.',
-    images: ['/images/hero-bedroom.jpg'],
+    images: ['/og?title=' + encodeURIComponent('SleepBetterHub | Mouth Tape & Sleep Reviews') + '&path=/'],
   },
 };
 

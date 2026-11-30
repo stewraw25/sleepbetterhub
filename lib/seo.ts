@@ -38,7 +38,7 @@ export function pageMeta({
   title,
   description,
   path,
-  image = '/images/hero-bedroom.jpg',
+  image,
   type = 'website',
   absoluteTitle = false,
 }: PageMetaInput): Metadata {
@@ -47,6 +47,9 @@ export function pageMeta({
   const visibleTitle = absoluteTitle ? title : fitTitle(title);
   const imageAlt = visibleTitle;
   const visibleDescription = clipDescription(description);
+  const ogImage =
+    image ??
+    `/og?title=${encodeURIComponent(visibleTitle)}&path=${encodeURIComponent(path)}`;
 
   return {
     title: absoluteTitle ? { absolute: visibleTitle } : visibleTitle,
@@ -65,13 +68,13 @@ export function pageMeta({
       siteName: SITE_NAME,
       type,
       locale: 'en_GB',
-      images: [{ url: image, width: 1200, height: 630, alt: imageAlt }],
+      images: [{ url: ogImage, width: 1200, height: 630, alt: imageAlt }],
     },
     twitter: {
       card: 'summary_large_image',
       title: visibleTitle,
       description: visibleDescription,
-      images: [image],
+      images: [ogImage],
     },
   };
 }

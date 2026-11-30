@@ -9,7 +9,6 @@ export const metadata: Metadata = pageMeta({
   title: 'Mattresses and Bedding',
   description: 'Which duvet tog to buy in a UK bedroom, plus a side-sleeper pillow guide and a note on a TEMPUR EASE mattress topper.',
   path: '/categories/mattresses',
-  image: '/images/mattress.jpg',
 });
 
 export default function MattressesCategory() {

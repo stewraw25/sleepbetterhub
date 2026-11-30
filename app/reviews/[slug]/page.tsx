@@ -47,7 +47,6 @@ export async function generateMetadata({ params }: Props) {
     title: product.seoTitle || product.name,
     description,
     path: `/reviews/${product.slug}`,
-    image: product.image,
   });
 }
 

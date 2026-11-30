@@ -14,7 +14,6 @@ export const metadata = pageMeta({
   title: 'Eight Sleep and Formula 1',
   description: 'This site has not verified an Eight Sleep and Formula 1 partnership. The Pod 6 page is the buying note, and it is not a test.',
   path: '/guides/eight-sleep-f1',
-  image: '/images/eight-sleep-pod.jpg',
   type: 'article',
 });
 
