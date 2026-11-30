@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { getProductsByCategory } from '@/lib/products';
 import { ProductCard } from '@/components/ProductCard';
 import { pageMeta } from '@/lib/seo';
+import { Breadcrumbs } from '@/components/Breadcrumbs';
 
 export const metadata: Metadata = pageMeta({
   title: 'Eight Sleep Accessories',
@@ -16,6 +17,7 @@ export default function BeddingCategory() {
 
   return (
     <div className="container py-10">
+      <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Categories', path: '/categories' }, { name: 'Eight Sleep accessories', path: '/categories/bedding' }]} />
       <div className="mb-8">
         <Link href="/categories" className="text-sm text-muted-foreground">← All Categories</Link>
         <h1 className="text-4xl tracking-tighter font-semibold mt-2">Eight Sleep Accessories</h1>

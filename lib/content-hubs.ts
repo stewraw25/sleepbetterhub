@@ -1,0 +1,83 @@
+export type HubId =
+  | 'mouth-tape'
+  | 'sleep-masks'
+  | 'earplugs'
+  | 'supplements'
+  | 'bedroom'
+  | 'gadgets'
+  | 'guides';
+
+export type ContentHub = {
+  id: HubId;
+  name: string;
+  path: string;
+};
+
+export const hubs: Record<HubId, ContentHub> = {
+  'mouth-tape': { id: 'mouth-tape', name: 'Mouth tape', path: '/mouth-tape' },
+  'sleep-masks': { id: 'sleep-masks', name: 'Sleep masks', path: '/categories/sleep-masks' },
+  earplugs: { id: 'earplugs', name: 'Earplugs', path: '/categories/earplugs' },
+  supplements: { id: 'supplements', name: 'Supplements', path: '/categories/supplements' },
+  bedroom: { id: 'bedroom', name: 'Bedroom environment', path: '/guides/bedroom-environment' },
+  gadgets: { id: 'gadgets', name: 'Sleep gadgets', path: '/categories/gadgets' },
+  guides: { id: 'guides', name: 'Guides', path: '/blog' },
+};
+
+const postHubs: Record<string, HubId> = {
+  'is-mouth-tape-safe': 'mouth-tape',
+  'best-mouth-tape-2026': 'mouth-tape',
+  'mouth-tape-vs-nasal-strips-for-snoring': 'mouth-tape',
+  'mouth-taping-benefits-risks': 'mouth-tape',
+  'how-to-stop-mouth-breathing-at-night': 'mouth-tape',
+  'mouth-tape-side-sleepers': 'mouth-tape',
+  'mouth-taping-mistakes-2026': 'mouth-tape',
+  'nasal-breathing-global-benefits': 'mouth-tape',
+  'best-sleep-mask-uk': 'sleep-masks',
+  'best-sleep-mask-for-side-sleepers': 'sleep-masks',
+  'contoured-sleep-mask': 'sleep-masks',
+  'silk-sleep-mask': 'sleep-masks',
+  'weighted-sleep-mask': 'sleep-masks',
+  'best-sleep-mask-for-travel': 'sleep-masks',
+  'cooling-sleep-mask': 'sleep-masks',
+  'how-to-wash-a-sleep-mask': 'sleep-masks',
+  'sleep-masks-for-lash-extensions': 'sleep-masks',
+  'sleep-masks-and-migraines': 'sleep-masks',
+  'best-earplugs-uk': 'earplugs',
+  'best-earplugs-for-side-sleepers': 'earplugs',
+  'sleep-supplements-stack-2026': 'supplements',
+  'what-tog-duvet': 'bedroom',
+  'best-pillow-for-side-sleepers': 'bedroom',
+  'best-bedroom-temperature-uk': 'bedroom',
+  'blackout-curtains-uk': 'bedroom',
+  'white-noise-machines-uk': 'bedroom',
+  'bedtime-routine-uk': 'bedroom',
+  'sleep-hygiene-2026': 'bedroom',
+  'shift-worker-daytime-sleep': 'bedroom',
+  'kids-blackout-and-night-lights': 'bedroom',
+  'hot-sleepers-temperature-solutions': 'bedroom',
+  'sleeping-with-a-partner-who-snores': 'bedroom',
+  'building-sleep-habits-that-stick': 'bedroom',
+  'how-to-fall-asleep-fast-naturally': 'bedroom',
+  'sleep-anxiety-remedies': 'bedroom',
+  'sleep-myths-debunked-2026': 'bedroom',
+  'sleep-trackers-what-they-mean': 'gadgets',
+  'sleep-guides-for-us-readers': 'guides',
+};
+
+const hubOrder: HubId[] = [
+  'sleep-masks',
+  'mouth-tape',
+  'earplugs',
+  'bedroom',
+  'supplements',
+  'gadgets',
+  'guides',
+];
+
+export function hubForPost(slug: string): ContentHub {
+  return hubs[postHubs[slug] ?? 'guides'];
+}
+
+export function listedHubs(): ContentHub[] {
+  return hubOrder.map((id) => hubs[id]);
+}

@@ -57,7 +57,7 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
             <Breadcrumbs
               items={[
                 { name: 'Home', path: '/' },
-                { name: 'Mouth Tape Comparison', path: '/mouth-tape' },
+                { name: 'Mouth tape', path: '/mouth-tape' },
               ]}
             />
             <h1 className="mt-6 text-4xl md:text-5xl font-semibold tracking-tighter">Best mouth tape in the UK: types, CPAP, beards, and safety</h1>

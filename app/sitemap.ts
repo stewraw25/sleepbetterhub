@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/categories/sleep-masks', priority: 0.75, changeFrequency: 'weekly' as const },
     { path: '/categories/earplugs', priority: 0.75, changeFrequency: 'weekly' as const },
     { path: '/guides/eight-sleep-f1', priority: 0.55, changeFrequency: 'monthly' as const },
+    { path: '/guides/bedroom-environment', priority: 0.8, changeFrequency: 'weekly' as const },
   ].map(({ path, priority, changeFrequency }) => ({
     url: `${baseUrl}${path}`,
     changeFrequency,
