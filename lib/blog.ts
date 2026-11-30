@@ -1258,7 +1258,7 @@ This page sits beside the longer [sleep hygiene checklist](/blog/sleep-hygiene-2
 
 This is not a trial we ran.
 
-- [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may sleep more easily in a room that is quiet, dark and cool. The practical list includes a regular sleep schedule, winding down, earplugs if noise is the problem, a silent phone, curtains fully closed, clocks out of view, an eye mask if light is still a problem, and, if you want it, a steady background sound. If you are still awake, it is better to get up and do something relaxing in low light than to lie there getting more frustrated, then go back to bed when you feel sleepy.
+- [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may sleep more easily in a room that is quiet, dark and cool. The practical list includes a regular sleep schedule, winding down, earplugs if noise is the problem, a silent phone, curtains fully closed, clocks out of view, an eye mask if light is still a problem, and, if you want it, a steady background sound. If you are still awake after around 20 minutes, it says to get up, sit somewhere comfortable and try something relaxing, then go back to bed when you feel sleepy.
 - [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) puts a good bedroom at about 16 to 18°C, says the room should be dark enough that you ideally cannot see the other side of it, and says most people need it to be quiet. Lined curtains and a blackout blind come before an eye mask.
 
 ## A simple routine you can repeat
@@ -1299,7 +1299,7 @@ This page is not medical advice.`,
       },
       {
         q: 'What should I do if I cannot fall asleep?',
-        a: 'NHS Every Mind Matters says it is better to get up and do something relaxing in low light than to lie there getting more frustrated, then go back to bed when you feel sleepy. If this happens most nights, use the NHS insomnia pages and, if needed, a GP.',
+        a: 'NHS Every Mind Matters says to try not to force sleep. If you are still awake after around 20 minutes, it says to get up and sit somewhere comfortable, try a relaxing activity such as gentle yoga, reading a book or listening to quiet music, and go back to bed when you feel sleepy. If this happens most nights, use the NHS insomnia pages and, if needed, a GP.',
       },
       {
         q: 'Do I need supplements or mouth tape for a bedtime routine?',
@@ -2098,7 +2098,7 @@ This site has not measured how often those problems happen.
 
 ## How to read a listing
 
-A listing that says “beard-friendly,” “for sensitive skin,” or “for side sleepers” is describing the product the seller is advertising. It is not a wear test by this site, and it is not a clinical claim we have checked. The [mouth tape hub](/mouth-tape) collects those listing notes with dated prices. The [side sleeper](/blog/mouth-tape-side-sleepers) and [mistakes](/blog/mouth-taping-mistakes-2026) pages explain why a design might be listed that way, not whether it worked for a panel.
+A listing that says “beard-friendly,” “for sensitive skin,” or “for side sleepers” is describing the product the seller is advertising. It is not a wear test by this site, and it is not a clinical claim we have checked. The [mouth tape hub](/mouth-tape) collects those listing notes with dated prices, and the [mouth tape buying guide](/blog/best-mouth-tape-2026) explains the shapes (solid strip, vented strip, strip around the lips) without ranking a winner. The [side sleeper](/blog/mouth-tape-side-sleepers) and [mistakes](/blog/mouth-taping-mistakes-2026) pages explain why a design might be listed that way, not whether it worked for a panel.
 
 If you want help starting with the nose rather than with tape, use [mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night). That page is not a 30-day plan.
 
@@ -2110,7 +2110,7 @@ Have another option ready if you need to take the strip off, such as leaving it 
 
 ## When to speak to a GP
 
-If snoring comes with pauses, choking, or daytime sleepiness, speak to a GP. Those symptoms can be a sign of sleep apnoea. If you already use a CPAP mask, ask the clinician who prescribed it before you add a strip.
+If snoring comes with pauses, choking, or daytime sleepiness, speak to a GP. Those symptoms can be a sign of sleep apnoea. If you already use a CPAP mask, ask the sleep clinic or CPAP provider that looks after it before you add a strip. The [mouth tape with CPAP](/blog/mouth-tape-with-cpap) page has the longer caution note.
 
 This page is not medical advice, and it is not a reason to start tape because a list of claimed benefits looked convincing.
 
@@ -2163,7 +2163,7 @@ The [NHS snoring page](https://www.nhs.uk/symptoms/snoring/) lists everyday chan
 
 Sleeping on your side is one of the everyday changes often listed for snoring. That is general NHS-style snoring advice, not an endorsement of mouth tape, and not a reason to start a strip.
 
-If you want a product that opens the nose, start with [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring). Those notes are not a test. There is also a [nasal category](/categories/nasal) of listing notes on this site.
+If you want a product that opens the nose, start with [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring). Those notes are not a test. There is also a [nasal category](/categories/nasal) of listing notes on this site, and a longer note on [nasal breathing at night](/blog/nasal-breathing-global-benefits).
 
 A dry or heated room can make a nose feel more blocked. [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may find it easier to sleep in a room that is quiet, dark and cool, and [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) puts an ideal bedroom at around 16-18°C. Those are comfort notes for the room, not a treatment for mouth breathing.
 
@@ -2238,7 +2238,65 @@ This site has not measured which habit helps more, and it does not rank gadgets.
 2. Make the bedroom as dark, quiet and cool as you reasonably can. Close the curtains first. If light is still a problem, an [eye mask](/blog/best-sleep-mask-uk) is the extra step NHS Every Mind Matters names. If noise is the problem, the same NHS list puts [earplugs](/blog/best-earplugs-uk) first, and also names a steady sound such as [white noise](/blog/white-noise-machines-uk).
 3. A pillow that keeps the neck level, and a duvet tog that matches the room, are separate choices: [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers) and [what tog duvet do I need](/blog/what-tog-duvet).
 
-Caffeine and alcohol can make sleep harder. This page does not set a cut-off time or a number of drinks. If sleep problems last, or you snore with pauses, choking, or daytime sleepiness, speak to a GP.
+## The NHS insomnia page’s “do” and “don’t” lists
+
+The [NHS insomnia page](https://www.nhs.uk/conditions/insomnia/) (last reviewed 19 March 2024) says insomnia usually gets better by changing your sleeping habits, and gives a short self-help list. In the NHS’s own order:
+
+**Do**
+
+- only go to bed when you are sleepy
+- wake up and get out of bed at the same time every day
+- relax at least 1 hour before bed, for example with a bath or a book
+- make sure your bedroom is dark and quiet, using curtains, blinds, an eye mask or earplugs if needed
+- exercise regularly during the day
+- make sure your mattress, pillows and covers are comfortable
+
+**Don’t**
+
+- smoke or drink alcohol, tea or coffee at least 6 hours before going to bed
+- eat a big meal late at night
+- exercise at least 4 hours before bed
+- watch television or use devices such as smartphones right before going to bed
+- nap during the day
+- drive when you feel sleepy
+- sleep in after a bad night’s sleep; stick to your regular sleeping hours instead
+
+That list is written for people with insomnia. It is the NHS’s list, not a ranking this site made.
+
+## Caffeine, alcohol, food and exercise: two NHS pages, two cut-offs
+
+The two NHS pages do not give the same timings, and this site will not invent a third one.
+
+- The insomnia page’s “don’t” list says not to smoke or drink alcohol, tea or coffee at least 6 hours before bed, and not to exercise at least 4 hours before bed.
+- Every Mind Matters says tea, coffee and some soft drinks contain caffeine, which can make you feel more awake, and suggests a warm milky drink or herbal tea instead. It says alcohol and nicotine can also have disruptive effects on sleep, so try to avoid them 1 to 2 hours before bed. It also says eating large meals close to bedtime may make it harder to fall asleep, and that if exercising close to bedtime affects your sleep, try being active earlier in the day.
+
+If you already sleep badly, the stricter insomnia list is the one written for you.
+
+## Worries and the day
+
+Every Mind Matters says worry, stress and anxiety can make it harder to sleep. It suggests talking to someone you trust or writing your worries down, and, if you often worry in bed, making a list of what you need to do the next day before you go to sleep. There is more on the [sleep anxiety](/blog/sleep-anxiety-remedies) page.
+
+The insomnia page says adults need 7 to 9 hours on average, and that everyone needs different amounts. It also says you probably do not get enough sleep if you are constantly tired during the day. That is a better check than a score on an app.
+
+## Sleeping aids from a pharmacy
+
+The NHS insomnia page says a pharmacy sells tablets or liquids, sometimes called sleeping aids. Some contain natural ingredients such as valerian or lavender, and others contain an antihistamine. The NHS says they cannot cure insomnia, may help you sleep better for 1 to 2 weeks, and should not be taken for any longer. Some can make you drowsy, which can make things like driving difficult. It says to check with your doctor before taking anything for your sleep problems. This site does not recommend a sleeping aid.
+
+## When to see a GP
+
+The NHS insomnia page says to see a GP if changing your sleeping habits has not helped, you have had trouble sleeping for months, or insomnia is affecting your daily life in a way that makes it hard to cope. A GP will try to find the cause. You may be offered cognitive behavioural therapy (CBT), face to face or through an online self-help programme. The NHS says GPs now rarely prescribe sleeping pills.
+
+The [NHS snoring page](https://www.nhs.uk/symptoms/snoring/) says to see a GP if you feel sleepy during the day, your breathing stops and starts while you sleep, or you make gasping or choking noises, because you may have sleep apnoea.
+
+## A one-screen checklist
+
+- Same get-up time every day, including after a bad night.
+- An hour to wind down, with the phone away.
+- A dark, quiet, cool room: curtains first, then an eye mask or earplugs if you still need them.
+- Caffeine, alcohol and nicotine well before bed, using the NHS timings above.
+- Active in the day, not late at night if it keeps you up.
+- Not awake in bed for long: after around 20 minutes, get up and do something relaxing, then go back when sleepy.
+- A GP if it has gone on for months or the days are hard to cope with.
 
 ## Products are optional, and later
 
@@ -2248,10 +2306,10 @@ A tracker can record a night. It does not tell you what to buy. See [what a slee
 
 This page is not medical advice.` ,
     category: 'Sleep Optimization',
-    readTime: '9 min',
+    readTime: '7 min',
     date: '2026-01-02',
     author: 'SleepBetterHub Editorial Team',
-    updated: '2026-11-28',
+    updated: '2026-11-30',
     image: '/images/mattress.jpg',
     seoTitle: 'Sleep Hygiene Checklist',
     seoDescription: 'A checklist of sleep habits often discussed for insomnia, and when to speak to a GP. This site has not ranked them in a lab.',
@@ -2267,7 +2325,15 @@ This page is not medical advice.` ,
       },
       {
         q: 'What should I do if I cannot fall asleep?',
-        a: 'NHS Every Mind Matters says it is better to get up and do something relaxing in low light than to lie there getting more frustrated, then go back to bed when you feel sleepy.',
+        a: 'NHS Every Mind Matters says to try not to force sleep. If you are still awake after around 20 minutes, it says to get up and sit somewhere comfortable, try a relaxing activity such as gentle yoga, reading a book or listening to quiet music, and go back to bed when you feel sleepy.',
+      },
+      {
+        q: 'How long before bed should I stop caffeine?',
+        a: 'The NHS insomnia page says not to smoke or drink alcohol, tea or coffee at least 6 hours before going to bed. NHS Every Mind Matters says caffeine can make you feel more awake and suggests avoiding alcohol and nicotine 1 to 2 hours before bed. If you already sleep badly, the stricter insomnia list is the one written for you.',
+      },
+      {
+        q: 'Should I nap if I slept badly?',
+        a: 'The NHS insomnia page’s self-help list says not to nap during the day, and not to sleep in after a bad night’s sleep. Stick to your regular sleeping hours instead. Do not drive when you feel sleepy.',
       },
       {
         q: 'Do I need supplements for sleep hygiene?',
@@ -2305,7 +2371,7 @@ Every Mind Matters says you may find it easier to sleep in a room that is quiet,
 
 The Sleep Charity puts an ideal bedroom temperature at around 16-18°C (60-65°F). It says temperatures over 24°C (71°F) are likely to cause restlessness, and a cold room of about 12°C (53°F) can make it difficult to drop off. Those are the figures this site uses. This page does not use a 15-19°C range.
 
-The [bedroom environment](/guides/bedroom-environment) hub points to the [temperature](/blog/best-bedroom-temperature-uk), [duvet tog](/blog/duvet-tog-ratings-uk-sleep), [blackout curtains](/blog/blackout-curtains-uk), and [white noise machines](/blog/white-noise-machines-uk) guides. A mask or a pair of earplugs can block leftover light or reduce noise after you have already darkened and quietened the room. They are not a treatment for insomnia.
+The [bedroom environment](/guides/bedroom-environment) hub points to the [temperature](/blog/best-bedroom-temperature-uk), [duvet tog](/blog/what-tog-duvet), [blackout curtains](/blog/blackout-curtains-uk), and [white noise machines](/blog/white-noise-machines-uk) guides. A mask or a pair of earplugs can block leftover light or reduce noise after you have already darkened and quietened the room. They are not a treatment for insomnia.
 
 ## If you are still awake after around 20 minutes
 
@@ -2350,7 +2416,7 @@ If snoring comes with pauses, choking, or daytime sleepiness, that belongs with 
       },
       {
         q: 'What if I am still awake after 20 minutes?',
-        a: 'NHS Every Mind Matters says it is better to get up and do something relaxing in low light than to lie there getting more frustrated, then go back to bed when you feel sleepy.',
+        a: 'NHS Every Mind Matters says to try not to force sleep. If you are still awake after around 20 minutes, it says to get up and sit somewhere comfortable, try a relaxing activity such as gentle yoga, reading a book or listening to quiet music, and go back to bed when you feel sleepy.',
       },
       {
         q: 'Will a sleep mask or earplugs help me fall asleep faster?',
@@ -2388,7 +2454,7 @@ There is a separate UK evening sequence on [a simple bedtime routine](/blog/bedt
 
 Every Mind Matters says you may find it easier to sleep in a room that is quiet, dark and cool. It suggests earplugs if noise is a problem, putting your phone on silent, fully closing curtains, keeping clocks out of view and placing your phone face down to reduce light, wearing an eye mask if light is still a problem, adjusting the temperature or opening a window if it is safe to do so, and background sounds such as rainfall, gentle music or white noise.
 
-[The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) puts an ideal bedroom temperature at around 16-18°C, and says even small amounts of light from an alarm clock or charger can be a problem. Those are the figures this site uses on the [bedroom temperature](/blog/best-bedroom-temperature-uk) and [bedroom environment](/guides/bedroom-environment) pages. This page does not add a different cut-off.
+[The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) puts an ideal bedroom temperature at around 16-18°C (60-65°F), and says even small amounts of light from an alarm clock or a TV standby button can affect sleep. Those are the figures this site uses on the [bedroom temperature](/blog/best-bedroom-temperature-uk) and [bedroom environment](/guides/bedroom-environment) pages. This page does not add a different cut-off.
 
 If you are lying awake and unable to sleep, Every Mind Matters says to try not to force it. If you are still awake after around 20 minutes, it says to get up and sit somewhere comfortable, try a relaxing activity such as gentle yoga, reading, or quiet music, and go back to bed when you feel sleepy. That is the advice this site repeats. It is not a stopwatch test, and it is not a reason to start a gadget.
 
@@ -2550,10 +2616,10 @@ These are the makers’ and sellers’ labels, with dated shop notes. They are n
 
 - Only tape if you can breathe through your nose while awake. A [nasal strip](/categories/nasal) comes first if you cannot. The NHS snoring page is the source this site follows for that step.
 - Start with part of the night if you and a clinician have agreed a strip is reasonable. If you wake anxious, take it off. This site has not measured how long it takes to get used to tape.
-- CPAP users should ask the clinician who prescribed the mask before adding tape. A listing tagged for CPAP or for side sleepers is still the maker’s claim.
+- CPAP users should ask the sleep clinic or CPAP provider that looks after the mask before adding tape. See [mouth tape with CPAP](/blog/mouth-tape-with-cpap). A listing tagged for CPAP or for side sleepers is still the maker’s claim.
 - Side sleeping does not make the safety rules milder. Do not use tape if you have untreated sleep apnoea, unless a clinician who knows your case has said otherwise.
 
-Safety notes and the product grid are on the [mouth tape hub](/mouth-tape). If you want help starting with the nose rather than with tape, use [mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night). That page is not a 30-day plan.
+Safety notes and the product grid are on the [mouth tape hub](/mouth-tape). The [mouth tape buying guide](/blog/best-mouth-tape-2026) compares the shapes without ranking a winner. If you want help starting with the nose rather than with tape, use [mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night). That page is not a 30-day plan.
 
 This page is not medical advice.
 
@@ -2686,7 +2752,7 @@ Notes on [mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night) 
 
 A strip can hold the lips together. It does not treat sleep apnoea, insomnia, anxiety, or a blocked nose. Using it because you hope it will fix one of those is the wrong starting point.
 
-If snoring comes with pauses, choking, or daytime sleepiness, speak to a GP. Tape will not diagnose that and will not treat it. If you already use a CPAP mask, ask the clinician who prescribed it before you add a strip.
+If snoring comes with pauses, choking, or daytime sleepiness, speak to a GP. Tape will not diagnose that and will not treat it. If you already use a CPAP mask, ask the sleep clinic or CPAP provider that looks after it before you add a strip. The [mouth tape with CPAP](/blog/mouth-tape-with-cpap) page has the longer caution note.
 
 The claims people repeat, and the risks, are on [mouth taping: benefits and risks](/blog/mouth-taping-benefits-risks).
 
@@ -2694,7 +2760,7 @@ The claims people repeat, and the risks, are on [mouth taping: benefits and risk
 
 A poor fit is a reason to stop and read the pack, not a reason to add another strip or to reach for ordinary medical tape. Different designs sit over the lips, around them, or have a vent. This site has not tested which shape holds, and it does not rank a winner.
 
-The [mouth tape hub](/mouth-tape) is the comparison of listings on this site. Those notes are dated buying notes, not a wear test. Take the strip off at once if you feel anxious, blocked, or short of breath, and do not use it if you cannot take it off yourself.
+The [mouth tape hub](/mouth-tape) is the comparison of listings on this site, and the [mouth tape buying guide](/blog/best-mouth-tape-2026) explains the shapes. Those notes are dated buying notes, not a wear test. Take the strip off at once if you feel anxious, blocked, or short of breath, and do not use it if you cannot take it off yourself.
 
 ## 4. Expecting the first night to settle everything
 
@@ -2774,7 +2840,7 @@ The [NHS snoring page](https://www.nhs.uk/symptoms/snoring/) lists everyday chan
 ## Tools listed on this site, not a ranking
 
 - A saline rinse or spray, as a pharmacist might advise. This page does not name a brand or set a schedule.
-- External nasal strips, and reusable internal dilators. There is a [nasal category](/categories/nasal) on this site. The notes there are listing notes, not a test.
+- External nasal strips, and reusable internal dilators. There is a [nasal category](/categories/nasal) on this site, including [Breathe Right Clear strips](/reviews/breathe-right-clear) and a [reusable nasal dilator](/reviews/nasal-dilator-pro). The notes there are listing notes, not a test.
 - Mouth tape, only if you can already breathe through your nose while you are awake. Start with [is mouth tape safe](/blog/is-mouth-tape-safe).
 
 If you are choosing between a strip and tape because of snoring, use [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring). Those notes are not a wear test.
@@ -2845,7 +2911,22 @@ There is a longer [bedroom temperature](/blog/best-bedroom-temperature-uk) guide
 
 Cool the room as far as you reasonably can: a fan, turning the heating down, or opening a window if it is safe. This site has not measured how much a slightly cooler room will change a tracker score.
 
-Then look at the duvet. A thick tog in a warm room works against you. [What tog duvet do I need](/blog/what-tog-duvet) and the [UK tog ratings](/blog/duvet-tog-ratings-uk-sleep) guide set out the usual shop weights. A 4.5 tog is the light Silentnight option checked on this site in November 2026. A 13.5 tog is a winter weight. Breathable sheets (cotton percale is a common shop label) are a comfort choice. This site has not tested bamboo or eucalyptus claims, and it does not rank a fabric winner.
+## What The Sleep Charity suggests on hot nights
+
+The Sleep Charity’s sleep-environment page has a short list of simple steps for hotter weather. In its own order, paraphrased:
+
+- Open windows to let air move, but keep curtains or blinds shut to block the warmth of the sun.
+- If you have an attic, try opening the hatch, because hot air rises and this gives it somewhere to go.
+- Use a lower tog duvet or even a cotton sheet, and wear light cotton nightwear.
+- Drink plenty of cold water during the evening and keep a glass by the bed.
+- Fill a hot water bottle with ice-cold water and put it near your feet, or cool a pair of socks in the fridge.
+- Use an electric fan. If it is really hot, the Charity suggests a tray of ice and a little water in front of the fan.
+- Tie long hair back, because hair round your neck can make you feel warmer.
+- If you share a bed, make sure it is big enough for two. The Charity gives 5ft wide as the minimum.
+
+Those are the Charity’s suggestions, not a test this site ran. Only open a window if it is safe to do so, as NHS Every Mind Matters puts it, and keep the fan, its plug and its cable well away from any ice tray or spilt water, and out of children’s reach.
+
+Then look at the duvet. A thick tog in a warm room works against you. The [what tog duvet do I need](/blog/what-tog-duvet) guide sets out the usual shop weights. A [4.5 tog](/reviews/silentnight-45-tog-duvet) is the light Silentnight option checked on this site in November 2026. A [13.5 tog](/reviews/silentnight-135-tog-duvet) is a winter weight. Breathable sheets (cotton percale is a common shop label) are a comfort choice. This site has not tested bamboo or eucalyptus claims, and it does not rank a fabric winner.
 
 A pillow that does not collapse can also matter for comfort if you sleep on your side, but it will not cool a hot room. The gel-foam option is in the [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers) guide. Silentnight’s “cooler than memory foam” line is their claim, not a test this site ran.
 
@@ -2996,7 +3077,7 @@ This site does not claim a 60-minute ritual is a proven protocol. A short, repea
 
 Every Mind Matters says you may find it easier to sleep in a room that is quiet, dark and cool, and lists fully closed curtains, an eye mask if light is still a problem, earplugs if noise is a problem, clocks kept out of view, and background sounds such as rainfall, gentle music or white noise.
 
-[The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) puts an ideal bedroom temperature at around 16-18°C. It also says even small amounts of light from an alarm clock or charger can be a problem, and to have an eye mask to hand to further block out light, especially if you are a shift worker trying to sleep in daylight hours. Darken the room first; a mask is for light that is still getting in.
+[The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) puts an ideal bedroom temperature at around 16-18°C (60-65°F). It also says even small amounts of light from an alarm clock or a TV standby button can affect sleep, and to have an eye mask to hand to further block out light, especially if you are a shift worker trying to sleep in daylight hours. Darken the room first; a mask is for light that is still getting in.
 
 The [bedroom environment](/guides/bedroom-environment) hub points to the temperature, duvet tog, blackout curtain, and white-noise guides on this site. A mask or a pair of earplugs can block leftover light or reduce noise. They do not make a routine stick, and an adult mask or adult earplugs should not be used on a baby.
 
@@ -3004,7 +3085,7 @@ The [bedroom environment](/guides/bedroom-environment) hub points to the tempera
 
 A hotel room is still a room: darken it as far as the curtains allow, keep the get-up time as close as you can to home, and repeat the same short wind-down. That is a comfort note, not a cure for jet lag.
 
-The [NHS jet lag page](https://www.nhs.uk/conditions/jet-lag/) is the source this site follows for travel days. It is already linked from the [travel sleep mask](/blog/best-travel-sleep-mask) guide. This page does not add a light-box schedule, a supplement plan, or a claim that a mask on the plane will reset your body clock. If you want a compact mask for a bag, use the travel guide, and treat it as a packing note.
+The [NHS jet lag page](https://www.nhs.uk/conditions/jet-lag/) is the source this site follows for travel days. It is already linked from the [travel sleep mask](/blog/best-sleep-mask-for-travel) guide. This page does not add a light-box schedule, a supplement plan, or a claim that a mask on the plane will reset your body clock. If you want a compact mask for a bag, use the travel guide, and treat it as a packing note.
 
 There is also a short map for [readers shopping from the US](/blog/sleep-guides-for-us-readers). The habit advice on this page is the same; the shops are not.
 
@@ -3018,7 +3099,7 @@ Keep the bedroom as dark and quiet as you can after a night shift, and use a mas
 
 A household with children will not keep a perfect clock. Keep the adults’ get-up time as steady as you reasonably can, and use the same short wind-down when the evening is quiet enough. This site does not offer sleep training, and it does not tell you to use an adult mask or adult earplugs on a child.
 
-The NHS insomnia page gives average sleep amounts by age group (adults 7 to 9 hours, children 9 to 13 hours, toddlers and babies 12 to 17 hours) and says everyone needs different amounts. Those are averages, not a target this site sets for your family. For babies, start with the [Lullaby Trust and NHS safe-sleep pages](/blog/sleep-masks-for-kids-safety), not with a habit tracker.
+The NHS insomnia page gives average sleep amounts by age group (adults 7 to 9 hours, children 9 to 13 hours, toddlers and babies 12 to 17 hours) and says everyone needs different amounts. Those are averages, not a target this site sets for your family. For babies, start with the [NHS safe-sleep advice for babies](https://www.nhs.uk/best-start-in-life/baby/baby-basics/newborn-and-baby-sleeping-advice-for-parents/safe-sleep-advice-for-babies/) and [The Lullaby Trust](https://www.lullabytrust.org.uk/baby-safety/baby-product-information/dress-your-baby-for-sleep/), not with a habit tracker.
 
 ## When a habit is not enough
 
