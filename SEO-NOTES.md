@@ -19,6 +19,35 @@ New guides, with Amazon UK prices read on 30 November 2026 (buy box from `apex-p
 - `/blog/weighted-blankets-uk` — safety notes from the Royal Hospital for Children’s sleep page. Silentnight Wellbeing 6.8 kg £50.99 (list £59.99) and 9 kg £41.33 (list £56.99), both sold by Branded_Bedding and in stock. A Silentnight Restore Cooling listing was opened but sold by Amazon Resale, so it was not used as a new-item price.
 - `/blog/hot-water-bottle-vs-electric-blanket` — costs worked from Ofgem’s 26.32p/kWh Direct Debit cap (1 October to 31 December 2026) and Energy Saving Trust’s 2022 0.2 kWh full-kettle figure (about 5.3p at that cap; EST’s own 7p used the 2022 34p rate). Status 40W underblanket £14.99 and Russell Hobbs 60W £24.11, both in stock. Electrical Safety First: do not use a bottle and a blanket together.
 
+## 30 November 2026 (late evening) — Round 7 quality pass: NHS/official fact-check, deeper pages, broken links
+
+No new URLs. No prices changed. Nothing bought. Sources opened on 30 November 2026: NHS insomnia (last reviewed 19 March 2024), NHS Every Mind Matters sleep page, NHS snoring (last reviewed 4 August 2023), NHS sleep apnoea, NHS migraine, NHS vitamins and minerals (others), NHS Start for Life safe sleep for babies, The Lullaby Trust dress-your-baby-for-sleep, The Sleep Charity sleep environment, HSE hints and tips for shift workers, Ofgem price-cap rates.
+
+| Page | Result |
+| --- | --- |
+| `/blog/bedtime-routine-uk`, `/blog/sleep-hygiene-2026`, `/blog/how-to-fall-asleep-fast-naturally` | Fixed. Four answers still attributed older “do something relaxing in low light / getting more frustrated” wording to Every Mind Matters. The live page now says: if you are still awake after around 20 minutes, get up, sit somewhere comfortable, try a relaxing activity, and go back when sleepy. |
+| `/blog/sleep-anxiety-remedies`, `/blog/building-sleep-habits-that-stick` | Fixed. The Sleep Charity names light from an alarm clock or TV standby button, not a charger. °F added next to 16–18°C. |
+| `/blog/sleep-hygiene-2026` | Deepened from about 450 to about 1,200 words: NHS insomnia do/don’t lists, both NHS timings (insomnia page 6 hours for alcohol, tea, coffee and smoking, 4 hours for exercise; Every Mind Matters 1 to 2 hours for alcohol and nicotine), worries, 7 to 9 hours average, pharmacy sleeping aids (cannot cure; 1 to 2 weeks), GP signs, a one-screen checklist, two FAQs. |
+| `/blog/hot-sleepers-temperature-solutions` | The Sleep Charity’s hot-night list added (windows with curtains shut, attic hatch, lower tog or cotton sheet, cold water, cold hot-water bottle, fan with ice tray, long hair tied back, 5ft bed minimum). Broken tog link fixed; Silentnight 4.5 and 13.5 tog notes linked. |
+| `/blog/sleep-supplements-stack-2026`, `/reviews/magnesium-glycinate-sleep` | NHS magnesium amounts added: 300mg (men) / 270mg (women) a day, more than 400mg for a short time can cause diarrhoea, 400mg or less a day from supplements unlikely to cause harm. The EVO listing’s 375mg per serving is a reading note, not a dose. “Gentler magnesium salt” framed as an unchecked online claim. |
+| `/blog/shift-worker-daytime-sleep` | HSE hints and tips added (room, schedule, before sleep, sedatives) plus driving home after a night shift. HSE’s 7–8 hours and NHS 7–9 hours shown as different sources. |
+| `/blog/sleep-masks-and-migraines` | NHS migraine self-help line (sleep or lie down in a darkened room during an attack), light/sound sensitivity, and GP / 111 / 999 signposts. No medicines named; a mask is still not a treatment. |
+| `/blog/sleeping-with-a-partner-who-snores`, `/blog/how-to-stop-mouth-breathing-at-night` | NHS snoring “do” list quoted precisely: ask your partner to use earplugs; side sleeping with a tennis ball, pillow or wedge; bring a partner to the GP. |
+| `/blog/sleep-trackers-what-they-mean` | NHS sleep apnoea testing route (sleep clinic devices, usually at home, AHI score) set against consumer trackers. |
+| Mouth-tape guides | CPAP lines now say “sleep clinic or CPAP provider” and link the CPAP caution guide; contextual links to the mouth tape buying guide (only 3 inbound before). |
+| Baby pages | Lullaby Trust 16–20°C and “two 1.0 tog bags is not 2.0 tog” note, and NHS Start for Life tog bands (2.5 / 1.0 / 0.5), re-checked: no drift. |
+| Hot water bottle vs electric blanket (Round 7 content PR) | Ofgem figures re-checked: 26.32p/kWh and 54.83p standing charge (1 Oct–31 Dec 2026), 32.69p (1 Jan–31 Mar 2027), no VAT on electricity 1 Oct 2026–30 Jun 2027. Pence sums re-worked and correct. |
+
+### Broken internal links fixed (all were live 404s)
+
+- `/blog/duvet-tog-ratings-uk-sleep` (from hot sleepers and how to fall asleep) → `/blog/what-tog-duvet`
+- `/blog/best-travel-sleep-mask` (from building habits) → `/blog/best-sleep-mask-for-travel`
+- `/blog/sleep-masks-for-kids-safety` (from building habits) → NHS Start for Life and The Lullaby Trust
+
+### Homepage JavaScript
+
+Lighthouse (mobile) on the live homepage after #38: performance 1.0, LCP 0.9 s, TBT 70 ms, CLS 0. The only unused-JS item left is about 29 KiB inside the shared React DOM framework chunk. Cutting that would mean changing React or Next itself, so it was left alone as not safe for the gain.
+
 ## 30 November 2026 (evening) — 24 and 28 November listings, plus the single adjustable pillow
 
 Amazon UK DP pages, plus SomniFix’s UK shop and Eight Sleep’s UK product page, were re-opened with a headless browser later on 30 November 2026. This set is the dated prices that were 24 or 28 November, and the single Silentnight adjustable pillow (`B0DJW5XZSR`) that had not been re-opened in the earlier 30 November check. Nothing was bought. Buy boxes are from `apex-pricetopay-accessibility-label` on Amazon, or the printed current price on the brand site.
