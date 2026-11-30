@@ -5,8 +5,11 @@
  *
  * Run by hand after a deploy is live:   node scripts/indexnow.mjs            (every URL in the live sitemap)
  *                                        node scripts/indexnow.mjs /blog/x    (only the paths given)
- * The key file must already be live at https://sleepmask.tech/dd8b3d7c0b16f48912a960da4da3f0af.txt.
- * Nothing runs this automatically.
+ * The key file must already be live at https://sleepmask.tech/dd8b3d7c0b16f48912a960da4da3f0af.txt
+ * (it is in public/ and ships with the site).
+ * After a deploy is live, call GET /api/cron/indexnow with the same CRON_SECRET used by the weekly digest,
+ * or run this script by hand. A GitHub Action example lives at scripts/indexnow-github-action.yml.example
+ * (copy it to .github/workflows/ if the repo token has the workflow scope).
  */
 const HOST = 'sleepmask.tech';
 const KEY = 'dd8b3d7c0b16f48912a960da4da3f0af';

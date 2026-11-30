@@ -1,0 +1,32 @@
+# Example only. Copy to .github/workflows/indexnow.yml when the GitHub token has the "workflow" scope.
+# This file in scripts/ is not run by GitHub.
+
+# Ping Bing, Yandex and the other IndexNow engines after a production deploy is live.
+# The key file must already be at https://sleepmask.tech/dd8b3d7c0b16f48912a960da4da3f0af.txt.
+name: IndexNow after production deploy
+
+on:
+  deployment_status:
+
+jobs:
+  ping:
+    if: >
+      github.event.deployment.environment == 'Production' &&
+      github.event.deployment_status.state == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Wait briefly for the CDN, then ping the live sitemap
+        run: |
+          for attempt in 1 2 3 4 5; do
+            if node scripts/indexnow.mjs; then
+              exit 0
+            fi
+            echo "IndexNow attempt ${attempt} failed; waiting 30s"
+            sleep 30
+          done
+          echo "IndexNow failed after 5 attempts"
+          exit 1
