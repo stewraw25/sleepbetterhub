@@ -5,7 +5,8 @@ import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import Image from 'next/image';
 import { Menu, Moon, Sun, Search } from 'lucide-react';
-import { Button } from '@/components/ui/button';
+import { Button, buttonVariants } from '@/components/ui/button';
+import { cn } from '@/lib/utils';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { useTheme } from 'next-themes';
 
@@ -43,7 +44,7 @@ export function Navbar() {
       <div className="container flex h-16 items-center justify-between">
         <div className="flex items-center gap-6">
           <Link href="/" className="flex items-center gap-2.5 font-semibold text-xl tracking-tight">
-            <Image src="/images/logo.jpg" alt="SleepBetterHub" width={36} height={36} className="h-9 w-9 rounded-full object-cover ring-1 ring-border" />
+            <Image src="/images/logo.jpg" alt="" width={36} height={36} className="h-9 w-9 rounded-full object-cover ring-1 ring-border" />
             <span><span className="text-primary">Sleep</span>BetterHub</span>
           </Link>
 
@@ -101,10 +102,8 @@ export function Navbar() {
             <Moon className="absolute h-4 w-4 rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
           </Button>
 
-          <Link href="/quiz">
-            <Button size="sm" className="hidden md:inline-flex">
-              Take the Quiz
-            </Button>
+          <Link href="/quiz" className={cn(buttonVariants({ size: 'sm' }), 'hidden md:inline-flex')}>
+            Take the Quiz
           </Link>
 
           {/* Mobile Menu */}
@@ -127,8 +126,8 @@ export function Navbar() {
                     {link.label}
                   </Link>
                 ))}
-                <Link href="/quiz" onClick={() => setIsOpen(false)}>
-                  <Button className="w-full mt-4">Take the Sleep Quiz</Button>
+                <Link href="/quiz" onClick={() => setIsOpen(false)} className={cn(buttonVariants(), 'mt-4 w-full')}>
+                  Take the Sleep Quiz
                 </Link>
                 <div className="pt-4 border-t">
                   <form onSubmit={handleSearch} className="flex gap-2">
