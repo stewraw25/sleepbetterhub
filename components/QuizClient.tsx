@@ -242,7 +242,7 @@ export default function QuizClient() {
         <div>Question {step + 1} of {questions.length}</div>
         <div>{Math.round(progress)}% complete</div>
       </div>
-      <Progress value={progress} className="h-1.5 mb-6" />
+      <Progress value={progress} className="h-1.5 mb-6" aria-label={`Quiz progress, question ${step + 1} of ${questions.length}`} />
 
       <Card>
         <CardHeader>
