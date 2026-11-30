@@ -1417,6 +1417,14 @@ The notes on these three are on the [earplugs page](/categories/earplugs). This 
 
 If you want a sleep mask in the UK — the same product is often sold as an eye mask for sleeping — start with the room and the way you lie, not with a silk claim. A mask is what you add when curtains, a blind, and a covered clock still leave the room too bright. It is not a treatment for insomnia, snoring, or a stiff neck.
 
+## What is the best sleep mask?
+
+There is not one best sleep mask. Start with the room, then the way you lie. A flat mask can press the eye on the pillow, and a deep cup can press the temple. Darken the room first, then choose a shape. This site has not worn the listings on this page, and it does not rank a winner.
+
+## What is the best sleep mask in the UK?
+
+There is not one best sleep mask in the UK. NHS Every Mind Matters lists an eye mask only after curtains are closed, the phone is silent, and clocks are out of view. Then pick a shape. A flat mask can press the eye on the pillow; a deep cup can press the temple. This site has not worn them.
+
 Side sleepers have a separate, longer page: [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers). Use that if the question is a cup digging into the temple, or light leaking in beside the nose when one eye is on the pillow. This page is the general chooser. For one type at a time, see [contoured sleep masks](/blog/contoured-sleep-mask), [silk sleep masks](/blog/silk-sleep-mask), [weighted sleep masks](/blog/weighted-sleep-mask), [sleep masks for travel](/blog/best-sleep-mask-for-travel), and [cooling sleep masks](/blog/cooling-sleep-mask). If the room is still bright, [blackout curtains and blinds](/blog/blackout-curtains-uk) come first.
 
 ## What the published advice actually says
@@ -1477,8 +1485,12 @@ The product notes, and the same three shop buttons, are also on the [sleep masks
     tags: ['sleep masks', 'eye mask', 'blackout', 'side sleepers', 'UK buying guide'],
     faqs: [
       {
+        q: 'What is the best sleep mask?',
+        a: 'There is not one best sleep mask. Start with the room, then the way you lie. A flat mask can press the eye on the pillow, and a deep cup can press the temple. Darken the room first, then choose a shape. This site has not worn the listings on this page, and it does not rank a winner.',
+      },
+      {
         q: 'What is the best sleep mask in the UK?',
-        a: 'There is not one best sleep mask. Start with the room: NHS Every Mind Matters lists an eye mask only after curtains are closed, the phone is silent, and clocks are out of view. Then choose a shape. A flat mask can press the eye that is on the pillow. A contoured or 3D cup is the usual alternative, though a deep cup can press the temple instead. On 30 November 2026 three Amazon UK masks were in stock: Manta Pro at £55.20, MyHalos at £9.99, and Umisleep at £5.12. This site has not worn them.',
+        a: 'There is not one best sleep mask in the UK. NHS Every Mind Matters lists an eye mask only after curtains are closed, the phone is silent, and clocks are out of view. Then pick a shape. A flat mask can press the eye on the pillow; a deep cup can press the temple. This site has not worn them.',
       },
       {
         q: 'Is a sleep mask the same as an eye mask for sleeping?',
@@ -1513,6 +1525,10 @@ The product notes, and the same three shop buttons, are also on the [sleep masks
     content: `**Affiliate disclosure.** The three mask links go to Amazon UK with our Associates tag. Prices were read off those listings on 30 November 2026 and will change. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
 
 This page is for side sleepers. The general chooser, including back sleepers, is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). If you are looking for the best sleep mask for side sleepers, start with the eye that is on the pillow, not with a silk claim. A flat mask presses that eye. A deep cup can press the temple instead, and then the mask is the thing keeping you awake. Light also leaks in beside the nose when the mask does not meet the bridge.
+
+## What is the best sleep mask?
+
+There is not one best sleep mask for every sleeper. If you sleep on your side, the mask has to block light at the nose without pressing the eye or the temple that is against the pillow. Darken the room first, then lie on your side for a minute before you decide. This site has not worn the listings here.
 
 ## What the published advice actually says
 
@@ -1588,12 +1604,16 @@ The notes on these three are on the [sleep masks page](/categories/sleep-masks).
     tags: ['sleep mask', 'side sleepers', 'eye mask', 'blackout', 'buying guide'],
     faqs: [
       {
+        q: 'What is the best sleep mask?',
+        a: 'There is not one best sleep mask for every sleeper. If you sleep on your side, the mask has to block light at the nose without pressing the eye or the temple that is against the pillow. Darken the room first, then lie on your side for a minute before you decide. This site has not worn the listings here.',
+      },
+      {
         q: 'What is the best sleep mask or eye mask for side sleepers in the UK?',
-        a: 'The one that blocks light at the nose and does not press the eye or the temple that is against the pillow. On 30 November 2026 three Amazon UK masks were in stock: Manta Pro at £55.20, which claims flat cups for side sleeping; MyHalos at £9.99, the number 1 sleep mask that day, whose longer title says side-sleeper friendly; and Umisleep at £5.12, whose title and first bullet say side sleepers. We have not worn them. NHS Every Mind Matters says to wear an eye mask only if the room is still bright after the curtains are closed.',
+        a: 'There is not one best sleep mask for every sleeper. If you sleep on your side, the mask has to block light at the nose without pressing the eye or the temple that is against the pillow. Darken the room first, then lie on your side for a minute before you decide. This site has not worn the listings here.',
       },
       {
         q: 'What is the best eye mask for a side sleeper?',
-        a: 'The same rule as for a sleep mask: it has to block light at the nose without pressing the eye or the temple that is on the pillow. Shops use “eye mask” and “sleep mask” for the same product. Lie on your side for a minute before you decide. This site has not worn the three listings on this page.',
+        a: 'There is not one best sleep mask for every sleeper. If you sleep on your side, the mask has to block light at the nose without pressing the eye or the temple that is against the pillow. Darken the room first, then lie on your side for a minute before you decide. This site has not worn the listings here.',
       },
       {
         q: 'Do side sleepers need a contoured sleep mask?',

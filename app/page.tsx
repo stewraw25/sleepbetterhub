@@ -41,11 +41,14 @@ export default function Home() {
               </p>
 
               <div className="flex flex-col sm:flex-row gap-3">
-                <Link href="/mouth-tape" className={cn(buttonVariants({ size: 'lg' }), 'group h-12 px-8 text-base')}>
+                <Link href="/mouth-tape" prefetch={false} className={cn(buttonVariants({ size: 'lg' }), 'group h-12 px-8 text-base')}>
                   Explore Mouth Tape Hub <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-0.5 transition" />
                 </Link>
-                <Link href="/quiz" className={cn(buttonVariants({ size: 'lg', variant: 'outline' }), 'h-12 px-8 text-base')}>
+                <Link href="/quiz" prefetch={false} className={cn(buttonVariants({ size: 'lg', variant: 'outline' }), 'h-12 px-8 text-base')}>
                   Take the 2-Minute Sleep Quiz
+                </Link>
+                <Link href="/find" className={cn(buttonVariants({ size: 'lg', variant: 'outline' }), 'h-12 px-8 text-base')}>
+                  Find a guide
                 </Link>
               </div>
               <p className="mt-3 text-xs text-muted-foreground">Free • No email required • Instant personalized recommendations</p>
@@ -86,7 +89,7 @@ export default function Home() {
               <div className="uppercase tracking-[2px] text-xs font-medium text-primary mb-1">TRENDING IN 2026</div>
               <h2 className="text-3xl md:text-4xl font-semibold tracking-tighter">Featured products</h2>
             </div>
-            <Link href="/mouth-tape" className="hidden md:flex items-center gap-1 text-sm font-medium text-primary hover:underline">
+            <Link href="/mouth-tape" prefetch={false} className="hidden md:flex items-center gap-1 text-sm font-medium text-primary hover:underline">
               View full Mouth Tape Hub <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
@@ -98,7 +101,7 @@ export default function Home() {
           </div>
 
           <div className="mt-6 text-center md:hidden">
-            <Link href="/mouth-tape" className={cn(buttonVariants({ variant: 'outline' }))}>
+            <Link href="/mouth-tape" prefetch={false} className={cn(buttonVariants({ variant: 'outline' }))}>
               Browse the full comparison →
             </Link>
           </div>
@@ -118,10 +121,10 @@ export default function Home() {
                 A comparison of the strips people actually ask about, with safety notes and a clear label when a shop button is not an affiliate link.
               </p>
               <div className="flex gap-3">
-                <Link href="/mouth-tape" className={cn(buttonVariants({ size: 'lg' }))}>
+                <Link href="/mouth-tape" prefetch={false} className={cn(buttonVariants({ size: 'lg' }))}>
                   Compare Top Mouth Tapes
                 </Link>
-                <Link href="/quiz" className={cn(buttonVariants({ size: 'lg', variant: 'outline' }))}>
+                <Link href="/quiz" prefetch={false} className={cn(buttonVariants({ size: 'lg', variant: 'outline' }))}>
                   Is it right for you?
                 </Link>
               </div>
@@ -258,7 +261,7 @@ export default function Home() {
               Answer a few honest questions about your sleep, breathing, and lifestyle. 
               Get instant personalized product recommendations + actionable next steps.
             </p>
-            <Link href="/quiz" className={cn(buttonVariants({ size: 'lg', variant: 'secondary' }), 'px-10 h-12 text-base')}>
+            <Link href="/quiz" prefetch={false} className={cn(buttonVariants({ size: 'lg', variant: 'secondary' }), 'px-10 h-12 text-base')}>
               Start the Free Sleep Quiz →
             </Link>
             <p className="text-xs mt-4 text-primary-foreground">Takes about two minutes. No email.</p>
@@ -296,7 +299,7 @@ export default function Home() {
 
           {/* Targeted internal links for high-volume global searches */}
           <div className="mt-6 text-sm text-muted-foreground">
-            Popular guides: <Link href="/blog/best-earplugs-for-side-sleepers" className="text-primary hover:underline">best earplugs for side sleepers</Link> · <Link href="/blog/best-sleep-mask-for-side-sleepers" className="text-primary hover:underline">best sleep mask for side sleepers</Link> · <Link href="/blog/what-tog-duvet" className="text-primary hover:underline">what tog duvet do I need</Link> · <Link href="/blog/best-pillow-for-side-sleepers" className="text-primary hover:underline">best pillow for side sleepers</Link> · <Link href="/blog/mouth-tape-vs-nasal-strips-for-snoring" className="text-primary hover:underline">mouth tape vs nasal strips for snoring</Link> · <Link href="/mouth-tape" className="text-primary hover:underline">best mouth tape 2026</Link>
+            Popular guides: <Link href="/blog/best-earplugs-for-side-sleepers" className="text-primary hover:underline">best earplugs for side sleepers</Link> · <Link href="/blog/best-sleep-mask-for-side-sleepers" className="text-primary hover:underline">best sleep mask for side sleepers</Link> · <Link href="/blog/what-tog-duvet" className="text-primary hover:underline">what tog duvet do I need</Link> · <Link href="/blog/best-pillow-for-side-sleepers" className="text-primary hover:underline">best pillow for side sleepers</Link> · <Link href="/blog/mouth-tape-vs-nasal-strips-for-snoring" className="text-primary hover:underline">mouth tape vs nasal strips for snoring</Link> · <Link href="/mouth-tape" prefetch={false} className="text-primary hover:underline">best mouth tape 2026</Link>
           </div>
         </div>
       </section>
