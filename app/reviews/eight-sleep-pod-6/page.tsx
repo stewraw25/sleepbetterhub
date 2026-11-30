@@ -13,7 +13,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 
 export const metadata = pageMeta({
   title: 'Eight Sleep Pod 6 (UK)',
-  description: 'What Eight Sleep’s UK site said about the Pod 6 Cover on 24 November 2026, including the sale price, membership, and that this site has not tested it.',
+  description: 'What Eight Sleep’s UK site said about the Pod 6 Cover on 30 November 2026, including the sale price, membership, and that this site has not tested it.',
   path: '/reviews/eight-sleep-pod-6',
 });
 
@@ -71,7 +71,7 @@ export default function EightSleepPod6Review() {
               {/* WHAT IS IT */}
               <h2>What Eight Sleep says the Pod 6 is</h2>
               <p>
-                Eight Sleep’s UK site, checked on 24 November 2026, describes the Pod 6 as a mattress Cover plus a Hub. The Cover is
+                Eight Sleep’s UK site, checked on 30 November 2026, describes the Pod 6 as a mattress Cover plus a Hub. The Cover is
                 listed as one inch thick and made to fit over an existing mattress. The site says each side of the bed can be cooled
                 or heated independently from 12°C to 43°C, and that sensors in the Cover track sleep and health. The Hub is listed at
                 42 cm × 20 cm × 16.5 cm and 6.9 kg, with a 550 W output, and is said to fit under most bed frames.
@@ -102,7 +102,7 @@ export default function EightSleepPod6Review() {
                     <X className="h-4 w-4" /> It may be a poor fit if...
                   </div>
                   <ul className="text-sm space-y-1.5 text-rose-900 dark:text-rose-100">
-                    <li>• The price is the main barrier (£2,099 on sale on 24 November 2026, plus membership)</li>
+                    <li>• The price is the main barrier (£2,099 on sale on 30 November 2026, plus membership)</li>
                     <li>• You already sleep well and are not looking for a heating and cooling cover</li>
                     <li>• You prefer minimal tech in the bedroom</li>
                     <li>• Your mattress isn't compatible (check sizing guide)</li>
@@ -118,14 +118,14 @@ export default function EightSleepPod6Review() {
                 comparison test of Pod 4, Pod 5, and Pod 6. This site has not measured differences between generations.
               </p>
               <p>
-                What we can say from the public UK listing on 24 November 2026 is that Pod 6 is the model Eight Sleep is selling
+                What we can say from the public UK listing on 30 November 2026 is that Pod 6 is the model Eight Sleep is selling
                 now, that solo sizes start at a lower price than the standard Cover, and that the Cover is described as one inch
                 thick. Confirm sizes and compatibility on Eight Sleep’s own size guide before you buy.
               </p>
 
               {/* UK PRICING */}
-              <h2>UK pricing and sizes, checked 24 November 2026</h2>
-              <p className="text-muted-foreground italic">Figures below were read from eightsleep.com/uk on 24 November 2026, during a Black Friday sale. They will change. Confirm the current price, membership, and delivery date before you buy.</p>
+              <h2>UK pricing and sizes, checked 30 November 2026</h2>
+              <p className="text-muted-foreground italic">Figures below were read from eightsleep.com/uk on 30 November 2026, during a Cyber Monday sale (the Cover was still £2,099, was £2,499). They will change. Confirm the current price, membership, and delivery date before you buy.</p>
               <div className="not-prose my-6 overflow-x-auto">
                 <table className="w-full text-sm border rounded-lg">
                   <thead className="bg-muted/50">
@@ -196,7 +196,7 @@ export default function EightSleepPod6Review() {
               <h3>Noise</h3>
               <p>
                 The Hub is a machine that sits near the bed. This site has not measured how loud it is, and Eight Sleep’s UK product
-                page on 24 November 2026 did not print a decibel rating in the text we checked. If you are very sensitive to noise, treat that as an open question and look at the current listing.
+                page on 30 November 2026 did not print a decibel rating in the text we checked. If you are very sensitive to noise, treat that as an open question and look at the current listing.
               </p>
 
               <h3>Water in the system</h3>
@@ -205,7 +205,7 @@ export default function EightSleepPod6Review() {
                 does not have data on how often leaks happen. Follow Eight Sleep’s setup instructions and read the current warranty before you buy.
               </p>
 
-              <h3>Trial and warranty (UK), as listed on 24 November 2026</h3>
+              <h3>Trial and warranty (UK), as listed on 30 November 2026</h3>
               <p>
                 The UK product page that day listed a 30-night risk-free trial and a 5-year warranty. Confirm both on Eight Sleep’s
                 site, including what the warranty is tied to and whether a membership tier affects it. This site has not run a trial.
@@ -253,7 +253,7 @@ export default function EightSleepPod6Review() {
                 If you wake hot, or you share a bed with someone who wants a different temperature, the maker’s pitch is a cover that heats and cools each side. This site has not tested whether it does that for you.
               </p>
               <p>
-                The price is the main barrier. On 24 November 2026 the Cover was listed at £2,099, against a standard price of £2,499, plus an Autopilot membership. Confirm both, and the trial terms, on Eight Sleep’s site before you buy.
+                The price is the main barrier. On 30 November 2026 the Cover was listed at £2,099, against a standard price of £2,499, plus an Autopilot membership. Confirm both, and the trial terms, on Eight Sleep’s site before you buy.
               </p>
               <p>
                 There is no recommendation from a test, and no affiliate code on the button.

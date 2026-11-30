@@ -8,7 +8,7 @@ import { ListingNotesTable } from '@/components/ListingNotesTable';
 
 export const metadata: Metadata = pageMeta({
   title: 'Earplugs for Side Sleepers',
-  description: 'UK earplugs checked on Amazon on 28 November 2026, for people who sleep on their side. NHS and Sleep Charity notes, not a wear test.',
+  description: 'UK earplugs checked on Amazon on 30 November 2026, for people who sleep on their side. NHS and Sleep Charity notes, not a wear test.',
   path: '/categories/earplugs',
 });
 
@@ -22,7 +22,7 @@ export default function EarplugsCategory() {
         <Link href="/categories" className="text-sm text-muted-foreground">← All Categories</Link>
         <h1 className="text-4xl tracking-tighter font-semibold mt-2">Earplugs</h1>
         <p className="text-muted-foreground mt-2 max-w-prose">
-          Earplugs listed for side sleeping. The prices are from the Amazon listings on 28 November 2026. They are not a wear test.
+          Earplugs listed for side sleeping. The prices are from the Amazon listings on 30 November 2026. They are not a wear test.
         </p>
         <p className="mt-3 text-sm max-w-prose">
           Start with <Link href="/blog/best-earplugs-uk" className="text-primary underline underline-offset-2">the UK earplugs guide</Link>, or <Link href="/blog/best-earplugs-for-side-sleepers" className="text-primary underline underline-offset-2">best earplugs for side sleepers</Link> if the pillow presses the plug into your ear.

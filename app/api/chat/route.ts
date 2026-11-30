@@ -23,7 +23,7 @@ export async function POST(req: NextRequest) {
   });
 
   if (lower.includes('earplug') || lower.includes('ear plug') || lower.includes('earplugs')) {
-    reply = 'There is a UK guide for earplugs if you sleep on your side and the pillow presses the plug into your ear. Three Amazon UK listings were checked on 28 November 2026. This site has not worn them. Earplugs do not treat the person who snores.';
+    reply = 'There is a UK guide for earplugs if you sleep on your side and the pillow presses the plug into your ear. Three Amazon UK listings were checked on 30 November 2026. This site has not worn them. Earplugs do not treat the person who snores.';
     suggestions = [
       { slug: 'best-earplugs-for-side-sleepers', name: 'Earplugs for side sleepers', link: '/blog/best-earplugs-for-side-sleepers' },
       ...allProducts
