@@ -36,6 +36,9 @@ export function Footer() {
             <li><Link href="/blog/best-sleep-mask-uk" className="hover:text-foreground">Sleep Mask Guide (UK)</Link></li>
             <li><Link href="/blog/best-sleep-mask-for-side-sleepers" className="hover:text-foreground">Sleep Mask for Side Sleepers</Link></li>
             <li><Link href="/blog/best-earplugs-for-side-sleepers" className="hover:text-foreground">Earplugs for Side Sleepers</Link></li>
+            <li><Link href="/blog/blackout-curtains-uk" className="hover:text-foreground">Blackout Curtains and Blinds</Link></li>
+            <li><Link href="/blog/is-mouth-tape-safe" className="hover:text-foreground">Is Mouth Tape Safe?</Link></li>
+            <li><Link href="/blog/bedtime-routine-uk" className="hover:text-foreground">Bedtime Routine</Link></li>
             <li><Link href="/about" className="hover:text-foreground">About Us</Link></li>
           </ul>
         </div>
