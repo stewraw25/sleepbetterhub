@@ -677,6 +677,8 @@ Read the material field, not only the title.
 
 **Affiliate disclosure for the three listings below.** The shop links go to Amazon UK with our Associates tag. Prices were read off those product pages on 30 November 2026 and will change. Confirm the buy box before you pay. This site has not worn these masks.
 
+{{listing-table:silk-masks}}
+
 These were in stock on that day. The titles and the material fields do not always match, so both are quoted.
 
 - [Aosun silk sleep mask, black](https://www.amazon.co.uk/dp/B0C7GPGR19?tag=stewraw25-21). The title says 22-momme 100% pure mulberry silk. The material field lists cotton and silk, and a bullet mentions padding inside. The care field says hand wash only. The age field says adult. Buy box £9.02, against a £12.99 list price. Sold by CAITLIN LOUISE LIMITED. In stock.
@@ -970,6 +972,8 @@ SNR or “decibel reduction” figures on a pack are lab numbers from a test met
 
 ## The three listings already on this site
 
+{{listing-table:earplugs}}
+
 They are discussed in detail, with the 28 November 2026 prices, on the [side-sleeper earplug guide](/blog/best-earplugs-for-side-sleepers): [Loop Quiet 2](/reviews/loop-quiet-2), [Alpine SleepDeep](/reviews/alpine-sleepdeep), and [Mack’s Pillow Soft](/reviews/macks-pillow-soft). They were chosen there because the listings are written for sleep or for covering the opening, not as a ranking of every earplug in the UK. This site has not worn them.
 
 ## Safety notes that apply whichever shape you buy
@@ -1049,6 +1053,8 @@ This site has not taken a decibel reading in a bedroom. A cautious rule, which i
 
 The shop links go to Amazon UK with our Associates tag. Prices will change. Confirm the buy box before you pay. This site has not tested these machines, and it does not repeat baby-sleep or “award” claims from a title as our own.
 
+{{listing-table:white-noise}}
+
 - [Hotmoon Cocoon 2 white noise machine](https://www.amazon.co.uk/dp/B0CJCBHNCJ?tag=stewraw25-21). The title says 40 sounds, dual-speaker, mains power. The power field says corded electric. Buy box £24.22, against a £29.99 list price. Sold by DragonSmar-EU. In stock.
 - [Color Noise sound machine](https://www.amazon.co.uk/dp/B093P2D8SS?tag=stewraw25-21). The title says 25 soothing sounds and a 10-colour night light. The power field says corded electric. Buy box £18.55, against a £24.99 list price. Sold by Color Noise. In stock.
 - [Zello sound machine](https://www.amazon.co.uk/dp/B098XX32MB?tag=stewraw25-21). The listing describes 30 sounds, a 7-colour night light, and a rechargeable, battery-powered unit. The Amazon title includes the words “Award Winning”; that is the seller’s wording, not a prize this site has checked. Buy box £29.98. Sold by Zello Sleep. In stock.
@@ -1112,6 +1118,8 @@ A darker room is not a treatment for insomnia. If you are still awake for hours,
 6. **An eye mask.** Use one if light is still a problem after the window is dealt with. Start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). Side sleepers should also read the [side-sleeper mask guide](/blog/best-sleep-mask-for-side-sleepers).
 
 **Affiliate disclosure for the three listings below.** The shop links go to Amazon UK with our Associates tag. Prices were read off those product pages on 30 November 2026 and will change. Confirm the size, the fittings, and the buy box before you pay. This site has not installed these curtains.
+
+{{listing-table:blackout}}
 
 - [PONY DANCE grey blackout curtains](https://www.amazon.co.uk/dp/B01CNV25VU?tag=stewraw25-21), two eyelet panels, each 117 cm wide by 137 cm drop (46 × 54 inch). Buy box £9.23, against a £12.98 list price. Sold by RYB HOME EU. In stock.
 - [Deconovo black thermal blackout curtains](https://www.amazon.co.uk/dp/B00VWMGLVM?tag=stewraw25-21), two panels, each 117 cm wide by 138 cm drop (46 × 54 inch). The page describes the opacity as blackout. Buy box £9.24, against a £12.97 list price. Sold by Deconovo-Home. In stock.
@@ -1431,6 +1439,8 @@ Listings use a few repeated design words. They are descriptions, not scores.
 A mask will also make your face a little warmer. If you already throw the covers off, the [what tog duvet](/blog/what-tog-duvet) guide is the other half of that. A stiff neck is a pillow-height problem: [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers).
 
 ## Three Amazon UK listings, last checked 21 November 2026
+
+{{listing-table:sleep-masks}}
 
 The same three masks appear in the side-sleeper guide. They are used here because those ASINs were in stock on that date, with a published price. This is not a ranking, and it is not a wear test. Shop buttons go through this site's /go/ links and use the Associates tag stewraw25-21.
 

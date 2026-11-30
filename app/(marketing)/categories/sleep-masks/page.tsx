@@ -4,6 +4,7 @@ import { getProductsByCategory } from '@/lib/products';
 import { ProductCard } from '@/components/ProductCard';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { ListingNotesTable } from '@/components/ListingNotesTable';
 
 export const metadata: Metadata = pageMeta({
   title: 'Sleep Masks',
@@ -31,6 +32,12 @@ export default function SleepMasksCategory() {
           Noise is another: <Link href="/blog/best-earplugs-for-side-sleepers" className="text-primary underline underline-offset-2">best earplugs for side sleepers</Link>. Type pages also cover <Link href="/blog/contoured-sleep-mask" className="text-primary underline underline-offset-2">contoured masks</Link>, <Link href="/blog/silk-sleep-mask" className="text-primary underline underline-offset-2">silk</Link>, <Link href="/blog/best-sleep-mask-for-travel" className="text-primary underline underline-offset-2">travel</Link>, and <Link href="/blog/how-to-wash-a-sleep-mask" className="text-primary underline underline-offset-2">how to wash a sleep mask</Link>.
         </p>
       </div>
+
+      <h2 className="text-2xl font-semibold tracking-tight mb-3">Listing notes at a glance</h2>
+      <ListingNotesTable id="sleep-masks" className="mt-0 mb-8" />
+      <p className="mb-6 text-sm text-muted-foreground max-w-prose">
+        Silk listings checked on 30 November 2026 are in a separate table on the <Link href="/blog/silk-sleep-mask" className="text-primary underline underline-offset-2">silk sleep mask</Link> guide.
+      </p>
 
       <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-5">
         {products.map((p) => <ProductCard key={p.id} product={p} />)}
