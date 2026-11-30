@@ -70,7 +70,13 @@ const postHubs: Record<string, HubId> = {
   'how-much-sleep-do-i-need': 'guides',
   'caffeine-and-sleep': 'bedroom',
   'jet-lag-uk': 'guides',
+  'napping-and-sleep': 'bedroom',
+  'sleep-and-screens': 'bedroom',
+  'teen-sleep': 'guides',
+  'alcohol-and-sleep': 'bedroom',
+  'exercise-and-sleep': 'bedroom',
 };
+
 
 const hubOrder: HubId[] = [
   'sleep-masks',
