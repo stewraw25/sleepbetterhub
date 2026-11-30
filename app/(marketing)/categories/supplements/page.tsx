@@ -11,7 +11,6 @@ export const metadata: Metadata = pageMeta({
   title: 'Sleep Supplements',
   description: 'Magnesium glycinate, L-theanine, and apigenin notes, with links to specific Amazon UK listings checked on 24 November 2026.',
   path: '/categories/supplements',
-  image: '/images/magnesium-supplement.jpg',
 });
 
 export default function SupplementsCategory() {

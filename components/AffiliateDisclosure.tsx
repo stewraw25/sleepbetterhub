@@ -7,10 +7,10 @@ export function AffiliateDisclosure({ children }: { children?: ReactNode }) {
       <strong className="font-medium text-foreground">Affiliate disclosure. </strong>
       {children ?? (
         <>
-          Buttons to Amazon use our Amazon Associates tag. Buttons to a brand site are only commissioned when that site has given us an affiliate code. You should not pay extra because you clicked through.
+          Buttons to Amazon may still use our Amazon Associates tag. The account used for that tag was closed on 30 November 2026, so those clicks may not currently earn a commission. You should not pay extra because you clicked through.
         </>
       )}{' '}
-      <Link href="/about" className="underline underline-offset-2 hover:text-foreground">
+      <Link href="/about#affiliate-disclosure" className="underline underline-offset-2 hover:text-foreground">
         Full disclosure
       </Link>
       .

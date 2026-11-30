@@ -15,7 +15,6 @@ export const metadata = pageMeta({
   title: 'Eight Sleep Pod 6 (UK)',
   description: 'What Eight Sleep’s UK site said about the Pod 6 Cover on 24 November 2026, including the sale price, membership, and that this site has not tested it.',
   path: '/reviews/eight-sleep-pod-6',
-  image: '/images/eight-sleep-pod.jpg',
 });
 
 export default function EightSleepPod6Review() {

@@ -9,7 +9,6 @@ export const metadata: Metadata = pageMeta({
   title: 'Eight Sleep Accessories',
   description: 'Eight Sleep Base, Blanket, and Pillow Cover notes. Each one needs a Pod. The shop buttons have no affiliate code yet.',
   path: '/categories/bedding',
-  image: '/images/eight-sleep-pod.jpg',
 });
 
 export default function BeddingCategory() {

@@ -46,6 +46,7 @@ export function Footer() {
             <li><Link href="/blog/sleeping-with-a-partner-who-snores" className="hover:text-foreground">If Your Partner Snores</Link></li>
             <li><Link href="/blog/sleep-guides-for-us-readers" className="hover:text-foreground">Guides for US Readers</Link></li>
             <li><Link href="/about" className="hover:text-foreground">About Us</Link></li>
+            <li><Link href="/about#how-we-research" className="hover:text-foreground">How we research</Link></li>
           </ul>
         </div>
 
@@ -85,7 +86,7 @@ export function Footer() {
           <div className="flex items-start gap-2 text-xs leading-relaxed">
             <Image src="/images/logo.jpg" alt="SleepBetterHub logo" width={16} height={16} className="mt-0.5 h-4 w-4 rounded-full object-cover opacity-60" />
             <span>
-              Some product links are affiliate links. Amazon links use our Associates tag. Brand links earn a commission only when that brand has given us a code. You should not pay more because you clicked. See the <Link href="/about" className="underline hover:text-foreground">affiliate disclosure</Link>.
+              Some product links are labelled as affiliate links. Amazon links may still use our Associates tag; the account used for that tag was closed on 30 November 2026, so those clicks may not currently earn a commission. You should not pay more because you clicked. See the <Link href="/about#affiliate-disclosure" className="underline hover:text-foreground">affiliate disclosure</Link> and <Link href="/about#how-we-research" className="underline hover:text-foreground">how we research</Link>.
             </span>
           </div>
           <div className="hidden md:block">Made for better sleepers, everywhere.</div>

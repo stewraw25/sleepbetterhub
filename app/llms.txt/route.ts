@@ -26,13 +26,13 @@ export function GET() {
       'Nothing here is medical advice. For snoring with pauses in breathing, choking or daytime sleepiness, the pages point readers to the NHS and a GP.',
   );
   lines.push('');
-  lines.push('Health claims on this site cite public sources such as the NHS, The Sleep Charity and published research reviews. Prices are dated readings from the linked shop and will change.');
+  lines.push('Health and bedroom advice on this site cites public sources such as the NHS and The Sleep Charity, and the pages link to those sources. Prices are dated readings from the linked shop and will change. Guides show a published date and, where revised, an updated date.');
   lines.push('');
 
   lines.push('## Key pages');
   lines.push(`- [Mouth tape: how to choose and the safety notes](${site}/mouth-tape): comparison of mouth tapes with who should not use them`);
   lines.push(`- [Sleep product quiz](${site}/quiz): short questions that point to a product type`);
-  lines.push(`- [About, affiliate disclosure and medical disclaimer](${site}/about): who writes the site and how shop links are labelled`);
+  lines.push(`- [About and how we research](${site}/about): who writes the site, that products are not tested, the sources cited, update dates, and how shop links are labelled`);
   lines.push(`- [Bedroom environment](${site}/guides/bedroom-environment): UK guides to a darker, quieter, cooler room`);
   lines.push(`- [Bedroom temperature in the UK](${site}/blog/best-bedroom-temperature-uk): The Sleep Charity’s 16–18°C guide, and when a child’s room is different`);
   lines.push(`- [Daytime sleep for shift workers](${site}/blog/shift-worker-daytime-sleep): darken the room first, then a mask, noise and temperature`);

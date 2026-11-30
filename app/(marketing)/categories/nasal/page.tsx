@@ -10,7 +10,6 @@ export const metadata: Metadata = pageMeta({
   title: 'Nasal Strips and Dilators',
   description: 'Breathe Right strips and the Mute nasal dilator, for people whose snoring or dry mouth starts with a blocked nose.',
   path: '/categories/nasal',
-  image: '/images/nasal-product.jpg',
 });
 
 export default function NasalCategory() {

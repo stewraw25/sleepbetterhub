@@ -5,8 +5,8 @@ import { ContactEmail } from '@/components/ContactEmail';
 import { pageMeta } from '@/lib/seo';
 
 export const metadata: Metadata = pageMeta({
-  title: 'About and Affiliate Disclosure',
-  description: 'Who writes SleepBetterHub, how affiliate links work, and the medical disclaimer for mouth tape and other sleep products.',
+  title: 'About and how we research',
+  description: 'Who writes SleepBetterHub, how listing notes are researched, that products are not tested, the sources we cite, and how shop links are labelled.',
   path: '/about',
 });
 
@@ -14,43 +14,103 @@ export default function AboutPage() {
   return (
     <div className="container max-w-3xl py-12">
       <h1 className="text-4xl font-semibold tracking-tighter">About SleepBetterHub</h1>
-      <p className="mt-3 text-xl text-muted-foreground">UK-focused guides to mouth tape, nasal strips, pillows, and other sleep products, with the shop link labelled.</p>
+      <p className="mt-3 text-xl text-muted-foreground">
+        UK-focused guides to mouth tape, sleep masks, earplugs, pillows, and other sleep products.
+        This site has not tested the products it lists.
+      </p>
 
       <div className="prose prose-neutral dark:prose-invert mt-10 max-w-none text-[15px]">
         <p>
-          SleepBetterHub is written by the site’s editorial team. Pages are based on the current product listing,
-          the maker’s own description, and public sources such as NHS physiotherapy leaflets. We do not run a sleep
-          clinic, and we do not have a tester panel. Older pages that named doctors or a 12-person trial were wrong.
+          SleepBetterHub is written by the site’s editorial team. Pages are based on the current product
+          listing, the maker’s own description, and public sources such as the NHS, The Sleep Charity,
+          and the Lullaby Trust when a baby’s room is the subject. We do not run a sleep clinic, and we
+          do not have a tester panel. Older pages that named doctors or a 12-person trial were wrong.
           Those bylines and those test claims have been removed.
         </p>
 
-        <h2>Our Standards</h2>
+        <h2 id="how-we-research">How we research</h2>
+        <p>
+          When a page mentions a product, it is a buying note, not a review and not a wear test.
+          This site has not worn, installed, swallowed, or lab-tested the products it lists, and it
+          does not publish star ratings or a tester-panel score.
+        </p>
+        <p>In practice, a listing note is written like this:</p>
         <ul>
-          <li>We disclose affiliate links. Amazon buttons use the Associates tag already in the project. Some brand sites have no code, and the button says so.</li>
+          <li>We open the shop page, usually an Amazon UK product page, and write down the date.</li>
+          <li>We record the buy-box price that day, and the list price if the page showed one, plus whether it said in stock.</li>
+          <li>We quote what the title, the material or care field, the seller, and the safety text actually said, including when two fields on the same page disagree.</li>
+          <li>If a later check of that page is blocked, the older dated figure stays, and the page says so.</li>
+        </ul>
+        <p>
+          Prices will change. Confirm the buy box, the pack size, and the label before you pay.
+        </p>
+
+        <h2 id="sources">Sources</h2>
+        <p>
+          Health and bedroom advice on this site is taken from public pages we have opened, not from
+          invented figures. The main ones are:
+        </p>
+        <ul>
+          <li>
+            <a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/">NHS Every Mind Matters: how to fall asleep faster and sleep better</a>
+          </li>
+          <li>
+            <a href="https://www.nhs.uk/conditions/insomnia/">NHS insomnia</a> (that page was last reviewed on 19 March 2024)
+          </li>
+          <li>
+            <a href="https://www.nhs.uk/symptoms/snoring/">NHS snoring</a>
+          </li>
+          <li>
+            <a href="https://thesleepcharity.org.uk/adults/sleep-environment/">The Sleep Charity: sleep environment</a>, including the 16-18°C bedroom figure used on this site
+          </li>
+          <li>
+            <a href="https://www.nhs.uk/best-start-in-life/baby/baby-basics/newborn-and-baby-sleeping-advice-for-parents/safe-sleep-advice-for-babies/">NHS safe sleep advice for babies</a>, and the Lullaby Trust, on pages about children’s rooms
+          </li>
+        </ul>
+        <p>
+          If a guide quotes one of those pages, it should link to it. This site does not invent a
+          protocol or a statistic and then hang an NHS logo on it.
+        </p>
+
+        <h2 id="update-dates">Update dates</h2>
+        <p>
+          Each guide has a published date. Where a page has been revised, it also has an updated date.
+          Product notes show the day the listing was opened, not a claim that the price is still the same.
+          This About page was updated on 30 November 2026.
+        </p>
+
+        <h2>Our standards</h2>
+        <ul>
+          <li>Shop links are labelled. Amazon buttons use the Associates tag already in the project. Some brand sites have no code, and the button says so.</li>
           <li>A price on a page is a price we read on that listing, with the date. It will move.</li>
-          <li>We do not publish star ratings or customer review counts. Older numbers have been taken off the pages and out of the structured data.</li>
+          <li>We do not publish star ratings or customer review counts as if they were ours. Older numbers have been taken off the pages and out of the structured data.</li>
           <li>Every mouth tape page includes safety notes. Nothing here is medical advice.</li>
           <li>This site has not run product tests. Sentences that said we had have been removed.</li>
         </ul>
 
-        <h2 id="affiliate-disclosure">Affiliate Disclosure</h2>
+        <h2 id="affiliate-disclosure">Affiliate disclosure</h2>
         <p>
-          SleepBetterHub participates in affiliate programs, including Amazon Associates (tag stewraw25-21) and, where a brand has provided a code, that brand’s program.
-          When you click an affiliate link and make a purchase, we may earn a commission. You should not pay more because you clicked.
-          Some buttons go to a brand site with no code, and the page says so.
+          Some shop links on this site still use an Amazon UK Associates tag (stewraw25-21), or a
+          brand’s own code where one was provided. The Amazon UK Associates account used for those
+          tagged links was closed on 30 November 2026, so those clicks may not currently earn a
+          commission. This page does not claim that they do. You should not pay more because you
+          clicked. Some buttons go to a brand site with no code, and the page says so.
         </p>
 
-        <h2 id="medical-disclaimer">Medical &amp; Safety Disclaimer</h2>
-        <p className="rounded bg-amber-50 dark:bg-amber-950 p-4 text-sm border border-amber-200 dark:border-amber-900">
-          Nothing on this site is medical advice. Mouth taping can be dangerous for people with certain conditions 
-          (untreated sleep apnea, nasal obstruction, COPD, etc.). Always consult a physician or sleep specialist 
-          before making changes to your sleep routine, especially if you have or suspect a sleep disorder.
+        <h2 id="medical-disclaimer">Medical and safety disclaimer</h2>
+        <p className="rounded bg-amber-50 dark:bg-amber-950 p-4 text-sm border border-amber-200 dark:border-amber-900 text-amber-950 dark:text-amber-50">
+          Nothing on this site is medical advice. Mouth taping can be dangerous for people with
+          certain conditions, including untreated sleep apnoea, a blocked nose, or a respiratory
+          condition such as COPD. Speak to a GP or a sleep specialist before you change your sleep
+          routine, especially if you have or suspect a sleep disorder. If snoring comes with pauses,
+          choking, or daytime sleepiness, that belongs with a GP, not with a shop button.
         </p>
 
         <h2>Who writes this</h2>
         <p>
-          The byline on every guide is the SleepBetterHub editorial team. There is no doctor on staff to name.
-          If a page describes a product, it should say whether that detail came from the listing or from a public leaflet.
+          The byline on every guide is the SleepBetterHub editorial team. There is no doctor on staff
+          to name. If a page describes a product, it should say whether that detail came from the
+          listing or from a public source. If you want a correction, use the email link below.
         </p>
       </div>
 

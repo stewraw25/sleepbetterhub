@@ -10,7 +10,6 @@ export const metadata: Metadata = pageMeta({
   title: 'Sleep Masks',
   description: 'UK sleep masks checked on Amazon UK, with a general chooser and a side-sleeper guide, plus what NHS and The Sleep Charity actually say.',
   path: '/categories/sleep-masks',
-  image: '/images/hero-bedroom.jpg',
 });
 
 export default function SleepMasksCategory() {

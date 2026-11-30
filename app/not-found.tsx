@@ -1,8 +1,13 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { pageMeta } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Page not found',
+  ...pageMeta({
+    title: 'Page not found',
+    description: 'That page does not exist on SleepBetterHub. Try the home page or the mouth tape, duvet, or earplug guides.',
+    path: '/404',
+  }),
   robots: { index: false, follow: true },
 };
 
