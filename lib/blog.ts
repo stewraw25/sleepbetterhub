@@ -1,5 +1,6 @@
 import { round7Posts } from './round7-posts';
 import { round9Posts } from './round9-posts';
+import { round10Posts } from './round10-posts';
 
 export type BlogPost = {
   slug: string;
@@ -243,7 +244,7 @@ The HSE page says driving to and from work can be risky, particularly after a lo
 
 A short, repeatable wind-down still helps when your “bedtime” is after breakfast. Dim the lights you can, avoid a bright phone in bed, and use the same order each time you get in. The [habits](/blog/building-sleep-habits-that-stick) page is about that kind of consistency, not about a perfect roster.
 
-If you live with other people, agree the dark room and the noise plan in daylight, not at the bedroom door after a shift. [Sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores) is a different problem, but the same earplugs and sound-machine pages apply to leftover noise.
+If you live with other people, agree the dark room and the noise plan in daylight, not at the bedroom door after a shift. [Sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores) is a different problem, but the same earplugs and sound-machine pages apply to leftover noise. A short nap on top of a normal night’s sleep is also a different situation: see [napping and sleep](/blog/napping-and-sleep).
 
 If sleep problems last, or you snore with pauses, choking, or daytime sleepiness, speak to a GP. This page is not medical advice.`,
     category: 'Guides',
@@ -382,7 +383,7 @@ Two of the machines checked on 30 November 2026 include a light in the title or 
 
 Do not use an adult [sleep mask](/blog/best-sleep-mask-uk), [earplugs](/blog/best-earplugs-uk), or mouth tape on a baby or young child unless a clinician who knows the case has said otherwise.
 
-If you are unsure about a baby’s sleep, use NHS Start for Life or speak to a health visitor, not a shop page. This page is not medical advice.`,
+If you are unsure about a baby’s sleep, use NHS Start for Life or speak to a health visitor, not a shop page. For an overview of teenage sleep, which is a different subject from a younger child’s room, see [sleep for teenagers](/blog/teen-sleep). This page is not medical advice.`,
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
@@ -1309,7 +1310,7 @@ Times are examples, not prescriptions. Move them to fit the time you actually ha
 5. **Do the same short wind-down most nights.** A wash, stretching, reading on paper, or another calm activity is enough. This site has not ranked a wind-down, and it does not sell a “sleep stack” as a routine. Notes on supplements, which are not part of this routine, are on the [supplements page](/blog/sleep-supplements-stack-2026) and come with the usual caution: they are not a treatment for insomnia, and you should speak to a GP or pharmacist before you take one.
 6. **If you are still awake, get up.** Sit somewhere dim and do something quiet until you feel sleepy, then go back to bed. That is the NHS advice, not a productivity tip.
 
-Caffeine late in the day, alcohol as a way to fall asleep, and a heavy meal right before bed are the usual things people drop first. This page does not add a new rule of hours, because official NHS pages do not all give the same cut-off. The longer attributed note is [caffeine and sleep](/blog/caffeine-and-sleep). [How much sleep do I need](/blog/how-much-sleep-do-i-need) sets out the NHS 7 to 9 hours figure for most healthy adults, which is not a target this site sets.
+Caffeine late in the day, alcohol as a way to fall asleep, and a heavy meal right before bed are the usual things people drop first. This page does not add a new rule of hours, because official NHS pages do not all give the same cut-off. The longer attributed note is [caffeine and sleep](/blog/caffeine-and-sleep). [How much sleep do I need](/blog/how-much-sleep-do-i-need) sets out the NHS 7 to 9 hours figure for most healthy adults, which is not a target this site sets. Screens have their own attributed note: [sleep and screens](/blog/sleep-and-screens). So do [alcohol and sleep](/blog/alcohol-and-sleep) and [exercise and sleep](/blog/exercise-and-sleep).
 
 ## When a routine is not enough
 
@@ -2356,7 +2357,7 @@ The [NHS snoring page](https://www.nhs.uk/symptoms/snoring/) says to see a GP if
 
 A [mouth tape](/blog/is-mouth-tape-safe) or a [nasal strip](/blog/mouth-tape-vs-nasal-strips-for-snoring) is not part of a standard hygiene list. Read the safety notes first. A supplement is not a treatment for insomnia; see the [listing notes on magnesium, L-theanine and apigenin](/blog/sleep-supplements-stack-2026), and speak to a GP or pharmacist before you take one, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.
 
-A tracker can record a night. It does not tell you what to buy. See [what a sleep tracker is actually telling you](/blog/sleep-trackers-what-they-mean).
+A tracker can record a night. It does not tell you what to buy. See [what a sleep tracker is actually telling you](/blog/sleep-trackers-what-they-mean). Attributed notes on [napping](/blog/napping-and-sleep), [screens](/blog/sleep-and-screens), [alcohol](/blog/alcohol-and-sleep) and [exercise](/blog/exercise-and-sleep) sit beside this checklist.
 
 This page is not medical advice.` ,
     category: 'Sleep Optimization',
@@ -3216,4 +3217,5 @@ Mouth tape, a supplement, or a new gadget is not a habit-change plan, and none o
   },
   ...round7Posts,
   ...round9Posts,
+  ...round10Posts,
 ];

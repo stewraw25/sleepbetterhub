@@ -32,7 +32,7 @@ If snoring comes with pauses, choking, or daytime sleepiness, that belongs with 
 
 ## What this site already covers
 
-A regular time, a darker, quieter, cooler room, and a short wind-down are the starting points already set out on [a simple UK bedtime routine](/blog/bedtime-routine-uk) and the [sleep hygiene checklist](/blog/sleep-hygiene-2026). Caffeine and tea or coffee later in the day have their own note: [caffeine and sleep](/blog/caffeine-and-sleep). None of those pages, and not this one, is a treatment for insomnia.
+A regular time, a darker, quieter, cooler room, and a short wind-down are the starting points already set out on [a simple UK bedtime routine](/blog/bedtime-routine-uk) and the [sleep hygiene checklist](/blog/sleep-hygiene-2026). Caffeine and tea or coffee later in the day have their own note: [caffeine and sleep](/blog/caffeine-and-sleep). None of those pages, and not this one, is a treatment for insomnia. For teenagers, the hour figures are different and not all the same: see [sleep for teenagers](/blog/teen-sleep).
 
 This is not medical advice. If sleep problems last, speak to a GP.`,
     category: 'Guides',
@@ -93,7 +93,7 @@ The sleep problems page says alcohol can make you feel sleepy at first, but it c
 
 ## What this is not
 
-This is not a treatment for insomnia, and it is not a caffeine “detox” plan. If sleep problems last, or you are worried about medicines that contain caffeine, speak to a GP or a pharmacist. Ordinary starting points already on this site are [how much sleep do I need](/blog/how-much-sleep-do-i-need), [a simple UK bedtime routine](/blog/bedtime-routine-uk), and the [sleep hygiene checklist](/blog/sleep-hygiene-2026).
+This is not a treatment for insomnia, and it is not a caffeine “detox” plan. If sleep problems last, or you are worried about medicines that contain caffeine, speak to a GP or a pharmacist. Ordinary starting points already on this site are [how much sleep do I need](/blog/how-much-sleep-do-i-need), [a simple UK bedtime routine](/blog/bedtime-routine-uk), and the [sleep hygiene checklist](/blog/sleep-hygiene-2026). Alcohol has its own attributed note: [alcohol and sleep](/blog/alcohol-and-sleep).
 
 This is not medical advice.`,
     category: 'Guides',
@@ -160,7 +160,7 @@ It also says melatonin is a natural hormone released by the body in the evening 
 
 The NHS list includes an eye mask and earplugs if they help you sleep on the flight. That is about blocking light and sound, not about resetting a body clock. The [travel sleep mask guide](/blog/best-sleep-mask-for-travel) on this site already says a mask is not a treatment for jet lag. The [earplugs guide](/blog/best-earplugs-uk) is about leftover noise. Neither product treats jet lag. This site has not worn them on a flight.
 
-If the problem at home is an ordinary late caffeine or a room that is still bright, see [caffeine and sleep](/blog/caffeine-and-sleep) and [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). For a short, cautious bedtime routine, see [a simple UK bedtime routine](/blog/bedtime-routine-uk).
+If the problem at home is an ordinary late caffeine or a room that is still bright, see [caffeine and sleep](/blog/caffeine-and-sleep) and [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). For a short, cautious bedtime routine, see [a simple UK bedtime routine](/blog/bedtime-routine-uk). The NHS jet lag page also says not to sleep during the day after you arrive; that is a different situation from an ordinary nap, which is on [napping and sleep](/blog/napping-and-sleep).
 
 This is not medical advice. If you are unwell after a flight, or sleep problems last once you are home, speak to a GP.`,
     category: 'Guides',

@@ -26,7 +26,7 @@ export function GET() {
       'Nothing here is medical advice. For snoring with pauses in breathing, choking or daytime sleepiness, the pages point readers to the NHS and a GP.',
   );
   lines.push('');
-  lines.push('Health and bedroom advice on this site cites public sources such as the NHS and The Sleep Charity, and the pages link to those sources. Prices are dated readings from the linked shop and will change. Guides show a published date and, where revised, an updated date.');
+  lines.push('Health and bedroom advice on this site cites public sources such as the NHS, the Sleep Foundation and The Sleep Charity, and the pages link to those sources. Prices are dated readings from the linked shop and will change. Guides show a published date and a last-reviewed date (the date the page was last checked).');
   lines.push('');
 
   lines.push('## Key pages');

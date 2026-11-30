@@ -73,6 +73,19 @@ const CHOICES: Choice[] = [
     ],
   },
   {
+    id: 'habits',
+    label: 'Caffeine, alcohol, screens, napping or exercise',
+    intro: 'These guides attribute what NHS and Sleep Foundation pages say. They do not invent a rule when those pages disagree, and they are not a treatment.',
+    links: [
+      { href: '/blog/caffeine-and-sleep', label: 'Caffeine and sleep', note: 'What NHS pages actually say about cut-offs.' },
+      { href: '/blog/alcohol-and-sleep', label: 'Alcohol and sleep', note: 'Not recommended as a sleep aid.' },
+      { href: '/blog/sleep-and-screens', label: 'Sleep and screens', note: 'The NHS one-hour point, not a filter test.' },
+      { href: '/blog/napping-and-sleep', label: 'Napping and sleep', note: 'Pages disagree on length; this site does not invent a third rule.' },
+      { href: '/blog/exercise-and-sleep', label: 'Exercise and sleep', note: 'National NHS pages use a 4-hour gap before bed.' },
+      { href: '/blog/teen-sleep', label: 'Sleep for teenagers', note: 'An overview, not a younger child’s bedroom guide.' },
+    ],
+  },
+  {
     id: 'unsure',
     label: 'I am not sure — show me the main guides',
     intro: 'Start with the room and the published advice, then pick a product type. Search if you already have a name in mind. Nothing here is medical advice.',
