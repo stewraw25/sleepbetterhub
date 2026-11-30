@@ -1,3 +1,5 @@
+import { round7Posts } from './round7-posts';
+
 export type BlogPost = {
   slug: string;
   title: string;
@@ -759,7 +761,7 @@ The three Amazon UK masks already on this site — Manta Pro, MyHalos, and Umisl
 - **Who it is for.** Do not use a mask if you cannot take it off yourself. Do not buy an adult mask for a child unless the page says it is suitable.
 - **Returns.** If the weight feels uncomfortable on the first night, you need a return window that you have actually read.
 
-A weighted blanket is a different product, with its own safety rules, and is not covered here. Do not put a heavy blanket over a baby’s face or chest. For ordinary bedding warmth, see [what tog duvet do I need](/blog/what-tog-duvet).
+A weighted blanket is a different product, with its own safety rules. See the [weighted blankets UK](/blog/weighted-blankets-uk) guide. Do not put a heavy blanket over a baby’s face or chest. For ordinary bedding warmth, see [what tog duvet do I need](/blog/what-tog-duvet).
 
 ## A cautious way to decide
 
@@ -1785,7 +1787,7 @@ Change the height you already have before you change brand. Two thinner pillows,
 
 ## Which of these three to buy
 
-These are Amazon UK listings. The notes are the maker’s claims and what the page itself says. They are not a sleep test. On 30 November 2026 the single adjustable pillow was still unavailable, so the button now opens the 2-pack of the same pillow, which was in stock. The other two pillows were also in stock.
+These are Amazon UK listings. The notes are the maker’s claims and what the page itself says. They are not a sleep test. On 30 November 2026 the single adjustable pillow (B0DJW5XZSR) was in stock, and so was the 2-pack, which is still the shop button. The other two pillows were also in stock.
 
 ### If you do not know your height yet: Silentnight adjustable
 
@@ -1991,7 +1993,7 @@ This page is not medical advice.`,
       },
       {
         q: 'What is actually in stock to buy in the UK?',
-        a: 'On 30 November 2026, Breathe Right Clear was £8.98 for 20 strips and in stock. Mute’s small 3-pack was £19.99 and in stock. Hostage Tape’s old ASIN opened a 30-pack titled for women, colour Rose, at £12.90. MyoTape’s sensitive-skin, medium 30-night pack was £14.99 and in stock; the beard pack was also £14.99 and in stock (the shop button still opens the medium pack). SomniFix’s Amazon UK listing was still unavailable. Chin straps and vestibular shields are the NHS-listed options if your mouth falls open; check with a pharmacist or GP before you buy a device you wear in your mouth.',
+        a: 'On 30 November 2026, Breathe Right Clear was £8.98 for 20 strips and in stock. Mute’s small 3-pack was £19.99 and in stock. Hostage Tape’s old ASIN opened a 30-pack titled for women, colour Rose, at £12.90. MyoTape’s sensitive-skin, medium 30-night pack was £14.99 and in stock; the beard pack was also £14.99 and in stock (the shop button still opens the medium pack). SomniFix’s Amazon UK listing (B076CQ1NR8) was re-opened later on 30 November 2026 and was still currently unavailable. Chin straps and vestibular shields are the NHS-listed options if your mouth falls open; check with a pharmacist or GP before you buy a device you wear in your mouth.',
       },
     ],
   },
@@ -2015,7 +2017,7 @@ Mouth tape is only worth buying if you can already breathe through your nose whi
 
 - **Strip over the lips.** [Hostage Tape](/reviews/hostage-tape) covers the mouth. On 30 November 2026 the listing that opened was a 30-pack titled “for Women”, colour Rose, at £12.90. The bullets still call it beard-friendly and PAP-friendly. [Shop Hostage Tape](/go/hostage-tape).
 - **Strip around the lips.** [MyoTape](/reviews/mytape) is Oxygen Advantage’s design, meant to surround the mouth with elastic tension rather than seal it. The Amazon button is the sensitive-skin, medium pack, 30 nights (B0G54CZM1F). On 30 November 2026 it showed £14.99 and was in stock. The beard pack was also £14.99 and in stock; the shop button still opens the medium pack, not the beard pack. This is not a kids pack. [Shop MyoTape](/go/mytape).
-- **Vented strip.** [SomniFix](/reviews/somnifix) has a small hole in the centre. Amazon UK’s listing was still unavailable. The button goes to SomniFix’s own UK shop and is not commissioned.
+- **Vented strip.** [SomniFix](/reviews/somnifix) has a small hole in the centre. Amazon UK’s listing (B076CQ1NR8) was re-opened later on 30 November 2026 and was still currently unavailable. The button goes to SomniFix’s own UK shop and is not commissioned.
 - **Brand sites without a code.** Dream Recovery, ZzzTape, and SayLess sell from their own sites. We do not have affiliate codes, and we are not going to invent a winner from a test we did not run. Read the note under each button.
 
 ## A simple way to choose
@@ -2054,7 +2056,7 @@ The longer breathing plan is [how to stop mouth breathing at night](/blog/how-to
       },
       {
         q: 'Which UK mouth tape listings were in stock?',
-        a: 'On 30 November 2026, the Hostage Tape and MyoTape Amazon buttons used on this page were in stock at the prices shown in the guide. SomniFix’s Amazon UK listing was still unavailable, so that button goes to the brand site and is not commissioned. Confirm the buy box before you pay.',
+        a: 'On 30 November 2026, the Hostage Tape and MyoTape Amazon buttons used on this page were in stock at the prices shown in the guide. SomniFix’s Amazon UK listing (B076CQ1NR8) was re-opened later on 30 November 2026 and was still currently unavailable, so that button goes to the brand site and is not commissioned. Confirm the buy box before you pay.',
       },
     ],
   },
@@ -3052,4 +3054,5 @@ Mouth tape, a supplement, or a new gadget is not a habit-change plan, and none o
       },
     ],
   },
+  ...round7Posts,
 ];

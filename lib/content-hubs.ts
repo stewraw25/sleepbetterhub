@@ -32,6 +32,7 @@ const postHubs: Record<string, HubId> = {
   'mouth-tape-side-sleepers': 'mouth-tape',
   'mouth-taping-mistakes-2026': 'mouth-tape',
   'nasal-breathing-global-benefits': 'mouth-tape',
+  'mouth-tape-with-cpap': 'mouth-tape',
   'best-sleep-mask-uk': 'sleep-masks',
   'best-sleep-mask-for-side-sleepers': 'sleep-masks',
   'contoured-sleep-mask': 'sleep-masks',
@@ -47,6 +48,8 @@ const postHubs: Record<string, HubId> = {
   'sleep-supplements-stack-2026': 'supplements',
   'what-tog-duvet': 'bedroom',
   'best-pillow-for-side-sleepers': 'bedroom',
+  'weighted-blankets-uk': 'bedroom',
+  'hot-water-bottle-vs-electric-blanket': 'bedroom',
   'best-bedroom-temperature-uk': 'bedroom',
   'blackout-curtains-uk': 'bedroom',
   'white-noise-machines-uk': 'bedroom',
@@ -61,6 +64,8 @@ const postHubs: Record<string, HubId> = {
   'sleep-anxiety-remedies': 'bedroom',
   'sleep-myths-debunked-2026': 'bedroom',
   'sleep-trackers-what-they-mean': 'gadgets',
+  'sleep-headphones-uk': 'gadgets',
+  'sunrise-alarm-clocks-uk': 'gadgets',
   'sleep-guides-for-us-readers': 'guides',
 };
 

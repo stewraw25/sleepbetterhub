@@ -34,13 +34,18 @@ export function Footer() {
             <li><Link href="/blog/mouth-tape-vs-nasal-strips-for-snoring" className="hover:text-foreground">Tape vs Nasal Strips</Link></li>
             <li><Link href="/blog/best-pillow-for-side-sleepers" className="hover:text-foreground">Pillow for Side Sleepers</Link></li>
             <li><Link href="/blog/what-tog-duvet" className="hover:text-foreground">What Tog Duvet</Link></li>
+            <li><Link href="/blog/weighted-blankets-uk" className="hover:text-foreground">Weighted Blankets (UK)</Link></li>
+            <li><Link href="/blog/hot-water-bottle-vs-electric-blanket" className="hover:text-foreground">Hot Water Bottle vs Electric Blanket</Link></li>
             <li><Link href="/blog/best-sleep-mask-uk" className="hover:text-foreground">Sleep Mask Guide (UK)</Link></li>
             <li><Link href="/blog/best-sleep-mask-for-side-sleepers" className="hover:text-foreground">Sleep Mask for Side Sleepers</Link></li>
             <li><Link href="/blog/best-earplugs-for-side-sleepers" className="hover:text-foreground">Earplugs for Side Sleepers</Link></li>
             <li><Link href="/blog/blackout-curtains-uk" className="hover:text-foreground">Blackout Curtains and Blinds</Link></li>
             <li><Link href="/blog/is-mouth-tape-safe" className="hover:text-foreground">Is Mouth Tape Safe?</Link></li>
+            <li><Link href="/blog/mouth-tape-with-cpap" className="hover:text-foreground">Mouth Tape and CPAP</Link></li>
             <li><Link href="/blog/bedtime-routine-uk" className="hover:text-foreground">Bedtime Routine</Link></li>
             <li><Link href="/blog/how-to-wash-a-sleep-mask" className="hover:text-foreground">How to Wash a Sleep Mask</Link></li>
+            <li><Link href="/blog/sleep-headphones-uk" className="hover:text-foreground">Sleep Headphones and Sleep Buds</Link></li>
+            <li><Link href="/blog/sunrise-alarm-clocks-uk" className="hover:text-foreground">Sunrise Alarm Clocks</Link></li>
             <li><Link href="/guides/bedroom-environment" className="hover:text-foreground">Bedroom Environment</Link></li>
             <li><Link href="/blog/best-bedroom-temperature-uk" className="hover:text-foreground">Bedroom Temperature (UK)</Link></li>
             <li><Link href="/blog/shift-worker-daytime-sleep" className="hover:text-foreground">Daytime Sleep for Shift Workers</Link></li>
