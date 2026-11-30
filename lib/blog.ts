@@ -940,14 +940,14 @@ For shift work in a warm, bright room, a mask may still help with the light. Hea
   {
     slug: 'best-earplugs-uk',
     title: 'How to Choose Earplugs for Sleep in the UK',
-    excerpt: 'A general UK guide to sleep earplugs: foam, reusable, and putty shapes, what NHS and The Sleep Charity say, and when a side-sleeper design matters. Three Amazon listings were last checked on 28 November 2026. This site has not worn them.',
-    content: `**Affiliate disclosure.** This page links to other guides on this site. The side-sleeper earplug guide has Amazon UK buttons that use our Associates tag. Prices quoted from that page were read on 28 November 2026 and will change. This site has not worn these plugs.
+    excerpt: 'A general UK guide to sleep earplugs: foam, reusable, and putty shapes, what NHS and The Sleep Charity say, and when a side-sleeper design matters. Three Amazon listings were last checked on 30 November 2026. This site has not worn them.',
+    content: `**Affiliate disclosure.** This page links to other guides on this site. The side-sleeper earplug guide has Amazon UK buttons that use our Associates tag. Prices quoted from that page were read on 30 November 2026 and will change. This site has not worn these plugs.
 
 The picture at the top is a dim bedroom. It is not a photograph of these earplugs.
 
 If you want earplugs for sleep in the UK, start with the kind of noise and the way you lie, not with a decibel number on a pack. Earplugs are what you add when the room is still noisy after you have done the obvious things: a silent phone, a closed window if that is safe and still leaves the room cool enough, and, if the noise is from next door or the street, whatever the building itself can do. They are not a treatment for insomnia, tinnitus, or the person who snores.
 
-If you sleep on your side, the longer page is [best earplugs for side sleepers](/blog/best-earplugs-for-side-sleepers). That is where the three Amazon UK listings, and the prices from 28 November 2026, sit. This page is the general chooser.
+If you sleep on your side, the longer page is [best earplugs for side sleepers](/blog/best-earplugs-for-side-sleepers). That is where the three Amazon UK listings, and the prices from 30 November 2026, sit. This page is the general chooser.
 
 ## What the published advice actually says
 
@@ -974,7 +974,7 @@ SNR or “decibel reduction” figures on a pack are lab numbers from a test met
 
 {{listing-table:earplugs}}
 
-They are discussed in detail, with the 28 November 2026 prices, on the [side-sleeper earplug guide](/blog/best-earplugs-for-side-sleepers): [Loop Quiet 2](/reviews/loop-quiet-2), [Alpine SleepDeep](/reviews/alpine-sleepdeep), and [Mack’s Pillow Soft](/reviews/macks-pillow-soft). They were chosen there because the listings are written for sleep or for covering the opening, not as a ranking of every earplug in the UK. This site has not worn them.
+They are discussed in detail, with the 30 November 2026 prices, on the [side-sleeper earplug guide](/blog/best-earplugs-for-side-sleepers): [Loop Quiet 2](/reviews/loop-quiet-2), [Alpine SleepDeep](/reviews/alpine-sleepdeep), and [Mack’s Pillow Soft](/reviews/macks-pillow-soft). They were chosen there because the listings are written for sleep or for covering the opening, not as a ranking of every earplug in the UK. This site has not worn them.
 
 ## Safety notes that apply whichever shape you buy
 
@@ -1312,8 +1312,8 @@ This page is not medical advice.`,
   {
     slug: 'best-earplugs-for-side-sleepers',
     title: 'Best Earplugs for Side Sleepers',
-    excerpt: 'On your side, the pillow presses the ear. NHS and The Sleep Charity say when earplugs are worth trying. Three Amazon UK plugs were in stock on 28 November 2026.',
-    content: `**Affiliate disclosure.** The three earplug links go to Amazon UK with our Associates tag. Prices were read off those listings on 28 November 2026 and will change. We have not worn these plugs. The star counts below are Amazon’s, not scores we gave them.
+    excerpt: 'On your side, the pillow presses the ear. NHS and The Sleep Charity say when earplugs are worth trying. Three Amazon UK plugs were in stock on 30 November 2026.',
+    content: `**Affiliate disclosure.** The three earplug links go to Amazon UK with our Associates tag. Prices were read off those listings on 30 November 2026 and will change. We have not worn these plugs. The star counts below are Amazon’s, not scores we gave them.
 
 The picture at the top is a dim bedroom. It is not a photograph of these earplugs.
 
@@ -1342,25 +1342,25 @@ Listings use a few repeated design words. They are descriptions, not scores.
 
 A plug will not hold your neck up, and it will not darken the room. Do the pillow check and the curtain check as well. The longer habit list is the [sleep hygiene checklist](/blog/sleep-hygiene-2026).
 
-## Three Amazon UK listings, checked 28 November 2026
+## Three Amazon UK listings, checked 30 November 2026
 
 Same job, three shapes. Shop buttons go through this site’s /go/ links and use the Associates tag stewraw25-21.
 
 ### If you want a reusable plug that claims it will not stick out: Loop Quiet 2
 
-The [Loop Quiet 2](/reviews/loop-quiet-2) (ASIN B0D3V4V1KD, model en-qt-wht-03) opened on white. On 28 November 2026 the buy box was £15.95, in stock, against a list price of £19.95. Loop Earplugs UK sells it and Amazon dispatches it. The material field says silicone. The bullets say up to 24 dB (SNR), four tip sizes from XS to L, and comfort “even for side-sleepers.” One bullet says that, inserted correctly, the plugs should not stick out. The details table also lists the noise reduction rating as 24. Amazon showed 4.1 out of 5 from 35,393 ratings. It was number 1 in Ear Plugs, and the page said 2,000-plus bought in the past month. The safety line says small parts may be a choking hazard for children under 3. [Shop the Loop Quiet 2](/go/loop-quiet-2).
+The [Loop Quiet 2](/reviews/loop-quiet-2) (ASIN B0D3V4V1KD, model en-qt-wht-03) opened on white. On 30 November 2026 the buy box was £15.95, in stock, against a list price of £19.95. Loop Earplugs UK sells it and Amazon dispatches it. The material field says silicone. The bullets say up to 24 dB (SNR), four tip sizes from XS to L, and comfort “even for side-sleepers.” One bullet says that, inserted correctly, the plugs should not stick out. The details table also lists the noise reduction rating as 24. Amazon showed 4.1 out of 5 from 35,393 ratings. It was number 1 in Ear Plugs, and the page said 2,000-plus bought in the past month. The safety line says small parts may be a choking hazard for children under 3. [Shop the Loop Quiet 2](/go/loop-quiet-2).
 
 Buy this if you want a washable plug and the listing’s point is that it sits flush. Do not buy it for a toddler. Do not buy it because it is number 1. That rank moves.
 
 ### If the listing itself is written for side sleeping: Alpine SleepDeep
 
-The [Alpine SleepDeep](/reviews/alpine-sleepdeep) (ASIN B0GMQV4K1C, model 111.21.168) is a pack of three sizes, small, medium and large. The title includes “Side Sleeping.” On 28 November 2026 the buy box was £12.99, in stock, against a list price of £16.95. Alpine Hearing Protection sells it and Amazon dispatches it. The colour field says White/Blue. The material field says thermoplastic polyurethane. The bullets say silicone-free, an oval shape, and that body heat moulds the plug. The noise bullet says up to 27 dB (SNR), and that you should still hear an alarm or a baby monitor. That hearing claim is Alpine’s. We have not checked it. The details table lists both the single number rating and the noise reduction rating as 27, and a later paragraph says 27 dB NRR. Those are different names for a rating. Read the label you care about rather than treating 27 as one universal number. A line on the page also says “While promotional stock lasts.” Amazon showed 3.8 out of 5 from 27,257 ratings, number 11 in Ear Plugs, and 1,000-plus bought in the past month. The bullets we read did not give an age limit. [Shop the Alpine SleepDeep](/go/alpine-sleepdeep).
+The [Alpine SleepDeep](/reviews/alpine-sleepdeep) (ASIN B0GMQV4K1C, model 111.21.168) is a pack of three sizes, small, medium and large. The title includes “Side Sleeping.” On 30 November 2026 the buy box was £12.99, in stock, against a list price of £16.95. Alpine Hearing Protection sells it and Amazon dispatches it. The colour field says White/Blue. The material field says thermoplastic polyurethane. The bullets say silicone-free, an oval shape, and that body heat moulds the plug. The noise bullet says up to 27 dB (SNR), and that you should still hear an alarm or a baby monitor. That hearing claim is Alpine’s. We have not checked it. The details table lists both the single number rating and the noise reduction rating as 27, and a later paragraph says 27 dB NRR. Those are different names for a rating. Read the label you care about rather than treating 27 as one universal number. A line on the page also says “While promotional stock lasts.” Amazon showed 3.8 out of 5 from 27,257 ratings, number 11 in Ear Plugs, and 1,000-plus bought in the past month. The bullets we read did not give an age limit. [Shop the Alpine SleepDeep](/go/alpine-sleepdeep).
 
 Buy this if you want the pack that says side sleeper in the title and gives you three sizes. Skip it if you need the listing to use one rating system and mean it.
 
 ### If you do not want anything in the canal: Mack’s Pillow Soft
 
-[Mack’s Pillow Soft](/reviews/macks-pillow-soft) (ASIN B003LZQGN6, model 7) is silicone putty. On 28 November 2026 the buy box was £7.95 and the page said in stock. Ana Wiz Ltd sells it and Amazon dispatches it. The title says 6 pairs, 12 count. The package size field says 6 pairs. The net content field says 12 pair. Those are not the same count. Check the menu before you pay. One bullet is still in German: “Ungiftiger, hypoallergener Schutz.” The description says the putty moulds to the ear and reduces noise by 22 decibels. The details table lists the single number rating and the noise reduction rating as 22. Amazon showed 4.3 out of 5 from 42,466 ratings, and it was number 26 in Ear Plugs. The page said 700-plus bought in the past month.
+[Mack’s Pillow Soft](/reviews/macks-pillow-soft) (ASIN B003LZQGN6, model 7) is silicone putty. On 30 November 2026 the buy box was £7.95 and the page said in stock. Ana Wiz Ltd sells it and Amazon dispatches it. The title says 6 pairs, 12 count. The package size field says 6 pairs. The net content field says 12 pair. Those are not the same count. Check the menu before you pay. One bullet is still in German: “Ungiftiger, hypoallergener Schutz.” The description says the putty moulds to the ear and reduces noise by 22 decibels. The details table lists the single number rating and the noise reduction rating as 22. Amazon showed 4.3 out of 5 from 42,466 ratings, and it was number 26 in Ear Plugs. The page said 700-plus bought in the past month.
 
 The safety text is the reason this shape is on the page, and it is also the warning. It says use the whole earplug, cover only, and do not force it into the ear canal. It says not to cut or stretch it. It says a misused plug may lodge and should be removed by an ear, nose and throat doctor only. It says adult supervision is required under 15, and to keep the plugs away from infants, because a swallowed piece can block the airway. In the UK, a plug that will not come out is NHS 111 or a GP, not a cotton bud and not the US phone number printed on the listing. [Shop Mack’s Pillow Soft](/go/macks-pillow-soft).
 
@@ -1384,12 +1384,12 @@ The notes on these three are on the [earplugs page](/categories/earplugs). This 
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of earplugs.',
     seoTitle: 'Best Earplugs for Side Sleepers (UK)',
-    seoDescription: 'How to choose earplugs for side sleeping in the UK, using NHS and Sleep Charity advice, with three Amazon prices from 28 November 2026.',
+    seoDescription: 'How to choose earplugs for side sleeping in the UK, using NHS and Sleep Charity advice, with three Amazon prices from 30 November 2026.',
     tags: ['earplugs', 'side sleepers', 'noise', 'snoring', 'buying guide'],
     faqs: [
       {
         q: 'What are the best earplugs for side sleepers in the UK?',
-        a: 'The ones that block enough noise without the pillow driving a stem into the ear canal. On 28 November 2026 three Amazon UK listings were in stock: Loop Quiet 2 at £15.95, which says the plugs should not stick out and names side-sleepers; Alpine SleepDeep at £12.99, whose title says side sleeping; and Mack’s Pillow Soft putty at £7.95, whose warning says cover the opening and do not push it into the canal. We have not worn them. NHS Every Mind Matters lists earplugs when noise is still a problem after the room is quiet.',
+        a: 'The ones that block enough noise without the pillow driving a stem into the ear canal. On 30 November 2026 three Amazon UK listings were in stock: Loop Quiet 2 at £15.95, which says the plugs should not stick out and names side-sleepers; Alpine SleepDeep at £12.99, whose title says side sleeping; and Mack’s Pillow Soft putty at £7.95, whose warning says cover the opening and do not push it into the canal. We have not worn them. NHS Every Mind Matters lists earplugs when noise is still a problem after the room is quiet.',
       },
       {
         q: 'Are foam earplugs a bad idea for side sleepers?',
@@ -1397,7 +1397,7 @@ The notes on these three are on the [earplugs page](/categories/earplugs). This 
       },
       {
         q: 'Will sleep earplugs block a smoke alarm?',
-        a: 'They can reduce it. Alpine’s listing says SleepDeep should still let you hear an alarm or a baby monitor. That is Alpine’s claim, and this site has not tested it. Loop and Mack’s pages checked on 28 November 2026 do not make that promise. Confirm you can hear the alarm in your own room.',
+        a: 'They can reduce it. Alpine’s listing says SleepDeep should still let you hear an alarm or a baby monitor. That is Alpine’s claim, and this site has not tested it. Loop and Mack’s pages checked on 30 November 2026 do not make that promise. Confirm you can hear the alarm in your own room.',
       },
       {
         q: 'Can children use these earplugs?',
@@ -1787,7 +1787,7 @@ These are Amazon UK listings. The notes are the maker’s claims and what the pa
 
 The [Silentnight Adjustable Memory Foam Pillow](/reviews/silentnight-adjustable-pillow) 2-pack (ASIN B0DK78ZGZS, model 589963GE) is shredded memory foam in a zip. You add or remove fill. Silentnight also puts hollowfibre and mesh sides around that foam, and says the cover comes off and can go in the washing machine. The page does not give a height in centimetres. Shopper comments on the listing disagree about whether the fill stays high enough, which is the useful warning: start with more fill, then take some out, rather than the other way round.
 
-The single-pillow listing (B0DJW5XZSR) was still currently unavailable on 21 November 2026 (that exact ASIN was not re-opened on 30 November 2026). The 2-pack of the same pillow was £38.24, against a list price of £44.99, and in stock on 30 November 2026. Branded_Bedding sells and dispatches it. Amazon showed 4.4 out of 5 from 211 ratings. Those are Amazon’s shopper ratings, not a score from us. [Shop the adjustable pillow 2-pack](/go/silentnight-adjustable-pillow).
+The single-pillow listing (B0DJW5XZSR) was £23.18, against a list price of £25.00, and in stock on 30 November 2026, sold by Amazon. The 2-pack of the same pillow was £38.24, against a list price of £44.99, and in stock on 30 November 2026. The shop button still opens the 2-pack. Branded_Bedding sells and dispatches it. Amazon showed 4.4 out of 5 from 211 ratings. Those are Amazon’s shopper ratings, not a score from us. [Shop the adjustable pillow 2-pack](/go/silentnight-adjustable-pillow).
 
 Buy this one if you are between sizes, you share a bed with someone who sleeps differently, or your current pillow is almost right but a bit low or a bit high. It is a 2-pack, so there is a spare in the box.
 

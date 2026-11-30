@@ -69,7 +69,7 @@ export const listingTables: Record<string, ListingTable> & Record<'sleep-masks' 
   },
   earplugs: {
     caption: 'Earplug listings already on this site',
-    checkedOn: '28 November 2026',
+    checkedOn: '30 November 2026',
     rows: [
       {
         name: 'Loop Quiet 2',

@@ -2,6 +2,26 @@
 
 Weekly log for Sleep Better Hub (https://sleepmask.tech). Newest week first.
 
+## 30 November 2026 (evening) — 24 and 28 November listings, plus the single adjustable pillow
+
+Amazon UK DP pages, plus SomniFix’s UK shop and Eight Sleep’s UK product page, were re-opened with a headless browser later on 30 November 2026. This set is the dated prices that were 24 or 28 November, and the single Silentnight adjustable pillow (`B0DJW5XZSR`) that had not been re-opened in the earlier 30 November check. Nothing was bought. Buy boxes are from `apex-pricetopay-accessibility-label` on Amazon, or the printed current price on the brand site.
+
+### Buy box or stock moved
+
+| Listing | Previous dated figure | 30 November 2026 |
+| --- | --- | --- |
+| Silentnight adjustable pillow, single `B0DJW5XZSR` | Currently unavailable on 21 November 2026; last readable price £32.98 on 7 November. (The 21 November unavailable note was later date-bumped in error on the product page; this check replaces it.) | £23.18, list £25.00, in stock, sold by Amazon. The shop button still opens the 2-pack (`B0DK78ZGZS`), which remains £38.24. |
+| Time Health Apigenin 50mg `B0C3J54NZJ` | Buy box £18.26, was £21.00 (24 November) | Buy box still £18.26, list now £21.49, in stock, sold by Time Health. |
+| TEMPUR EASE topper `B0DYL16MFF` | £339.99, was £352.11 (24 November) | Buy box still £339.99. The £352.11 crossed-out price was not shown. The page said only 9 left in stock (more on the way). Sold by Amazon. |
+
+### Date-only refreshes (buy box unchanged)
+
+EVO Nutrition magnesium glycinate `B0CJJS3Y85` still £7.60, in stock, sold by EVO NUTRITION; a list price of £8.95 was shown today. Nature’s Best L-theanine 200mg `B0FVGC5GX4` still £11.00, list £13.75, in stock. Loop Quiet 2 `B0D3V4V1KD` still £15.95, list £19.95, in stock, sold by Loop Earplugs UK. Alpine SleepDeep `B0GMQV4K1C` still £12.99, list £16.95, in stock, sold by Alpine Hearing Protection. Mack’s Pillow Soft `B003LZQGN6` still £7.95, in stock, sold by Ana Wiz Ltd; the page also showed an RRP of £12.99.
+
+SomniFix’s UK shop: a 30-strip month plan was still £21, or £16.80 with code SLEEP20, which the page said ran through 1 December. The 30-night refund on unused strips was still listed. Amazon UK `B076CQ1NR8` was not re-checked in this batch (it was still unavailable on the earlier 30 November check).
+
+Eight Sleep’s UK product page (`/uk/product/pod-cover/`): current Cover price still £2,099, old price £2,499. Autopilot was still listed at £17 a month or £199 a year (Standard) and £25 a month or £299 a year (Enhanced). A 30-night trial and a 5-year warranty (tied to Autopilot Enhanced or Elite) were still listed. The marketing page also showed a Cyber Monday banner. Confirm the current price and terms before buying.
+
 ## 30 November 2026 — priced listings older than 7 days
 
 Amazon UK product pages were re-opened with a headless browser on 30 November 2026. Only listings whose last dated check on the site was older than 7 days were fetched. Prices dated 24, 28 or 30 November were left alone. The figures below are the buy box from `apex-pricetopay-accessibility-label`, plus stock and seller notes from the same page. Nothing was bought.
