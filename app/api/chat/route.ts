@@ -31,7 +31,7 @@ export async function POST(req: NextRequest) {
         .map((p) => productLink(p.slug, p.name)),
     ];
   } else if (lower.includes('sleep mask') || lower.includes('eye mask')) {
-    reply = 'There is a general UK sleep-mask guide, and a longer page for side sleepers if the question is light at the nose or a cup digging into the temple. Three Amazon UK masks were last checked on 21 November 2026. This site has not worn them.';
+    reply = 'There is a general UK sleep-mask guide, and a longer page for side sleepers if the question is light at the nose or a cup digging into the temple. Three Amazon UK masks were last checked on 30 November 2026. This site has not worn them.';
     suggestions = [
       { slug: 'best-sleep-mask-uk', name: 'Sleep mask guide (UK)', link: '/blog/best-sleep-mask-uk' },
       { slug: 'best-sleep-mask-for-side-sleepers', name: 'Side-sleeper sleep mask guide', link: '/blog/best-sleep-mask-for-side-sleepers' },
@@ -75,7 +75,7 @@ export async function POST(req: NextRequest) {
       { slug: 'bedding', name: 'Eight Sleep accessories', link: '/categories/bedding' },
     ];
   } else if (lower.includes('duvet') || lower.includes('tog')) {
-    reply = 'The duvet guide matches tog to the bedroom, using Which? and The Sleep Charity, plus three Silentnight prices checked on 21 November 2026. The 10.5 tog featured offer that day was Amazon Resale. This site has not slept under them.';
+    reply = 'The duvet guide matches tog to the bedroom, using Which? and The Sleep Charity, plus three Silentnight prices checked on 30 November 2026. The 10.5 tog buy box that day was £26.59 and in stock. This site has not slept under them.';
     suggestions = [{ slug: 'what-tog-duvet', name: 'What tog duvet', link: '/blog/what-tog-duvet' }];
   } else {
     const recentPosts = getPublishedPosts().slice(0, 2);

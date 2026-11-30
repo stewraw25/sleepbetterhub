@@ -22,7 +22,7 @@ export default function SleepMasksCategory() {
         <Link href="/categories" className="text-sm text-muted-foreground">← All Categories</Link>
         <h1 className="text-4xl tracking-tighter font-semibold mt-2">Sleep Masks</h1>
         <p className="text-muted-foreground mt-2 max-w-prose">
-          Sleep masks listed for the UK. The prices are from the Amazon listings on 21 November 2026. They are not a wear test.
+          Sleep masks listed for the UK. The prices are from the Amazon listings on 30 November 2026. They are not a wear test.
         </p>
         <p className="mt-3 text-sm max-w-prose">
           Start with <Link href="/blog/best-sleep-mask-uk" className="text-primary underline underline-offset-2">how to choose a sleep mask in the UK</Link> if you want the general chooser.
