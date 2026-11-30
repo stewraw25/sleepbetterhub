@@ -9,6 +9,7 @@ import { Separator } from '@/components/ui/separator';
 
 import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
 import { SafetyAlert } from '@/components/SafetyAlert';
+import { SupplementCaution } from '@/components/SupplementCaution';
 import { getProductBySlug, allProducts, categoryLabels } from '@/lib/products';
 import { getInternalAffiliateLink, productShopLabel, SPONSORED_REL } from '@/lib/affiliates';
 import { pageMeta } from '@/lib/seo';
@@ -173,6 +174,7 @@ export default async function ProductReviewPage({ params }: Props) {
                 <SafetyAlert />
               </div>
             )}
+            {product.category === 'supplements' && <SupplementCaution className="mt-10 rounded-xl border bg-muted/30 p-5 text-sm text-muted-foreground" />}
 
             <div className="mt-6 rounded-xl border bg-muted/30 p-5">
               <div className="font-medium mb-2 text-sm tracking-tight">Full Safety Information &amp; Who Should NOT Use</div>

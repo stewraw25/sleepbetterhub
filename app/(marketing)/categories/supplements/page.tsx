@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { getProductsByCategory } from '@/lib/products';
 import { ProductCard } from '@/components/ProductCard';
 import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
+import { SupplementCaution } from '@/components/SupplementCaution';
 import { pageMeta } from '@/lib/seo';
 
 export const metadata: Metadata = pageMeta({
@@ -20,7 +21,8 @@ export default function SupplementsCategory() {
       <div className="mb-8">
         <Link href="/categories" className="text-sm text-muted-foreground">← All Categories</Link>
         <h1 className="text-4xl tracking-tighter font-semibold mt-2">Supplements &amp; Sleep Routines</h1>
-        <p className="text-muted-foreground mt-2 max-w-prose">Notes on magnesium glycinate, L-theanine, and apigenin. The shop buttons go to specific Amazon UK listings checked on 24 November 2026. Confirm the brand, dose, and price on Amazon. This site has not tested the products, and this is not a dose.</p>
+        <p className="text-muted-foreground mt-2 max-w-prose">Notes on magnesium glycinate, L-theanine, and apigenin as they are sold. The shop buttons go to specific Amazon UK listings checked on 24 November 2026. Confirm the brand, the milligrams on the label, and the price on Amazon. This site has not tested the products, does not make health claims for them, and does not set a dose.</p>
+        <SupplementCaution className="mt-6 max-w-prose rounded-xl border bg-muted/30 p-5 text-sm text-muted-foreground" />
       </div>
 
       <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-5">
@@ -31,7 +33,7 @@ export default function SupplementsCategory() {
         <AffiliateDisclosure />
       </div>
       <p className="mt-4 text-sm">
-        <Link href="/blog/sleep-supplements-stack-2026" className="text-primary underline underline-offset-2">How the magnesium, L-theanine, and apigenin stack is usually used</Link>
+        <Link href="/blog/sleep-supplements-stack-2026" className="text-primary underline underline-offset-2">Notes on magnesium, L-theanine, and apigenin as they are sold</Link>
       </p>
       <div className="prose text-sm text-muted-foreground mt-8 max-w-prose">
         <p>A sensible order to read about first: light, temperature, alcohol, and nasal breathing. A capsule is not a treatment, and this site has not tested these products.</p>
