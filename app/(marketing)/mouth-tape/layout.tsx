@@ -9,7 +9,7 @@ import { faqJsonLd } from '@/lib/schema';
 const FAQS = [
   {
     q: 'What is the best mouth tape for sleeping?',
-    a: 'There is not one best mouth tape. Choose by shape: a strip over the lips, a strip around the lips, or a vented strip. Then check whether the listing is tagged for a beard or a CPAP mask, and whether you can already breathe through your nose while awake. This hub does not rank a winner, and this site has not tested the products. The 2026 buying guide walks through the same designs in a choose-by-situation order.',
+    a: 'There is not one best mouth tape. Choose by shape: a strip over the lips, a strip around the lips, or a vented strip. Then check whether the listing is tagged for a beard or a CPAP mask, and whether you can already breathe through your nose while awake. This hub does not rank a winner, and this site has not tested the products. The beard, skin and hold buying guide on this site walks through the same designs in a choose-by-situation order.',
   },
   {
     q: 'What is the best mouth tape for CPAP?',
@@ -26,6 +26,18 @@ const FAQS = [
   {
     q: 'Can mouth tape stop snoring?',
     a: 'If the aim is quieter snoring, start with the nose, not the tape. NHS advice, followed in the mouth tape vs nasal strips guide, lists a chin strap or a vestibular shield if your mouth falls open, and a nasal strip or dilator if the nose is blocked. Mouth tape has limited published evidence. It is not a snoring cure.',
+  },
+  {
+    q: 'Does mouth taping help with insomnia or sleep anxiety?',
+    a: 'This site has not tested that. Mouth tape is not a treatment for insomnia or anxiety. The sleep hygiene and sleep anxiety guides on this site cover habits separately.',
+  },
+  {
+    q: 'How long does it take to get used to mouth taping?',
+    a: 'This site has not measured an adaptation period. Only try it when you can breathe through your nose while awake, and stop if it feels wrong.',
+  },
+  {
+    q: 'What is the best mouth tape for side sleepers?',
+    a: 'Dream Recovery is listed for side sleepers and sensitive skin. That is a label, not a hold test. This site has not tested whether it stays on. There is a separate mouth-tape guide for side sleepers on this site.',
   },
 ];
 
@@ -122,6 +134,7 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
           </p>
         </section>
       </div>
+      <Suspense fallback={<div className="container py-8 text-sm text-muted-foreground">Loading the comparison.</div>}>{children}</Suspense>
       <div className="container max-w-3xl pb-10">
         <section className="border-t pt-8">
           <h2 className="text-2xl font-semibold tracking-tight">Questions people ask</h2>
@@ -135,7 +148,6 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
           </div>
         </section>
       </div>
-      <Suspense fallback={<div className="container py-8 text-sm text-muted-foreground">Loading the comparison.</div>}>{children}</Suspense>
       <JsonLd data={faqJsonLd(FAQS)} />
     </>
   );

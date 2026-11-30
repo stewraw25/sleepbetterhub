@@ -3,7 +3,8 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Button } from '@/components/ui/button';
+import { Button, buttonVariants } from '@/components/ui/button';
+import { cn } from '@/lib/utils';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Progress } from '@/components/ui/progress';
 import { Badge } from '@/components/ui/badge';
@@ -201,11 +202,11 @@ export default function QuizClient() {
                 <p className="mt-3 text-sm text-muted-foreground line-clamp-2">{product.description}</p>
 
                 <div className="mt-4 flex gap-3">
-                  <Link href={`/reviews/${product.slug}`}>
-                    <Button variant="outline">Read notes</Button>
+                  <Link href={`/reviews/${product.slug}`} className={cn(buttonVariants({ variant: 'outline' }))}>
+                    Read notes
                   </Link>
-                  <a href={getInternalAffiliateLink(product.slug)} target="_blank" rel={SPONSORED_REL}>
-                    <Button>{productShopLabel(product)}</Button>
+                  <a href={getInternalAffiliateLink(product.slug)} target="_blank" rel={SPONSORED_REL} className={cn(buttonVariants())}>
+                    {productShopLabel(product)}
                   </a>
                 </div>
               </div>
@@ -217,13 +218,13 @@ export default function QuizClient() {
           <Button variant="outline" onClick={resetQuiz} className="gap-2">
             <RotateCcw className="h-4 w-4" /> Retake Quiz
           </Button>
-          <Link href="/mouth-tape">
-            <Button variant="ghost">Browse All Options →</Button>
+          <Link href="/mouth-tape" className={cn(buttonVariants({ variant: 'ghost' }))}>
+            Browse All Options →
           </Link>
         </div>
 
         <p className="text-center text-xs text-muted-foreground mt-8 max-w-lg mx-auto">
-          Affiliate disclosure: Amazon buttons use our Associates tag. Brand-site buttons earn a commission only when an affiliate code is configured. These suggestions are not medical advice. Read the safety notes on each review before you buy.
+          Affiliate disclosure: Amazon buttons use our Associates tag. Brand-site buttons are labelled as affiliate links only when a code is configured. These suggestions are not medical advice. Read the safety notes on each product page before you buy.
         </p>
       </div>
     );

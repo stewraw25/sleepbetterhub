@@ -1,7 +1,8 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { Check, X, ArrowLeft, Thermometer, Moon, Users, Zap, AlertCircle } from 'lucide-react';
-import { Button } from '@/components/ui/button';
+import { buttonVariants } from '@/components/ui/button';
+import { cn } from '@/lib/utils';
 import { Badge } from '@/components/ui/badge';
 import { Separator } from '@/components/ui/separator';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
@@ -295,9 +296,9 @@ export default function EightSleepPod6Review() {
                   href={affiliateLink}
                   target="_blank"
                   rel={SPONSORED_REL}
-                  className="mt-5 block"
+                  className={cn(buttonVariants({ size: 'lg' }), 'mt-5 w-full text-base h-12')}
                 >
-                  <Button size="lg" className="w-full text-base h-12">Shop Eight Sleep UK</Button>
+                  Shop Eight Sleep UK
                 </a>
                 <p className="text-xs text-center text-muted-foreground mt-2.5">
                   Brand-site link. No affiliate code is attached yet.
@@ -366,12 +367,13 @@ export default function EightSleepPod6Review() {
               <p className="text-xs text-muted-foreground mt-2 mb-3">
                 Purpose-built bed frame for Pod 4/5/6. Optimised airflow for the cooling system.
               </p>
-              <a 
+              <a
                 href={getInternalAffiliateLink('eight-sleep-base')}
                 target="_blank"
                 rel={SPONSORED_REL}
+                className={cn(buttonVariants({ variant: 'outline', size: 'sm' }), 'w-full')}
               >
-                <Button variant="outline" size="sm" className="w-full">Shop Base</Button>
+                Shop Base
               </a>
             </div>
 
@@ -382,12 +384,13 @@ export default function EightSleepPod6Review() {
               <p className="text-xs text-muted-foreground mt-2 mb-3">
                 Temperature-controlled blanket for Pod 5/6. Extends climate control above you.
               </p>
-              <a 
+              <a
                 href={getInternalAffiliateLink('eight-sleep-blanket')}
                 target="_blank"
                 rel={SPONSORED_REL}
+                className={cn(buttonVariants({ variant: 'outline', size: 'sm' }), 'w-full')}
               >
-                <Button variant="outline" size="sm" className="w-full">Shop Blanket</Button>
+                Shop Blanket
               </a>
             </div>
 
@@ -398,12 +401,13 @@ export default function EightSleepPod6Review() {
               <p className="text-xs text-muted-foreground mt-2 mb-3">
                 Temperature control for your pillow. For hot sleepers who need head cooling.
               </p>
-              <a 
+              <a
                 href={getInternalAffiliateLink('eight-sleep-pillow-cover')}
                 target="_blank"
                 rel={SPONSORED_REL}
+                className={cn(buttonVariants({ variant: 'outline', size: 'sm' }), 'w-full')}
               >
-                <Button variant="outline" size="sm" className="w-full">Shop Pillow Cover</Button>
+                Shop Pillow Cover
               </a>
             </div>
           </div>
