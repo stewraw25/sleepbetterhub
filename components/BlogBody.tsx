@@ -1,6 +1,9 @@
 import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { SPONSORED_REL } from '@/lib/affiliates';
+import { ListingNotesTable } from '@/components/ListingNotesTable';
+import type { ListingTableId } from '@/lib/listing-tables';
+import { listingTables } from '@/lib/listing-tables';
 
 function renderInline(text: string) {
   const tokens = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g);
@@ -99,6 +102,16 @@ export function BlogBody({ content }: { content: string }) {
             if (listKind && listKind !== 'ol') flushList();
             listKind = 'ol';
             list.push(numbered[1]);
+            return;
+          }
+
+          const tableMark = line.match(/^\{\{listing-table:([a-z0-9-]+)\}\}$/);
+          if (tableMark) {
+            flushList();
+            const tableId = tableMark[1];
+            if (tableId in listingTables) {
+              nodes.push(<ListingNotesTable key={`table-${nodes.length}`} id={tableId as ListingTableId} />);
+            }
             return;
           }
 

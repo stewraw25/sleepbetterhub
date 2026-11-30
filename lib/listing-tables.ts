@@ -1,0 +1,148 @@
+export type ListingTableRow = {
+  name: string;
+  href: string;
+  price: string;
+  was?: string;
+  note: string;
+};
+
+export type ListingTable = {
+  caption: string;
+  checkedOn: string;
+  rows: ListingTableRow[];
+};
+
+export const listingTables: Record<string, ListingTable> & Record<'sleep-masks' | 'silk-masks' | 'earplugs' | 'white-noise' | 'blackout', ListingTable> = {
+  'sleep-masks': {
+    caption: 'Sleep mask listings already on this site',
+    checkedOn: '21 November 2026',
+    rows: [
+      {
+        name: 'Manta Pro Sleep Mask',
+        href: '/reviews/manta-pro-sleep-mask',
+        price: '£55.20',
+        note: 'In stock. The listing’s point is cups that sit flat against the temple. Sold by MantaSleep.',
+      },
+      {
+        name: 'MyHalos 3D Sleep Mask',
+        href: '/reviews/myhalos-3d-sleep-mask',
+        price: '£9.99',
+        was: '£13.99',
+        note: 'In stock. A short title says cotton 3D; the material field says memory foam. Sold by First Option Products.',
+      },
+      {
+        name: 'Umisleep Side Sleeper Mask',
+        href: '/reviews/umisleep-side-sleeper-mask',
+        price: '£5.12',
+        was: '£7.99',
+        note: 'In stock. The title is written for side sleepers. The materials line lists two different fabrics.',
+      },
+    ],
+  },
+  'silk-masks': {
+    caption: 'Silk sleep mask listings checked for the silk guide',
+    checkedOn: '30 November 2026',
+    rows: [
+      {
+        name: 'Aosun silk sleep mask, black',
+        href: 'https://www.amazon.co.uk/dp/B0C7GPGR19?tag=stewraw25-21',
+        price: '£9.02',
+        was: '£12.99',
+        note: 'In stock. Title says 22-momme 100% pure mulberry silk; the material field lists cotton and silk. Care: hand wash only. Sold by CAITLIN LOUISE LIMITED.',
+      },
+      {
+        name: 'OLESILK sleep mask, navy',
+        href: 'https://www.amazon.co.uk/dp/B07QKSCMGS?tag=stewraw25-21',
+        price: '£12.74',
+        was: '£14.99',
+        note: 'In stock. Material field says silk. A bullet says “19mm premium silk”; that is the listing’s wording. Care: hand wash only. Sold by MZT EU.',
+      },
+      {
+        name: 'Slip silk contour, Lovely Lashes',
+        href: 'https://www.amazon.co.uk/dp/B09CLHKX26?tag=stewraw25-21',
+        price: '£51.00',
+        was: '£62.05',
+        note: 'In stock. “Lovely Lashes” is the product name, not a test. Material field lists cotton, polyurethane, and silk. Care: machine wash. Sold by Discovered Brands.',
+      },
+    ],
+  },
+  earplugs: {
+    caption: 'Earplug listings already on this site',
+    checkedOn: '28 November 2026',
+    rows: [
+      {
+        name: 'Loop Quiet 2',
+        href: '/reviews/loop-quiet-2',
+        price: '£15.95',
+        note: 'In stock, white. The listing says they should not stick out. Reusable.',
+      },
+      {
+        name: 'Alpine SleepDeep',
+        href: '/reviews/alpine-sleepdeep',
+        price: '£12.99',
+        note: 'In stock. Three sizes. The title says side sleeping.',
+      },
+      {
+        name: "Mack's Pillow Soft",
+        href: '/reviews/macks-pillow-soft',
+        price: '£7.95 / 6 pairs',
+        note: 'In stock. Silicone putty; the safety text says cover the ear, do not push it in. The title says 6 pairs; the net content field says 12 pair. Confirm the pack. Sold by Ana Wiz Ltd.',
+      },
+    ],
+  },
+  'white-noise': {
+    caption: 'White noise machine listings checked for the UK guide',
+    checkedOn: '30 November 2026',
+    rows: [
+      {
+        name: 'Hotmoon Cocoon 2',
+        href: 'https://www.amazon.co.uk/dp/B0CJCBHNCJ?tag=stewraw25-21',
+        price: '£24.22',
+        was: '£29.99',
+        note: 'In stock. Title says 40 sounds, dual-speaker, mains power. The power field says corded electric. Sold by DragonSmar-EU.',
+      },
+      {
+        name: 'Color Noise machine',
+        href: 'https://www.amazon.co.uk/dp/B093P2D8SS?tag=stewraw25-21',
+        price: '£18.55',
+        was: '£24.99',
+        note: 'In stock. Title says 25 soothing sounds and a 10-colour night light. The power field says corded electric. Sold by Color Noise. This is not a Dreamegg listing.',
+      },
+      {
+        name: 'Zello white noise machine',
+        href: 'https://www.amazon.co.uk/dp/B098XX32MB?tag=stewraw25-21',
+        price: '£29.98',
+        note: 'In stock. The listing describes 30 sounds, a 7-colour night light, and a rechargeable, battery-powered unit. “Award Winning” in the Amazon title is the seller’s wording, not a prize this site has checked. Sold by Zello Sleep.',
+      },
+    ],
+  },
+  blackout: {
+    caption: 'Blackout curtain listings checked for the UK guide',
+    checkedOn: '30 November 2026',
+    rows: [
+      {
+        name: 'PONY DANCE grey blackout curtains',
+        href: 'https://www.amazon.co.uk/dp/B01CNV25VU?tag=stewraw25-21',
+        price: '£9.23',
+        was: '£12.98',
+        note: 'In stock. Two eyelet panels, each 117 × 137 cm (46 × 54 inch). Sold by RYB HOME EU.',
+      },
+      {
+        name: 'Deconovo black thermal blackout curtains',
+        href: 'https://www.amazon.co.uk/dp/B00VWMGLVM?tag=stewraw25-21',
+        price: '£9.24',
+        was: '£12.97',
+        note: 'In stock. Two panels, each 117 × 138 cm (46 × 54 inch). The page describes the opacity as blackout. Sold by Deconovo-Home.',
+      },
+      {
+        name: 'PONY DANCE white double-layer curtains',
+        href: 'https://www.amazon.co.uk/dp/B07QGF8P8Q?tag=stewraw25-21',
+        price: '£23.52',
+        was: '£30.95',
+        note: 'In stock. Two panels, each 52 × 54 inch. The listing describes a full blackout lining; that is the maker’s claim, not a light test. Sold by RYB HOME EU.',
+      },
+    ],
+  },
+};
+
+export type ListingTableId = keyof typeof listingTables;
