@@ -1453,6 +1453,28 @@ The longer breathing plan is [how to stop mouth breathing at night](/blog/how-to
     seoTitle: 'Best Mouth Tape 2026: Beard, Skin, and Hold',
     seoDescription: 'How to choose mouth tape in the UK without a fake lab score. Beard hold, a lip-surround strip, a vent, and which listings were in stock in November 2026.',
     tags: ['mouth tape', 'sleep strips', 'best of', '2026'],
+    faqs: [
+      {
+        q: 'What is the best mouth tape in 2026?',
+        a: 'This page does not rank a winner and does not use a lab score. Choose by shape: a strip over the lips, a strip around the lips, or a vented strip. Then check whether the listing is tagged for a beard or a CPAP mask, and whether you can already breathe through your nose while awake.',
+      },
+      {
+        q: 'What is the best mouth tape for a beard?',
+        a: 'Hostage Tape and SomniFix are the listings tagged for beards on this site. That is a label, not a hold test. On 21 November 2026, Hostage Tape’s Amazon title said “for Women” while the bullets still talked about facial hair, so read both before you buy.',
+      },
+      {
+        q: 'Can I use mouth tape with a CPAP mask?',
+        a: 'Some listings say they are PAP-friendly or designed to work with a CPAP mask. Those are the makers’ claims. This site has not tested tape with a CPAP mask. Ask the clinician who prescribed the mask before you add a strip.',
+      },
+      {
+        q: 'Is mouth tape a treatment for sleep apnoea?',
+        a: 'No. Mouth tape does not treat sleep apnoea, insomnia, or a blocked nose. If you cannot breathe through your nose, or you have untreated sleep apnoea, do not use it unless a clinician who knows your case has said otherwise. Snoring with pauses, choking, or daytime sleepiness belongs with a GP.',
+      },
+      {
+        q: 'Which UK mouth tape listings were in stock?',
+        a: 'On 21 November 2026, the Hostage Tape and MyoTape Amazon buttons used on this page were in stock at the prices shown in the guide. SomniFix’s Amazon UK listing was still unavailable, so that button goes to the brand site and is not commissioned. Confirm the buy box before you pay.',
+      },
+    ],
   },
   {
     slug: 'mouth-taping-benefits-risks',
@@ -1502,6 +1524,24 @@ If you have any diagnosed sleep disorder, talk to your doctor or sleep specialis
     seoTitle: 'Mouth Taping: Benefits and Risks',
     seoDescription: 'What mouth taping is used for, who should avoid it, and the limits of what this site has checked. Not a lab test and not medical advice.',
     tags: ['safety', 'science', 'mouth breathing', 'risks'],
+    faqs: [
+      {
+        q: 'Does mouth taping work?',
+        a: 'This site has not reviewed the trials and does not list benefits as results it measured. People use mouth tape to keep the lips together so they breathe through the nose. That is a description of the product, not a proven outcome here.',
+      },
+      {
+        q: 'What are the risks of mouth taping?',
+        a: 'The main avoidable risk is using a strip when you cannot breathe comfortably through your nose, including during a cold or a blocked nose. Do not use it for untreated sleep apnoea unless a clinician who knows your case has said otherwise. Take it off if you feel anxious, blocked, or short of breath.',
+      },
+      {
+        q: 'Who should not use mouth tape?',
+        a: 'Anyone who cannot nose-breathe while awake, anyone with untreated sleep apnoea or another breathing disorder unless a clinician has agreed, and children, unless a product is expressly made for that. This site does not recommend mouth tape for children.',
+      },
+      {
+        q: 'Is mouth tape safe?',
+        a: 'It is not automatically safe, and it is not automatically unsafe. There is a standalone safety guide on this site that covers who should avoid it and what to check first. This page is not medical advice.',
+      },
+    ],
   },
   {
     slug: 'how-to-stop-mouth-breathing-at-night',
@@ -1549,6 +1589,24 @@ Mouth taping is training wheels. The goal is to not need them forever.` ,
     seoTitle: 'Stop Mouth Breathing at Night',
     seoDescription: 'Steps people try when they want to breathe through the nose at night, including nasal hygiene and when not to use tape. Not a reader trial.',
     tags: ['mouth breathing', 'nasal breathing', 'guide', 'habit change'],
+    faqs: [
+      {
+        q: 'How can I stop mouth breathing at night?',
+        a: 'Start with the nose, not with tape. If you cannot breathe through your nose while awake, do not use mouth tape. A nasal strip or dilator, or a GP visit if snoring comes with pauses, is the first step. This page is a set of steps people try, not a reader trial.',
+      },
+      {
+        q: 'Will mouth tape stop mouth breathing?',
+        a: 'A strip can hold the lips together. It does not treat the reason the mouth falls open, and it is not safe if the nose is blocked. Read the safety notes before you try one.',
+      },
+      {
+        q: 'When should I see a GP about mouth breathing?',
+        a: 'If snoring comes with pauses, choking, or daytime sleepiness, or if you cannot clear a blocked nose, speak to a GP. Those symptoms can be a sign of sleep apnoea. Tape will not diagnose it and will not treat it.',
+      },
+      {
+        q: 'Can children follow this 30-day plan?',
+        a: 'No. The listings and the tape notes on this site are for adults. Do not use adult mouth tape on a child.',
+      },
+    ],
   },
   {
     slug: 'sleep-hygiene-2026',
@@ -1596,6 +1654,24 @@ Start with the first group for two weeks before adding gadgets. This site has no
     seoTitle: 'Sleep Hygiene Checklist',
     seoDescription: 'A checklist of sleep habits often discussed for insomnia, and when to speak to a GP. This site has not ranked them in a lab.',
     tags: ['sleep hygiene', 'evidence-based', 'checklist'],
+    faqs: [
+      {
+        q: 'What is sleep hygiene?',
+        a: 'It is a set of habits often discussed for insomnia: a regular schedule, a dark, quiet, cool room, and a wind-down that does not start with a bright phone in bed. NHS Every Mind Matters describes that environment. This site has not ranked the habits in a lab.',
+      },
+      {
+        q: 'Does sleep hygiene treat insomnia?',
+        a: 'A checklist is not a treatment for insomnia. If you have been awake for hours most nights, or you are exhausted in the day, the NHS insomnia pages and a GP are the next step.',
+      },
+      {
+        q: 'What should I do if I cannot fall asleep?',
+        a: 'NHS Every Mind Matters says it is better to get up and do something relaxing in low light than to lie there getting more frustrated, then go back to bed when you feel sleepy.',
+      },
+      {
+        q: 'Do I need supplements for sleep hygiene?',
+        a: 'No. Supplements are a separate choice, with their own safety notes, and they are not part of the checklist on this page. They are not a treatment for insomnia. Speak to a GP or pharmacist before you take one.',
+      },
+    ],
   },
   {
     slug: 'how-to-fall-asleep-fast-naturally',
@@ -1645,6 +1721,24 @@ This is not medical advice. If you have chronic insomnia or anxiety affecting sl
     seoTitle: 'How to Fall Asleep Faster',
     seoDescription: 'Ways people try to fall asleep faster without pills: schedule, light, temperature, and when to speak to a GP. Not a lab test.',
     tags: ['insomnia', 'how to fall asleep fast', 'sleep anxiety', 'natural remedies'],
+    faqs: [
+      {
+        q: 'How can I fall asleep faster without pills?',
+        a: 'The usual starting points are a regular schedule, a darker and cooler room, and a wind-down without a bright phone in bed, as set out by NHS Every Mind Matters and The Sleep Charity. This page is not a lab test and not a treatment for insomnia.',
+      },
+      {
+        q: 'What if I am still awake after 20 minutes?',
+        a: 'NHS Every Mind Matters says it is better to get up and do something relaxing in low light than to lie there getting more frustrated, then go back to bed when you feel sleepy.',
+      },
+      {
+        q: 'Will a sleep mask or earplugs help me fall asleep faster?',
+        a: 'They can block leftover light or reduce noise after you have already darkened and quietened the room. They are not a treatment for insomnia. There are separate guides on this site for masks and earplugs.',
+      },
+      {
+        q: 'When should I speak to a GP?',
+        a: 'If you have been awake for hours most nights, you are exhausted in the day, or snoring comes with pauses, choking, or daytime sleepiness, speak to a GP. This page is not medical advice.',
+      },
+    ],
   },
   {
     slug: 'sleep-anxiety-remedies',
@@ -1688,6 +1782,24 @@ Always consult a healthcare professional for persistent insomnia or anxiety diso
     seoTitle: 'Sleep Anxiety Remedies',
     seoDescription: 'Notes on sleep anxiety and orthosomnia: routines, when to ask about CBT-I, and tools that are not a treatment.',
     tags: ['sleep anxiety', 'insomnia', 'orthosomnia', 'CBT-I', 'anxiety remedies'],
+    faqs: [
+      {
+        q: 'What helps sleep anxiety?',
+        a: 'This site does not offer a treatment or a ranked list of remedies. A regular wind-down and a darker, quieter room are the usual first steps. If anxiety or insomnia is getting in the way of the day, speak to a GP. Some people are referred for CBT-I, which is a structured treatment, not a product.',
+      },
+      {
+        q: 'What is orthosomnia?',
+        a: 'It is a word used for anxiety about sleep-tracker numbers. This site does not say which number to chase. A tracker is not a diagnosis.',
+      },
+      {
+        q: 'Can mouth tape or a supplement treat sleep anxiety?',
+        a: 'No. Mouth tape is not a treatment for anxiety or insomnia. Supplements are not a treatment either. Speak to a GP or pharmacist before you take a supplement.',
+      },
+      {
+        q: 'When should I see a GP about sleep anxiety?',
+        a: 'If you are anxious in bed most nights, you are exhausted in the day, or low mood is part of the picture, speak to a GP. This page is not medical advice.',
+      },
+    ],
   },
   {
     slug: 'sleep-supplements-stack-2026',
@@ -1719,6 +1831,24 @@ The notes on this site are [Magnesium Glycinate](/reviews/magnesium-glycinate-sl
     seoTitle: 'Magnesium, Theanine, Apigenin',
     seoDescription: 'Notes on magnesium, L-theanine, and apigenin as they are sold. Not a dose chart from this site, and not a lab test.',
     tags: ['supplements', 'magnesium', 'l-theanine', 'apigenin', 'natural sleep aids'],
+    faqs: [
+      {
+        q: 'What is a sleep supplement stack?',
+        a: 'On this site it only means notes on magnesium, L-theanine, and apigenin as they are sold. This is not a dose chart, not a lab test, and not a recommendation to take them together.',
+      },
+      {
+        q: 'Do magnesium, L-theanine, or apigenin treat insomnia?',
+        a: 'This site does not make that claim, has not reviewed the trials as a reason to take them, and does not say they treat insomnia. Speak to a GP or pharmacist before you take a supplement, especially if you already take medicine.',
+      },
+      {
+        q: 'What dose should I take?',
+        a: 'This site does not set a dose or a time of day. Read the milligrams on the label and follow the pack, or ask a pharmacist. Confirm you have the same product and strength as the listing you are looking at.',
+      },
+      {
+        q: 'Are the listings on this site a review?',
+        a: 'No. They are buying notes with dated Amazon UK prices. This site has not tested the products and does not publish a star rating.',
+      },
+    ],
   },
   {
     slug: 'mouth-tape-side-sleepers',
@@ -1759,6 +1889,24 @@ Safety notes and the product grid are on the [mouth tape hub](/mouth-tape). The 
     seoTitle: 'Mouth Tape for Side Sleepers',
     seoDescription: 'How side sleeping affects mouth tape, which designs suit a beard or a vent, and which UK listings were in stock in November 2026.',
     tags: ['mouth tape', 'side sleepers', 'CPAP', 'best of 2026'],
+    faqs: [
+      {
+        q: 'What is the best mouth tape for side sleepers?',
+        a: 'This page does not rank a winner. Side sleeping can peel a strip at the edge that is on the pillow. Choose a design you can still breathe through the nose with, and read the safety notes. Dream Recovery is listed for side sleepers; that is a label, not a wear test.',
+      },
+      {
+        q: 'Can I use mouth tape on my side with a CPAP mask?',
+        a: 'Some listings are tagged for CPAP users or for side sleepers. Those are the makers’ claims. This site has not tested tape with a CPAP mask, or on a side sleeper. Ask the clinician who prescribed the mask before you add a strip.',
+      },
+      {
+        q: 'Is mouth tape safe if I sleep on my side?',
+        a: 'The safety rules are the same as for any sleeper. Do not use it if you cannot breathe through your nose, or if you have untreated sleep apnoea, unless a clinician who knows your case has said otherwise.',
+      },
+      {
+        q: 'Will a beard stop mouth tape working on my side?',
+        a: 'Hostage Tape and SomniFix are tagged for beards. That is a label, not a hold test, and side sleeping is a separate pressure on the edge of the strip. Read both the beard note and the safety notes.',
+      },
+    ],
   },
   {
     slug: 'sleep-trackers-what-they-mean',
@@ -1804,6 +1952,24 @@ Data is powerful — when you use it the right way.`,
     seoTitle: 'How to Read a Sleep Tracker',
     seoDescription: 'What sleep-tracker numbers are called, including readiness, stages, and HRV. This site does not say which number to chase.',
     tags: ['sleep tracking', 'oura', 'HRV', 'sleep data', 'recovery'],
+    faqs: [
+      {
+        q: 'What do sleep tracker stages actually mean?',
+        a: 'They are the labels the device gives to parts of the night, such as light, deep, or REM. This site does not say which number to chase, and it has not checked a tracker against a sleep clinic.',
+      },
+      {
+        q: 'Should I worry about a low readiness or HRV score?',
+        a: 'A score is not a diagnosis. If you feel unwell, or you are exhausted in the day, speak to a GP rather than chasing the number. Anxiety about tracker scores has its own name, orthosomnia, and is covered on the sleep anxiety page.',
+      },
+      {
+        q: 'Is a sleep tracker a medical device on this site?',
+        a: 'The notes on this site are buying and reading notes, not a clinical reading. Follow the maker’s instructions, and do not treat a ring or a watch as a substitute for medical care.',
+      },
+      {
+        q: 'Which sleep tracker is best?',
+        a: 'This site does not rank a winner and has not tested the devices it lists.',
+      },
+    ],
   },
   {
     slug: 'mouth-taping-mistakes-2026',
@@ -1851,6 +2017,24 @@ Always follow the safety guidelines on every product page and consult a doctor i
     seoTitle: 'Mouth Taping Mistakes',
     seoDescription: 'Problems people run into with mouth tape, including a blocked nose and a strip that feels too wide. Not a failure-rate study.',
     tags: ['mouth tape', 'common mistakes', 'how to use mouth tape', 'sleep tips'],
+    faqs: [
+      {
+        q: 'What is the most common mouth taping mistake?',
+        a: 'Using a strip when you cannot breathe comfortably through your nose, including during a cold or a blocked nose. That is the first thing to check, before the brand or the shape.',
+      },
+      {
+        q: 'What if the strip feels too wide or will not stay on?',
+        a: 'Different designs sit over the lips, around them, or have a vent. A poor fit is a reason to stop and check the instructions, not to add a second strip. This page is not a failure-rate study.',
+      },
+      {
+        q: 'Can I use mouth tape after drinking alcohol?',
+        a: 'This site’s safety notes say not to combine tape with a night when you are already congested, and to only try it if you can nose-breathe while awake. If alcohol has made you drowsy or congested, do not add a strip.',
+      },
+      {
+        q: 'When should I take the tape off?',
+        a: 'Take it off at once if you feel anxious, blocked, or short of breath. Keep a way to remove it quickly, and do not use it if you cannot take it off yourself.',
+      },
+    ],
   },
   {
     slug: 'nasal-breathing-global-benefits',
@@ -1905,6 +2089,24 @@ Nasal breathing is one of the highest-ROI, lowest-cost upgrades you can make to 
     seoTitle: 'Nasal Breathing for Sleep',
     seoDescription: 'Notes on nasal breathing at night and the strips and tape listed on this site. Not a research review and not a measured result.',
     tags: ['nasal breathing', 'mouth breathing', 'global sleep', 'sleep quality'],
+    faqs: [
+      {
+        q: 'Why does nasal breathing at night matter?',
+        a: 'This page is a set of notes, not a research review and not a measured result. If the mouth falls open, the NHS pages followed on this site list a chin strap or a vestibular shield, and a nasal strip or dilator if the nose is blocked.',
+      },
+      {
+        q: 'Will mouth tape force nasal breathing?',
+        a: 'A strip can hold the lips together only if you can already breathe through your nose. It is not a treatment, and it is not safe if the nose is blocked.',
+      },
+      {
+        q: 'Do nasal strips help mouth breathing?',
+        a: 'Nasal strips and dilators are for a blocked or narrow nose. They are not a treatment for sleep apnoea. This site has not tested them.',
+      },
+      {
+        q: 'When should I see a GP?',
+        a: 'If snoring comes with pauses, choking, or daytime sleepiness, or you cannot breathe through your nose, speak to a GP. This page is not medical advice.',
+      },
+    ],
   },
   {
     slug: 'hot-sleepers-temperature-solutions',
@@ -1951,6 +2153,24 @@ Track it for a week — your sleep tracker will likely show more deep sleep on c
     seoTitle: 'Guide for Hot Sleepers',
     seoDescription: 'Notes for people who wake up hot: room temperature, bedding, and the Eight Sleep Pod page. Not a ranking of fixes.',
     tags: ['hot sleeper', 'temperature', 'night sweats', 'cooling', 'sleep quality'],
+    faqs: [
+      {
+        q: 'What bedroom temperature is best if I am a hot sleeper?',
+        a: 'The Sleep Charity puts a good bedroom at about 16 to 18°C and says a room over 24°C is likely to make you restless. This site has not run a temperature test. A lower tog, or a cotton sheet, is the usual bedding change in a warm room.',
+      },
+      {
+        q: 'What tog duvet should a hot sleeper buy?',
+        a: 'A light one. Which?’s summer band is 1 to 4 tog, and the usual light shop weight is 4.5 tog. Fix the room as well. A thick duvet in a hot room will still wake you. There is a separate tog guide on this site.',
+      },
+      {
+        q: 'Will a cooling sleep mask or Eight Sleep fix night sweats?',
+        a: 'A mask only changes what sits on your face. The Eight Sleep page is a product note, not a test. If night sweats are new, severe, or you are unwell, speak to a GP. A product is not a diagnosis.',
+      },
+      {
+        q: 'When should I see a GP about waking hot?',
+        a: 'If night sweats are new, severe, or you are unwell, speak to a GP. This page is not medical advice.',
+      },
+    ],
   },
   {
     slug: 'sleep-myths-debunked-2026',
@@ -1990,6 +2210,24 @@ Use our [Sleep Hygiene Checklist](/blog/sleep-hygiene-2026) as your north star.`
     seoTitle: 'Sleep Myths Worth Ignoring',
     seoDescription: 'Common sleep advice this site treats as oversimplified, and what to check instead. Not a new set of lab results.',
     tags: ['sleep myths', 'evidence-based', 'sleep tips', 'debunked'],
+    faqs: [
+      {
+        q: 'What sleep advice can I ignore?',
+        a: 'This page treats some common advice as oversimplified. It is not a new set of lab results, and it is not a reason to ignore a GP. If a problem lasts, use the NHS pages and a clinician, not a list of myths.',
+      },
+      {
+        q: 'Do I need eight hours exactly?',
+        a: 'This site does not set a number of hours that suits everyone. If you are exhausted in the day, or you are awake for hours most nights, speak to a GP rather than chasing a exact total.',
+      },
+      {
+        q: 'Is a sleep tracker enough to know if I sleep well?',
+        a: 'No. A tracker is not a diagnosis. The tracker guide on this site explains the labels devices use, and does not say which number to chase.',
+      },
+      {
+        q: 'Can a supplement or mouth tape replace good sleep habits?',
+        a: 'No. Neither is a treatment for insomnia. Start with the room, the schedule, and, if needed, a GP.',
+      },
+    ],
   },
   {
     slug: 'building-sleep-habits-that-stick',
@@ -2034,5 +2272,23 @@ Start ridiculously small. One consistent wake time for 14 days will move the nee
     seoTitle: 'Sleep Habits That Stick',
     seoDescription: 'Ideas for a sleep schedule around travel, children, and shift work. This site has not tested whether they stick.',
     tags: ['sleep habits', 'consistency', 'routine', 'jet lag', 'shift work'],
+    faqs: [
+      {
+        q: 'How do I keep a sleep routine when I travel or have children?',
+        a: 'Keep a regular get-up time as far as you can, and repeat a short wind-down in the new place. This site has not tested whether those ideas stick. A routine is not a treatment for insomnia or jet lag.',
+      },
+      {
+        q: 'What should shift workers do?',
+        a: 'The Sleep Charity names shift workers who are trying to sleep in daylight as a reason for an eye mask, after the room is as dark as the curtains allow. Darken the room first, then add a mask if light is still a problem. This is not a work-roster plan, and it is not medical advice.',
+      },
+      {
+        q: 'Will a sleep mask or earplugs help a routine stick?',
+        a: 'They can block leftover light or reduce noise. They do not make a routine stick, and adult plugs or an adult mask should not be used on a baby.',
+      },
+      {
+        q: 'When should I speak to a GP?',
+        a: 'If sleep problems last, if you snore with pauses, choking, or daytime sleepiness, or if low mood or anxiety is part of the picture, speak to a GP.',
+      },
+    ],
   },
 ];
