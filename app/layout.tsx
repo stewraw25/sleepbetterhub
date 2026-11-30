@@ -4,7 +4,6 @@ import './globals.css';
 import { Navbar } from '@/components/Navbar';
 import { Footer } from '@/components/Footer';
 import { ThemeProvider } from '@/components/ThemeProvider';
-import { Toaster } from 'sonner';
 import { JsonLd } from '@/components/JsonLd';
 import { AIChatLoader } from '@/components/AIChatLoader';
 import { getSiteUrl, SITE_NAME } from '@/lib/site';
@@ -12,7 +11,8 @@ import { getSiteUrl, SITE_NAME } from '@/lib/site';
 const geistSans = Geist({
   variable: '--font-geist-sans',
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
+  weight: ['400', '500', '600'],
+  display: 'swap',
 });
 
 const siteUrl = getSiteUrl();
@@ -60,7 +60,6 @@ export default function RootLayout({
           <Navbar />
           <main className="flex-1">{children}</main>
           <Footer />
-          <Toaster position="top-center" richColors closeButton />
         </ThemeProvider>
 
         <JsonLd
