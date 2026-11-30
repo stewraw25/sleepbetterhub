@@ -6,9 +6,9 @@ export const round9Posts: BlogPost[] = [
     title: 'How Much Sleep Do I Need?',
     excerpt:
       'NHS Every Mind Matters says most healthy adults need around 7 to 9 hours a night, and that how you feel in the day is a useful check. This is not a personal target, and it is not a treatment guide.',
-    content: `This page has no shop buttons. It sets out what two public pages actually say about how much sleep adults need. It is not a sleep test, and it is not medical advice.
+    content: `NHS Every Mind Matters and the NHS insomnia page both say most healthy adults need around 7 to 9 hours, and that how you feel in the day matters. This page sets out those figures, and a different HSE range, without inventing a third target. It is not a sleep test, and it is not a guide to teenage sleep — that is [sleep for teenagers](/blog/teen-sleep).
 
-The picture at the top is a dim bedroom. It is not evidence that anyone on this site slept for a set number of hours.
+This page has no shop buttons, and it is not medical advice.
 
 ## How much sleep do adults need?
 
@@ -69,9 +69,9 @@ This is not medical advice. If sleep problems last, speak to a GP.`,
     title: 'Caffeine and Sleep: What NHS Pages Actually Say',
     excerpt:
       'NHS pages agree that caffeine can make it harder to sleep, but they do not all give the same cut-off. This guide attributes those figures and does not invent a third rule. It is not a treatment for insomnia.',
-    content: `This page has no shop buttons. It is a reading of NHS pages that mention caffeine, tea, coffee and sleep. It is not a lab test, and it is not medical advice.
+    content: `NHS pages agree caffeine can make it harder to sleep, but they do not all give the same cut-off. This page attributes those figures and does not invent a third rule. It is about tea, coffee and other caffeine, not about alcohol — that has its own note: [alcohol and sleep](/blog/alcohol-and-sleep).
 
-The picture at the top is a dim bedroom. It is not a photograph of a mug, and it is not evidence that this site timed anyone’s last cup.
+This page has no shop buttons, and it is not medical advice.
 
 ## Why the cut-off is not one number
 
@@ -117,7 +117,7 @@ This is not medical advice.`,
       },
       {
         q: 'Does alcohol help you sleep?',
-        a: 'NHS pages say it can make you feel sleepy at first, but can lead to poorer or less deep sleep later in the night. This site does not recommend alcohol as a sleep aid.',
+        a: 'The dedicated note is [alcohol and sleep](/blog/alcohol-and-sleep). NHS pages say it can make you feel sleepy at first, but can lead to poorer or less deep sleep later in the night. This site does not recommend alcohol as a sleep aid.',
       },
       {
         q: 'Is this a treatment for insomnia?',
@@ -130,9 +130,9 @@ This is not medical advice.`,
     title: 'Jet Lag: What the NHS Page Actually Says',
     excerpt:
       'The NHS says jet lag usually improves within a few days, that medicines are not usually needed, and that melatonin tablets are not recommended on the NHS for jet lag. A sleep mask is not a treatment. This is not medical advice.',
-    content: `This page has no shop buttons at the top. It is a reading of the [NHS jet lag page](https://www.nhs.uk/conditions/jet-lag/), opened on 30 November 2026 (the page said it was last reviewed on 31 May 2023, with a next review due on 31 May 2026). It is not a travel clinic, and it is not medical advice.
+    content: `The NHS jet lag page, opened on 30 November 2026 (it said it was last reviewed on 31 May 2023, with a next review due on 31 May 2026), says jet lag usually improves within a few days, that medicines are not usually needed, and that melatonin tablets are not recommended on the NHS for jet lag. A sleep mask is not a treatment. This is not a travel clinic.
 
-The picture at the top is a dim bedroom. It is not a photograph of a cabin, and it is not evidence that this site timed a flight.
+This page has no shop buttons at the top, and it is not medical advice. The source is the [NHS jet lag page](https://www.nhs.uk/conditions/jet-lag/).
 
 ## What is jet lag?
 
