@@ -26,7 +26,7 @@ export function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                prefetch={False}
+                prefetch={false}
                 className="text-muted-foreground hover:text-foreground transition-colors"
               >
                 {link.label}
