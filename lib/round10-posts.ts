@@ -6,9 +6,9 @@ export const round10Posts: BlogPost[] = [
     title: 'Napping: What NHS and Sleep Foundation Pages Actually Say',
     excerpt:
       'NHS tiredness advice includes avoiding naps in the day. Other NHS and Sleep Foundation pages give different lengths if a nap is needed. This guide attributes those figures and does not invent a third rule. It is not a treatment.',
-    content: `This page has no shop buttons. It is a reading of public pages about daytime naps. It is not a sleep test, and it is not medical advice.
+    content: `NHS tiredness advice includes avoiding naps in the day. Other NHS and Sleep Foundation pages give different lengths if a nap is needed. This page attributes those figures and does not invent a third rule. A short nap is not the same as [daytime sleep for shift workers](/blog/shift-worker-daytime-sleep).
 
-The picture at the top is a dim bedroom. It is not a photograph of someone napping, and it is not evidence that this site timed a nap.
+This page has no shop buttons, and it is not medical advice.
 
 ## What the NHS pages say
 
@@ -65,9 +65,9 @@ This is not medical advice.`,
     title: 'Sleep and Screens: What NHS Pages Say About Phones and Blue Light',
     excerpt:
       'NHS Every Mind Matters says to try not to use phones, tablets or computers for an hour before bed, because the blue light from screens can make it harder to fall asleep. This is not a treatment guide, and this site has not tested a filter.',
-    content: `This page has no shop buttons. It is a reading of public pages about screens, phones and sleep. It is not a lab test of blue light, and it is not medical advice.
+    content: `NHS Every Mind Matters says to try not to use phones, tablets or computers for an hour before bed, because the blue light from screens can make it harder to fall asleep. This page sets out that wording, and what a Sleep Foundation page adds about night mode, without treating a filter as a tested fix.
 
-The picture at the top is a dim bedroom. It is not a photograph of a phone, and it is not evidence that this site measured a screen.
+This page has no shop buttons, and it is not medical advice.
 
 ## What the NHS pages say
 
@@ -120,9 +120,9 @@ This is not medical advice. If sleep problems last, speak to a GP.`,
     title: 'Sleep for Teenagers: A Cautious Overview',
     excerpt:
       'NHS pages for young people say most teenagers need more sleep than adults, but they do not all give the same number of hours. This overview attributes those figures and is not a treatment guide.',
-    content: `This page has no shop buttons. It is a cautious overview of public NHS and Sleep Foundation pages about teenage sleep. It is not a clinic, and it is not medical advice. It is written for teenagers and for the adults who live with them.
+    content: `NHS pages for young people say most teenagers need more sleep than adults, but they do not all give the same number of hours. This overview attributes those figures. It is not a guide to a younger child’s bedroom — that is [kids’ bedrooms: blackout and night lights](/blog/kids-blackout-and-night-lights). It is written for teenagers and for the adults who live with them.
 
-The picture at the top is a dim bedroom. It is not a photograph of a teenager, and it is not evidence that this site measured anyone’s night.
+This page has no shop buttons, and it is not medical advice.
 
 ## How much sleep do teenagers need?
 
@@ -183,9 +183,9 @@ If you have worries about your sleep that are not covered here, Evelina London s
     title: 'Alcohol and Sleep: What NHS Pages Actually Say',
     excerpt:
       'NHS pages say alcohol can make you feel sleepy at first, but can lead to poorer or less deep sleep later in the night. This site does not recommend alcohol as a sleep aid, and it does not invent a cut-off between disagreeing pages.',
-    content: `This page has no shop buttons. It is a reading of public pages about alcohol and sleep. It is not a lab test, and it is not medical advice.
+    content: `NHS pages say alcohol can make you feel sleepy at first, but can lead to poorer or less deep sleep later in the night. This site does not recommend alcohol as a sleep aid, and it does not invent a cut-off between disagreeing pages. Caffeine is a separate note: [caffeine and sleep](/blog/caffeine-and-sleep).
 
-The picture at the top is a dim bedroom. It is not a photograph of a drink, and it is not evidence that this site timed a last glass.
+This page has no shop buttons, and it is not medical advice.
 
 ## What the NHS pages say
 
@@ -242,9 +242,9 @@ This is not medical advice.`,
     title: 'Exercise and Sleep: What NHS Pages Actually Say',
     excerpt:
       'NHS pages say being active in the day can help, and they advise avoiding exercise in the 4 hours before bed. A UCLH page gives a different, shorter gap for strenuous exercise. This site does not invent a third rule, and this is not a treatment guide.',
-    content: `This page has no shop buttons. It is a reading of public NHS pages about exercise and sleep. It is not a training plan, and it is not medical advice.
+    content: `National NHS pages advise avoiding exercise in the 4 hours before bed, and being active earlier in the day. A UCLH page uses a shorter gap for strenuous exercise. This page attributes those figures and does not invent a third rule. It is not a training plan.
 
-The picture at the top is a dim bedroom. It is not a photograph of a workout, and it is not evidence that this site timed anyone’s last session.
+This page has no shop buttons, and it is not medical advice.
 
 ## What the NHS pages say
 

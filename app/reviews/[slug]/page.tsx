@@ -11,6 +11,7 @@ import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
 import { SafetyAlert } from '@/components/SafetyAlert';
 import { SupplementCaution } from '@/components/SupplementCaution';
 import { getProductBySlug, allProducts, categoryLabels } from '@/lib/products';
+import { reviewPriceNote, reviewAudience } from '@/lib/review-notes';
 import { getInternalAffiliateLink, productShopLabel, SPONSORED_REL } from '@/lib/affiliates';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
@@ -61,6 +62,9 @@ export default async function ProductReviewPage({ params }: Props) {
     notFound();
   }
 
+  const priceNote = reviewPriceNote(product);
+  const audience = reviewAudience(product);
+
   const related = allProducts
     .filter((p) => p.category === product.category && p.id !== product.id)
     .slice(0, 3);
@@ -110,6 +114,27 @@ export default async function ProductReviewPage({ params }: Props) {
 
             <div className="prose review-prose mt-8 max-w-none">
               <p className="text-lg text-foreground">{product.longDescription}</p>
+              <section className="not-prose my-8">
+                <h2 className="text-2xl font-semibold tracking-tight">Who it&apos;s for / who should skip it</h2>
+                <div className="grid sm:grid-cols-2 gap-4 mt-4">
+                  <div className="rounded-xl border bg-muted/30 p-4">
+                    <h3 className="font-semibold mb-2">Who it&apos;s for</h3>
+                    <ul className="text-sm space-y-1.5 text-muted-foreground">
+                      {audience.whoItsFor.map((item) => (
+                        <li key={item}>• {item}</li>
+                      ))}
+                    </ul>
+                  </div>
+                  <div className="rounded-xl border bg-muted/30 p-4">
+                    <h3 className="font-semibold mb-2">Who should skip it</h3>
+                    <ul className="text-sm space-y-1.5 text-muted-foreground">
+                      {audience.whoShouldSkip.map((item) => (
+                        <li key={item}>• {item}</li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              </section>
               <p className="mt-4 text-sm text-muted-foreground">
                 This listing sits in the{' '}
                 <Link href={categoryPath} className="text-primary underline underline-offset-2">{categoryLabels[product.category]}</Link>
@@ -232,6 +257,7 @@ export default async function ProductReviewPage({ params }: Props) {
               <div className="rounded-2xl border bg-card p-6">
                 <div className="text-sm uppercase tracking-widest text-muted-foreground">{product.priceValue > 0 ? 'Price when checked' : 'Price'}</div>
                 <div className={`${product.price.length > 18 ? 'text-2xl' : 'text-4xl'} font-semibold tabular-nums mt-1 tracking-tighter`}>{product.price}</div>
+                <p className="mt-2 text-xs text-muted-foreground">{priceNote}</p>
 
                 <a
                   href={getInternalAffiliateLink(product.slug)}
@@ -257,7 +283,7 @@ export default async function ProductReviewPage({ params }: Props) {
 
               {/* Trust note */}
               <div className="text-xs bg-muted/60 border rounded-xl p-4 text-muted-foreground">
-                Prices and stock were checked against the linked shop where we could. This page is an editorial overview, not a medical recommendation.
+                The dated price note above is a snapshot of a page that was opened, or a statement that no dated check is on file. Prices change. This page is a buying note, not a test and not a medical recommendation.
               </div>
 
               <div>

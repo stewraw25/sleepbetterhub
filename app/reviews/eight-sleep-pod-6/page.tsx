@@ -90,11 +90,10 @@ export default function EightSleepPod6Review() {
                     <Check className="h-4 w-4" /> The listing is aimed at you if you...
                   </div>
                   <ul className="text-sm space-y-1.5 text-emerald-900 dark:text-emerald-100">
-                    <li>• Wake up hot or throw off covers at night</li>
-                    <li>• Share a bed with someone who prefers different temperatures</li>
-                    <li>• Want the tracking and automatic adjustments the maker describes, without a wearable</li>
-                    <li>• Want the temperature features the maker describes</li>
-                    <li>• Have tried cheaper cooling solutions without success</li>
+                    <li>• You are comparing a mattress cover that the maker says can heat and cool</li>
+                    <li>• You share a bed and want to read what the listing says about different temperatures on each side</li>
+                    <li>• You want the tracking and automatic adjustments the maker describes, without treating this page as a test of those features</li>
+                    <li>• You have already read the membership, trial, and price notes on this page</li>
                   </ul>
                 </div>
                 <div className="rounded-xl border bg-rose-50 dark:bg-rose-950/30 p-4">
@@ -102,11 +101,10 @@ export default function EightSleepPod6Review() {
                     <X className="h-4 w-4" /> It may be a poor fit if...
                   </div>
                   <ul className="text-sm space-y-1.5 text-rose-900 dark:text-rose-100">
-                    <li>• The price is the main barrier (£2,099 on sale on 30 November 2026, plus membership)</li>
-                    <li>• You already sleep well and are not looking for a heating and cooling cover</li>
-                    <li>• You prefer minimal tech in the bedroom</li>
-                    <li>• Your mattress isn't compatible (check sizing guide)</li>
-                    <li>• You rent and move frequently (setup is involved)</li>
+                    <li>• The price or the Autopilot membership is more than you want to spend (£2,099 on sale on 30 November 2026, plus membership — confirm both on Eight Sleep’s site)</li>
+                    <li>• You do not want a heating and cooling cover, or you would rather start with a cheaper room change such as a different duvet tog</li>
+                    <li>• You have not checked whether your mattress size is compatible on Eight Sleep’s size guide</li>
+                    <li>• You need something you can pack up easily; the listing describes a Cover plus a Hub</li>
                   </ul>
                 </div>
               </div>
