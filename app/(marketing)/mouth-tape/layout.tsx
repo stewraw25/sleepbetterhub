@@ -82,7 +82,8 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
         <section>
           <h2 className="text-2xl font-semibold tracking-tight">Who it may suit, and who should not use it</h2>
           <p className="mt-3 text-muted-foreground">
-            Mouth tape is only worth considering if you can already breathe through your nose while you are awake. It does not treat sleep apnoea, insomnia, or a blocked nose. Do not use it if you cannot breathe through your nose, or if you have untreated sleep apnoea or another breathing disorder, unless a clinician who knows your case has said otherwise. This is not medical advice. The safety notes on each product page repeat this.
+            Mouth tape is only worth considering if you can already breathe through your nose while you are awake. It does not treat sleep apnoea, insomnia, or a blocked nose. Do not use it if you cannot breathe through your nose, or if you have untreated sleep apnoea or another breathing disorder, unless a clinician who knows your case has said otherwise. This is not medical advice. The safety notes on each product page repeat this. There is also a standalone guide:{' '}
+            <Link href="/blog/is-mouth-tape-safe" className="text-primary underline underline-offset-2">is mouth tape safe?</Link>.
           </p>
         </section>
 
