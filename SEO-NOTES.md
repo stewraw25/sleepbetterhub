@@ -2,6 +2,23 @@
 
 Weekly log for Sleep Better Hub (https://sleepmask.tech). Newest week first.
 
+## 30 November 2026 (late evening) — IndexNow, CPAP caution, and IndexNow, CPAP caution, and new bedroom guides
+
+IndexNow: the key file at `https://sleepmask.tech/dd8b3d7c0b16f48912a960da4da3f0af.txt` was already live. The live sitemap (then 86 URLs) was pinged by hand on 30 November 2026; IndexNow returned 200 OK. `GET /api/cron/indexnow` was added, protected with the existing `CRON_SECRET`. A GitHub Action example is in `scripts/indexnow-github-action.yml.example` (the current token cannot push `.github/workflows/`).
+
+SomniFix Amazon UK `B076CQ1NR8` was re-opened later the same evening and was still currently unavailable. The page said we don’t know when or if this item will be back in stock. The shop button still goes to the brand site.
+
+A longer CPAP caution guide was added at `/blog/mouth-tape-with-cpap`, and the CPAP section on `/mouth-tape` was expanded. It tells readers to talk to their sleep clinic or CPAP provider, cites the NHS sleep apnoea page, and does not rank a “best CPAP tape.”
+
+`/blog/best-pillow-for-side-sleepers` already existed, so it was not duplicated. A leftover sentence that said the single adjustable pillow was still unavailable (it had been in stock at £23.18 earlier on 30 November) was corrected.
+
+New guides, with Amazon UK prices read on 30 November 2026 (buy box from `apex-pricetopay-accessibility-label`):
+
+- `/blog/sleep-headphones-uk` — MUSICOZY headband £18.51 (list £21.99, LANZHUO); LC-dolida mask headphones £17.77 (list £25.99, SZHEYE-UK); Soundcore Sleep A20 £72.00 (list £119.99, AnkerDirect UK). All in stock.
+- `/blog/sunrise-alarm-clocks-uk` — Lumie Sunrise Alarm £29.99 (list £49.99); Famgoods £26.34 (list £30.99, BLR GROUP LTD); Dekala £19.19 (list £27.99, Dekala Clocks UK). All in stock. Distinguished from NHS SAD light therapy; no treatment claim.
+- `/blog/weighted-blankets-uk` — safety notes from the Royal Hospital for Children’s sleep page. Silentnight Wellbeing 6.8 kg £50.99 (list £59.99) and 9 kg £41.33 (list £56.99), both sold by Branded_Bedding and in stock. A Silentnight Restore Cooling listing was opened but sold by Amazon Resale, so it was not used as a new-item price.
+- `/blog/hot-water-bottle-vs-electric-blanket` — costs worked from Ofgem’s 26.32p/kWh Direct Debit cap (1 October to 31 December 2026) and Energy Saving Trust’s 2022 0.2 kWh full-kettle figure (about 5.3p at that cap; EST’s own 7p used the 2022 34p rate). Status 40W underblanket £14.99 and Russell Hobbs 60W £24.11, both in stock. Electrical Safety First: do not use a bottle and a blanket together.
+
 ## 30 November 2026 (evening) — 24 and 28 November listings, plus the single adjustable pillow
 
 Amazon UK DP pages, plus SomniFix’s UK shop and Eight Sleep’s UK product page, were re-opened with a headless browser later on 30 November 2026. This set is the dated prices that were 24 or 28 November, and the single Silentnight adjustable pillow (`B0DJW5XZSR`) that had not been re-opened in the earlier 30 November check. Nothing was bought. Buy boxes are from `apex-pricetopay-accessibility-label` on Amazon, or the printed current price on the brand site.

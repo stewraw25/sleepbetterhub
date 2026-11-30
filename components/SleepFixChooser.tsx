@@ -21,6 +21,7 @@ const CHOICES: Choice[] = [
       { href: '/blog/best-sleep-mask-for-side-sleepers', label: 'Sleep masks for side sleepers', note: 'If one eye is on the pillow.' },
       { href: '/blog/blackout-curtains-uk', label: 'Blackout curtains and blinds', note: 'The room comes before a mask.' },
       { href: '/blog/shift-worker-daytime-sleep', label: 'Daytime sleep for shift workers', note: 'When you need the room dark in daylight.' },
+      { href: '/blog/sunrise-alarm-clocks-uk', label: 'Sunrise alarm clocks', note: 'A wake-up light, not a SAD treatment.' },
     ],
   },
   {
@@ -31,6 +32,7 @@ const CHOICES: Choice[] = [
       { href: '/blog/best-earplugs-for-side-sleepers', label: 'Earplugs for side sleepers', note: 'Including how a plug feels on your side.' },
       { href: '/blog/best-earplugs-uk', label: 'Earplugs in the UK', note: 'A wider chooser.' },
       { href: '/blog/white-noise-machines-uk', label: 'White noise machines', note: 'Steady sound, not a medical device claim.' },
+      { href: '/blog/sleep-headphones-uk', label: 'Sleep headphones and sleep buds', note: 'Another way to play a sound, not a treatment.' },
       { href: '/blog/sleeping-with-a-partner-who-snores', label: 'Sleeping next to someone who snores', note: 'For the person listening, not a snoring cure.' },
     ],
   },
@@ -44,6 +46,7 @@ const CHOICES: Choice[] = [
       { href: '/blog/is-mouth-tape-safe', label: 'Is mouth tape safe?', note: 'Who should not use it.' },
       { href: '/blog/mouth-tape-vs-nasal-strips-for-snoring', label: 'Mouth tape vs nasal strips', note: 'Start with the nose if it is blocked.' },
       { href: '/quiz', label: 'Mouth-tape quiz', note: 'A short path through those same cautions.' },
+      { href: '/blog/mouth-tape-with-cpap', label: 'Mouth tape with CPAP', note: 'A caution note: ask your clinic first.' },
     ],
   },
   {
@@ -54,6 +57,8 @@ const CHOICES: Choice[] = [
       { href: '/guides/bedroom-environment', label: 'Bedroom environment', note: 'Darker, quieter, cooler, in one place.' },
       { href: '/blog/best-bedroom-temperature-uk', label: 'Bedroom temperature in the UK', note: 'The Sleep Charity’s 16–18°C guide.' },
       { href: '/blog/what-tog-duvet', label: 'What tog duvet do I need?', note: 'Match the tog to the room.' },
+      { href: '/blog/weighted-blankets-uk', label: 'Weighted blankets', note: 'Safety notes first; not a treatment.' },
+      { href: '/blog/hot-water-bottle-vs-electric-blanket', label: 'Hot water bottle vs electric blanket', note: 'Running costs from Ofgem and Energy Saving Trust figures.' },
       { href: '/blog/blackout-curtains-uk', label: 'Blackout curtains and blinds', note: 'When the window is the light source.' },
     ],
   },

@@ -96,12 +96,12 @@ export const mouthTapeProducts: Product[] = [
       'A 30-night refund on unused strips was listed on 30 November 2026; confirm the current terms',
     ],
     cons: [
-      'The Amazon UK listing (B076CQ1NR8) was still unavailable on 30 November 2026, so the button goes to the brand site',
+      'The Amazon UK listing (B076CQ1NR8) was re-opened later on 30 November 2026 and was still currently unavailable, so the button goes to the brand site',
       'That brand-site click has no affiliate code',
       'This site has not tested hold on a beard, with CPAP, or on sensitive skin',
     ],
     description: 'A vented mouth strip on SomniFix’s UK site. On 30 November 2026 a 30-strip plan was £21, or £16.80 with code SLEEP20 (the page said the code ran through 1 December). Not tested here.',
-    longDescription: 'SomniFix’s UK product page (checked on 30 November 2026) describes SomniFix Mouth Strips as “The Original Mouth Tape”, with a small patented breathing vent in the centre of the strip. The page says the vent is a safety backup if the nose becomes blocked, that the adhesive is medical-grade and hypoallergenic, and that the strip is designed to work with a CPAP mask. Those are the maker’s claims. This site has not tested the strip, has not used it with a CPAP mask, and has not checked the study the brand mentions. On that date the page showed £47.00 at the top, a one-month plan of 30 strips at £21.00, and a sale price of £16.80 with the code SLEEP20, which the page said ran through 1 December. A 30-night refund on unused strips was also listed. Confirm the pack, the price, and the refund terms before you buy. Amazon UK’s listing (B076CQ1NR8) was still unavailable on 30 November 2026, so the shop button goes to the brand site and has no affiliate code.',
+    longDescription: 'SomniFix’s UK product page (checked on 30 November 2026) describes SomniFix Mouth Strips as “The Original Mouth Tape”, with a small patented breathing vent in the centre of the strip. The page says the vent is a safety backup if the nose becomes blocked, that the adhesive is medical-grade and hypoallergenic, and that the strip is designed to work with a CPAP mask. Those are the maker’s claims. This site has not tested the strip, has not used it with a CPAP mask, and has not checked the study the brand mentions. On that date the page showed £47.00 at the top, a one-month plan of 30 strips at £21.00, and a sale price of £16.80 with the code SLEEP20, which the page said ran through 1 December. A 30-night refund on unused strips was also listed. Confirm the pack, the price, and the refund terms before you buy. Amazon UK’s listing (B076CQ1NR8) was re-opened later on 30 November 2026 and was still currently unavailable. The page said we don’t know when or if this item will be back in stock, so the shop button goes to the brand site and has no affiliate code.',
     safetyNotes: [
       'The central vent, if it works as described, does not replace the ability to breathe through your nose.',
       'Do not use mouth tape if you cannot comfortably breathe through your nose while awake.',
@@ -114,7 +114,7 @@ export const mouthTapeProducts: Product[] = [
       'Only try it if you can nose-breathe while awake, and take it off if you feel blocked or short of breath.',
     ],
     affiliateLink: 'https://somnifix.com/en-gb/products/mouth-strips-snoring-sleep-aids',
-    linkNote: 'Goes to SomniFix’s UK shop and has no affiliate code. On 30 November 2026 a 30-strip month plan was £21, or £16.80 with code SLEEP20 (through 1 December). Amazon UK listing B076CQ1NR8 was still unavailable when last checked on 30 November 2026.',
+    linkNote: 'Goes to SomniFix’s UK shop and has no affiliate code. On 30 November 2026 a 30-strip month plan was £21, or £16.80 with code SLEEP20 (through 1 December). Amazon UK listing B076CQ1NR8 was re-opened later on 30 November 2026 and was still currently unavailable.',
     image: '/images/somnifix-tape.jpg',
     seoTitle: 'SomniFix Sleep Strips',
     seoDescription: 'A buying note on SomniFix mouth tape / sleep strips, sold on the brand’s UK site. This page is not a wear test, and this site does not publish a star rating.',
