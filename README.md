@@ -536,7 +536,7 @@ components/
        ```
      - (You can also set `NEXT_PUBLIC_SITE_URL` env var and make layout read it dynamically.)
      - Redeploy.
-   - Submit your sitemap (`https://yourdomain.com/sitemap.xml`) to Google Search Console.
+   - Submit your sitemap (`https://sleepmask.tech/sitemap.xml`) to Google Search Console.
 
 ### Production Checklist (current state)
 - [x] Amazon Associates UK tag `stewraw25-21` wired + real ASINs for top products (see "Amazon Associates (UK) Setup")

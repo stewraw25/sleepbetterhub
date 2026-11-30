@@ -67,6 +67,9 @@ const postHubs: Record<string, HubId> = {
   'sleep-headphones-uk': 'gadgets',
   'sunrise-alarm-clocks-uk': 'gadgets',
   'sleep-guides-for-us-readers': 'guides',
+  'how-much-sleep-do-i-need': 'guides',
+  'caffeine-and-sleep': 'bedroom',
+  'jet-lag-uk': 'guides',
 };
 
 const hubOrder: HubId[] = [

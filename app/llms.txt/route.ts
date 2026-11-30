@@ -33,7 +33,9 @@ export function GET() {
   lines.push(`- [Mouth tape: how to choose and the safety notes](${site}/mouth-tape): comparison of mouth tapes with who should not use them`);
   lines.push(`- [Find a sleep guide](${site}/find): a short chooser that points to existing guides; it does not diagnose a problem or rank a product`);
   lines.push(`- [Sleep product quiz](${site}/quiz): short questions that point to a product type`);
-  lines.push(`- [About and how we research](${site}/about): who writes the site, that products are not tested, the sources cited, update dates, and how shop links are labelled`);
+  lines.push(`- [About](${site}/about): who writes the site, that products are not tested, the sources cited, and how shop links are labelled`);
+  lines.push(`- [How we research](${site}/how-we-research): how listing notes are written, and that this site has not tested products`);
+  lines.push(`- [Editorial policy](${site}/editorial-policy): no invented tests, reviews, prices or credentials, and how corrections are made`);
   lines.push(`- [Bedroom environment](${site}/guides/bedroom-environment): UK guides to a darker, quieter, cooler room`);
   lines.push(`- [Bedroom temperature in the UK](${site}/blog/best-bedroom-temperature-uk): The Sleep Charity’s 16–18°C guide, and when a child’s room is different`);
   lines.push(`- [Daytime sleep for shift workers](${site}/blog/shift-worker-daytime-sleep): darken the room first, then a mask, noise and temperature`);

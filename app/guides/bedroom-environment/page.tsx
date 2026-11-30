@@ -34,6 +34,8 @@ const groups = [
     heading: 'Routines and special cases',
     links: [
       { href: '/blog/sleep-hygiene-2026', label: 'Sleep hygiene checklist' },
+      { href: '/blog/how-much-sleep-do-i-need', label: 'How much sleep do I need?' },
+      { href: '/blog/caffeine-and-sleep', label: 'Caffeine and sleep' },
       { href: '/blog/bedtime-routine-uk', label: 'A simple UK bedtime routine' },
       { href: '/blog/shift-worker-daytime-sleep', label: 'Daytime sleep for shift workers' },
       { href: '/blog/kids-blackout-and-night-lights', label: 'Children’s bedrooms, blackout and night lights' },

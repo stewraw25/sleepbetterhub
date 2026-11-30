@@ -13,6 +13,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/quiz', priority: 0.6, changeFrequency: 'monthly' as const },
     { path: '/find', priority: 0.7, changeFrequency: 'monthly' as const },
     { path: '/about', priority: 0.4, changeFrequency: 'yearly' as const },
+    { path: '/how-we-research', priority: 0.4, changeFrequency: 'yearly' as const },
+    { path: '/editorial-policy', priority: 0.4, changeFrequency: 'yearly' as const },
     { path: '/privacy', priority: 0.3, changeFrequency: 'yearly' as const },
     { path: '/cookies', priority: 0.3, changeFrequency: 'yearly' as const },
     { path: '/terms', priority: 0.3, changeFrequency: 'yearly' as const },
