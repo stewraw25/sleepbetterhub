@@ -2736,6 +2736,12 @@ It cannot rule out a sleep disorder. If you are exhausted in the day, or snoring
 
 It cannot replace the basics on [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) and the [NHS insomnia page](https://www.nhs.uk/conditions/insomnia/): a regular get-up time, a quieter, darker, cooler room, and a wind-down without a bright phone in bed. [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) puts an ideal bedroom at around 16-18°C. Those pages do not tell you to chase a deep-sleep minute count.
 
+## What a clinical sleep test looks like instead
+
+The [NHS sleep apnoea page](https://www.nhs.uk/conditions/sleep-apnoea/) describes the route when a GP thinks you might have sleep apnoea: a referral to a specialist sleep clinic, where you may be given devices that check things like your breathing and heartbeat while you sleep. You usually wear them overnight at home, and sometimes stay in the clinic. The result is based on how often your breathing stops while you sleep, given as an AHI (apnoea–hypopnoea index) score. A consumer ring, watch or mattress cover is not that test, and a good app score does not rule it out.
+
+The same NHS page says to see a GP if your breathing stops and starts while you sleep, you make gasping, snorting or choking noises, or you always feel very tired during the day. It also suggests asking someone to stay with you while you sleep so they can check for the symptoms. That is a person watching, not an app.
+
 ## When the numbers make sleep worse
 
 Some people become more anxious about the score than about the night. That pattern is sometimes called orthosomnia. This site does not diagnose it. If the app is making you more worried, it is reasonable to put the device away and go back to the room and the schedule. That is also covered on the [sleep anxiety](/blog/sleep-anxiety-remedies) page.
