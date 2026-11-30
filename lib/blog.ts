@@ -222,6 +222,21 @@ This is not a work-roster plan, and it is not medical advice. It does not treat 
 
 Caffeine late in a night shift can make it harder to sleep afterwards. That is the same everyday caution already used on the [sleep hygiene](/blog/sleep-hygiene-2026) and [bedtime routine](/blog/bedtime-routine-uk) pages, not a medical protocol.
 
+## What the HSE suggests for shift workers
+
+The Health and Safety Executive has a page of [hints and tips for shift workers](https://www.hse.gov.uk/humanfactors/topics/shift-workers.htm). It says people vary in how they cope with shift work. It also says daytime sleep is usually lighter, shorter and of poorer quality than night-time sleep, and is more often disturbed by warmer temperatures and daytime noise. Points from that page, paraphrased:
+
+- **The room.** Use heavy curtains, blackout blinds or eye shades to darken the bedroom. Turn the phone ringer down. Ask the people you live with to keep the noise down, and consider telling close neighbours your work pattern. If it is too noisy, it names earplugs, white noise or background music. It says to keep the bedroom at a comfortable temperature, and that cool conditions improve sleep.
+- **A schedule.** It says most adults need 7 to 8 hours of sleep a day, and that if you cannot get that, resting is still worthwhile. It suggests a short sleep before your first night shift and, when coming off nights, a short sleep and an earlier bedtime that night. Once you find a pattern that suits you, try to keep to it.
+- **Before you sleep.** Follow a routine like the one before a normal night’s sleep. Avoid vigorous exercise just before sleep. Avoid caffeine, energy drinks and other stimulants a few hours before bed. Do not go to bed hungry, but avoid fatty, spicy or heavy meals. Avoid alcohol, which it says lowers the quality of sleep.
+- **Sleeping pills and sedatives.** It says regular use to aid sleep is not recommended, because it can lead to dependency.
+
+The NHS insomnia page gives an average of 7 to 9 hours for adults. The HSE page says 7 to 8. They are different pages written for different readers, and neither is a target this site sets.
+
+## Driving home after a night shift
+
+The HSE page says driving to and from work can be risky, particularly after a long shift, a night shift, or before an early start. Its suggestions include public transport or a taxi instead of driving, sharing the driving, not hurrying, and stopping if you feel sleepy to take a short nap if it is safe to do so. The [NHS insomnia page](https://www.nhs.uk/conditions/insomnia/) also says not to drive when you feel sleepy. If you are too tired to drive safely, do not drive.
+
 ## Keep the wind-down, even in the morning
 
 A short, repeatable wind-down still helps when your “bedtime” is after breakfast. Dim the lights you can, avoid a bright phone in bed, and use the same order each time you get in. The [habits](/blog/building-sleep-habits-that-stick) page is about that kind of consistency, not about a perfect roster.
@@ -239,6 +254,10 @@ If sleep problems last, or you snore with pauses, choking, or daytime sleepiness
     seoDescription: 'How to set up daytime sleep after a night shift: blackout first, then a mask, plus noise and temperature. Not a roster plan or medical advice.',
     tags: ['shift work', 'daytime sleep', 'blackout', 'sleep mask', 'routine'],
     faqs: [
+      {
+        q: 'Is it safe to drive home after a night shift?',
+        a: 'The HSE says driving after a long shift or a night shift can be risky, and suggests public transport or a taxi, sharing the driving, and stopping for a short nap if it is safe to do so when you feel sleepy. The NHS insomnia page says not to drive when you feel sleepy.',
+      },
       {
         q: 'Should shift workers use a sleep mask in the day?',
         a: 'The Sleep Charity names shift workers trying to sleep in daylight as a reason for an eye mask, after the room is as dark as the curtains allow. Darken the window first, then add a mask if light is still a problem.',
@@ -461,7 +480,7 @@ The picture at the top is a dim bedroom. It is not a product shot, and it is not
 
 This page has no shop buttons. Links go to other guides on this site. Some of those pages have Amazon UK buttons that use our Associates tag.
 
-For symptoms, and for when to get help, start with the [NHS page on migraine](https://www.nhs.uk/conditions/migraine/). This site has not copied treatment advice from that page. Do not delay seeing a GP for a sudden, severe, or unusual headache, or for symptoms you have not had before.
+For symptoms, and for when to get help, start with the [NHS page on migraine](https://www.nhs.uk/conditions/migraine/). This site does not repeat the medicines on that page. Do not delay seeing a GP for a sudden, severe, or unusual headache, or for symptoms you have not had before.
 
 ## What a mask can actually do
 
@@ -470,6 +489,14 @@ For symptoms, and for when to get help, start with the [NHS page on migraine](ht
 Some people with migraine prefer a darker room, or a mask, during a quiet rest, because light bothers them. That can be a comfort choice. It is not a cure, and it is not a reason to skip clinical advice.
 
 A dark room still comes first. See [blackout curtains and blinds](/blog/blackout-curtains-uk). A mask is the portable extra step.
+
+## What the NHS migraine page says about light and a dark room
+
+The NHS migraine page lists being very sensitive to light and sounds among the main symptoms of a migraine attack. Its list of things you can do yourself, with help and advice from a GP, starts with trying to sleep or lie down in a darkened room during a migraine attack. The same list includes avoiding things you know trigger your attacks, staying well hydrated, limiting caffeine and alcohol, eating at regular times, getting regular exercise and plenty of sleep, and managing stress.
+
+That is the NHS describing a dark room, not a product. It does not name a sleep mask. A mask can make a room feel darker to you. It does not treat migraine.
+
+The NHS page says to see a GP if attacks are severe, getting worse or lasting longer than usual, happen more than once a week, are hard to control, or regularly come before or during a period. It says to ask for an urgent GP appointment or contact NHS 111 if an attack has lasted longer than 72 hours, aura lasts longer than 1 hour at a time, or you are pregnant or have just had a baby. It also lists emergencies that need 999, including a headache that came on suddenly and is extremely painful. Read that list on the NHS page itself.
 
 ## If you still want a mask for light
 
@@ -490,6 +517,10 @@ This page is not medical advice.`,
     seoDescription: 'A sleep mask is not a migraine treatment. What a mask can do (block light) and when to speak to a GP. Not a clinical test.',
     tags: ['sleep masks', 'migraine', 'light', 'blackout', 'caution'],
     faqs: [
+      {
+        q: 'Does the NHS mention a dark room for migraine?',
+        a: 'Yes. The NHS migraine page’s self-help list says to try sleeping or lying down in a darkened room during a migraine attack. It lists being very sensitive to light and sounds among the main symptoms. It does not name a sleep mask, and a mask is not a treatment.',
+      },
       {
         q: 'Can a sleep mask help with migraines?',
         a: 'A sleep mask is not a treatment for migraine. It only blocks light. Some people prefer a darker room or a mask during a quiet rest because light bothers them. That is comfort, not a cure. Speak to a GP or pharmacist about migraine.',
