@@ -1017,7 +1017,7 @@ export const allProducts: Product[] = [
     category: 'supplements',
     price: '£7.60 / 120 capsules (24 Nov 2026)',
     priceValue: 7.60,
-    bestFor: ['Relaxation', 'Muscle Recovery', 'Sleep Onset'],
+    bestFor: ['375mg elemental magnesium (listing)', '120-capsule pot', 'Listed as UK made'],
     pros: [
       'The listing is for magnesium glycinate (bisglycinate), 120 capsules',
       'The listing states 375mg elemental magnesium per serving of two capsules',
@@ -1029,8 +1029,8 @@ export const allProducts: Product[] = [
       'Read the elemental magnesium on the label',
     ],
     description: 'EVO Nutrition magnesium glycinate capsules. The listing states 1,875mg magnesium glycinate, providing 375mg elemental magnesium, in a 120-capsule pot. The shop button goes to this Amazon UK listing. This site has not tested it.',
-    longDescription: 'The shop button goes to the Amazon UK listing for EVO Nutrition Magnesium Glycinate, 120 capsules (ASIN B0CJJS3Y85), checked on 24 November 2026. The listing states 1,875mg magnesium glycinate, providing 375mg elemental magnesium, with a serving of two capsules a day. It is listed as UK made. This is not a Thorne product. The price shown was £7.60. Confirm the current price and the label before you buy. This site has not tested it, and this is not a dose recommendation.',
-    safetyNotes: ['Consult a doctor or pharmacist if you take other medicines or have a health condition.', 'Do not exceed the dose on the label.'],
+    longDescription: 'The shop button goes to the Amazon UK listing for EVO Nutrition Magnesium Glycinate, 120 capsules (ASIN B0CJJS3Y85), checked on 24 November 2026. The listing states 1,875mg magnesium glycinate, providing 375mg elemental magnesium, with a serving of two capsules a day. It is listed as UK made. This is not a Thorne product. The price shown was £7.60. Confirm the current price and the label before you buy. This site has not tested it, does not make health claims for this supplement, does not say it treats insomnia, and does not recommend a dose. Speak to a GP or pharmacist before you take a supplement, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.',
+    safetyNotes: ['Speak to a GP or pharmacist before use, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.', 'Do not exceed the dose on the label. This site does not set a dose.'],
     howToUse: ['The listing says to take two capsules a day with food and water. That is the maker’s direction, not a dose from this site.'],
     affiliateLink: 'https://www.amazon.co.uk/dp/B0CJJS3Y85?tag=stewraw25-21',
     amazonAsin: 'B0CJJS3Y85',
@@ -1058,8 +1058,8 @@ export const allProducts: Product[] = [
       'This site has not tested it',
     ],
     description: 'Time Health apigenin 50mg capsules, 120-capsule pot. The shop button goes to this Amazon UK listing. This site has not tested it.',
-    longDescription: 'People searching for apigenin for sleep, or for a best apigenin supplement, should know this page is a buying note, not a lab review. The shop button goes to the Amazon UK listing for Time Health Apigenin 50mg, 120 capsules (ASIN B0C3J54NZJ), checked on 24 November 2026. The listing states 50mg of apigenin per capsule and that the product is UK made. This is not a Momentous product, and this page does not compare every UK shop, including Holland & Barrett. The price shown was £18.26, reduced from £21.00. Confirm the current price and the milligrams on the label before you buy. This site has not tested it, has not reviewed trials of apigenin for sleep, does not say it treats insomnia, and does not recommend a dose. Speak to a GP or pharmacist before you take a supplement, especially if you already take medicine.',
-    safetyNotes: ['Do not combine with sedatives without medical advice.', 'Speak to a doctor or pharmacist before use if you take other medicines.'],
+    longDescription: 'People searching for apigenin for sleep, or for a best apigenin supplement, should know this page is a buying note, not a lab review. The shop button goes to the Amazon UK listing for Time Health Apigenin 50mg, 120 capsules (ASIN B0C3J54NZJ), checked on 24 November 2026. The listing states 50mg of apigenin per capsule and that the product is UK made. This is not a Momentous product, and this page does not compare every UK shop, including Holland & Barrett. The price shown was £18.26, reduced from £21.00. Confirm the current price and the milligrams on the label before you buy. This site has not tested it, has not reviewed trials of apigenin for sleep, does not say it treats insomnia, and does not recommend a dose. Speak to a GP or pharmacist before you take a supplement, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.',
+    safetyNotes: ['Speak to a GP or pharmacist before use, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.', 'Do not combine with other medicines, including sedatives, unless a clinician who knows your case has agreed.'],
     howToUse: ['Follow the directions on the label. This site does not set a dose or a time of day.'],
     affiliateLink: 'https://www.amazon.co.uk/dp/B0C3J54NZJ?tag=stewraw25-21',
     amazonAsin: 'B0C3J54NZJ',
@@ -1087,9 +1087,9 @@ export const allProducts: Product[] = [
       'This site does not recommend a stack or a dose',
     ],
     description: 'Nature’s Best L-theanine 200mg capsules, 60-capsule pot. The shop button goes to this Amazon UK listing. This site has not tested it.',
-    longDescription: 'People searching for L-theanine reviews, or for a best L-theanine supplement for sleep, should know this page is a buying note, not a lab review. The shop button goes to the Amazon UK listing for Nature’s Best L-Theanine 200mg, 60 capsules (ASIN B0FVGC5GX4), checked on 24 November 2026. The listing title and bullets describe 200mg capsules. This is not a Sports Research product. The price shown was £11.00, reduced from £13.75. Confirm the current price and the milligrams on the label before you buy. This site has not tested it, does not say L-theanine treats insomnia, and does not recommend a stack or a dose. Speak to a GP or pharmacist before you take a supplement, especially if you are pregnant or already take medicine.',
+    longDescription: 'People searching for L-theanine reviews, or for a best L-theanine supplement for sleep, should know this page is a buying note, not a lab review. The shop button goes to the Amazon UK listing for Nature’s Best L-Theanine 200mg, 60 capsules (ASIN B0FVGC5GX4), checked on 24 November 2026. The listing title and bullets describe 200mg capsules. This is not a Sports Research product. The price shown was £11.00, reduced from £13.75. Confirm the current price and the milligrams on the label before you buy. This site has not tested it, does not say L-theanine treats insomnia, and does not recommend a stack or a dose. Speak to a GP or pharmacist before you take a supplement, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.',
     safetyNotes: [
-      'Consult a doctor if you are pregnant or taking other medicines.',
+      'Speak to a GP or pharmacist before use, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.',
     ],
     howToUse: [
       'Follow the directions on the label. This site does not set a dose or a time of day.',
@@ -1129,7 +1129,6 @@ export const bestForOptions = [
   'Congestion',
   'Sleep Tracking',
   'Temperature Regulation',
-  'Relaxation',
 ];
 
 export const categoryLabels: Record<Product['category'], string> = {

@@ -2341,11 +2341,13 @@ Always consult a healthcare professional for persistent insomnia or anxiety diso
   },
   {
     slug: 'sleep-supplements-stack-2026',
-    title: 'The 2026 Sleep Supplements Stack: Magnesium, L-Theanine & Apigenin Explained',
-    excerpt: 'What people repeat about magnesium glycinate, L-theanine, and apigenin. This site has not tested the combination and does not set a dose.',
-    content: `People often mention magnesium glycinate, L-theanine, and apigenin together. This page is not a test of that combination, and it is not a dose you should follow without your own clinician.
+    title: 'Magnesium, L-Theanine and Apigenin: Listing Notes, Not a Stack',
+    excerpt: 'What people repeat about magnesium glycinate, L-theanine, and apigenin, with dated UK listing notes. This site has not tested the combination, does not make health claims for them, and does not set a dose.',
+    content: `People often mention magnesium glycinate, L-theanine, and apigenin together. This page is not a test of that combination, it is not a recommended stack, and it is not a dose you should follow without your own clinician.
 
-The shop buttons on the product pages go to specific Amazon UK listings: EVO Nutrition magnesium glycinate, Nature’s Best L-theanine 200mg, and Time Health apigenin 50mg. This site has not tested those products.
+The shop buttons on the product pages go to specific Amazon UK listings: EVO Nutrition magnesium glycinate, Nature’s Best L-theanine 200mg, and Time Health apigenin 50mg. This site has not tested those products, and it does not make health claims for them.
+
+Speak to a GP or pharmacist before you take a supplement, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.
 
 ## What is often repeated
 These lines are claims you will see elsewhere. This site has not checked them:
@@ -2357,7 +2359,7 @@ These lines are claims you will see elsewhere. This site has not checked them:
 Do not treat a timing you read online as a prescription.
 
 ## What this page will not claim
-This site has not reviewed the trials, and it does not say the three ingredients have been shown to work together. A step-by-step dose that used to sit here has been removed. Ask a doctor or pharmacist before you start a supplement, especially if you take other medicines.
+This site has not reviewed the trials, and it does not say the three ingredients have been shown to work together. A step-by-step dose that used to sit here has been removed. Speak to a GP or pharmacist before you start a supplement, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.
 
 The notes on this site are [Magnesium Glycinate](/reviews/magnesium-glycinate-sleep), [L-Theanine 200mg](/reviews/l-theanine-200mg), and [Apigenin 50mg](/reviews/apigenin-50mg). Each shop button goes to a specific Amazon UK listing. Confirm the brand, dose, and price on that page. This site has not tested the products.`, 
     category: 'Supplements',
@@ -2368,7 +2370,7 @@ The notes on this site are [Magnesium Glycinate](/reviews/magnesium-glycinate-sl
     image: '/images/magnesium-supplement.jpg',
     seoTitle: 'Magnesium, Theanine, Apigenin',
     seoDescription: 'Notes on magnesium, L-theanine, and apigenin as they are sold. Not a dose chart from this site, and not a lab test.',
-    tags: ['supplements', 'magnesium', 'l-theanine', 'apigenin', 'natural sleep aids'],
+    tags: ['supplements', 'magnesium', 'l-theanine', 'apigenin'],
     faqs: [
       {
         q: 'What is a sleep supplement stack?',
@@ -2376,7 +2378,7 @@ The notes on this site are [Magnesium Glycinate](/reviews/magnesium-glycinate-sl
       },
       {
         q: 'Do magnesium, L-theanine, or apigenin treat insomnia?',
-        a: 'This site does not make that claim, has not reviewed the trials as a reason to take them, and does not say they treat insomnia. Speak to a GP or pharmacist before you take a supplement, especially if you already take medicine.',
+        a: 'This site does not make that claim, has not reviewed the trials as a reason to take them, and does not say they treat insomnia. Speak to a GP or pharmacist before you take a supplement, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.',
       },
       {
         q: 'What dose should I take?',
@@ -2385,6 +2387,10 @@ The notes on this site are [Magnesium Glycinate](/reviews/magnesium-glycinate-sl
       {
         q: 'Are the listings on this site a review?',
         a: 'No. They are buying notes with dated Amazon UK prices. This site has not tested the products and does not publish a star rating.',
+      },
+      {
+        q: 'Can I take these supplements if I am pregnant?',
+        a: 'This site does not recommend a supplement in pregnancy. Speak to a GP or pharmacist before you take one, including if you are pregnant, trying to conceive, or breastfeeding.',
       },
     ],
   },
