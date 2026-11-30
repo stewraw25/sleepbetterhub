@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: Props) {
   const product = getProductBySlug(slug);
   if (!product) return { title: 'Review Not Found' };
 
-  const description = `${product.name}. ${product.description}`;
+  const description = product.seoDescription || `${product.name}. ${product.description}`;
 
   return pageMeta({
     title: product.seoTitle || product.name,

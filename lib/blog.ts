@@ -158,7 +158,7 @@ The notes on these three are on the [earplugs page](/categories/earplugs). This 
     excerpt: 'A general UK guide to sleep masks: when an eye mask is worth having, how shapes differ, and three Amazon listings last checked on 21 November 2026. This site has not worn them.',
     content: `**Affiliate disclosure.** The three mask links go to Amazon UK with our Associates tag. Prices were read off those listings on 21 November 2026 and will change. A further check of those pages was blocked on 24 November 2026, so the figures have not been updated. Confirm the buy box before you pay. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
 
-If you want a sleep mask in the UK, start with the room and the way you lie, not with a silk claim. A mask is what you add when curtains, a blind, and a covered clock still leave the room too bright. It is not a treatment for insomnia, snoring, or a stiff neck.
+If you want a sleep mask in the UK — the same product is often sold as an eye mask for sleeping — start with the room and the way you lie, not with a silk claim. A mask is what you add when curtains, a blind, and a covered clock still leave the room too bright. It is not a treatment for insomnia, snoring, or a stiff neck.
 
 Side sleepers have a separate, longer page: [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers). Use that if the question is a cup digging into the temple, or light leaking in beside the nose when one eye is on the pillow. This page is the general chooser.
 
@@ -209,13 +209,35 @@ The product notes, and the same three shop buttons, are also on the [sleep masks
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-24',
-    updated: '2026-11-28',
+    updated: '2026-11-30',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask.',
-    seoTitle: 'Best Sleep Mask UK: How to Choose',
-    seoDescription: 'How to choose a sleep mask in the UK, from NHS and Sleep Charity advice, plus three Amazon listings last checked on 21 November 2026. Not a wear test.',
-    tags: ['sleep masks', 'blackout', 'side sleepers', 'UK buying guide'],
+    seoTitle: 'Best Sleep Mask & Eye Mask UK Guide',
+    seoDescription: 'How to choose a sleep mask or eye mask for sleeping in the UK, from NHS and Sleep Charity advice, plus three Amazon listings last checked on 21 November 2026. Not a wear test.',
+    tags: ['sleep masks', 'eye mask', 'blackout', 'side sleepers', 'UK buying guide'],
+    faqs: [
+      {
+        q: 'What is the best sleep mask in the UK?',
+        a: 'There is not one best sleep mask. Start with the room: NHS Every Mind Matters lists an eye mask only after curtains are closed, the phone is silent, and clocks are out of view. Then choose a shape. A flat mask can press the eye that is on the pillow. A contoured or 3D cup is the usual alternative, though a deep cup can press the temple instead. On 21 November 2026 three Amazon UK masks were in stock: Manta Pro at £55.20, MyHalos at £9.99, and Umisleep at £5.12. This site has not worn them.',
+      },
+      {
+        q: 'Is a sleep mask the same as an eye mask for sleeping?',
+        a: 'Yes. Shops use both names for a cover worn over the eyes at night. “Sleep mask” and “sleeping mask” are the usual product names. “Eye mask” is the phrase NHS Every Mind Matters and The Sleep Charity use. This page is about that product, not a face-cream mask.',
+      },
+      {
+        q: 'Will a sleep mask or eye mask help me sleep?',
+        a: 'It can block light that is still getting in after the curtains are closed. The Sleep Charity says light can be detected through the eyelids, and that an eye mask is useful for shift workers sleeping in daylight. A mask is not a treatment for insomnia.',
+      },
+      {
+        q: 'Do I need a silk sleep mask?',
+        a: 'Silk is the fabric against the skin. It does not decide whether the mask blocks light at the nose, or whether it digs into your temple. Choose the shape first, then the fabric if skin or hair is the reason you are looking at silk.',
+      },
+      {
+        q: 'Are these sleep masks safe for children?',
+        a: 'Do not use these listings for a child. Manta says its mask is not suitable for children without supervision, and both Manta and MyHalos say not to use a mask if the person cannot remove it themselves. Baby sleep is a different subject.',
+      },
+    ],
   },
   {
     slug: 'best-sleep-mask-for-side-sleepers',
@@ -290,17 +312,21 @@ The notes on these three are on the [sleep masks page](/categories/sleep-masks).
     category: 'Guides',
     readTime: '11 min',
     date: '2026-11-21',
-    updated: '2026-11-28',
+    updated: '2026-11-30',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom with a made bed. Not a photo of a sleep mask.',
     seoTitle: 'Best Sleep Mask for Side Sleepers (UK)',
-    seoDescription: 'How to choose a sleep mask for side sleeping in the UK, using NHS and Sleep Charity advice, with three Amazon prices from 21 November 2026.',
+    seoDescription: 'How to choose a sleep mask or eye mask for side sleeping in the UK, using NHS and Sleep Charity advice, with three Amazon prices from 21 November 2026.',
     tags: ['sleep mask', 'side sleepers', 'eye mask', 'blackout', 'buying guide'],
     faqs: [
       {
-        q: 'What is the best sleep mask for side sleepers in the UK?',
+        q: 'What is the best sleep mask or eye mask for side sleepers in the UK?',
         a: 'The one that blocks light at the nose and does not press the eye or the temple that is against the pillow. On 21 November 2026 three Amazon UK masks were in stock: Manta Pro at £55.20, which claims flat cups for side sleeping; MyHalos at £9.99, the number 1 sleep mask that day, whose longer title says side-sleeper friendly; and Umisleep at £5.12, whose title and first bullet say side sleepers. We have not worn them. NHS Every Mind Matters says to wear an eye mask only if the room is still bright after the curtains are closed.',
+      },
+      {
+        q: 'What is the best eye mask for a side sleeper?',
+        a: 'The same rule as for a sleep mask: it has to block light at the nose without pressing the eye or the temple that is on the pillow. Shops use “eye mask” and “sleep mask” for the same product. Lie on your side for a minute before you decide. This site has not worn the three listings on this page.',
       },
       {
         q: 'Do side sleepers need a contoured sleep mask?',
@@ -398,12 +424,12 @@ The mattress underneath is a separate purchase. Notes on that, and on these thre
     category: 'Guides',
     readTime: '12 min',
     date: '2026-11-14',
-    updated: '2026-11-24',
+    updated: '2026-11-30',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom with a made bed. Not a photo of a specific duvet.',
     seoTitle: 'What Tog Duvet Do I Need? (UK)',
-    seoDescription: 'What tog duvet to buy for a UK winter bedroom: 4.5, 10.5 or 13.5, from Which? and The Sleep Charity, plus three Silentnight prices checked on 21 November 2026.',
+    seoDescription: 'What tog duvet to buy for a UK winter bedroom, including 16 to 18°C rooms: 4.5, 10.5 or 13.5, from Which? and The Sleep Charity, plus three Silentnight prices checked on 21 November 2026.',
     tags: ['duvets', 'tog', 'hot sleepers', 'bedding', 'winter'],
     faqs: [
       {
@@ -421,6 +447,14 @@ The mattress underneath is a separate purchase. Notes on that, and on these thre
       {
         q: 'What tog duvet should a hot sleeper buy?',
         a: 'A light one. Which?’s summer band is 1 to 4 tog. The Silentnight double linked here is 4.5 tog, which is the light weight shops usually sell, and slightly above that band. Fix the room as well. A thick duvet in a hot room will still wake you.',
+      },
+      {
+        q: 'What tog duvet for 18 degrees?',
+        a: 'The Sleep Charity puts a good bedroom at about 16 to 18°C. This site has not published a lab chart that says 18°C means one tog. The practical reading of the two sources on this page is: if the room stays around 16 to 18°C and you are not a cold sleeper, start with 10.5 tog; if you throw the duvet off, or the room stays above about 18°C, start at the light end, usually 4.5 tog in the shops; if you wake cold, 13.5 tog is the winter weight Which? says is enough for most British winters.',
+      },
+      {
+        q: 'What are duvet togs explained?',
+        a: 'Tog is a measure of how thermally insulating a duvet is. Which? says the scale runs from about 1 to about 15, and that a higher number is warmer. It is not the weight, and it is not the thickness, though a warmer duvet is often thicker. A winter duvet, in Which?’s range, is 10.5 to 15 tog.',
       },
       {
         q: 'What tog is a baby duvet?',
