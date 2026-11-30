@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-import { toast } from 'sonner';
+import { toast, Toaster } from 'sonner';
 
 export function Newsletter() {
   const [email, setEmail] = useState('');
@@ -44,6 +44,7 @@ export function Newsletter() {
 
   return (
     <div className="rounded-2xl border bg-card p-8 md:p-10">
+      <Toaster position="top-center" richColors closeButton />
       <div className="max-w-md">
         <div className="flex items-center gap-3 mb-2">
           <Image src="/images/logo.jpg" alt="SleepBetterHub" width={24} height={24} className="h-6 w-6 rounded-full object-cover ring-1 ring-border" />
@@ -55,9 +56,12 @@ export function Newsletter() {
         </p>
 
         <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3">
+          <label className="sr-only" htmlFor="newsletter-email">Email address</label>
           <Input
+            id="newsletter-email"
             type="email"
             placeholder="you@domain.com"
+            autoComplete="email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             className="flex-1 h-11"

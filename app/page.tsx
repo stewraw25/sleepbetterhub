@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, Award, Users, Shield } from 'lucide-react';
@@ -11,10 +12,10 @@ export const metadata: Metadata = pageMeta({
   path: '/',
   absoluteTitle: true,
 });
-import { buttonVariants } from '@/components/ui/button';
+import { buttonVariants } from '@/components/ui/button-variants';
 import { cn } from '@/lib/utils';
 import { ProductCard } from '@/components/ProductCard';
-import { Newsletter } from '@/components/Newsletter';
+const Newsletter = dynamic(() => import('@/components/Newsletter').then((mod) => mod.Newsletter));
 import { allProducts } from '@/lib/products';
 import { getPublishedPosts } from '@/lib/blog';
 
@@ -59,8 +60,8 @@ export default function Home() {
                   alt="A calm bedroom" 
                   fill
                   className="rounded-3xl object-cover shadow-2xl" 
-                  priority
-                  sizes="(min-width: 1024px) 40vw, 100vw"
+                  sizes="40vw"
+                  quality={70}
                 />
                 <div className="absolute inset-0 rounded-3xl bg-gradient-to-t from-black/10 to-transparent" />
               </div>
