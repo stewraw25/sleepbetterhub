@@ -32,7 +32,11 @@ export function GET() {
   lines.push('## Key pages');
   lines.push(`- [Mouth tape: how to choose and the safety notes](${site}/mouth-tape): comparison of mouth tapes with who should not use them`);
   lines.push(`- [Sleep product quiz](${site}/quiz): short questions that point to a product type`);
-  lines.push(`- [About, affiliate disclosure and medical disclaimer](${site}/about): who writes the site and how links earn`);
+  lines.push(`- [About, affiliate disclosure and medical disclaimer](${site}/about): who writes the site and how shop links are labelled`);
+  lines.push(`- [Bedroom temperature in the UK](${site}/blog/best-bedroom-temperature-uk): The Sleep Charity’s 16–18°C guide, and when a child’s room is different`);
+  lines.push(`- [Daytime sleep for shift workers](${site}/blog/shift-worker-daytime-sleep): darken the room first, then a mask, noise and temperature`);
+  lines.push(`- [Sleeping next to someone who snores](${site}/blog/sleeping-with-a-partner-who-snores): earplugs and sound for the listener; see a GP for warning signs`);
+  lines.push(`- [Sleep guides for US readers](${site}/blog/sleep-guides-for-us-readers): what carries over from the UK guides, and what does not`);
   lines.push('');
 
   lines.push('## Guides');
