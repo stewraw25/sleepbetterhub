@@ -73,7 +73,7 @@ export default function EightSleepPod6Review() {
               <p>
                 Eight Sleep’s UK site, checked on 30 November 2026, describes the Pod 6 as a mattress Cover plus a Hub. The Cover is
                 listed as one inch thick and made to fit over an existing mattress. The site says each side of the bed can be cooled
-                or heated independently from 12°C to 43°C, and that sensors in the Cover track sleep and health. The Hub is listed at
+                or heated independently from 12°C to 43°C (about 54°F to 109°F), and that sensors in the Cover track sleep and health. The Hub is listed at
                 42 cm × 20 cm × 16.5 cm and 6.9 kg, with a 550 W output, and is said to fit under most bed frames.
               </p>
               <p>
@@ -316,7 +316,7 @@ export default function EightSleepPod6Review() {
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-3">
                     <Thermometer className="h-4 w-4 text-primary mt-0.5 shrink-0" />
-                    <div><span className="font-medium">Temperature range:</span> 12°C to 43°C</div>
+                    <div><span className="font-medium">Temperature range:</span> 12°C to 43°C (about 54°F to 109°F)</div>
                   </div>
                   <div className="flex items-start gap-3">
                     <Users className="h-4 w-4 text-primary mt-0.5 shrink-0" />

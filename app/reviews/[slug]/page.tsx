@@ -14,6 +14,7 @@ import { getProductBySlug, allProducts, categoryLabels } from '@/lib/products';
 import { getInternalAffiliateLink, productShopLabel, SPONSORED_REL } from '@/lib/affiliates';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { UsReaderNote, US_READER_NOTE_SLUGS } from '@/components/UsReaderNote';
 import { JsonLd } from '@/components/JsonLd';
 import { faqJsonLd } from '@/lib/schema';
 
@@ -109,6 +110,7 @@ export default async function ProductReviewPage({ params }: Props) {
 
             <div className="prose review-prose mt-8 max-w-none">
               <p className="text-lg text-foreground">{product.longDescription}</p>
+              {US_READER_NOTE_SLUGS.has(product.slug) ? <UsReaderNote /> : null}
               {product.slug === 'tempur-pedic-adapt' && (
                 <p>
                   This page is about the TEMPUR EASE mattress topper made from TEMPUR Adapt material. It is not the TEMPUR Adapt mattress.

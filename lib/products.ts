@@ -184,7 +184,7 @@ export const mouthTapeProducts: Product[] = [
       'Good starter option to test mouth taping',
     ],
     cons: [
-      'Hold not as robust as premium options for side sleepers or hot sleepers',
+      'Hold not as strong as more expensive options for side sleepers or hot sleepers',
       'May come loose toward morning for heavy sweaters',
       'Less premium feel and packaging',
     ],
@@ -359,7 +359,7 @@ export const allProducts: Product[] = [
     priceValue: 2099,
     bestFor: ['Temperature Regulation', 'Hot Sleepers', 'Couples', 'Deep Recovery'],
     pros: [
-      'Eight Sleep’s UK site states a range of 12°C to 43°C, independently on each side. This site has not measured it.',
+      'Eight Sleep’s UK site states a range of 12°C to 43°C (about 54°F to 109°F), independently on each side. This site has not measured it.',
       'The same page says the Cover fits existing mattresses, in UK Single through UK Emperor, including solo sizes',
       'The maker describes sleep and health tracking in the Cover, plus a vibration and thermal alarm',
       'A 30-night trial and a 5-year warranty were listed on 30 November 2026; confirm the current terms',
@@ -371,7 +371,7 @@ export const allProducts: Product[] = [
       'This site has not tested the Cover, and has not verified any Formula 1 or athlete use',
     ],
     description: 'Eight Sleep’s heated and cooled mattress cover. On 30 November 2026 the UK product page showed the Cover at £2,099, was £2,499. This site has not tested it.',
-    longDescription: 'Eight Sleep’s UK Pod 6 product page, checked on 30 November 2026, describes a mattress Cover plus a Hub. The Cover is described as one inch thick, fitting over an existing mattress, in UK Single, Double, King, Super King, and Emperor, with solo sizes for one side of the bed. The site says each side can be cooled or heated independently from 12°C to 43°C, that sensors in the Cover track sleep and health, and that a vibration and thermal alarm can wake one person without waking the other. The Hub is listed at 42 cm × 20 cm × 16.5 cm and 6.9 kg, with a 550 W output, and is said to fit under most bed frames. Those are the maker’s specifications. This site has not tested the Cover, and it has not verified any link to Formula 1 or professional athletes. On that date the standard Cover price shown was £2,499, with a Black Friday price of £2,099 (£400 off). Solo sizes were advertised from £1,799. Autopilot was listed at £17 a month or £199 a year (Standard), or £25 a month or £299 a year (Enhanced). A 30-night risk-free trial and a 5-year warranty were also listed; confirm what the warranty is tied to, and the current trial and sale terms, before you buy. The shop button goes to Eight Sleep’s UK site. No affiliate code is configured, so the click is not commissioned.',
+    longDescription: 'Eight Sleep’s UK Pod 6 product page, checked on 30 November 2026, describes a mattress Cover plus a Hub. The Cover is described as one inch thick, fitting over an existing mattress, in UK Single, Double, King, Super King, and Emperor, with solo sizes for one side of the bed. The site says each side can be cooled or heated independently from 12°C to 43°C (about 54°F to 109°F), that sensors in the Cover track sleep and health, and that a vibration and thermal alarm can wake one person without waking the other. The Hub is listed at 42 cm × 20 cm × 16.5 cm and 6.9 kg, with a 550 W output, and is said to fit under most bed frames. Those are the maker’s specifications. This site has not tested the Cover, and it has not verified any link to Formula 1 or professional athletes. On that date the standard Cover price shown was £2,499, with a sale price of £2,099 (£400 off). The product page also showed some solo prices at £1,399, against £1,699, and a Cyber Monday banner. Autopilot was listed at £17 a month or £199 a year (Standard), or £25 a month or £299 a year (Enhanced). A 30-night risk-free trial and a 5-year warranty were also listed; confirm what the warranty is tied to, and the current trial and sale terms, before you buy. The shop button goes to Eight Sleep’s UK site. No affiliate code is configured, so the click is not commissioned.',
     safetyNotes: [
       'Follow the setup guide carefully — the system uses water circulation.',
       'Not recommended for use with electric blankets or heated mattress pads.',
