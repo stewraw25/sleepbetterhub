@@ -2528,11 +2528,26 @@ The [NHS insomnia page](https://www.nhs.uk/conditions/insomnia/), last reviewed 
 
 These lines are claims you will see elsewhere. This site has not checked them, and it does not repeat them as facts:
 
-- **Magnesium glycinate** is often described as a gentler magnesium salt. Doses you see online vary. Read the bottle.
+- **Magnesium glycinate** is magnesium bound to glycine. You will see it described online as gentler than other forms; this site has not checked that. Doses you see online vary. Read the bottle, and see the NHS amounts below.
 - **L-theanine** is an amino acid in tea, often described as calming. This page does not review those studies.
 - **Apigenin** is a flavonoid in chamomile. This page does not review trials of it for sleep.
 
 Do not treat a timing you read online as a prescription. This site does not set a milligram amount or a time of day.
+
+## What the NHS says about magnesium amounts
+
+The [NHS vitamins and minerals page](https://www.nhs.uk/conditions/vitamins-and-minerals/others/) is not about sleep, but it does set out magnesium amounts. It says:
+
+- adults aged 19 to 64 need 300mg a day (men) or 270mg a day (women)
+- you should be able to get all the magnesium you need from a varied and balanced diet, with spinach, nuts and wholemeal bread among the foods it names
+- taking more than 400mg for a short time can cause diarrhoea, and there is not enough evidence to say what high doses do over a long time
+- 400mg or less a day of magnesium from supplements is unlikely to cause any harm
+
+The EVO listing on this site states 375mg of elemental magnesium per two-capsule serving. Read the elemental figure on any label, not the larger compound figure (1,875mg magnesium glycinate on that listing), and add up any other product you take that also contains magnesium. That is a reading note, not a dose recommendation.
+
+## What the NHS says about pharmacy sleeping aids
+
+The [NHS insomnia page](https://www.nhs.uk/conditions/insomnia/) says pharmacies sell tablets or liquids, sometimes called sleeping aids, some with natural ingredients such as valerian or lavender and some with an antihistamine. It says they cannot cure insomnia, may help for 1 to 2 weeks, and should not be taken for any longer, and that some can make you drowsy, which can make driving difficult. It says to check with your doctor before taking anything for sleep problems. None of the three supplements on this page is named there.
 
 ## The listing notes on this site
 
@@ -2551,7 +2566,7 @@ If insomnia is the problem you actually have, a shopping list is the wrong first
 Keep the three product pages in this order if you are only reading: the label, the dated price, then a pharmacist. Not a blog chart, and not a bundle.
 `, 
     category: 'Supplements',
-    readTime: '4 min',
+    readTime: '6 min',
     date: '2026-07-02',
     author: 'SleepBetterHub Editorial Team',
     updated: '2026-11-30',
@@ -2560,6 +2575,10 @@ Keep the three product pages in this order if you are only reading: the label, t
     seoDescription: 'Notes on magnesium, L-theanine, and apigenin as they are sold. Not a dose chart from this site, and not a lab test.',
     tags: ['supplements', 'magnesium', 'l-theanine', 'apigenin'],
     faqs: [
+      {
+        q: 'How much magnesium is too much?',
+        a: 'The NHS vitamins and minerals page says 400mg or less a day of magnesium from supplements is unlikely to cause any harm, and that more than 400mg for a short time can cause diarrhoea. It also says most people should be able to get the magnesium they need from a varied diet. This site does not set a dose. Speak to a GP or pharmacist first.',
+      },
       {
         q: 'What is a sleep supplement stack?',
         a: 'On this site it only means notes on magnesium, L-theanine, and apigenin as they are sold. This is not a dose chart, not a lab test, and not a recommendation to take them together.',
