@@ -2,6 +2,31 @@
 
 Weekly log for Sleep Better Hub (https://sleepmask.tech). Newest week first.
 
+## 30 November 2026 — priced listings older than 7 days
+
+Amazon UK product pages were re-opened with a headless browser on 30 November 2026. Only listings whose last dated check on the site was older than 7 days were fetched. Prices dated 24, 28 or 30 November were left alone. The figures below are the buy box from `apex-pricetopay-accessibility-label`, plus stock and seller notes from the same page. Nothing was bought.
+
+### Buy box moved
+
+| Listing | Was | 30 November 2026 |
+| --- | --- | --- |
+| Hostage Tape `B0FBTK5YGG` | £10.32, with £17.75 crossed out (21 November) | £12.90, in stock, sold by OpenBorder UK. The earlier crossed-out price was not shown. Title still said “for Women”, 30-pack, beard and CPAP-friendly. |
+| Silentnight Ultragel `B00U8WJM8Q` | £25.50 (21 November) | £25.41, list £28.98, in stock, sold by Branded_Bedding. |
+| Silentnight 13.5 tog `B01N12TK0A` | £22.05 (21 November) | £25.98, in stock, sold by Branded_Bedding. No list price shown. |
+| Oura Ring Gen3 size 6 `B0CSRFCBJH` | £193.80 including £32.53 estimated import charges (21 November) | £191.74 including £32.19 estimated import charges (£159.55 + £32.19). Only 1 left in stock. Still Heritage silver size 6 (page ASIN B0CSRBXBD5). Amazon EU. Membership still shown at £5.99 a month. |
+
+### Date-only refreshes (buy box unchanged)
+
+MyoTape medium `B0G54CZM1F` still £14.99, in stock, OXYGENADVANTAGE. Breathe Right Clear `B0CPY7QDWV` still £8.98, list £12.24, in stock. Mute `B011LR52UI` still £19.99, in stock, Rhinomed UK. Silentnight adjustable pillow 2-pack `B0DK78ZGZS` still £38.24, list £44.99, in stock, Branded_Bedding. Slumberdown pillow 2-pack `B01N46GW3H` still £27.11, list £31.90, in stock. Silentnight 4.5 tog `B00TQWMVV4` still £20.99, list £24.99, in stock. Silentnight 10.5 tog `B075X1QXK6` still £26.59, in stock, sold by Amazon (the earlier “Amazon Resale / one left” line was not kept, because today’s primary offer said in stock and Sold by Amazon). Manta Pro `B0C36K8SJJ` still £55.20, list £69.00, in stock, MantaSleep. MyHalos `B0F7HJ428M` still £9.99, list £13.99, in stock. Umisleep `B09DXYX7BQ` still £5.12, list £7.99, in stock, seller PRDE.
+
+### Stock notes
+
+- MyoTape beard pack `B0G54DFVX7` was temporarily out of stock on 21 November 2026. On 30 November 2026 it was £14.99 and in stock, sold by OXYGENADVANTAGE. The shop button still opens the sensitive-skin medium pack `B0G54CZM1F`, not the beard pack.
+- SomniFix Amazon UK `B076CQ1NR8` was still currently unavailable. The 24 November 2026 brand-site prices (£21, or £16.80 with SLEEP20) were not re-opened and were left unchanged.
+- The single Silentnight adjustable pillow `B0DJW5XZSR` was not re-opened, so the 21 November “currently unavailable” note on that ASIN was left as a dated check.
+
+Supplements, Eight Sleep, Tempur, silk masks, earplugs, white noise and blackout-curtain prices dated 24, 28 or 30 November were not in this set.
+
 ## Week of 28 November 2026
 
 ### Search phrase

@@ -21,7 +21,7 @@ const FAQS = [
   },
   {
     q: 'What is the best mouth tape for beards?',
-    a: 'Hostage Tape and SomniFix are the listings tagged for beards on this site. That is a label, not a hold test. On 21 November 2026, Hostage Tape’s Amazon title said “for Women” while the bullets still talked about facial hair, so read both before you buy. MyoTape’s beard pack was temporarily out of stock on that date; the button here is the sensitive-skin medium pack, not the beard pack.',
+    a: 'Hostage Tape and SomniFix are the listings tagged for beards on this site. That is a label, not a hold test. On 30 November 2026, Hostage Tape’s Amazon title said “for Women” while the bullets still talked about facial hair, so read both before you buy. MyoTape’s beard pack was £14.99 and in stock that day; the button here is still the sensitive-skin medium pack, not the beard pack.',
   },
   {
     q: 'Can mouth tape stop snoring?',
@@ -76,13 +76,13 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
           </p>
           <ul className="mt-3 list-disc pl-5 space-y-2 text-muted-foreground">
             <li>
-              <strong className="text-foreground">A strip over the lips.</strong> It covers the mouth. <Link href="/reviews/hostage-tape" className="text-primary underline underline-offset-2">Hostage Tape</Link> is this shape. On 21 November 2026 the Amazon UK title said “for Women”, colour Rose, and the bullets still said beard-friendly and PAP-friendly.
+              <strong className="text-foreground">A strip over the lips.</strong> It covers the mouth. <Link href="/reviews/hostage-tape" className="text-primary underline underline-offset-2">Hostage Tape</Link> is this shape. On 30 November 2026 the Amazon UK title said “for Women”, colour Rose, and the bullets still said beard-friendly and PAP-friendly.
             </li>
             <li>
               <strong className="text-foreground">A strip around the lips.</strong> <Link href="/reviews/mytape" className="text-primary underline underline-offset-2">MyoTape</Link> is Oxygen Advantage’s design. It is meant to surround the mouth with elastic tension rather than seal the lips. The Amazon button is the sensitive-skin, medium pack, 30 nights. That is not a children’s pack.
             </li>
             <li>
-              <strong className="text-foreground">A vented strip.</strong> <Link href="/reviews/somnifix" className="text-primary underline underline-offset-2">SomniFix</Link> has a small hole in the centre of a wider strip. The brand’s UK page calls this a safety vent and says the strip is designed to work with a CPAP mask. Amazon UK’s listing was still unavailable on 21 November 2026, so the shop button goes to the brand site and is not commissioned.
+              <strong className="text-foreground">A vented strip.</strong> <Link href="/reviews/somnifix" className="text-primary underline underline-offset-2">SomniFix</Link> has a small hole in the centre of a wider strip. The brand’s UK page calls this a safety vent and says the strip is designed to work with a CPAP mask. Amazon UK’s listing was still unavailable on 30 November 2026, so the shop button goes to the brand site and is not commissioned.
             </li>
           </ul>
           <p className="mt-3 text-muted-foreground">
@@ -101,7 +101,7 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
         <section>
           <h2 className="text-2xl font-semibold tracking-tight">Beards and stubble</h2>
           <p className="mt-3 text-muted-foreground">
-            Hostage Tape and SomniFix are the listings tagged for beards on this site. That is a label, not a hold test. On 21 November 2026, Hostage Tape’s Amazon title said “for Women” while the bullets still talked about facial hair, so read both before you buy. MyoTape’s beard pack was temporarily out of stock on that date; the button here is the sensitive-skin medium pack, not the beard pack.
+            Hostage Tape and SomniFix are the listings tagged for beards on this site. That is a label, not a hold test. On 30 November 2026, Hostage Tape’s Amazon title said “for Women” while the bullets still talked about facial hair, so read both before you buy. MyoTape’s beard pack was £14.99 and in stock that day; the button here is still the sensitive-skin medium pack, not the beard pack.
           </p>
         </section>
 

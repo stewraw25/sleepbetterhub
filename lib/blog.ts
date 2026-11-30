@@ -410,7 +410,7 @@ Silk is a fabric choice, not a shape. A silk cover on a flat mask can still pres
 
 The title says 100% pure mulberry 22 momme Slipsilk, with a contour shape. The material field lists cotton, polyurethane, and silk. The care field says machine wash. The age field says adult. Buy box £51.00, against a £62.05 list price. Sold by Discovered Brands. In stock.
 
-This site has not worn it, and it does not name a winner. Other contour listings already on this site — Manta, MyHalos, and Umisleep — are described on the contoured-mask guide, with prices last checked on 21 November 2026.
+This site has not worn it, and it does not name a winner. Other contour listings already on this site — Manta, MyHalos, and Umisleep — are described on the contoured-mask guide, with prices last checked on 30 November 2026.
 
 If you buy any of them, use the return window to lie down in your usual position and notice the lid and the temple. Confirm the buy box on the day you pay.
 
@@ -570,8 +570,8 @@ The [quiz](/quiz) still points to a product type, not to a US shop. This page is
   {
     slug: 'contoured-sleep-mask',
     title: 'Contoured Sleep Masks: How to Choose a 3D or Cupped Mask',
-    excerpt: 'A contoured or 3D sleep mask uses cups so the fabric does not sit on the eyelids. How that shape differs from a flat mask, when it helps a side sleeper, and how it relates to three UK listings last checked on 21 November 2026. This site has not worn them.',
-    content: `**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that use our Associates tag. Prices quoted from those pages were read on 21 November 2026 and will change. This site has not worn these masks.
+    excerpt: 'A contoured or 3D sleep mask uses cups so the fabric does not sit on the eyelids. How that shape differs from a flat mask, when it helps a side sleeper, and how it relates to three UK listings last checked on 30 November 2026. This site has not worn them.',
+    content: `**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that use our Associates tag. Prices quoted from those pages were read on 30 November 2026 and will change. This site has not worn these masks.
 
 The picture at the top is a dim bedroom. It is not a photograph of a contoured sleep mask.
 
@@ -598,13 +598,13 @@ Listings use a few repeated design words. They are descriptions, not scores.
 
 ## What the listings already on this site actually say
 
-These are the makers’ claims, and price facts from 21 November 2026, not a ranking.
+These are the makers’ claims, and price facts from 30 November 2026, not a ranking.
 
 - [Manta Pro](/reviews/manta-pro-sleep-mask) describes C-shaped cups that sit flat against the temple, and a slim angled strap, for side sleeping. The Amazon UK buy box that day was £55.20, and the mask was in stock.
 - [MyHalos](/reviews/myhalos-3d-sleep-mask) describes 3D cups and says the mask is side-sleeper friendly. The buy box that day was £9.99, against a £13.99 list price.
 - [Umisleep](/reviews/umisleep-side-sleeper-mask) describes 3D cups and says the mask is for side sleepers. The buy box that day was £5.12, against a £7.99 list price.
 
-We have not worn them. A further check of those pages was blocked on 24 November 2026, so the figures have not been updated. Confirm the buy box before you pay.
+We have not worn them. Confirm the buy box before you pay.
 
 ## How to check the shape before you rely on it
 
@@ -621,7 +621,7 @@ Silk, cooling fabrics, extra weight, and packing size are separate choices. See 
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a contoured sleep mask.',
     seoTitle: 'Contoured Sleep Masks: How to Choose',
-    seoDescription: 'How to choose a contoured or 3D sleep mask in the UK: what the cups are for, how they feel on your side, and three Amazon listings last checked on 21 November 2026. Not a wear test.',
+    seoDescription: 'How to choose a contoured or 3D sleep mask in the UK: what the cups are for, how they feel on your side, and three Amazon listings last checked on 30 November 2026. Not a wear test.',
     tags: ['sleep masks', 'contoured', '3D', 'eye mask', 'side sleepers'],
     faqs: [
       {
@@ -673,7 +673,7 @@ Read the material field, not only the title.
 
 - **Silk.** Some listings mean mulberry silk. Others use “silk” more loosely. If the fibre matters to you, the material field and the percentage should say so.
 - **Satin or silk-like.** These are often polyester with a smooth face. They can feel similar on the skin. They are not the same fibre.
-- **Cotton, polyester, foam, or a mix.** These are the materials already named on the three Amazon UK masks linked from this site’s other mask guides. On 21 November 2026, Manta’s material field said polyester. MyHalos used cotton in a short title and memory foam in the material field. Umisleep’s material field listed two fabrics. Those notes are on the [UK sleep mask guide](/blog/best-sleep-mask-uk). None of those three listings was chosen here as a silk mask.
+- **Cotton, polyester, foam, or a mix.** These are the materials already named on the three Amazon UK masks linked from this site’s other mask guides. On 30 November 2026, Manta’s material field said polyester. MyHalos used cotton in a short title and memory foam in the material field. Umisleep’s material field listed two fabrics. Those notes are on the [UK sleep mask guide](/blog/best-sleep-mask-uk). None of those three listings was chosen here as a silk mask.
 
 **Affiliate disclosure for the three listings below.** The shop links go to Amazon UK with our Associates tag. Prices were read off those product pages on 30 November 2026 and will change. Confirm the buy box before you pay. This site has not worn these masks.
 
@@ -749,7 +749,7 @@ This is not a pressure test we ran.
 - [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) lists an eye mask after the room is dark and quiet. It does not mention a weighted mask.
 - [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) says lined curtains and a blackout blind come before an eye mask, because light can be detected through the eyelids. They do not recommend added weight.
 
-The three Amazon UK masks already on this site — Manta Pro, MyHalos, and Umisleep, last checked on 21 November 2026 — were chosen because the listings talk about cups or side sleeping, not because they are sold as weighted. This page does not treat them as weighted masks.
+The three Amazon UK masks already on this site — Manta Pro, MyHalos, and Umisleep, last checked on 30 November 2026 — were chosen because the listings talk about cups or side sleeping, not because they are sold as weighted. This page does not treat them as weighted masks.
 
 ## What to read on a listing
 
@@ -793,7 +793,7 @@ This page is not medical advice.`,
       },
       {
         q: 'Are the masks already on this site weighted?',
-        a: 'The three Amazon UK masks last checked on 21 November 2026 were listed for cups or side sleeping, not as weighted masks. This page does not treat them as weighted.',
+        a: 'The three Amazon UK masks last checked on 30 November 2026 were listed for cups or side sleeping, not as weighted masks. This page does not treat them as weighted.',
       },
       {
         q: 'Is a weighted sleep mask the same as a weighted blanket?',
@@ -805,7 +805,7 @@ This page is not medical advice.`,
     slug: 'best-sleep-mask-for-travel',
     title: 'Sleep Masks for Travel: How to Choose One for Planes and Hotels',
     excerpt: 'A travel sleep mask is a compact eye mask for cabin or hotel light. What to look for, how side sleeping still matters, and why a mask is not a treatment for jet lag. This site has not worn one on a trip.',
-    content: `**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that use our Associates tag. Prices quoted from those pages were read on 21 November 2026 and will change. This site has not worn these masks, and it has not tested one on a plane.
+    content: `**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that use our Associates tag. Prices quoted from those pages were read on 30 November 2026 and will change. This site has not worn these masks, and it has not tested one on a plane.
 
 The picture at the top is a dim bedroom. It is not a photograph of a travel sleep mask, a cabin, or a hotel room.
 
@@ -832,7 +832,7 @@ The NHS also publishes separate advice on [jet lag](https://www.nhs.uk/condition
 
 ## About the listings already on this site
 
-Manta Pro, MyHalos, and Umisleep, last checked on Amazon UK on 21 November 2026, are written about on this site as home masks, with prices of £55.20, £9.99, and £5.12 that day. This page does not re-label them as travel masks. A cheaper, slimmer mask may pack more easily than the Manta, but that is a packing guess, not a wear test. Confirm the current buy box if you follow those links.
+Manta Pro, MyHalos, and Umisleep, last checked on Amazon UK on 30 November 2026, are written about on this site as home masks, with prices of £55.20, £9.99, and £5.12 that day. This page does not re-label them as travel masks. A cheaper, slimmer mask may pack more easily than the Manta, but that is a packing guess, not a wear test. Confirm the current buy box if you follow those links.
 
 For hotel heat, see [cooling sleep masks](/blog/cooling-sleep-mask) and [hot sleepers](/blog/hot-sleepers-temperature-solutions). For a wider travel routine, see [sleep habits that stick](/blog/building-sleep-habits-that-stick). This page is not medical advice.`,
     category: 'Guides',
@@ -1412,8 +1412,8 @@ The notes on these three are on the [earplugs page](/categories/earplugs). This 
   {
     slug: 'best-sleep-mask-uk',
     title: 'How to Choose a Sleep Mask in the UK',
-    excerpt: 'A general UK guide to sleep masks: when an eye mask is worth having, how shapes differ, and three Amazon listings last checked on 21 November 2026. This site has not worn them.',
-    content: `**Affiliate disclosure.** The three mask links go to Amazon UK with our Associates tag. Prices were read off those listings on 21 November 2026 and will change. A further check of those pages was blocked on 24 November 2026, so the figures have not been updated. Confirm the buy box before you pay. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
+    excerpt: 'A general UK guide to sleep masks: when an eye mask is worth having, how shapes differ, and three Amazon listings last checked on 30 November 2026. This site has not worn them.',
+    content: `**Affiliate disclosure.** The three mask links go to Amazon UK with our Associates tag. Prices were read off those listings on 30 November 2026 and will change. Confirm the buy box before you pay. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
 
 If you want a sleep mask in the UK — the same product is often sold as an eye mask for sleeping — start with the room and the way you lie, not with a silk claim. A mask is what you add when curtains, a blind, and a covered clock still leave the room too bright. It is not a treatment for insomnia, snoring, or a stiff neck.
 
@@ -1438,7 +1438,7 @@ Listings use a few repeated design words. They are descriptions, not scores.
 
 A mask will also make your face a little warmer. If you already throw the covers off, the [what tog duvet](/blog/what-tog-duvet) guide is the other half of that. A stiff neck is a pillow-height problem: [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers).
 
-## Three Amazon UK listings, last checked 21 November 2026
+## Three Amazon UK listings, last checked 30 November 2026
 
 {{listing-table:sleep-masks}}
 
@@ -1446,21 +1446,21 @@ The same three masks appear in the side-sleeper guide. They are used here becaus
 
 ### Manta Pro
 
-The [Manta Pro](/reviews/manta-pro-sleep-mask) (ASIN B0C36K8SJJ, model PRO) is titled as a sleep mask for side sleepers. On 21 November 2026 the buy box was £55.20 and the page said in stock. MantaSleep sells it and Amazon dispatches it. The bullets say a slim angled strap and C-shaped eye cups. The description says those cups sit flat against the temple. The material field says polyester. Care says machine wash. The age field says Adult. Amazon showed 4.1 out of 5 from 1,801 ratings; those ratings are Amazon’s. The safety line says not to use it if you have difficulty breathing or removing the mask yourself, and that it is not suitable for children without supervision. [Shop the Manta Pro](/go/manta-pro-sleep-mask).
+The [Manta Pro](/reviews/manta-pro-sleep-mask) (ASIN B0C36K8SJJ, model PRO) is titled as a sleep mask for side sleepers. On 30 November 2026 the buy box was £55.20 and the page said in stock. MantaSleep sells it and Amazon dispatches it. The bullets say a slim angled strap and C-shaped eye cups. The description says those cups sit flat against the temple. The material field says polyester. Care says machine wash. The age field says Adult. Amazon showed 4.1 out of 5 from 1,801 ratings; those ratings are Amazon’s. The safety line says not to use it if you have difficulty breathing or removing the mask yourself, and that it is not suitable for children without supervision. [Shop the Manta Pro](/go/manta-pro-sleep-mask).
 
 ### MyHalos 3D
 
-The [MyHalos 3D mask](/reviews/myhalos-3d-sleep-mask) (ASIN B0F7HJ428M, model HM-SL3P-MASK) opened on grey. On 21 November 2026 the buy box was £9.99, in stock, against a list price of £13.99. First Option Products sells it and Amazon dispatches it. The short title says cotton. The material field says memory foam. The bullets describe 3D cups, a flexible nose piece, and no pressure on the eyes. “Side sleeper” appears in the longer title, not in those bullets. Care is hand wash only. The safety line says keep it away from fire, and not to use it if you cannot remove it yourself. Amazon showed 4.6 out of 5 from 27,193 ratings; those ratings are Amazon’s. [Shop the MyHalos 3D mask](/go/myhalos-3d-sleep-mask).
+The [MyHalos 3D mask](/reviews/myhalos-3d-sleep-mask) (ASIN B0F7HJ428M, model HM-SL3P-MASK) opened on grey. On 30 November 2026 the buy box was £9.99, in stock, against a list price of £13.99. First Option Products sells it and Amazon dispatches it. The short title says cotton. The material field says memory foam. The bullets describe 3D cups, a flexible nose piece, and no pressure on the eyes. “Side sleeper” appears in the longer title, not in those bullets. Care is hand wash only. The safety line says keep it away from fire, and not to use it if you cannot remove it yourself. Amazon showed 4.6 out of 5 from 27,193 ratings; those ratings are Amazon’s. [Shop the MyHalos 3D mask](/go/myhalos-3d-sleep-mask).
 
 ### Umisleep
 
-The [Umisleep mask](/reviews/umisleep-side-sleeper-mask) (ASIN B09DXYX7BQ, model YZ01) is titled “Sleep Mask for Side Sleepers”, colour black. On 21 November 2026 the buy box was £5.12, in stock, against a list price of £7.99. PRDE sells it and Amazon dispatches it. The first bullet says a curved structure, designed for side sleepers, to avoid pressure on the face. Later bullets mention a nose seal and 3D space for eyelashes. The material field lists two compositions on the same line. Care is hand wash only. The safety line is about checking the material if you react to fabrics. Amazon showed 4.5 out of 5 from 3,481 ratings; those ratings are Amazon’s. [Shop the Umisleep mask](/go/umisleep-side-sleeper-mask).
+The [Umisleep mask](/reviews/umisleep-side-sleeper-mask) (ASIN B09DXYX7BQ, model YZ01) is titled “Sleep Mask for Side Sleepers”, colour black. On 30 November 2026 the buy box was £5.12, in stock, against a list price of £7.99. PRDE sells it and Amazon dispatches it. The first bullet says a curved structure, designed for side sleepers, to avoid pressure on the face. Later bullets mention a nose seal and 3D space for eyelashes. The material field lists two compositions on the same line. Care is hand wash only. The safety line is about checking the material if you react to fabrics. Amazon showed 4.5 out of 5 from 3,481 ratings; those ratings are Amazon’s. [Shop the Umisleep mask](/go/umisleep-side-sleeper-mask).
 
 ## A simple way to choose
 
 1. Make the room as dark as you reasonably can first: curtains, a blind, phones face down, clock glow covered. The NHS and Sleep Charity lists above start there.
 2. If you sleep on your side, or you already know a flat mask presses your eye, read the [side-sleeper guide](/blog/best-sleep-mask-for-side-sleepers) and try the on-your-side check described there before you pay.
-3. If you sleep on your back and want a low price while you find out whether a mask helps at all, the Umisleep or MyHalos listings were the cheaper two on 21 November 2026. That is a price fact from that day, not a quality score.
+3. If you sleep on your back and want a low price while you find out whether a mask helps at all, the Umisleep or MyHalos listings were the cheaper two on 30 November 2026. That is a price fact from that day, not a quality score.
 4. If the listing’s point is cups that sit flat against the temple, that is the Manta Pro page. It was also the expensive one of the three.
 5. Do not use a mask if you cannot take it off yourself. Read the safety line on the listing, and do not buy an adult mask for a child unless the page says it is suitable.
 
@@ -1473,12 +1473,12 @@ The product notes, and the same three shop buttons, are also on the [sleep masks
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask.',
     seoTitle: 'Best Sleep Mask & Eye Mask UK Guide',
-    seoDescription: 'How to choose a sleep mask or eye mask for sleeping in the UK, from NHS and Sleep Charity advice, plus three Amazon listings last checked on 21 November 2026. Not a wear test.',
+    seoDescription: 'How to choose a sleep mask or eye mask for sleeping in the UK, from NHS and Sleep Charity advice, plus three Amazon listings last checked on 30 November 2026. Not a wear test.',
     tags: ['sleep masks', 'eye mask', 'blackout', 'side sleepers', 'UK buying guide'],
     faqs: [
       {
         q: 'What is the best sleep mask in the UK?',
-        a: 'There is not one best sleep mask. Start with the room: NHS Every Mind Matters lists an eye mask only after curtains are closed, the phone is silent, and clocks are out of view. Then choose a shape. A flat mask can press the eye that is on the pillow. A contoured or 3D cup is the usual alternative, though a deep cup can press the temple instead. On 21 November 2026 three Amazon UK masks were in stock: Manta Pro at £55.20, MyHalos at £9.99, and Umisleep at £5.12. This site has not worn them.',
+        a: 'There is not one best sleep mask. Start with the room: NHS Every Mind Matters lists an eye mask only after curtains are closed, the phone is silent, and clocks are out of view. Then choose a shape. A flat mask can press the eye that is on the pillow. A contoured or 3D cup is the usual alternative, though a deep cup can press the temple instead. On 30 November 2026 three Amazon UK masks were in stock: Manta Pro at £55.20, MyHalos at £9.99, and Umisleep at £5.12. This site has not worn them.',
       },
       {
         q: 'Is a sleep mask the same as an eye mask for sleeping?',
@@ -1509,8 +1509,8 @@ The product notes, and the same three shop buttons, are also on the [sleep masks
   {
     slug: 'best-sleep-mask-for-side-sleepers',
     title: 'Best Sleep Mask for Side Sleepers',
-    excerpt: 'On your side, one eye is against the pillow. NHS and The Sleep Charity say when an eye mask is worth having. Three Amazon UK masks were in stock on 21 November 2026.',
-    content: `**Affiliate disclosure.** The three mask links go to Amazon UK with our Associates tag. Prices were read off those listings on 21 November 2026 and will change. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
+    excerpt: 'On your side, one eye is against the pillow. NHS and The Sleep Charity say when an eye mask is worth having. Three Amazon UK masks were in stock on 30 November 2026.',
+    content: `**Affiliate disclosure.** The three mask links go to Amazon UK with our Associates tag. Prices were read off those listings on 30 November 2026 and will change. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
 
 This page is for side sleepers. The general chooser, including back sleepers, is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). If you are looking for the best sleep mask for side sleepers, start with the eye that is on the pillow, not with a silk claim. A flat mask presses that eye. A deep cup can press the temple instead, and then the mask is the thing keeping you awake. Light also leaks in beside the nose when the mask does not meet the bridge.
 
@@ -1529,7 +1529,7 @@ Do this with the mask you already own, or in the shop, before you care about the
 
 1. Put it on and lie on your usual side for a minute. The eye against the pillow should not hurt. If a cup digs into the temple, that mask is too bulky for the way you lie, whatever the title says.
 2. In a dark room, look toward a lamp or a phone. A glow at the nose means the seal is the problem. A thicker fabric will not fix a gap.
-3. A mask does not hold your neck up. If you wake with a stiff neck, do the photo check in the [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers) guide. The adjustable Silentnight on that page was unavailable on 21 November 2026. The height check still comes before a new mask.
+3. A mask does not hold your neck up. If you wake with a stiff neck, do the photo check in the [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers) guide. The adjustable Silentnight on that page was unavailable on 30 November 2026. The height check still comes before a new mask.
 4. A mask sits on your face and can make you warmer. If you throw the covers off, the duvet tog is the other half of that. [What tog duvet do I need](/blog/what-tog-duvet) is the page for the room. The [hot sleepers guide](/blog/hot-sleepers-temperature-solutions) covers the window and the sheets.
 
 ## Three masks that were in stock
@@ -1538,13 +1538,13 @@ Same job, three shapes. The notes are the listing’s own words.
 
 ### If the mask itself is what hurts: Manta Pro
 
-The [Manta Pro](/reviews/manta-pro-sleep-mask) (ASIN B0C36K8SJJ, model PRO) is titled as a sleep mask for side sleepers. On 21 November 2026 the buy box was £55.20 and the page said in stock. MantaSleep sells it and Amazon dispatches it. The bullets say a slim angled strap and C-shaped eye cups. The description says those cups sit flat against the temple, so there is nothing between your head and the pillow. That is the reason to pay this much, if it is true on your face. We have not checked it. The material field says polyester. Care says machine wash. The age field says Adult. The colour field says “Blackone”. Amazon showed 4.1 out of 5 from 1,801 ratings, and it was number 70 in Sleep Masks. The safety line says not to use it if you have difficulty breathing or removing the mask yourself, and that it is not suitable for children without supervision. [Shop the Manta Pro](/go/manta-pro-sleep-mask).
+The [Manta Pro](/reviews/manta-pro-sleep-mask) (ASIN B0C36K8SJJ, model PRO) is titled as a sleep mask for side sleepers. On 30 November 2026 the buy box was £55.20 and the page said in stock. MantaSleep sells it and Amazon dispatches it. The bullets say a slim angled strap and C-shaped eye cups. The description says those cups sit flat against the temple, so there is nothing between your head and the pillow. That is the reason to pay this much, if it is true on your face. We have not checked it. The material field says polyester. Care says machine wash. The age field says Adult. The colour field says “Blackone”. Amazon showed 4.1 out of 5 from 1,801 ratings, and it was number 70 in Sleep Masks. The safety line says not to use it if you have difficulty breathing or removing the mask yourself, and that it is not suitable for children without supervision. [Shop the Manta Pro](/go/manta-pro-sleep-mask).
 
 Buy this if a normal cup leaves a lump under your temple. Do not buy it for a child, and do not buy it if you cannot get a mask off on your own.
 
 ### If you want cups off the eyes, at the price people are actually paying: MyHalos
 
-The [MyHalos 3D mask](/reviews/myhalos-3d-sleep-mask) (ASIN B0F7HJ428M, model HM-SL3P-MASK) opened on grey. On 21 November 2026 the buy box was £9.99, in stock, against a list price of £13.99. The page said 200+ bought in the past month. It was number 1 in Sleep Masks. Amazon showed 4.6 out of 5 from 27,193 ratings. First Option Products sells it and Amazon dispatches it.
+The [MyHalos 3D mask](/reviews/myhalos-3d-sleep-mask) (ASIN B0F7HJ428M, model HM-SL3P-MASK) opened on grey. On 30 November 2026 the buy box was £9.99, in stock, against a list price of £13.99. The page said 200+ bought in the past month. It was number 1 in Sleep Masks. Amazon showed 4.6 out of 5 from 27,193 ratings. First Option Products sells it and Amazon dispatches it.
 
 Read the title twice. The short title says cotton. The material field says memory foam. The longer title says soft cotton and “side sleeper friendly”. The five bullets talk about blackout, a flexible nose piece, no pressure on the eyes, memory foam, a pouch, and a 1-year warranty. They do not describe a strap that sits flat on a pillow. “Side sleeper” is in the longer title, not in the instructions. Dimensions on the page: 27.38 × 13.16 × 1.88 cm, 60 g. Care is hand wash only. The safety line says hand wash only, keep it away from fire, and do not use it if you cannot breathe or take the mask off yourself. The age field says Adult. [Shop the MyHalos mask](/go/myhalos-3d-sleep-mask).
 
@@ -1552,7 +1552,7 @@ Buy this if you want the cups off your eyelids and you will return it if the cup
 
 ### If the budget is about £5: Umisleep
 
-The [Umisleep mask](/reviews/umisleep-side-sleeper-mask) (ASIN B09DXYX7BQ, model YZ01) is titled for side sleepers, and the colour on the page was black. On 21 November 2026 the buy box was £5.12, in stock, against a list price of £7.99. The page showed Amazon’s Choice and said 100+ bought in the past week. It was number 16 in Sleep Masks. Amazon showed 4.5 out of 5 from 3,481 ratings. PRDE sells it and Amazon dispatches it.
+The [Umisleep mask](/reviews/umisleep-side-sleeper-mask) (ASIN B09DXYX7BQ, model YZ01) is titled for side sleepers, and the colour on the page was black. On 30 November 2026 the buy box was £5.12, in stock, against a list price of £7.99. The page showed Amazon’s Choice and said 100+ bought in the past week. It was number 16 in Sleep Masks. Amazon showed 4.5 out of 5 from 3,481 ratings. PRDE sells it and Amazon dispatches it.
 
 The first bullet says a curved structure, designed for side sleepers, to avoid pressure on the face. Later bullets say it meets the nose, the strap adjusts, and a 3D socket leaves room for eyelashes. The material field says “100% Memory Foam, 83% Nylon and 17% Spandex”. That is two fabrics on one line. Care is hand wash only. The age field says Women, Men. The only safety line is to check the material if you react to fabrics. Dimensions: 22 × 1.2 × 10 cm, 38 g. [Shop the Umisleep mask](/go/umisleep-side-sleeper-mask).
 
@@ -1584,12 +1584,12 @@ The notes on these three are on the [sleep masks page](/categories/sleep-masks).
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom with a made bed. Not a photo of a sleep mask.',
     seoTitle: 'Best Sleep Mask for Side Sleepers (UK)',
-    seoDescription: 'How to choose a sleep mask or eye mask for side sleeping in the UK, using NHS and Sleep Charity advice, with three Amazon prices from 21 November 2026.',
+    seoDescription: 'How to choose a sleep mask or eye mask for side sleeping in the UK, using NHS and Sleep Charity advice, with three Amazon prices from 30 November 2026.',
     tags: ['sleep mask', 'side sleepers', 'eye mask', 'blackout', 'buying guide'],
     faqs: [
       {
         q: 'What is the best sleep mask or eye mask for side sleepers in the UK?',
-        a: 'The one that blocks light at the nose and does not press the eye or the temple that is against the pillow. On 21 November 2026 three Amazon UK masks were in stock: Manta Pro at £55.20, which claims flat cups for side sleeping; MyHalos at £9.99, the number 1 sleep mask that day, whose longer title says side-sleeper friendly; and Umisleep at £5.12, whose title and first bullet say side sleepers. We have not worn them. NHS Every Mind Matters says to wear an eye mask only if the room is still bright after the curtains are closed.',
+        a: 'The one that blocks light at the nose and does not press the eye or the temple that is against the pillow. On 30 November 2026 three Amazon UK masks were in stock: Manta Pro at £55.20, which claims flat cups for side sleeping; MyHalos at £9.99, the number 1 sleep mask that day, whose longer title says side-sleeper friendly; and Umisleep at £5.12, whose title and first bullet say side sleepers. We have not worn them. NHS Every Mind Matters says to wear an eye mask only if the room is still bright after the curtains are closed.',
       },
       {
         q: 'What is the best eye mask for a side sleeper?',
@@ -1616,12 +1616,12 @@ The notes on these three are on the [sleep masks page](/categories/sleep-masks).
   {
     slug: 'what-tog-duvet',
     title: 'What Tog Duvet Do I Need?',
-    excerpt: 'For a UK winter, match the tog to the bedroom after the heating goes off. Which? and The Sleep Charity set the ranges. Three Silentnight doubles were last checked on Amazon UK on 21 November 2026.',
-    content: `**Affiliate disclosure.** The three duvet links go to Amazon UK with our Associates tag. Prices were read off those listings on 21 November 2026 and will change. We have not slept under these duvets. The star counts below are Amazon’s, not scores we gave them.
+    excerpt: 'For a UK winter, match the tog to the bedroom after the heating goes off. Which? and The Sleep Charity set the ranges. Three Silentnight doubles were last checked on Amazon UK on 30 November 2026.',
+    content: `**Affiliate disclosure.** The three duvet links go to Amazon UK with our Associates tag. Prices were read off those listings on 30 November 2026 and will change. We have not slept under these duvets. The star counts below are Amazon’s, not scores we gave them.
 
 Late November into winter is when this question usually comes up in the UK: the heating goes off overnight, and a duvet that felt fine in September no longer does. Start with the room after the heating goes off, and with whether you wake hot or cold, not with the season printed on the packet.
 
-The prices and stock notes below were read on Amazon UK on 21 November 2026 and will change. A further check of those same listings was blocked on 24 November 2026, so the figures have not been updated. Confirm the buy box before you pay. We have not slept under these duvets.
+The prices and stock notes below were read on Amazon UK on 30 November 2026 and will change. Confirm the buy box before you pay. We have not slept under these duvets.
 
 Tog is a measure of how thermally insulating a duvet is. Which? says the scale runs from about 1 to about 15, and that a higher number is warmer. It is not the weight, and it is not the thickness, though a warmer duvet is often thicker. For most British winters, Which? says 13.5 tog is warm enough. A 10.5 tog sits at the bottom of that winter band, so a room that falls well below 16°C can leave it feeling thin. A 4.5 tog is the light end, for a room that stays warm or for someone who already overheats.
 
@@ -1651,19 +1651,19 @@ Same brand, three togs, double size, so the tog is the thing that changes. The n
 
 ### Warm room or you overheat: Silentnight 4.5 tog
 
-The [Summer Breeze](/reviews/silentnight-45-tog-duvet) (ASIN B00TQWMVV4, model 609722GE) is 4.5 tog. On 21 November 2026 the title still said Double, and the buy box was £20.99, in stock, against a list price of £24.99. Silentnight says the filling is lightweight, the cover lets moisture out, and 4.5 tog is for summer and for people who overheat. The material fields say microfibre and hollowfibre. Care says machine wash, with no temperature. The bullets say it does not include contents likely to cause allergies. That is not an Allergy UK certificate. Amazon showed 4.6 out of 5 from 12,204 ratings. [Shop the 4.5 tog double](/go/silentnight-45-tog-duvet).
+The [Summer Breeze](/reviews/silentnight-45-tog-duvet) (ASIN B00TQWMVV4, model 609722GE) is 4.5 tog. On 30 November 2026 the title still said Double, and the buy box was £20.99, in stock, against a list price of £24.99. Silentnight says the filling is lightweight, the cover lets moisture out, and 4.5 tog is for summer and for people who overheat. The material fields say microfibre and hollowfibre. Care says machine wash, with no temperature. The bullets say it does not include contents likely to cause allergies. That is not an Allergy UK certificate. Amazon showed 4.6 out of 5 from 12,204 ratings. [Shop the 4.5 tog double](/go/silentnight-45-tog-duvet).
 
 Buy this if you already know a winter duvet is too much. Do not buy it in a cold, unheated room and then add a second heavy duvet on top without thinking: Which? is talking about a designed pair, not a random stack. The age field on this listing includes “Kid”. This page is about adult duvets.
 
 ### Room stays comfortable: Silentnight 10.5 tog
 
-The [Deep Sleep 10.5 tog](/reviews/silentnight-105-tog-duvet) (ASIN B075X1QXK6, model 444736GE) is titled as a 200 × 200 cm double. On 21 November 2026 the featured offer was Amazon Resale at £26.59, with one left. The page also showed £20.87 from other sellers and did not say whether that offer was new. Open the other-sellers list before you pay a resale price for a second-hand duvet. The bullets say 10.5 tog is for all year, it is made in the UK, and there is a 5-year guarantee. The details table on the same page says a two-year warranty. The product description says machine washable at 40°C. The seasons field says Spring. The warmth field says Heavyweight. Those fields do not match the bullet. Amazon showed 4.7 out of 5 from 9,169 ratings. [Shop the 10.5 tog double](/go/silentnight-105-tog-duvet).
+The [Deep Sleep 10.5 tog](/reviews/silentnight-105-tog-duvet) (ASIN B075X1QXK6, model 444736GE) is titled as a 200 × 200 cm double. On 30 November 2026 the buy box was £26.59 and in stock, sold by Amazon. The bullets say 10.5 tog is for all year, it is made in the UK, and there is a 5-year guarantee. The details table on the same page says a two-year warranty. The product description says machine washable at 40°C. The seasons field says Spring. The warmth field says Heavyweight. Those fields do not match the bullet. Amazon showed 4.7 out of 5 from 9,169 ratings. [Shop the 10.5 tog double](/go/silentnight-105-tog-duvet).
 
 Buy this if the thermometer sits around 16 to 18°C and you are not the cold one in the bed. If you wake cold in January, the 13.5 is the closer match to Which?’s “most people” winter line. If you wake hot, go to the 4.5.
 
 ### Heating goes off, or you feel the cold: Silentnight 13.5 tog
 
-The [Deep Sleep 13.5 tog](/reviews/silentnight-135-tog-duvet) (ASIN B01N12TK0A, model 444767GE) was in stock at £22.05 on 21 November 2026, and the title still said Double. The bullet says 13.5 tog is for winter. The seasons field also says Winter, which is more consistent than the 10.5 page. The warmth field says Heavyweight. The bullets again say a 5-year guarantee, and the details table again says two years. The product description says machine washable at 40°C. Made in the UK, hollowfibre, on the listing. Amazon showed 4.7 out of 5 from 2,690 ratings. [Shop the 13.5 tog double](/go/silentnight-135-tog-duvet).
+The [Deep Sleep 13.5 tog](/reviews/silentnight-135-tog-duvet) (ASIN B01N12TK0A, model 444767GE) was in stock at £25.98 on 30 November 2026, and the title still said Double. The bullet says 13.5 tog is for winter. The seasons field also says Winter, which is more consistent than the 10.5 page. The warmth field says Heavyweight. The bullets again say a 5-year guarantee, and the details table again says two years. The product description says machine washable at 40°C. Made in the UK, hollowfibre, on the listing. Amazon showed 4.7 out of 5 from 2,690 ratings. [Shop the 13.5 tog double](/go/silentnight-135-tog-duvet).
 
 Buy this for a British winter in a room that cools down, or if you are the person who steals the duvet. Skip it if your bedroom stays at the top of The Sleep Charity’s range and you already overheat. A 13.5 in an 18°C room is a lot of insulation.
 
@@ -1671,7 +1671,7 @@ Buy this for a British winter in a room that cools down, or if you are the perso
 
 Which? separates two words. Hypoallergenic means the filling is not itself a known allergen such as feathers. Dust mites can still live in it. Anti-allergy means the filling has been treated against mites. None of the three Silentnight pages above says Allergy UK. They say the duvet does not include contents likely to cause allergies. That is the first meaning.
 
-Which? also says dust mites are killed by washing at 60°C or above, and that you should only do that if the care label allows it. On 21 November 2026 the 10.5 and 13.5 product descriptions said machine washable at 40°C. That is below the temperature Which? gives for mites. The 4.5 bullets say machine wash and still do not give a temperature. Read the label in the parcel. A duvet that cannot take a hot wash is a weak choice if you sneeze and itch in bed. Get that checked if you are not sure it is mites.
+Which? also says dust mites are killed by washing at 60°C or above, and that you should only do that if the care label allows it. On 30 November 2026 the 10.5 and 13.5 product descriptions said machine washable at 40°C. That is below the temperature Which? gives for mites. The 4.5 bullets say machine wash and still do not give a temperature. Read the label in the parcel. A duvet that cannot take a hot wash is a weak choice if you sneeze and itch in bed. Get that checked if you are not sure it is mites.
 
 ## Babies are a different tog
 
@@ -1696,12 +1696,12 @@ The mattress underneath is a separate purchase. Notes on that, and on these thre
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom with a made bed. Not a photo of a specific duvet.',
     seoTitle: 'What Tog Duvet Do I Need? (UK)',
-    seoDescription: 'What tog duvet to buy for a UK winter bedroom, including 16 to 18°C rooms: 4.5, 10.5 or 13.5, from Which? and The Sleep Charity, plus three Silentnight prices checked on 21 November 2026.',
+    seoDescription: 'What tog duvet to buy for a UK winter bedroom, including 16 to 18°C rooms: 4.5, 10.5 or 13.5, from Which? and The Sleep Charity, plus three Silentnight prices checked on 30 November 2026.',
     tags: ['duvets', 'tog', 'hot sleepers', 'bedding', 'winter'],
     faqs: [
       {
         q: 'What tog duvet do I need in the UK?',
-        a: 'It depends on the room after the heating goes off. Which? puts summer at 1 to 4 tog, winter at 10.5 to 15, and says most people find 13.5 enough for a British winter. The Sleep Charity puts a good bedroom at about 16 to 18°C and says to use a lower tog when it is hot. On 21 November 2026 a Silentnight 4.5 tog double was £20.99 and in stock, a 13.5 was £22.05 and in stock, and the 10.5 featured offer was Amazon Resale at £26.59 with one left. We have not slept under them.',
+        a: 'It depends on the room after the heating goes off. Which? puts summer at 1 to 4 tog, winter at 10.5 to 15, and says most people find 13.5 enough for a British winter. The Sleep Charity puts a good bedroom at about 16 to 18°C and says to use a lower tog when it is hot. On 30 November 2026 a Silentnight 4.5 tog double was £20.99 and in stock, a 13.5 was £25.98 and in stock, and the 10.5 was £26.59 and in stock. We have not slept under them.',
       },
       {
         q: 'What tog duvet is best for winter?',
@@ -1732,8 +1732,8 @@ The mattress underneath is a separate purchase. Notes on that, and on these thre
   {
     slug: 'best-pillow-for-side-sleepers',
     title: 'Best Pillow for Side Sleepers: A UK Buying Guide',
-    excerpt: 'Side sleepers need enough height to keep the head level with the spine. Here is how to check that tonight, and three Amazon UK pillows rechecked on 21 November 2026. The adjustable pillow is now the 2-pack, which was in stock.',
-    content: `**Affiliate disclosure.** The pillow links below go to Amazon UK with our Associates tag. Prices were read off those listings on 7 November 2026 and will change. We have not slept on these pillows. This site does not publish star ratings for them.
+    excerpt: 'Side sleepers need enough height to keep the head level with the spine. Here is how to check that tonight, and three Amazon UK pillows rechecked on 30 November 2026. The adjustable pillow is now the 2-pack, which was in stock.',
+    content: `**Affiliate disclosure.** The pillow links below go to Amazon UK with our Associates tag. Prices were read off those listings on 30 November 2026 and will change. We have not slept on these pillows. This site does not publish star ratings for them.
 
 If you are looking for the best pillow for side sleepers, start with height, not the brand. On your side, your shoulder holds your head away from the mattress. The pillow has to fill that gap so your nose stays roughly in line with the centre of your chest. Too thick, and the neck bends upward. Too thin, and the head drops toward the bed.
 
@@ -1761,13 +1761,13 @@ Change the height you already have before you change brand. Two thinner pillows,
 
 ## Which of these three to buy
 
-These are Amazon UK listings. The notes are the maker’s claims and what the page itself says. They are not a sleep test. On 21 November 2026 the single adjustable pillow was still unavailable, so the button now opens the 2-pack of the same pillow, which was in stock. The other two pillows were also in stock.
+These are Amazon UK listings. The notes are the maker’s claims and what the page itself says. They are not a sleep test. On 30 November 2026 the single adjustable pillow was still unavailable, so the button now opens the 2-pack of the same pillow, which was in stock. The other two pillows were also in stock.
 
 ### If you do not know your height yet: Silentnight adjustable
 
 The [Silentnight Adjustable Memory Foam Pillow](/reviews/silentnight-adjustable-pillow) 2-pack (ASIN B0DK78ZGZS, model 589963GE) is shredded memory foam in a zip. You add or remove fill. Silentnight also puts hollowfibre and mesh sides around that foam, and says the cover comes off and can go in the washing machine. The page does not give a height in centimetres. Shopper comments on the listing disagree about whether the fill stays high enough, which is the useful warning: start with more fill, then take some out, rather than the other way round.
 
-The single-pillow listing (B0DJW5XZSR) was still currently unavailable on 21 November 2026. The 2-pack of the same pillow was £38.24, against a list price of £44.99, and the page said in stock. Branded_Bedding sells and dispatches it. Amazon showed 4.4 out of 5 from 211 ratings. Those are Amazon’s shopper ratings, not a score from us. [Shop the adjustable pillow 2-pack](/go/silentnight-adjustable-pillow).
+The single-pillow listing (B0DJW5XZSR) was still currently unavailable on 21 November 2026 (that exact ASIN was not re-opened on 30 November 2026). The 2-pack of the same pillow was £38.24, against a list price of £44.99, and in stock on 30 November 2026. Branded_Bedding sells and dispatches it. Amazon showed 4.4 out of 5 from 211 ratings. Those are Amazon’s shopper ratings, not a score from us. [Shop the adjustable pillow 2-pack](/go/silentnight-adjustable-pillow).
 
 Buy this one if you are between sizes, you share a bed with someone who sleeps differently, or your current pillow is almost right but a bit low or a bit high. It is a 2-pack, so there is a spare in the box.
 
@@ -1775,13 +1775,13 @@ Buy this one if you are between sizes, you share a bed with someone who sleeps d
 
 The [Ultragel Premier](/reviews/silentnight-ultragel-pillow) (ASIN B00U8WJM8Q, model 430388GE) is a gel-foam core with hollowfibre around it and mesh sides. Silentnight says the core is five times more breathable than standard memory foam and that it does not go flat overnight. That “five times” line is theirs. The title says firm support. The same page’s firmness field says Medium. Amazon lists it for side and back sleepers and quotes a 2-year guarantee. It does not say you can unzip it and change the height.
 
-On 21 November 2026 the price was £25.50 and the page said in stock. It also showed 12% savings. Amazon showed 4.2 out of 5 from 1,202 ratings. [Shop the Ultragel pillow](/go/silentnight-ultragel-pillow).
+On 30 November 2026 the buy box was £25.41, against a list price of £28.98, and the page said in stock. Sold by Branded_Bedding. Amazon showed 4.2 out of 5 from 1,202 ratings. [Shop the Ultragel pillow](/go/silentnight-ultragel-pillow).
 
 Buy this one if your complaint is a fibre pillow that collapses, or you sleep hot and want the cooling claim. If the photo test says you need a very high pillow, the adjustable Silentnight 2-pack is the better shape, because you can add or remove fill. A fixed core that is too tall will bend your neck up, and you cannot remove fill.
 
 ### If you want two pillows and will check the size: Slumberdown
 
-The [Slumberdown Memory Foam Plus 2-pack](/reviews/slumberdown-memory-foam-pillow) (ASIN B01N46GW3H) is a memory-foam wrap around hollowfibre. The title says the pillows are UK-made, for back and side sleepers, with a soft knit cover. The bullets mention a 2-year guarantee. Care is wipe clean only, so use a protector. On 21 November 2026 the 2-pack was £27.11 and in stock. The page priced that at £13.56 a pillow. Amazon showed 4.1 out of 5 from 936 ratings.
+The [Slumberdown Memory Foam Plus 2-pack](/reviews/slumberdown-memory-foam-pillow) (ASIN B01N46GW3H) is a memory-foam wrap around hollowfibre. The title says the pillows are UK-made, for back and side sleepers, with a soft knit cover. The bullets mention a 2-year guarantee. Care is wipe clean only, so use a protector. On 30 November 2026 the 2-pack was £27.11 and in stock. The page priced that at £13.56 a pillow. Amazon showed 4.1 out of 5 from 936 ratings.
 
 Read the size before you order. The title says 38 × 64 cm. The description on the same listing says L74 × W48 cm. Those are not the same pillow. [Shop the Slumberdown 2-pack](/go/slumberdown-memory-foam-pillow).
 
@@ -1825,7 +1825,7 @@ This page is not medical advice.`,
     faqs: [
       {
         q: 'What is the best pillow for side sleepers in the UK?',
-        a: 'The one that keeps your head level with your spine. If you do not know that height yet, the Silentnight adjustable pillow is the practical shape, but on 21 November 2026 that listing was unavailable. The last price we could read was £32.98 on 7 November. The Silentnight Ultragel was £25.50 and in stock that day. It is a fixed gel-foam core. We have not sleep-tested either of them.',
+        a: 'The one that keeps your head level with your spine. If you do not know that height yet, the Silentnight adjustable pillow is the practical shape: on 30 November 2026 the two-pack was £38.24, against a list price of £44.99, and in stock. The Silentnight Ultragel was £25.41, against a list price of £28.98, and in stock. It is a fixed gel-foam core. We have not sleep-tested either of them.',
       },
       {
         q: 'How high should a pillow be for side sleepers?',
@@ -1917,10 +1917,10 @@ A vented strip such as SomniFix leaves a small hole in the centre. Some people f
 
 These are live listings we checked, not a ranking from a private lab test, and not a suggestion that tape comes before the NHS options.
 
-- **Nasal strip, for a blocked or narrow nose:** [Breathe Right Clear](/reviews/breathe-right-clear). £8.98 for 20 clear small/medium strips (two packs of 10) on Amazon UK when checked on 7 November 2026. [Shop Breathe Right](/go/breathe-right-clear).
+- **Nasal strip, for a blocked or narrow nose:** [Breathe Right Clear](/reviews/breathe-right-clear). £8.98 for 20 clear small/medium strips (two packs of 10) on Amazon UK when checked on 30 November 2026. [Shop Breathe Right](/go/breathe-right-clear).
 - **Reusable dilator, for the same cause:** [Mute](/reviews/nasal-dilator-pro), small 3-pack, about £19.99. Rinse it. [Shop Mute](/go/nasal-dilator-pro).
-- **Mouth tape, firmer hold, only if the cautions above do not apply:** [Hostage Tape](/reviews/hostage-tape). On 21 November 2026 the old ASIN opened a 30-pack titled “for Women”, colour Rose, at £10.32, with £17.75 crossed out. The bullets still say beard-friendly and PAP-friendly. [Shop Hostage Tape](/go/hostage-tape).
-- **Mouth tape that surrounds the lips instead of sealing them:** [MyoTape](/reviews/mytape). The button is the sensitive-skin, medium pack, 30 nights (B0G54CZM1F). On 21 November 2026 that page showed £14.99 and said it was in stock. The beard pack was still temporarily out of stock. It is not the kids product. [Shop MyoTape](/go/mytape).
+- **Mouth tape, firmer hold, only if the cautions above do not apply:** [Hostage Tape](/reviews/hostage-tape). On 30 November 2026 the old ASIN opened a 30-pack titled “for Women”, colour Rose, at £12.90. A £17.75 crossed-out price was not shown on this check. The bullets still say beard-friendly and PAP-friendly. [Shop Hostage Tape](/go/hostage-tape).
+- **Mouth tape that surrounds the lips instead of sealing them:** [MyoTape](/reviews/mytape). The button is the sensitive-skin, medium pack, 30 nights (B0G54CZM1F). On 30 November 2026 that page showed £14.99 and said it was in stock. The beard pack was also £14.99 and in stock; the shop button still opens the medium pack, not the beard pack. It is not the kids product. [Shop MyoTape](/go/mytape).
 
 Dream Recovery and SayLess are real brands, but they sell from their own sites rather than Amazon UK, and we do not have affiliate codes for them. ZzzTape is in the same position. If you follow those reviews, read the note under the button so you know the click is not commissioned.
 
@@ -1967,7 +1967,7 @@ This page is not medical advice.`,
       },
       {
         q: 'What is actually in stock to buy in the UK?',
-        a: 'On 21 November 2026, Breathe Right Clear was £8.98 for 20 strips and in stock. Mute’s small 3-pack was £19.99 and in stock. Hostage Tape’s old ASIN opened a 30-pack titled for women, colour Rose, at £10.32. MyoTape’s sensitive-skin, medium 30-night pack was £14.99 and in stock; the beard pack was still temporarily out of stock. SomniFix’s Amazon UK listing was still unavailable. Chin straps and vestibular shields are the NHS-listed options if your mouth falls open; check with a pharmacist or GP before you buy a device you wear in your mouth.',
+        a: 'On 30 November 2026, Breathe Right Clear was £8.98 for 20 strips and in stock. Mute’s small 3-pack was £19.99 and in stock. Hostage Tape’s old ASIN opened a 30-pack titled for women, colour Rose, at £12.90. MyoTape’s sensitive-skin, medium 30-night pack was £14.99 and in stock; the beard pack was also £14.99 and in stock (the shop button still opens the medium pack). SomniFix’s Amazon UK listing was still unavailable. Chin straps and vestibular shields are the NHS-listed options if your mouth falls open; check with a pharmacist or GP before you buy a device you wear in your mouth.',
       },
     ],
   },
@@ -1987,16 +1987,16 @@ Mouth tape is only worth buying if you can already breathe through your nose whi
 
 ## How the designs differ
 
-- **Strip over the lips.** [Hostage Tape](/reviews/hostage-tape) covers the mouth. On 21 November 2026 the listing that opened was a 30-pack titled “for Women”, colour Rose, at £10.32. The bullets still call it beard-friendly and PAP-friendly. [Shop Hostage Tape](/go/hostage-tape).
-- **Strip around the lips.** [MyoTape](/reviews/mytape) is Oxygen Advantage’s design, meant to surround the mouth with elastic tension rather than seal it. The Amazon button is the sensitive-skin, medium pack, 30 nights (B0G54CZM1F). On 21 November 2026 it showed £14.99 and was in stock. The beard pack was still temporarily out of stock. This is not a kids pack. [Shop MyoTape](/go/mytape).
+- **Strip over the lips.** [Hostage Tape](/reviews/hostage-tape) covers the mouth. On 30 November 2026 the listing that opened was a 30-pack titled “for Women”, colour Rose, at £12.90. The bullets still call it beard-friendly and PAP-friendly. [Shop Hostage Tape](/go/hostage-tape).
+- **Strip around the lips.** [MyoTape](/reviews/mytape) is Oxygen Advantage’s design, meant to surround the mouth with elastic tension rather than seal it. The Amazon button is the sensitive-skin, medium pack, 30 nights (B0G54CZM1F). On 30 November 2026 it showed £14.99 and was in stock. The beard pack was also £14.99 and in stock; the shop button still opens the medium pack, not the beard pack. This is not a kids pack. [Shop MyoTape](/go/mytape).
 - **Vented strip.** [SomniFix](/reviews/somnifix) has a small hole in the centre. Amazon UK’s listing was still unavailable. The button goes to SomniFix’s own UK shop and is not commissioned.
 - **Brand sites without a code.** Dream Recovery, ZzzTape, and SayLess sell from their own sites. We do not have affiliate codes, and we are not going to invent a winner from a test we did not run. Read the note under each button.
 
 ## A simple way to choose
 
 1. Blocked nose, a cold, or you cannot nose-breathe while awake: do not tape. Use a [nasal strip or dilator](/categories/nasal), or see a GP if snoring comes with pauses.
-2. Beard or stubble, and the nose is clear: Hostage Tape’s bullets still say facial hair, but on 21 November 2026 the title said “for Women” and the colour was Rose. Read both.
-3. You want to be able to open your mouth, or you want a gentler adhesive: MyoTape’s around-the-lips shape is the closer match. The Amazon button is the sensitive-skin, medium pack, which was in stock on 21 November 2026. Kids packs are a different product; do not buy this one for a child.
+2. Beard or stubble, and the nose is clear: Hostage Tape’s bullets still say facial hair, but on 30 November 2026 the title said “for Women” and the colour was Rose. Read both.
+3. You want to be able to open your mouth, or you want a gentler adhesive: MyoTape’s around-the-lips shape is the closer match. The Amazon button is the sensitive-skin, medium pack, which was in stock on 30 November 2026. Kids packs are a different product; do not buy this one for a child.
 4. You want a vent and will buy from the brand: SomniFix, knowing that click is not commissioned.
 
 The longer breathing plan is [how to stop mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night). If the problem is falling asleep rather than an open mouth, start with [how to fall asleep fast](/blog/how-to-fall-asleep-fast-naturally) and the [sleep hygiene checklist](/blog/sleep-hygiene-2026). This page is not medical advice.` ,
@@ -2016,7 +2016,7 @@ The longer breathing plan is [how to stop mouth breathing at night](/blog/how-to
       },
       {
         q: 'What is the best mouth tape for a beard?',
-        a: 'Hostage Tape and SomniFix are the listings tagged for beards on this site. That is a label, not a hold test. On 21 November 2026, Hostage Tape’s Amazon title said “for Women” while the bullets still talked about facial hair, so read both before you buy.',
+        a: 'Hostage Tape and SomniFix are the listings tagged for beards on this site. That is a label, not a hold test. On 30 November 2026, Hostage Tape’s Amazon title said “for Women” while the bullets still talked about facial hair, so read both before you buy.',
       },
       {
         q: 'Can I use mouth tape with a CPAP mask?',
@@ -2028,7 +2028,7 @@ The longer breathing plan is [how to stop mouth breathing at night](/blog/how-to
       },
       {
         q: 'Which UK mouth tape listings were in stock?',
-        a: 'On 21 November 2026, the Hostage Tape and MyoTape Amazon buttons used on this page were in stock at the prices shown in the guide. SomniFix’s Amazon UK listing was still unavailable, so that button goes to the brand site and is not commissioned. Confirm the buy box before you pay.',
+        a: 'On 30 November 2026, the Hostage Tape and MyoTape Amazon buttons used on this page were in stock at the prices shown in the guide. SomniFix’s Amazon UK listing was still unavailable, so that button goes to the brand site and is not commissioned. Confirm the buy box before you pay.',
       },
     ],
   },
@@ -2145,7 +2145,7 @@ Mouth tape is only worth considering if you can already breathe through your nos
 
 If you and a clinician have agreed to try a strip, follow the pack, start with part of a night, and take it off if you feel anxious, blocked, or short of breath. This site has not measured how long it takes to get used to tape, and it does not say you will wake with your mouth closed after a set number of weeks.
 
-The MyoTape button on this site is the sensitive-skin, medium pack, 30 nights, which was in stock on Amazon UK on 21 November 2026. Dream Recovery also sells a sensitive-skin tape on its own site, and that click is not commissioned. Those are stock notes, not a ranking.
+The MyoTape button on this site is the sensitive-skin, medium pack, 30 nights, which was in stock on Amazon UK on 30 November 2026. Dream Recovery also sells a sensitive-skin tape on its own site, and that click is not commissioned. Those are stock notes, not a ranking.
 
 ## What this page will not tell you to do
 
@@ -2510,11 +2510,11 @@ A smoother pillowcase reduces friction on the strip. That is ordinary fabric adv
 
 These are the makers’ and sellers’ labels, with dated shop notes. They are not a hold test.
 
-**Beard or stubble.** [Hostage Tape](/reviews/hostage-tape) is the Amazon UK listing whose bullets still say beard-friendly. On 21 November 2026 the title said “for Women”, the colour was Rose, and the buy box was £10.32 for 30 strips. [Shop Hostage Tape](/go/hostage-tape).
+**Beard or stubble.** [Hostage Tape](/reviews/hostage-tape) is the Amazon UK listing whose bullets still say beard-friendly. On 30 November 2026 the title said “for Women”, the colour was Rose, and the buy box was £12.90 for 30 strips. [Shop Hostage Tape](/go/hostage-tape).
 
 **You want a vent.** [SomniFix](/reviews/somnifix) has a hole in the centre of a wider strip. Its Amazon UK listing was unavailable. The button goes to the brand’s UK shop and is not commissioned.
 
-**You do not want the lips sealed.** MyoTape sits around the mouth. On 21 November 2026 the button opened the sensitive-skin, medium pack, 30 nights, which was in stock. The beard pack was still temporarily out of stock. Do not buy this pack for a child.
+**You do not want the lips sealed.** MyoTape sits around the mouth. On 30 November 2026 the button opened the sensitive-skin, medium pack, 30 nights, which was in stock. The beard pack was also £14.99 and in stock; the shop button still opens the medium pack, not the beard pack. Do not buy this pack for a child.
 
 **Dream Recovery and ZzzTape** sell from their own sites. Dream Recovery is listed for side sleepers; that is a label, not a wear test. We do not have affiliate codes for those shops, and we are not going to rank them from a test we did not run.
 

@@ -15,12 +15,13 @@ export type ListingTable = {
 export const listingTables: Record<string, ListingTable> & Record<'sleep-masks' | 'silk-masks' | 'earplugs' | 'white-noise' | 'blackout', ListingTable> = {
   'sleep-masks': {
     caption: 'Sleep mask listings already on this site',
-    checkedOn: '21 November 2026',
+    checkedOn: '30 November 2026',
     rows: [
       {
         name: 'Manta Pro Sleep Mask',
         href: '/reviews/manta-pro-sleep-mask',
         price: '£55.20',
+        was: '£69.00',
         note: 'In stock. The listing’s point is cups that sit flat against the temple. Sold by MantaSleep.',
       },
       {
