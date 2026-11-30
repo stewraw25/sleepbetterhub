@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getProductsByCategory, categoryLabels } from '@/lib/products';
 import { pageMeta } from '@/lib/seo';
+import { Breadcrumbs } from '@/components/Breadcrumbs';
 
 export const metadata: Metadata = pageMeta({
   title: 'Sleep Product Categories',
@@ -14,6 +15,7 @@ const categorySlugs = ['earplugs', 'sleep-masks', 'nasal', 'gadgets', 'mattresse
 export default function CategoriesIndex() {
   return (
     <div className="container py-12">
+      <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Categories', path: '/categories' }]} />
       <h1 className="text-4xl font-semibold tracking-tighter mb-3">All Sleep Categories</h1>
       <p className="text-muted-foreground max-w-prose mb-10">Product notes by category. Mouth tape, pillows, duvet tog, sleep masks, and earplugs have their own guides.</p>
 

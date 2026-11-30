@@ -4,6 +4,7 @@ import { getProductsByCategory } from '@/lib/products';
 import { ProductCard } from '@/components/ProductCard';
 import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
 import { pageMeta } from '@/lib/seo';
+import { Breadcrumbs } from '@/components/Breadcrumbs';
 
 export const metadata: Metadata = pageMeta({
   title: 'Nasal Strips and Dilators',
@@ -17,6 +18,7 @@ export default function NasalCategory() {
 
   return (
     <div className="container py-10">
+      <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Categories', path: '/categories' }, { name: 'Nasal products', path: '/categories/nasal' }]} />
       <div className="mb-8">
         <Link href="/categories" className="text-sm text-muted-foreground">← All Categories</Link>
         <h1 className="text-4xl tracking-tighter font-semibold mt-2">Nasal Strips &amp; Dilators</h1>

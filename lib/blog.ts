@@ -1486,7 +1486,15 @@ The product notes, and the same three shop buttons, are also on the [sleep masks
         q: 'Are these sleep masks safe for children?',
         a: 'Do not use these listings for a child. Manta says its mask is not suitable for children without supervision, and both Manta and MyHalos say not to use a mask if the person cannot remove it themselves. Baby sleep is a different subject.',
       },
-    ],
+    
+      {
+        q: 'Is a sleep mask good for wrinkles?',
+        a: 'This site does not make that claim. Some silk listings do. Those are the makers’ wording, not a test we ran, and a mask is not a skin treatment. Shape still comes first. The silk sleep mask page on this site is about fabric, not wrinkles.',
+      },
+      {
+        q: 'Do I need a 2026 sleep mask?',
+        a: 'No. This guide is about the room and the shape, not a model year. A mask from a previous year is still chosen the same way: darken the room first, then pick a shape that is comfortable when you lie in your usual position.',
+      },],
   },
   {
     slug: 'best-sleep-mask-for-side-sleepers',
@@ -1955,7 +1963,7 @@ This page is not medical advice.`,
   },
   {
     slug: 'best-mouth-tape-2026',
-    title: 'Best Mouth Tape 2026: How to Choose for Beards, Skin, and Hold',
+    title: 'How to Choose Mouth Tape for Beards, Skin, and Hold',
     excerpt: 'There is no lab panel behind this page. Choose by the shape of the strip, whether you have a beard, and which UK listing is actually in stock.',
     content: `**Affiliate disclosure.** Some links go to Amazon with our Associates tag. Brand-site links are marked on the product page when they are not commissioned.
 
@@ -1988,7 +1996,7 @@ The longer breathing plan is [how to stop mouth breathing at night](/blog/how-to
     author: 'SleepBetterHub Editorial Team',
     updated: '2026-11-24',
     image: '/images/dream-recovery-tape.jpg',
-    seoTitle: 'Best Mouth Tape 2026: Beard, Skin, and Hold',
+    seoTitle: 'Mouth Tape for Beards, Skin and Hold',
     seoDescription: 'How to choose mouth tape in the UK without a fake lab score. Beard hold, a lip-surround strip, a vent, and which listings were in stock in November 2026.',
     tags: ['mouth tape', 'sleep strips', 'best of', '2026'],
     faqs: [
@@ -2083,48 +2091,38 @@ If you have any diagnosed sleep disorder, talk to your doctor or sleep specialis
   },
   {
     slug: 'how-to-stop-mouth-breathing-at-night',
-    title: 'How to Stop Mouth Breathing at Night: A Practical 30-Day Plan',
-    excerpt: 'Steps people try when they want to breathe through the nose at night. This site has not followed a reader group through them.',
-    content: `Most chronic mouth breathers during sleep have underlying reasons: nasal congestion, weak oral posture, allergies, or simply habit from years of mouth breathing.
+    title: 'Mouth Breathing at Night: What to Check First',
+    excerpt: 'What to check if you mouth-breathe at night, starting with the nose. Tape is not a treatment plan. This site has not diagnosed anyone.',
+    content: `Mouth breathing at night can have more than one cause, including a blocked nose, allergies, or habit. This site has not diagnosed anyone, and this page is not a 30-day treatment plan.
 
-Taping is a "forced practice" tool. Real lasting change comes from addressing the root and building the habit.
+If your nose is blocked while you are awake, do not start with tape. Speak to a pharmacist or a GP if congestion keeps coming back. Snoring with pauses, choking, or daytime sleepiness belongs with a GP, not with a shop button.
 
-## Week 1-2: Nasal Hygiene Foundation (Do This First)
-- Saline rinse (NeilMed or neti pot) twice daily
-- Nasal strips or internal dilators at night
-- Allergen-proof your bedroom (wash bedding hot, HEPA filter, no pets in bed)
-- Consider seeing an ENT if congestion is chronic
+## Check the nose first
 
-## Week 2-3: Daytime Nasal Breathing Training
-- Practice 5-10 minutes of conscious nasal breathing while walking
-- Try "nose only" during light exercise
-- Tongue posture: rest tongue on roof of mouth, teeth slightly apart (Mewing basics)
-- Consider myofunctional therapy exercises (YouTube: "nasal breathing exercises")
+The [NHS snoring page](https://www.nhs.uk/symptoms/snoring/) lists everyday changes and, where the nose is the narrow point, nasal strips or dilators. That page was last reviewed on 4 August 2023, as already noted on this site. A pharmacist can also advise on a saline rinse; this page does not name a brand or set a schedule.
 
-## Week 3-4: Introduce Mouth Taping
-- Start with short periods (first half of night or during a 90-min nap)
-- Use a gentle tape. The MyoTape button on this site is the sensitive-skin, medium pack, 30 nights, which was in stock on Amazon UK on 21 November 2026. Dream Recovery also sells a sensitive-skin tape on its own site, and that click is not commissioned.
-- Pair with nasal dilation
-- Keep a journal: How did you sleep? Any panic? Tape still on in morning?
+If you want a product that opens the nose, start with [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring). Those notes are not a test.
 
-## Ongoing: Lifestyle Factors
-- No heavy meals or alcohol within 3 hours of bed
-- Elevate head slightly if reflux is an issue
-- Strength train (especially neck and upper airway muscles over time)
-- Manage weight if relevant
+## If you are still considering tape
 
-Many people report that after 3-6 weeks of consistent work, they naturally wake with their mouth closed even without tape.
+Mouth tape is only worth considering if you can already breathe through your nose while you are awake. It does not treat sleep apnoea, insomnia, or a blocked nose. Start with [is mouth tape safe](/blog/is-mouth-tape-safe). The claims people repeat, and the risks, are on [mouth taping: benefits and risks](/blog/mouth-taping-benefits-risks).
 
-If snoring is the reason you started looking, compare the two products people actually buy in [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring).
+If you and a clinician have agreed to try a strip, follow the pack, start with part of a night, and take it off if you feel anxious, blocked, or short of breath. This site has not measured how long it takes to get used to tape, and it does not say you will wake with your mouth closed after a set number of weeks.
 
-Mouth taping is training wheels. The goal is to not need them forever.` ,
+The MyoTape button on this site is the sensitive-skin, medium pack, 30 nights, which was in stock on Amazon UK on 21 November 2026. Dream Recovery also sells a sensitive-skin tape on its own site, and that click is not commissioned. Those are stock notes, not a ranking.
+
+## What this page will not tell you to do
+
+It does not set a daytime breathing exercise, a tongue-posture drill, a YouTube routine, or a neck-training plan. Those are outside what this site has checked.
+
+If sleep problems last, speak to a GP. This page is not medical advice.` ,
     category: 'Guides',
     readTime: '12 min',
     date: '2026-01-05',
     author: 'SleepBetterHub Editorial Team',
     updated: '2026-11-21',
     image: '/images/nasal-dilator.jpg',
-    seoTitle: 'Stop Mouth Breathing at Night',
+    seoTitle: 'Mouth Breathing at Night',
     seoDescription: 'Steps people try when they want to breathe through the nose at night, including nasal hygiene and when not to use tape. Not a reader trial.',
     tags: ['mouth breathing', 'nasal breathing', 'guide', 'habit change'],
     faqs: [
@@ -2148,41 +2146,34 @@ Mouth taping is training wheels. The goal is to not need them forever.` ,
   },
   {
     slug: 'sleep-hygiene-2026',
-    title: 'A 2026 Sleep Hygiene Checklist',
+    title: 'A Sleep Hygiene Checklist',
     excerpt: 'Habits that often appear in sleep-hygiene lists. This site has not ranked them, and it has not measured an improvement.',
-    content: `Sleep optimization has become a multi-billion pound industry filled with gadgets and supplements of varying value.
+    content: `This is a checklist of sleep habits, not a ranking, and not a treatment for insomnia. It is also not a market report: this site has not measured the size of the sleep-product industry.
 
-Here is what actually moves the needle, ranked roughly by impact:
+The evening sequence — phones, lights, and what to do if you are still awake — is on the [bedtime routine](/blog/bedtime-routine-uk) page. This page is the wider set of daytime and bedroom habits.
 
-## Tier 1: Non-Negotiable Foundations (Biggest ROI)
-1. Consistent sleep/wake times (±30 min) — even weekends
-2. Morning sunlight within 30-60 min of waking (10-30 mins)
-3. Cool bedroom (60-67°F / 15-19°C is ideal for most)
-4. Complete darkness. Close the curtains first. If light is still a problem, an [eye mask](/blog/best-sleep-mask-for-side-sleepers) is the extra step NHS Every Mind Matters names. If noise is the problem, the same NHS list puts [earplugs](/blog/best-earplugs-for-side-sleepers) first.
-5. No caffeine after ~2pm (or 8-10 hours before bed for slow metabolizers)
+## What the published advice actually says
 
-## Tier 2: High-Impact Practices
-- Wind-down routine 60+ minutes before bed (no screens or very dim)
-- No alcohol (even one drink fragments sleep architecture)
-- A magnesium product, if a clinician says it is appropriate. This checklist does not set a dose. See the [magnesium notes](/reviews/magnesium-glycinate-sleep).
-- Exercise most days, preferably morning or afternoon
-- Address sleep apnea if suspected (get tested!)
+- [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may sleep more easily in a room that is quiet, dark and cool. The practical list includes a regular sleep schedule, winding down, earplugs if noise is the problem, a silent phone, curtains fully closed, clocks out of view, an eye mask if light is still a problem, and, if you want it, a steady background sound.
+- [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) advises a typical adult bedroom at about 16 to 18°C, and says the room needs to be dark enough that you ideally should not see the other side of it. There is a longer [bedroom temperature](/blog/best-bedroom-temperature-uk) guide, and a [bedroom environment hub](/guides/bedroom-environment) that collects these pages.
 
-## Tier 3: Tools Worth Considering
-- Mouth taping (if appropriate candidate)
-- Nasal strips/dilators
-- White noise or pink noise machine
-- A mattress and pillow that keep the spine level. Side sleepers: [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers). The duvet tog is separate: [what tog duvet do I need](/blog/what-tog-duvet)
-- Oura/Whoop/Apple Watch for data and accountability
-- Apigenin and L-theanine are discussed online. This site has not called the combination low-risk. See the [supplement notes](/blog/sleep-supplements-stack-2026).
+This site has not measured which habit helps more, and it does not rank gadgets.
 
-## What Usually Doesn't Move the Needle Much
-- Most "sleep teas"
-- Expensive sleep trackers without behavior change
-- Weighted blankets for most people (some love them)
-- Fancy pillow sprays
+## The room and the schedule
 
-Start with the first group for two weeks before adding gadgets. This site has not measured which change helps more.` ,
+1. Keep a regular sleep and wake time where you can, including at the weekend if that is realistic for you.
+2. Make the bedroom as dark, quiet and cool as you reasonably can. Close the curtains first. If light is still a problem, an [eye mask](/blog/best-sleep-mask-uk) is the extra step NHS Every Mind Matters names. If noise is the problem, the same NHS list puts [earplugs](/blog/best-earplugs-uk) first, and also names a steady sound such as [white noise](/blog/white-noise-machines-uk).
+3. A pillow that keeps the neck level, and a duvet tog that matches the room, are separate choices: [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers) and [what tog duvet do I need](/blog/what-tog-duvet).
+
+Caffeine and alcohol can make sleep harder. This page does not set a cut-off time or a number of drinks. If sleep problems last, or you snore with pauses, choking, or daytime sleepiness, speak to a GP.
+
+## Products are optional, and later
+
+A [mouth tape](/blog/is-mouth-tape-safe) or a [nasal strip](/blog/mouth-tape-vs-nasal-strips-for-snoring) is not part of a standard hygiene list. Read the safety notes first. A supplement is not a treatment for insomnia; see the [listing notes on magnesium, L-theanine and apigenin](/blog/sleep-supplements-stack-2026), and speak to a GP or pharmacist before you take one, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.
+
+A tracker can record a night. It does not tell you what to buy. See [what a sleep tracker is actually telling you](/blog/sleep-trackers-what-they-mean).
+
+This page is not medical advice.` ,
     category: 'Sleep Optimization',
     readTime: '9 min',
     date: '2026-01-02',
@@ -2303,7 +2294,7 @@ This is not medical advice. If you have chronic insomnia or anxiety affecting sl
 ## Mouth Breathing as a Hidden Anxiety Amplifier
 Some people connect a dry mouth and mouth breathing with waking up worried. This site has not tested whether switching to nasal breathing changes that.
 
-Start here: [How to Stop Mouth Breathing at Night: 30-Day Plan](/blog/how-to-stop-mouth-breathing-at-night). Use our [Sleep Quiz](/quiz) to see if mouth taping is a sensible next step for you.
+Start here: [How to Stop Mouth Breathing at Night: 30-Day guide](/blog/how-to-stop-mouth-breathing-at-night). Use our [Sleep Quiz](/quiz) to see if mouth taping is a sensible next step for you.
 
 ## For Clinical-Level Sleep Anxiety
 If sleep anxiety is ongoing, ask a GP about CBT for insomnia. This site has not compared it with sleeping pills, and it has not reviewed any app. Mouth tape and supplements are not a treatment for anxiety.
@@ -2456,10 +2447,10 @@ Safety notes and the product grid are on the [mouth tape hub](/mouth-tape). The 
     slug: 'sleep-trackers-what-they-mean',
     title: 'What Your Sleep Tracker Is Actually Telling You (and What to Ignore)',
     excerpt: 'What the numbers on a sleep tracker are called, and what this site will not tell you to change because of them.',
-    content: `Sleep trackers are incredibly popular in 2026, but many people obsess over the wrong metrics and miss the real signals.
+    content: `Sleep trackers are widely used, but the number on the app is not the same as a clinical sleep study.
 
 ## The Metrics That Matter Most
-1. **Sleep Efficiency** (time asleep ÷ time in bed) — Aim for 85%+. Below 80% consistently is worth addressing.
+1. **Sleep Efficiency** (time asleep ÷ time in bed) — Devices often show this number. This site has not set a target, because the figure varies by device and by how the night was scored.
 2. **HRV (Heart Rate Variability)** — Higher is generally better. Big drops often mean stress, alcohol, or overtraining.
 3. **Resting Heart Rate** — Lower is usually better during sleep. Spikes can indicate illness or poor recovery.
 4. **Deep + REM minutes** — More important than total “sleep score” for most people.
@@ -2477,16 +2468,11 @@ Safety notes and the product grid are on the [mouth tape hub](/mouth-tape). The 
 
 See our reviews of the [Oura Ring Gen3](/reviews/oura-ring-gen3) and [Eight Sleep Pod 6](/reviews/eight-sleep-pod-6).
 
-## Pro Move: Combine Data With Behavior
-Trackers are most useful when paired with simple experiments:
-- “What happens to my HRV and deep sleep when I stop mouth breathing?”
-- “Does cutting caffeine after 1pm improve my readiness score?”
+## Using the numbers carefully
 
-The best users treat the device as a feedback tool, not an authority.
+A tracker can show whether a week looked different from the week before. It cannot tell you that a product worked, and it is not a diagnosis. If the numbers are making you more anxious, it is reasonable to put the device away and go back to a dark, quiet, cool room and a regular schedule. See the [sleep hygiene checklist](/blog/sleep-hygiene-2026) and the [bedroom environment hub](/guides/bedroom-environment).
 
-If your tracker is causing anxiety (orthosomnia), consider taking a break from the numbers for 2 weeks and focusing only on basics: consistent schedule, morning light, cool dark room, and nasal breathing.
-
-Data is powerful — when you use it the right way.`, 
+This page is not medical advice.`, 
     category: 'Sleep Optimization',
     readTime: '11 min',
     date: '2026-07-10',
@@ -2517,7 +2503,7 @@ Data is powerful — when you use it the right way.`,
   },
   {
     slug: 'mouth-taping-mistakes-2026',
-    title: '5 Common Mouth Taping Mistakes (and How to Avoid Them in 2026)',
+    title: '5 Common Mouth Taping Mistakes, and How to Avoid Them',
     excerpt: 'Problems people run into with mouth tape, such as a blocked nose or a strip that is too wide. Not a count of how often people stop.',
     content: `Mouth tape is easy to use badly. These are common mistakes described in mouth-taping guides, not a count of readers this site has watched.
 
@@ -2614,16 +2600,14 @@ This site has not measured any of those.
 If you are choosing between a strip and tape because of snoring, use [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring).
 
 See our dedicated guides:
-- [How to Stop Mouth Breathing at Night: 30-Day Plan](/blog/how-to-stop-mouth-breathing-at-night)
+- [How to Stop Mouth Breathing at Night: 30-Day guide](/blog/how-to-stop-mouth-breathing-at-night)
 - [Mouth Tape Hub](/mouth-tape)
 - Nasal category reviews
 
 ## A Note for International Readers
 The core principles are the same everywhere. Product availability varies by country, which is why we focus on mechanisms and categories rather than single brands. Use our [Sleep Quiz](/quiz) for personalized starting recommendations that work regardless of location.
 
-Start with nasal hygiene tonight. Many people notice the difference in morning dryness and energy within a few days, even before adding tape.
-
-Nasal breathing is one of the highest-ROI, lowest-cost upgrades you can make to your sleep — and it’s available to almost everyone on the planet.`, 
+If the nose is blocked, start there, and speak to a pharmacist or a GP if it keeps coming back. This site has not measured how quickly a rinse or a strip will change how you feel, and it does not rank nasal breathing as a treatment.`, 
     category: 'Guides',
     readTime: '10 min',
     date: '2026-07-18',
@@ -2654,14 +2638,14 @@ Nasal breathing is one of the highest-ROI, lowest-cost upgrades you can make to 
   },
   {
     slug: 'hot-sleepers-temperature-solutions',
-    title: 'Hot Sleepers: Why You Wake Up Overheated and How to Fix It in 2026',
+    title: 'Hot Sleepers: Why You Wake Up Overheated, and What Usually Helps',
     excerpt: 'Notes for people who wake up hot: room habits, bedding, and the Eight Sleep Pod page. Not a ranking of what works best.',
     content: `Hot sleeping is one of the most common complaints worldwide and a major disruptor of deep sleep.
 
 When core body temperature doesn't drop properly at night, you get fragmented sleep, more awakenings, and feel unrested even after 7-8 hours.
 
 ## Why Temperature Matters So Much
-Your body needs to cool by about 1°C (1.8°F) to initiate and maintain deep sleep. If your bedroom is too warm, or if you have poor heat dissipation (mattress, bedding, night sweats), this natural process is blocked.
+[The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) advises a typical adult bedroom at about 16 to 18°C, and says a room over 24°C is likely to make you restless. There is a longer [bedroom temperature](/blog/best-bedroom-temperature-uk) guide. This site has not measured how much a person’s core temperature has to fall.
 
 Common causes:
 - Room too warm (ideal is 15-19°C / 60-67°F)
@@ -2685,9 +2669,7 @@ See the [Eight Sleep Pod 6 review](/reviews/eight-sleep-pod-6) for temperature-c
 - Sleep with one leg out from under the covers (a natural cooling hack).
 - Avoid late-night spicy or heavy meals.
 
-Many hot sleepers see dramatic improvement just by dropping room temperature 2-3 degrees and switching to breathable bedding. Add active cooling tech if the basics aren't enough.
-
-Track it for a week — your sleep tracker will likely show more deep sleep on cooler nights.`, 
+Start with the room and the tog before you look at a cooling gadget. This site has not measured how much a slightly cooler room, or a lower tog, will change a tracker score. If night sweats are new, or you are worried about a health symptom, speak to a GP.`, 
     category: 'Sleep Optimization',
     readTime: '9 min',
     date: '2026-07-22',
@@ -2718,11 +2700,11 @@ Track it for a week — your sleep tracker will likely show more deep sleep on c
   },
   {
     slug: 'sleep-myths-debunked-2026',
-    title: 'Sleep Myths Debunked in 2026: What You Can Safely Ignore',
+    title: 'Sleep Myths You Can Safely Ignore',
     excerpt: 'Sleep advice this site treats as oversimplified, including a fixed eight hours and a blanket ban on food before bed. Not a new set of lab results.',
     content: `Sleep advice is everywhere, and a lot of it is outdated or oversimplified.
 
-Here are the myths we see most often in 2026 and what you should actually do.
+Here are the myths this site sees most often, and what the published advice actually says, where this site has a source.
 
 ## Myth 1: "Everyone needs exactly 8 hours"
 Reality: Public guidance often quotes a range rather than one number. This site has not measured how much sleep a person needs. How you feel the next day is a question for you and, if it is a problem, a GP.

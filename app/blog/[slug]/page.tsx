@@ -8,6 +8,7 @@ import { JsonLd } from '@/components/JsonLd';
 import { pageMeta } from '@/lib/seo';
 import { articleJsonLd, faqJsonLd } from '@/lib/schema';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { hubForPost } from '@/lib/content-hubs';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -59,7 +60,7 @@ export default async function BlogPost({ params }: Props) {
       <Breadcrumbs
         items={[
           { name: 'Home', path: '/' },
-          { name: 'Guides', path: '/blog' },
+          { name: hubForPost(post.slug).name, path: hubForPost(post.slug).path },
           { name: post.title, path: `/blog/${post.slug}` },
         ]}
       />
