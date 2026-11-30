@@ -3,10 +3,35 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { JsonLd } from '@/components/JsonLd';
+import { faqJsonLd } from '@/lib/schema';
+
+const FAQS = [
+  {
+    q: 'What is the best mouth tape for sleeping?',
+    a: 'There is not one best mouth tape. Choose by shape: a strip over the lips, a strip around the lips, or a vented strip. Then check whether the listing is tagged for a beard or a CPAP mask, and whether you can already breathe through your nose while awake. This hub does not rank a winner, and this site has not tested the products. The 2026 buying guide walks through the same designs in a choose-by-situation order.',
+  },
+  {
+    q: 'What is the best mouth tape for CPAP?',
+    a: 'Some listings, including Hostage Tape and SomniFix, say they are PAP-friendly or designed to work with a CPAP mask. SomniFix’s UK page says a vented strip can help reduce mouth leaks. Those are the makers’ claims. This site has not tested tape with a CPAP mask. Ask the clinician who prescribed the mask before you add a strip. Mouth tape is not a treatment for sleep apnoea.',
+  },
+  {
+    q: 'Is mouth tape safe if I have sleep apnoea?',
+    a: 'Do not use mouth tape for untreated sleep apnoea, or if you cannot breathe through your nose, unless a clinician who knows your case has said otherwise. Mouth tape does not treat sleep apnoea, insomnia, or a blocked nose. Snoring with pauses, choking, or daytime sleepiness belongs with a GP, not a shop button.',
+  },
+  {
+    q: 'What is the best mouth tape for beards?',
+    a: 'Hostage Tape and SomniFix are the listings tagged for beards on this site. That is a label, not a hold test. On 21 November 2026, Hostage Tape’s Amazon title said “for Women” while the bullets still talked about facial hair, so read both before you buy. MyoTape’s beard pack was temporarily out of stock on that date; the button here is the sensitive-skin medium pack, not the beard pack.',
+  },
+  {
+    q: 'Can mouth tape stop snoring?',
+    a: 'If the aim is quieter snoring, start with the nose, not the tape. NHS advice, followed in the mouth tape vs nasal strips guide, lists a chin strap or a vestibular shield if your mouth falls open, and a nasal strip or dilator if the nose is blocked. Mouth tape has limited published evidence. It is not a snoring cure.',
+  },
+];
 
 export const metadata: Metadata = pageMeta({
-  title: 'Mouth Tape Compared: Types, Beards, CPAP',
-  description: 'A UK comparison of mouth-tape types, who they are listed for, beards, CPAP, snoring, and how to apply a strip. This page is not a test and does not rank a winner.',
+  title: 'Best Mouth Tape UK: Types, CPAP, Safety',
+  description: 'How to choose mouth tape in the UK: strip types, CPAP, beards, snoring, and safety notes. This is a comparison, not a test, and it does not rank a winner.',
   path: '/mouth-tape',
   image: '/images/dream-recovery-tape.jpg',
 });
@@ -23,9 +48,9 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
                 { name: 'Mouth Tape Comparison', path: '/mouth-tape' },
               ]}
             />
-            <h1 className="mt-6 text-4xl md:text-5xl font-semibold tracking-tighter">Mouth tape compared: types, beards, CPAP, and snoring</h1>
+            <h1 className="mt-6 text-4xl md:text-5xl font-semibold tracking-tighter">Best mouth tape in the UK: types, CPAP, beards, and safety</h1>
             <p className="mt-3 text-lg text-muted-foreground">
-              This is the comparison hub. It explains the main strip designs, who the listings are tagged for, and the safety notes that apply before anyone tries a tape. It does not rank a winner, and this site has not tested the products. For a step-by-step way to choose a design, read the{' '}
+              There is not one best mouth tape for sleeping. The useful choice is the shape — a strip over the lips, a strip around them, or a vented strip — plus whether the listing is tagged for a beard or a CPAP mask, and whether you can already breathe through your nose while you are awake. This hub compares those types and the safety notes that apply before anyone tries a tape. It does not rank a winner, and this site has not tested the products. For a step-by-step way to choose a design, read the{' '}
               <Link href="/blog/best-mouth-tape-2026" className="text-primary underline underline-offset-2">2026 buying guide</Link>.
             </p>
           </div>
@@ -96,7 +121,21 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
           </p>
         </section>
       </div>
+      <div className="container max-w-3xl pb-10">
+        <section className="border-t pt-8">
+          <h2 className="text-2xl font-semibold tracking-tight">Questions people ask</h2>
+          <div className="mt-4 space-y-5">
+            {FAQS.map((faq) => (
+              <div key={faq.q}>
+                <h3 className="font-semibold">{faq.q}</h3>
+                <p className="mt-1 text-muted-foreground">{faq.a}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      </div>
       <Suspense fallback={<div className="container py-8 text-sm text-muted-foreground">Loading the comparison.</div>}>{children}</Suspense>
+      <JsonLd data={faqJsonLd(FAQS)} />
     </>
   );
 }

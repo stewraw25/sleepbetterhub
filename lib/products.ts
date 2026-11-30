@@ -25,6 +25,8 @@ export type Product = {
   imageAlt?: string;
   /** Shorter document title when the product name plus the site suffix is too long. */
   seoTitle?: string;
+  /** Meta description. Falls back to the product name plus the short description. */
+  seoDescription?: string;
   featured?: boolean;
   inStock?: boolean;
 };
@@ -52,7 +54,7 @@ export const mouthTapeProducts: Product[] = [
       'May feel too gentle for heavy mouth breathers initially',
     ],
     description: 'A mouth tape sold for sleep, listed here for side sleepers and sensitive skin. We have not tested it.',
-    longDescription: 'Dream Recovery is a mouth tape sold on the brand site. This page has not tested adhesion, residue, or any effect on sleep. The shop button goes to that site and has no affiliate code.',
+    longDescription: 'Dream Recovery is a mouth tape sold on the brand site. People looking for Dream Recovery mouth tape reviews should know this page is a buying note, not a wear test: it has not tested adhesion, residue, or any effect on sleep, and it does not publish a star rating. The shop button goes to that site and has no affiliate code.',
     safetyNotes: [
       'Do not use if you have nasal congestion, cold, or allergies that prevent nasal breathing.',
       'Not recommended for children under 12 without medical supervision.',
@@ -70,6 +72,8 @@ export const mouthTapeProducts: Product[] = [
     affiliateLink: 'https://dreamrecovery.io/products/dream-tape-mouth-tape',
     linkNote: 'Dream Recovery mouth tape is sold on the brand site. There is no matching Amazon UK listing, and this button has no affiliate code.',
     image: '/images/dream-recovery-tape.jpg',
+    seoTitle: 'Dream Recovery Mouth Tape',
+    seoDescription: 'A buying note on Dream Recovery mouth tape, sold on the brand site. This page is not a wear test, and this site does not publish a star rating.',
     featured: true,
     inStock: true,
   },
@@ -109,6 +113,8 @@ export const mouthTapeProducts: Product[] = [
     affiliateLink: 'https://somnifix.com/en-gb/products/mouth-strips-snoring-sleep-aids',
     linkNote: 'Goes to SomniFix’s UK shop and has no affiliate code. On 24 November 2026 a 30-strip month plan was £21, or £16.80 with code SLEEP20. Amazon UK listing B076CQ1NR8 was still unavailable when last checked on 21 November 2026.',
     image: '/images/somnifix-tape.jpg',
+    seoTitle: 'SomniFix Sleep Strips',
+    seoDescription: 'A buying note on SomniFix mouth tape / sleep strips, sold on the brand’s UK site. This page is not a wear test, and this site does not publish a star rating.',
     featured: true,
     inStock: true,
   },
@@ -147,6 +153,8 @@ export const mouthTapeProducts: Product[] = [
     amazonAsin: 'B0FBTK5YGG',
     linkNote: 'Hostage Tape for Women, 30-pack, colour Rose (B0FBTK5YGG). On 21 November 2026 the old ASIN B0C9B492LN opened this page. Buy box £10.32, was £17.75. The title says for women and the bullets still say beard-friendly and PAP-friendly.',
     image: '/images/hostage-tape.jpg',
+    seoTitle: 'Hostage Tape: UK Listing Notes',
+    seoDescription: 'Hostage Tape 30-pack notes from the Amazon UK listing last checked on 21 November 2026. This page is not a wear test, and this site does not publish a star rating.',
     featured: true,
     inStock: true,
   },
@@ -370,6 +378,8 @@ export const allProducts: Product[] = [
     affiliateLink: 'https://www.eightsleep.com/uk/pod-cover/',
     linkNote: 'Goes to Eight Sleep’s UK site. No affiliate code is configured, so this click is not commissioned. Cover price on 24 November 2026: £2,099, was £2,499. Confirm the current price, membership, and trial terms.',
     image: '/images/eight-sleep-pod.jpg',
+    seoTitle: 'Eight Sleep Pod 6',
+    seoDescription: 'Eight Sleep Pod 6 Cover notes from the UK site on 24 November 2026, including the £2,099 price shown that day. This site has not tested it and does not publish a star rating.',
     featured: true,
     inStock: true,
   },
@@ -762,6 +772,7 @@ export const allProducts: Product[] = [
     slug: 'manta-pro-sleep-mask',
     name: 'Manta Pro Sleep Mask',
     seoTitle: 'Manta Pro Sleep Mask',
+    seoDescription: 'Manta Pro sleep mask listing notes, including the £55.20 Amazon UK price from 21 November 2026. This page is not a wear test, and this site does not publish a star rating.',
     brand: 'Manta Sleep',
     category: 'sleep-masks',
     price: '£55.20',
@@ -1036,7 +1047,7 @@ export const allProducts: Product[] = [
     category: 'supplements',
     price: '£18.26 / 120 capsules (was £21.00, 24 Nov 2026)',
     priceValue: 18.26,
-    bestFor: ['Deep Sleep', 'Anxiety Reduction', 'Stacking with Magnesium'],
+    bestFor: ['50mg capsules', '120-capsule pot', 'UK made (listing)'],
     pros: [
       'The listing is for 50mg apigenin per capsule, 120 capsules',
       'Listed as UK made',
@@ -1047,14 +1058,15 @@ export const allProducts: Product[] = [
       'This site has not tested it',
     ],
     description: 'Time Health apigenin 50mg capsules, 120-capsule pot. The shop button goes to this Amazon UK listing. This site has not tested it.',
-    longDescription: 'The shop button goes to the Amazon UK listing for Time Health Apigenin 50mg, 120 capsules (ASIN B0C3J54NZJ), checked on 24 November 2026. The listing states 50mg of apigenin per capsule and that the product is UK made. This is not a Momentous product. The price shown was £18.26, reduced from £21.00. Confirm the current price and the milligrams on the label before you buy. This site has not tested it, has not reviewed trials of apigenin for sleep, and does not recommend a dose.',
+    longDescription: 'People searching for apigenin for sleep, or for a best apigenin supplement, should know this page is a buying note, not a lab review. The shop button goes to the Amazon UK listing for Time Health Apigenin 50mg, 120 capsules (ASIN B0C3J54NZJ), checked on 24 November 2026. The listing states 50mg of apigenin per capsule and that the product is UK made. This is not a Momentous product, and this page does not compare every UK shop, including Holland & Barrett. The price shown was £18.26, reduced from £21.00. Confirm the current price and the milligrams on the label before you buy. This site has not tested it, has not reviewed trials of apigenin for sleep, does not say it treats insomnia, and does not recommend a dose. Speak to a GP or pharmacist before you take a supplement, especially if you already take medicine.',
     safetyNotes: ['Do not combine with sedatives without medical advice.', 'Speak to a doctor or pharmacist before use if you take other medicines.'],
     howToUse: ['Follow the directions on the label. This site does not set a dose or a time of day.'],
     affiliateLink: 'https://www.amazon.co.uk/dp/B0C3J54NZJ?tag=stewraw25-21',
     amazonAsin: 'B0C3J54NZJ',
     linkNote: 'Goes to the Amazon UK listing for Time Health Apigenin 50mg, 120 capsules (ASIN B0C3J54NZJ). The price shown here is from 24 November 2026. Read the milligrams on the label. This site has not tested it.',
     image: '/images/apigenin-supplement.jpg',
-    seoTitle: 'Time Health Apigenin 50mg',
+    seoTitle: 'Apigenin 50mg: UK Listing Notes',
+    seoDescription: 'Time Health apigenin 50mg, 120 capsules, Amazon UK price from 24 November 2026. This is a listing note, not a lab review, and not a treatment for insomnia.',
     inStock: true,
   },
   {
@@ -1065,7 +1077,7 @@ export const allProducts: Product[] = [
     category: 'supplements',
     price: '£11.00 / 60 capsules (was £13.75, 24 Nov 2026)',
     priceValue: 11.00,
-    bestFor: ['Relaxation without drowsiness', 'Sleep anxiety', 'Stacking'],
+    bestFor: ['200mg capsules', '60-capsule pot', 'Listed as L-theanine'],
     pros: [
       'The listing is for 200mg L-theanine per capsule, 60 capsules',
       'The title and bullets on the listing describe capsules',
@@ -1075,7 +1087,7 @@ export const allProducts: Product[] = [
       'This site does not recommend a stack or a dose',
     ],
     description: 'Nature’s Best L-theanine 200mg capsules, 60-capsule pot. The shop button goes to this Amazon UK listing. This site has not tested it.',
-    longDescription: 'The shop button goes to the Amazon UK listing for Nature’s Best L-Theanine 200mg, 60 capsules (ASIN B0FVGC5GX4), checked on 24 November 2026. The listing title and bullets describe 200mg capsules. This is not a Sports Research product. The price shown was £11.00, reduced from £13.75. Confirm the current price and the milligrams on the label before you buy. This site has not tested it and does not recommend a stack or a dose.',
+    longDescription: 'People searching for L-theanine reviews, or for a best L-theanine supplement for sleep, should know this page is a buying note, not a lab review. The shop button goes to the Amazon UK listing for Nature’s Best L-Theanine 200mg, 60 capsules (ASIN B0FVGC5GX4), checked on 24 November 2026. The listing title and bullets describe 200mg capsules. This is not a Sports Research product. The price shown was £11.00, reduced from £13.75. Confirm the current price and the milligrams on the label before you buy. This site has not tested it, does not say L-theanine treats insomnia, and does not recommend a stack or a dose. Speak to a GP or pharmacist before you take a supplement, especially if you are pregnant or already take medicine.',
     safetyNotes: [
       'Consult a doctor if you are pregnant or taking other medicines.',
     ],
@@ -1087,7 +1099,8 @@ export const allProducts: Product[] = [
     linkNote: 'Goes to the Amazon UK listing for Nature’s Best L-Theanine 200mg, 60 capsules (ASIN B0FVGC5GX4). The price shown here is from 24 November 2026. Read the milligrams on the label. This site has not tested it.',
     image: '/images/magnesium-supplement.jpg',
     imageAlt: 'A supplement photo also used on the magnesium page. Not a confirmed photo of this L-theanine product.',
-    seoTitle: 'Nature’s Best L-Theanine 200mg',
+    seoTitle: 'L-Theanine 200mg: UK Listing Notes',
+    seoDescription: 'Nature’s Best L-theanine 200mg, 60 capsules, Amazon UK price from 24 November 2026. This is a listing note, not a lab review, and not a treatment for insomnia.',
     inStock: true,
   },
 ];
