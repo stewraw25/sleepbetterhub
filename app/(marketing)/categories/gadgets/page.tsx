@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getProductsByCategory } from '@/lib/products';
 import { ProductCard } from '@/components/ProductCard';
+import { UsReaderNote } from '@/components/UsReaderNote';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 
@@ -21,6 +22,7 @@ export default function GadgetsCategory() {
         <Link href="/categories" className="text-sm text-muted-foreground">← All Categories</Link>
         <h1 className="text-4xl tracking-tighter font-semibold mt-2">Sleep Trackers &amp; Gadgets</h1>
         <p className="text-muted-foreground mt-2 max-w-prose">Oura Ring and the Eight Sleep Pod are the gadgets listed here. This site has not tested them. Eight Sleep accessories are on their own page.</p>
+        <UsReaderNote />
       </div>
 
       <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-5">

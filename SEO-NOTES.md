@@ -22,6 +22,50 @@ SomniFix’s UK shop: a 30-strip month plan was still £21, or £16.80 with code
 
 Eight Sleep’s UK product page (`/uk/product/pod-cover/`): current Cover price still £2,099, old price £2,499. Autopilot was still listed at £17 a month or £199 a year (Standard) and £25 a month or £299 a year (Enhanced). A 30-night trial and a 5-year warranty (tied to Autopilot Enhanced or Elite) were still listed. The marketing page also showed a Cyber Monday banner. Confirm the current price and terms before buying.
 
+## 30 November 2026 (evening) — US notes, fact-check, and internal links
+
+Search Console was pulled again for 1–30 November 2026 (dataState=all, country filters `gbr` and `usa`). US impressions are higher than UK on several mouth-tape and supplement queries. A short US-availability note was added to existing high-impression pages. Shop buttons and prices stay Amazon UK or a UK brand site. No Amazon.com prices were invented, and no duplicate US URLs were added.
+
+Fahrenheit figures next to The Sleep Charity’s 16–18°C, 24°C and 12°C were aligned with the conversions on the Charity’s own page: 60-65°F, 71°F and 53°F. An earlier “about 61 to 64°F” line on the bedroom-temperature page and the US readers guide was corrected. Eight Sleep’s stated 12°C–43°C range is now also shown as about 54°F to 109°F (the Charity prints 53°F for 12°C; 54°F is the ordinary conversion of the manufacturer’s 12°C).
+
+### Fact-check of 25 pages (sources opened on 30 November 2026)
+
+Sources: NHS Every Mind Matters sleep page; NHS insomnia, snoring, jet lag, migraine, and baby safe-sleep pages; The Sleep Charity sleep-environment page; Which? duvet guide; SomniFix UK shop; Eight Sleep UK product page.
+
+| Page | Result |
+| --- | --- |
+| `/blog/best-bedroom-temperature-uk` | Fixed. Charity conversions now 60-65°F / 71°F / 53°F. When citing the Charity, “elderly people” is used, as on their page, not “older people”. |
+| `/blog/sleep-guides-for-us-readers` | Fixed the same 61–64°F drift in the body and FAQ. |
+| `/blog/what-tog-duvet` | Charity paragraph given the same °F figures and “elderly people”. Which? bands still match the opened guide: scale 1 to about 15; summer 1–4; winter 10.5–15, most people find 13.5 enough for a British winter; all-season usually about 4.5 plus about 9. NHS baby sleeping-bag bands were already correct (2.5 tog 16–20°C / 61–69°F; 1.0 tog 20–24°C / 69–73°F; 0.5 tog 24–27°C / 73–80°F). |
+| `/blog/sleep-hygiene-2026` | Already used 60-65°F, 71°F and 53°F. The two NHS caffeine cut-offs stay separate (Every Mind Matters one to two hours for alcohol and nicotine; insomnia page at least six hours for tea, coffee, alcohol and smoking). No third rule was invented. |
+| `/blog/building-sleep-habits-that-stick` | Same caffeine and temperature wording; °F added where the Charity figures are cited. |
+| `/guides/bedroom-environment` | Already pointed at the Charity and NHS pages; no extra drift found. |
+| `/blog/bedtime-routine-uk` | NHS wind-down points still match Every Mind Matters (dark, cool, quiet room; clocks out of view). |
+| `/blog/how-to-fall-asleep-fast-naturally` | Same. No invented cut-offs. |
+| `/blog/sleep-anxiety-remedies` | No treatment claims added; GP signpost kept. |
+| `/blog/sleep-myths-debunked-2026` | No new medical claims. Linked from the bedtime routine so the page is no longer an orphan. |
+| `/blog/best-sleep-mask-uk` | NHS order still starts with earplugs if noise is the problem, then silent phone, curtains, clocks out of view, and an eye mask if light is still a problem. |
+| `/blog/best-sleep-mask-for-side-sleepers` | Same NHS order. |
+| `/blog/best-sleep-mask-for-travel` | No source drift. |
+| `/blog/sleep-masks-and-migraines` | Still a cautious note, not a treatment. NHS migraine page was opened; the guide does not claim a mask treats migraine. Linked from the UK mask guide so it is no longer an orphan. |
+| `/blog/best-earplugs-uk` and `/blog/best-earplugs-for-side-sleepers` | NHS still lists earplugs if noise is the problem. |
+| `/blog/white-noise-machines-uk` | Charity/NHS noise notes unchanged. This site still does not set a decibel limit. |
+| `/blog/blackout-curtains-uk` and `/blog/kids-blackout-and-night-lights` | NHS curtains / dark room advice unchanged. Baby and child notes still point at NHS and Lullaby Trust, not at adult products. |
+| `/blog/shift-worker-daytime-sleep` | No invented shift-work medical claims. |
+| `/blog/sleeping-with-a-partner-who-snores` | NHS snoring “see a GP” signs (pauses, choking, daytime sleepiness) still used. |
+| `/mouth-tape` and `/blog/is-mouth-tape-safe` | NHS snoring table still does not list mouth tape. Chin strap, vestibular shield, and nasal strips or dilators remain the devices named on that page. |
+| `/blog/mouth-tape-vs-nasal-strips-for-snoring` | Same. Added a link to the nasal-breathing note, which had no inbound links. |
+| `/blog/best-mouth-tape-2026` | Buying guide only; no new claims. |
+| `/reviews/somnifix` | Brand site still £21, or £16.80 with SLEEP20 through 1 December; 30-night unused-strip refund still listed. |
+| `/reviews/eight-sleep-pod-6` (and the F1 guide) | Product-page Cover price still £2,099, was £2,499. Autopilot, trial and warranty lines still match. Solo prices seen on the product page were recorded as £1,399 against £1,699, and the leftover “from £1,799 / Black Friday only” wording was removed. |
+| `/reviews/apigenin-50mg`, `/reviews/l-theanine-200mg`, `/reviews/magnesium-glycinate-sleep` | No treatment claims reintroduced. GP/pharmacist and pregnancy cautions left in place. |
+
+A phrase lint of `app/` and `lib/` found almost no AI-sounding filler. “in order to ‘force’ nasal breathing” was tightened to “to ‘force’”. One product con that said “not as robust” now says “not as strong”.
+
+### Internal links
+
+Three blog posts had no inbound links from other site files: `/blog/nasal-breathing-global-benefits`, `/blog/sleep-masks-and-migraines`, and `/blog/sleep-myths-debunked-2026`. Contextual links were added from the mouth-tape vs nasal-strips guide, the UK mask guide, and the bedtime-routine guide. No new URLs were created, so the sitemap was not resubmitted.
+
 ## 30 November 2026 — priced listings older than 7 days
 
 Amazon UK product pages were re-opened with a headless browser on 30 November 2026. Only listings whose last dated check on the site was older than 7 days were fetched. Prices dated 24, 28 or 30 November were left alone. The figures below are the buy box from `apex-pricetopay-accessibility-label`, plus stock and seller notes from the same page. Nothing was bought.

@@ -138,7 +138,7 @@ This page has no shop buttons. It explains the published range and how it sits w
 
 ## What the published advice actually says
 
-- [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) says an ideal bedroom is around 16 to 18°C. A room over 24°C is likely to make you restless. A room of about 12°C makes it harder to fall asleep. When the weather is hot, they say to use a lower tog, or just a cotton sheet. Young children and older people may need the room a little warmer. A room thermometer is more useful than guessing.
+- [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) says an ideal bedroom is around 16 to 18°C (60 to 65°F). A room over 24°C (71°F) is likely to make you restless. A room of about 12°C (53°F) makes it harder to fall asleep. When the weather is hot, they say to use a lower tog, or just a cotton sheet. Young children and elderly people may need the room a little warmer. A room thermometer is more useful than guessing.
 - [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may sleep more easily in a room that is quiet, dark and cool. Temperature and a window, if it is safe to open, sit on the same list as a dark room and a quieter one.
 
 This site has not measured bedrooms for this article, and it does not quote a heating cost.
@@ -152,9 +152,9 @@ This site has not measured bedrooms for this article, and it does not quote a he
 
 A slightly cooler room with a suitable tog can be more comfortable than a warm room and a heavy duvet. That is a practical pairing, not a medical claim.
 
-## Children, older people, and babies
+## Children, elderly people, and babies
 
-The Sleep Charity notes that young children and older people may need the room a little warmer than 16 to 18°C. Do not run an adult “cool bedroom” plan for a baby without checking infant advice.
+The Sleep Charity notes that young children and elderly people may need the room a little warmer than 16 to 18°C (60 to 65°F). Do not run an adult “cool bedroom” plan for a baby without checking infant advice.
 
 The [Lullaby Trust](https://www.lullabytrust.org.uk/baby-safety/baby-product-information/dress-your-baby-for-sleep/) says a baby’s room should be about 16 to 20°C, and that you should follow the sleep-bag maker’s tog guide for that room. [NHS Start for Life](https://www.nhs.uk/best-start-in-life/baby/baby-basics/newborn-and-baby-sleeping-advice-for-parents/safe-sleep-advice-for-babies/) publishes a separate scale for baby sleeping bags. Use those pages, not this one, for a baby. There is a longer note on [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights).
 
@@ -162,7 +162,7 @@ The [Lullaby Trust](https://www.lullabytrust.org.uk/baby-safety/baby-product-inf
 
 A bedroom that is comfortable at night can feel too warm after a summer night shift, or in a flat that holds heat. Darken the room first, then look at the temperature you actually have, then the tog. The [daytime sleep guide for shift workers](/blog/shift-worker-daytime-sleep) covers the order.
 
-If you are in the United States, the same Celsius range is about 61 to 64°F. Shop links and curtain sizes on this site are still UK. See [sleep guides for US readers](/blog/sleep-guides-for-us-readers).
+If you are in the United States, the same Celsius range is about 60 to 65°F, which is the conversion The Sleep Charity prints. Shop links and curtain sizes on this site are still UK. See [sleep guides for US readers](/blog/sleep-guides-for-us-readers).
 
 If sleep problems last, or you snore with pauses, choking, or daytime sleepiness, speak to a GP. This page is not medical advice.`,
     category: 'Guides',
@@ -177,7 +177,7 @@ If sleep problems last, or you snore with pauses, choking, or daytime sleepiness
     faqs: [
       {
         q: 'What is the best bedroom temperature in the UK?',
-        a: 'The Sleep Charity currently advises about 16 to 18°C for a typical adult bedroom. A room over 24°C is likely to make you restless, and about 12°C makes it harder to fall asleep. That is a guide, not a medical rule.',
+        a: 'The Sleep Charity currently advises about 16 to 18°C (60 to 65°F) for a typical adult bedroom. A room over 24°C (71°F) is likely to make you restless, and about 12°C (53°F) makes it harder to fall asleep. That is a guide, not a medical rule.',
       },
       {
         q: 'Should I heat the room to suit a 13.5 tog duvet?',
@@ -533,7 +533,7 @@ Health pages cited on this site are often NHS or UK charity pages. They are the 
 - **Plugs and voltage.** A mains sound machine sold on Amazon UK is usually made for a UK socket and UK voltage. Do not assume it is the right appliance for a US outlet.
 - **Curtain sizes.** UK drops such as 54 inch, and widths sold as a pair of panels, may not match a US window. Measure yours. The [blackout](/blog/blackout-curtains-uk) advice about overlap still applies.
 - **Duvet tog.** Tog is the UK warmth rating used on the [tog guide](/blog/what-tog-duvet). US bedding often uses different labels. Match warmth to the room you have, not to a UK tog number on a pack you cannot buy.
-- **Bedroom temperature.** [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) advises about 16 to 18°C for a typical adult bedroom. That is about 61 to 64°F. See [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).
+- **Bedroom temperature.** [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) advises about 16 to 18°C for a typical adult bedroom. That is about 60 to 65°F, which is the conversion The Sleep Charity prints. See [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).
 
 If a US shop listing makes a medical or “clinically proven” claim, treat it the same way this site treats UK listings: as the seller’s wording, not as a test we ran.
 
@@ -558,7 +558,7 @@ The [quiz](/quiz) still points to a product type, not to a US shop. This page is
       },
       {
         q: 'What is 16 to 18°C in Fahrenheit?',
-        a: 'About 61 to 64°F. That range comes from The Sleep Charity’s guide for a typical adult bedroom, not from a test this site ran.',
+        a: 'About 60 to 65°F. That is the conversion The Sleep Charity prints next to 16 to 18°C for a typical adult bedroom, not a test this site ran.',
       },
       {
         q: 'Can I use a UK sound machine in the US?',
@@ -1248,7 +1248,7 @@ Common mistakes — including taping over a blocked nose, and using a strip that
 
 The picture at the top is a dim bedroom. It is not a photograph of a particular routine, and it is not evidence that this routine was tested.
 
-A bedtime routine is a regular sequence you follow before sleep: a similar time, a darker and cooler room, and a wind-down that does not start with the bright phone in bed. It is not a treatment for insomnia, anxiety, or depression. If you have been awake for hours most nights, or you are exhausted in the day, the NHS insomnia pages and a GP are the next step. A new mask, a new supplement, or a stricter routine is not a substitute for that.
+A bedtime routine is a regular sequence you follow before sleep: a similar time, a darker and cooler room, and a wind-down that does not start with the bright phone in bed. It is not a treatment for insomnia, anxiety, or depression. If you have been awake for hours most nights, or you are exhausted in the day, the NHS insomnia pages and a GP are the next step. A separate page on [sleep myths](/blog/sleep-myths-debunked-2026) looks at claims this site will not make. A new mask, a new supplement, or a stricter routine is not a substitute for that.
 
 This page sits beside the longer [sleep hygiene checklist](/blog/sleep-hygiene-2026), [how to fall asleep faster](/blog/how-to-fall-asleep-fast-naturally), and [sleep habits that stick](/blog/building-sleep-habits-that-stick). It is the short version you can actually run tonight.
 
@@ -1415,6 +1415,8 @@ The notes on these three are on the [earplugs page](/categories/earplugs). This 
     excerpt: 'A general UK guide to sleep masks: when an eye mask is worth having, how shapes differ, and three Amazon listings last checked on 30 November 2026. This site has not worn them.',
     content: `**Affiliate disclosure.** The three mask links go to Amazon UK with our Associates tag. Prices were read off those listings on 30 November 2026 and will change. Confirm the buy box before you pay. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
 
+If you are reading this in the United States, the choosing advice still applies, but shop buttons and prices on this site are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over, including Fahrenheit figures.
+
 If you want a sleep mask in the UK — the same product is often sold as an eye mask for sleeping — start with the room and the way you lie, not with a silk claim. A mask is what you add when curtains, a blind, and a covered clock still leave the room too bright. It is not a treatment for insomnia, snoring, or a stiff neck.
 
 ## What is the best sleep mask?
@@ -1425,7 +1427,7 @@ There is not one best sleep mask. Start with the room, then the way you lie. A f
 
 There is not one best sleep mask in the UK. NHS Every Mind Matters lists an eye mask only after curtains are closed, the phone is silent, and clocks are out of view. Then pick a shape. A flat mask can press the eye on the pillow; a deep cup can press the temple. This site has not worn them.
 
-Side sleepers have a separate, longer page: [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers). Use that if the question is a cup digging into the temple, or light leaking in beside the nose when one eye is on the pillow. This page is the general chooser. For one type at a time, see [contoured sleep masks](/blog/contoured-sleep-mask), [silk sleep masks](/blog/silk-sleep-mask), [weighted sleep masks](/blog/weighted-sleep-mask), [sleep masks for travel](/blog/best-sleep-mask-for-travel), and [cooling sleep masks](/blog/cooling-sleep-mask). If the room is still bright, [blackout curtains and blinds](/blog/blackout-curtains-uk) come first.
+Side sleepers have a separate, longer page: [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers). Use that if the question is a cup digging into the temple, or light leaking in beside the nose when one eye is on the pillow. This page is the general chooser. For one type at a time, see [contoured sleep masks](/blog/contoured-sleep-mask), [silk sleep masks](/blog/silk-sleep-mask), [weighted sleep masks](/blog/weighted-sleep-mask), [sleep masks for travel](/blog/best-sleep-mask-for-travel), and [cooling sleep masks](/blog/cooling-sleep-mask). There is also a separate page on [sleep masks and migraines](/blog/sleep-masks-and-migraines); it is not a treatment guide. If the room is still bright, [blackout curtains and blinds](/blog/blackout-curtains-uk) come first.
 
 ## What the published advice actually says
 
@@ -1523,6 +1525,8 @@ The product notes, and the same three shop buttons, are also on the [sleep masks
     title: 'Best Sleep Mask for Side Sleepers',
     excerpt: 'On your side, one eye is against the pillow. NHS and The Sleep Charity say when an eye mask is worth having. Three Amazon UK masks were in stock on 30 November 2026.',
     content: `**Affiliate disclosure.** The three mask links go to Amazon UK with our Associates tag. Prices were read off those listings on 30 November 2026 and will change. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
+
+If you are reading this in the United States, the choosing advice still applies, but shop buttons and prices on this site are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over, including Fahrenheit figures.
 
 This page is for side sleepers. The general chooser, including back sleepers, is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). If you are looking for the best sleep mask for side sleepers, start with the eye that is on the pillow, not with a silk claim. A flat mask presses that eye. A deep cup can press the temple instead, and then the mask is the thing keeping you awake. Light also leaks in beside the nose when the mask does not meet the bridge.
 
@@ -1650,7 +1654,7 @@ Tog is a measure of how thermally insulating a duvet is. Which? says the scale r
 This is not a temperature test we ran.
 
 - [Which?](https://www.which.co.uk/reviews/duvets/article/choosing-the-best-type-of-duvet-aXUX91B9AImk) says a summer duvet is a low tog between 1 and 4, a winter duvet is 10.5 to 15, and most people find 13.5 tog warm enough for a British winter. An all-season set is usually a light duvet of about 4.5 tog plus a heavier one of about 9 tog. Use the light one in summer, the heavier one in spring and autumn, and both together in winter.
-- [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) says an ideal bedroom is around 16 to 18°C. A room over 24°C is likely to make you restless. A room of about 12°C makes it harder to fall asleep. When the weather is hot, they say to use a lower tog, or just a cotton sheet. Young children and older people may need the room a little warmer. A room thermometer is more useful than guessing.
+- [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) says an ideal bedroom is around 16 to 18°C (60 to 65°F). A room over 24°C (71°F) is likely to make you restless. A room of about 12°C (53°F) makes it harder to fall asleep. When the weather is hot, they say to use a lower tog, or just a cotton sheet. Young children and elderly people may need the room a little warmer. A room thermometer is more useful than guessing.
 
 Those two pages do not publish one shared chart that says “18°C means 10.5 tog”. The practical reading is below. It is a way to use their ranges, not a lab result.
 
@@ -1871,7 +1875,7 @@ This page is not medical advice.`,
     excerpt: 'If your mouth falls open at night, the NHS lists a chin strap or a vestibular shield, not mouth tape. Nasal strips are for a blocked or narrow nose. Here is how those options compare, including the cautions from Which? and a 2025 review of mouth tape.',
     content: `**Affiliate disclosure.** Some links below go to Amazon with our Associates tag. Brand-site links are marked on the product page when they are not commissioned. Prices were checked in November 2026 and will move. This page is not medical advice.
 
-If your mouth falls open while you sleep, the [NHS snoring page](https://www.nhs.uk/symptoms/snoring/) lists a chin strap to hold your mouth closed, or a vestibular shield, which is a device you wear in your mouth to encourage you to breathe through your nose. If the problem is a blocked or narrow airway in the nose, it lists nasal strips or dilators, or a decongestant or nasal spray. Mouth tape is not on that table.
+If your mouth falls open while you sleep, the [NHS snoring page](https://www.nhs.uk/symptoms/snoring/) lists a chin strap to hold your mouth closed, or a vestibular shield, which is a device you wear in your mouth to encourage you to breathe through your nose. If the problem is a blocked or narrow airway in the nose, it lists nasal strips or dilators, or a decongestant or nasal spray. Mouth tape is not on that table. A longer note on [nasal breathing](/blog/nasal-breathing-global-benefits) sits on this site; it is not a treatment plan.
 
 A 2025 systematic review of mouth taping (Rhee and colleagues, 10 studies and 213 people) found limited evidence of benefit and raised a risk of harm if the nose is blocked. [Which?](https://www.which.co.uk/reviews/anti-snoring-devices/article/best-anti-snoring-devices-aFe7y5S0IyKU) did not test mouth tape, because of those safety concerns. If you still want to try tape, treat it as a secondary option only after the NHS matches, and only if your nose is already clear.
 
@@ -1998,6 +2002,8 @@ This page is not medical advice.`,
     content: `**Affiliate disclosure.** Some links go to Amazon with our Associates tag. Brand-site links are marked on the product page when they are not commissioned.
 
 This is the buying guide: how the designs differ, and which UK listings were in stock. The comparison table, plus longer notes on types, beards, CPAP, snoring, and how to apply a strip, are on the [mouth tape hub](/mouth-tape).
+
+If you are reading this in the United States, the choosing advice still applies, but shop buttons and prices on this site are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over, including Fahrenheit figures.
 
 An earlier version of this page described an eight-week test with 12 people. This site did not run that test. What follows is how the strips are designed, and which shops were actually selling them in November 2026.
 
@@ -2169,7 +2175,7 @@ The MyoTape button on this site is the sensitive-skin, medium pack, 30 nights, w
 
 ## What this page will not tell you to do
 
-It does not set a daytime breathing exercise, a tongue-posture drill, a YouTube routine, or a neck-training plan. Those are outside what this site has checked. It also does not tell you to tape your mouth in order to “force” nasal breathing if the nose is blocked.
+It does not set a daytime breathing exercise, a tongue-posture drill, a YouTube routine, or a neck-training plan. Those are outside what this site has checked. It also does not tell you to tape your mouth to “force” nasal breathing if the nose is blocked.
 
 If sleep problems last, or snoring comes with pauses, choking, or daytime sleepiness, speak to a GP. Those symptoms can be a sign of sleep apnoea. Tape will not diagnose it and will not treat it. The [NHS insomnia page](https://www.nhs.uk/conditions/insomnia/) is the place to start if the problem is staying asleep or coping with the day.
 
@@ -2295,7 +2301,7 @@ Breathing exercises appear on the Every Mind Matters list as one option among ot
 
 Every Mind Matters says you may find it easier to sleep in a room that is quiet, dark and cool. It suggests earplugs if noise is a problem, putting your phone on silent, fully closing curtains, keeping clocks out of view and placing your phone face down, wearing an eye mask if light is still a problem, adjusting the temperature or opening a window if it is safe, and background sounds such as rainfall, gentle music or white noise.
 
-The Sleep Charity puts an ideal bedroom temperature at around 16-18°C. It says temperatures over 24°C are likely to cause restlessness, and a cold room of about 12°C can make it difficult to drop off. Those are the figures this site uses. This page does not use a 15-19°C range.
+The Sleep Charity puts an ideal bedroom temperature at around 16-18°C (60-65°F). It says temperatures over 24°C (71°F) are likely to cause restlessness, and a cold room of about 12°C (53°F) can make it difficult to drop off. Those are the figures this site uses. This page does not use a 15-19°C range.
 
 The [bedroom environment](/guides/bedroom-environment) hub points to the [temperature](/blog/best-bedroom-temperature-uk), [duvet tog](/blog/duvet-tog-ratings-uk-sleep), [blackout curtains](/blog/blackout-curtains-uk), and [white noise machines](/blog/white-noise-machines-uk) guides. A mask or a pair of earplugs can block leftover light or reduce noise after you have already darkened and quietened the room. They are not a treatment for insomnia.
 
@@ -2916,7 +2922,7 @@ The two pages do not use the same cut-off. This site will not invent a third one
 
 ## “A warmer bedroom is more comfortable”
 
-Every Mind Matters says you may find it easier to sleep in a room that is quiet, dark and cool. [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) puts an ideal bedroom temperature at around 16-18°C. It says temperatures over 24°C are likely to cause restlessness, and that a cold room of about 12°C will make it difficult to drop off.
+Every Mind Matters says you may find it easier to sleep in a room that is quiet, dark and cool. [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) puts an ideal bedroom temperature at around 16-18°C (60-65°F). It says temperatures over 24°C (71°F) are likely to cause restlessness, and that a cold room of about 12°C (53°F) will make it difficult to drop off.
 
 Those are the figures this site uses on the [bedroom temperature](/blog/best-bedroom-temperature-uk) and [hot sleeper](/blog/hot-sleepers-temperature-solutions) guides. This page does not add a different range.
 

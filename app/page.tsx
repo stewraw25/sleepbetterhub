@@ -168,7 +168,7 @@ export default function Home() {
                 Eight Sleep Pod 6<br />UK Review 2026
               </h2>
               <p className="max-w-lg text-lg text-muted-foreground mb-4">
-                Eight Sleep’s temperature-controlled cover. The product note repeats a stated range of 12°C to 43°C and dual-zone control. This site has not tested it, and it has not verified athlete or Formula 1 use.
+                Eight Sleep’s temperature-controlled cover. The product note repeats a stated range of 12°C to 43°C (about 54°F to 109°F) and dual-zone control. This site has not tested it, and it has not verified athlete or Formula 1 use.
               </p>
               <p className="text-muted-foreground mb-6">
                 <span className="font-medium text-foreground">Listed from £2,099 (was £2,499 on 24 Nov 2026)</span> • Confirm the current price on Eight Sleep’s site

@@ -61,7 +61,7 @@ export default function AboutPage() {
             <a href="https://www.nhs.uk/symptoms/snoring/">NHS snoring</a>
           </li>
           <li>
-            <a href="https://thesleepcharity.org.uk/adults/sleep-environment/">The Sleep Charity: sleep environment</a>, including the 16-18°C bedroom figure used on this site
+            <a href="https://thesleepcharity.org.uk/adults/sleep-environment/">The Sleep Charity: sleep environment</a>, including the 16-18°C (60-65°F) bedroom figure used on this site
           </li>
           <li>
             <a href="https://www.nhs.uk/best-start-in-life/baby/baby-basics/newborn-and-baby-sleeping-advice-for-parents/safe-sleep-advice-for-babies/">NHS safe sleep advice for babies</a>, and the Lullaby Trust, on pages about children’s rooms

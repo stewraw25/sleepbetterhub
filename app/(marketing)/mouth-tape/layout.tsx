@@ -5,6 +5,7 @@ import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { faqJsonLd } from '@/lib/schema';
+import { UsReaderNote } from '@/components/UsReaderNote';
 
 const FAQS = [
   {
@@ -78,6 +79,8 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
 
       <div className="container max-w-3xl py-10 space-y-8 text-[15px] leading-relaxed">
         <section>
+          <UsReaderNote />
+
           <h2 className="text-2xl font-semibold tracking-tight">Types of mouth tape</h2>
           <p className="mt-3 text-muted-foreground">
             The products on this page fall into three shapes. The labels come from the listings and the makers’ own descriptions, not from a wear test.
