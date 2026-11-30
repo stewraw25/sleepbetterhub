@@ -306,6 +306,8 @@ Do not put adult earplugs in a child’s ears because an adult snores. See [chil
 
 ## For the person who snores
 
+The NHS snoring page also speaks to the listener directly: its “do” list says to consider asking your partner to use earplugs if your snoring affects their sleep. It also says it can help to bring someone to the GP appointment who can describe what the snoring is like, such as a partner. If you are the one lying awake, you may be the best witness the snorer has.
+
 The NHS page is the starting point, not a shop button. Side sleeping, weight, smoking, alcohol, and sleeping pills are the everyday points already listed there. Products that aim to hold the mouth closed or open the nose — including mouth tape and nasal strips — have their own safety notes. Start with [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring) and [is mouth tape safe](/blog/is-mouth-tape-safe). Do not treat those products as a treatment for suspected sleep apnoea.
 
 Light and heat are separate. A darker, cooler room can still help both of you settle, but it will not stop snoring. See [blackout curtains](/blog/blackout-curtains-uk) and [bedroom temperature](/blog/best-bedroom-temperature-uk).
@@ -2192,7 +2194,7 @@ If your nose is blocked while you are awake, do not start with tape. Speak to a 
 
 The [NHS snoring page](https://www.nhs.uk/symptoms/snoring/) lists everyday changes and, where the nose is the narrow point, nasal strips or dilators. That page was last reviewed on 4 August 2023, as already noted on this site. Follow that page for the full list, rather than a protocol this site made up. A pharmacist can also advise on a saline rinse; this page does not name a brand or set a schedule.
 
-Sleeping on your side is one of the everyday changes often listed for snoring. That is general NHS-style snoring advice, not an endorsement of mouth tape, and not a reason to start a strip.
+The NHS snoring page’s own list says to sleep on your side, and suggests taping or stitching a tennis ball to the back of your sleepwear, or a special pillow or bed wedge, to help you stay there. That is NHS snoring advice, not an endorsement of mouth tape, and not a reason to start a strip.
 
 If you want a product that opens the nose, start with [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring). Those notes are not a test. There is also a [nasal category](/categories/nasal) of listing notes on this site, and a longer note on [nasal breathing at night](/blog/nasal-breathing-global-benefits).
 
