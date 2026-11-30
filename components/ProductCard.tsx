@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, ExternalLink } from 'lucide-react';
-import { Badge } from '@/components/ui/badge';
 import { Product } from '@/lib/products';
 import { getInternalAffiliateLink, SPONSORED_REL } from '@/lib/affiliates';
 
@@ -23,9 +22,9 @@ export function ProductCard({ product, showBestFor = true }: ProductCardProps) {
         />
         <div className="absolute top-3 right-3 flex gap-1.5">
           {product.featured && (
-            <Badge className="bg-black/70 text-white backdrop-blur border border-white/20">Featured</Badge>
+            <span className="inline-flex items-center rounded-full border border-white/20 bg-black/70 px-2 py-0.5 text-xs font-medium text-white backdrop-blur">Featured</span>
           )}
-          <Badge className="bg-primary/90 text-primary-foreground backdrop-blur">{product.brand}</Badge>
+          <span className="inline-flex items-center rounded-full bg-primary/90 px-2 py-0.5 text-xs font-medium text-primary-foreground backdrop-blur">{product.brand}</span>
         </div>
       </div>
 
@@ -41,9 +40,9 @@ export function ProductCard({ product, showBestFor = true }: ProductCardProps) {
           {showBestFor && product.bestFor.length > 0 && (
             <div className="mt-3 flex flex-wrap gap-1.5">
               {product.bestFor.slice(0, 3).map((tag) => (
-                <Badge key={tag} variant="outline" className="text-[10px] font-normal px-2 py-0.5 border-primary/20">
+                <span key={tag} className="inline-flex items-center rounded-full border border-primary/20 px-2 py-0.5 text-[10px] font-normal">
                   {tag}
-                </Badge>
+                </span>
               ))}
             </div>
           )}

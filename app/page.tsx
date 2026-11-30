@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, Award, Users, Shield } from 'lucide-react';
@@ -15,7 +14,7 @@ export const metadata: Metadata = pageMeta({
 import { buttonVariants } from '@/components/ui/button-variants';
 import { cn } from '@/lib/utils';
 import { ProductCard } from '@/components/ProductCard';
-const Newsletter = dynamic(() => import('@/components/Newsletter').then((mod) => mod.Newsletter));
+import { LazyNewsletter } from '@/components/LazyNewsletter';
 import { allProducts } from '@/lib/products';
 import { getPublishedPosts } from '@/lib/blog';
 
@@ -305,7 +304,7 @@ export default function Home() {
       {/* NEWSLETTER + ADSENSE SPOT */}
       <section className="section border-t bg-muted/20">
         <div className="container">
-          <Newsletter />
+          <LazyNewsletter />
         </div>
       </section>
     </div>
