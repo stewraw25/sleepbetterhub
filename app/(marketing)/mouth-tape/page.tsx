@@ -2,7 +2,6 @@
 
 import { useState, useMemo, useEffect } from 'react';
 import Link from 'next/link';
-import Script from 'next/script';
 import { Button, buttonVariants } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { Badge } from '@/components/ui/badge';
@@ -14,37 +13,6 @@ import { SafetyAlert } from '@/components/SafetyAlert';
 import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
 
 type SortOption = 'listed' | 'price-low' | 'price-high';
-
-const faqs = [
-  {
-    q: 'What is the best mouth tape for sleep in 2026?',
-    a: 'This site does not rank a single best tape. The table shows who each product is listed for: side sleepers, beards, CPAP, and sensitive skin. That is not a test score. Read the safety notes before you try one.',
-  },
-  {
-    q: 'Is mouth taping safe?',
-    a: 'It is not safe for everyone. Do not use it if you cannot breathe through your nose, or if you have untreated sleep apnoea or another breathing disorder. This is not medical advice. Read the safety notes on each product page.',
-  },
-  {
-    q: 'Does mouth taping help with insomnia or sleep anxiety?',
-    a: 'This site has not tested that. Mouth tape is not a treatment for insomnia or anxiety. The guides cover sleep habits separately.',
-  },
-  {
-    q: 'Can I use mouth tape with CPAP or if I have a beard?',
-    a: 'SomniFix, Dream Recovery, and Hostage Tape are listed for CPAP users or beards. That is a label on the page, not a test result. Ask your sleep specialist before using tape with CPAP.',
-  },
-  {
-    q: 'How long does it take to get used to mouth taping?',
-    a: 'This site has not measured an adaptation period. Only try it when you can breathe through your nose while awake, and stop if it feels wrong.',
-  },
-  {
-    q: 'Best mouth tape for side sleepers 2026?',
-    a: 'Dream Recovery is listed for side sleepers and sensitive skin. We have not tested whether it stays on. See the side-sleeper mouth-tape guide.',
-  },
-  {
-    q: 'Best beard friendly mouth tape UK?',
-    a: 'Hostage Tape and SomniFix are the listings tagged for beards. We have not tested hold on facial hair.',
-  },
-];
 
 export default function MouthTapeHub() {
   const [selectedFilters, setSelectedFilters] = useState<string[]>([]);
@@ -263,31 +231,6 @@ export default function MouthTapeHub() {
             </Link>
           </div>
         </div>
-
-        {/* FAQ SECTION — for featured snippets & E-E-A-T (2026 SEO) */}
-        <div className="mt-14 border-t pt-10">
-          <h2 className="text-2xl font-semibold tracking-tight mb-6 text-center">Frequently Asked Questions About Mouth Taping for Sleep</h2>
-          <div className="max-w-3xl mx-auto space-y-6 text-sm">
-            {faqs.map((item) => (
-              <div key={item.q} className="border rounded-xl p-5 bg-card">
-                <h3 className="font-semibold mb-1.5">{item.q}</h3>
-                <div className="text-muted-foreground">{item.a}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        <Script id="mouth-tape-faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: faqs.map((item) => ({
-              '@type': 'Question',
-              name: item.q,
-              acceptedAnswer: { '@type': 'Answer', text: item.a },
-            })),
-          })
-        }} />
 
         <div className="mt-10 text-xs text-center text-muted-foreground max-w-prose mx-auto">
           Mouth taping is not risk-free. Read the safety notes on each product page.

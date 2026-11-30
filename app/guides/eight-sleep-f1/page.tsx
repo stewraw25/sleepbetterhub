@@ -1,7 +1,8 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
-import { Button } from '@/components/ui/button';
+import { buttonVariants } from '@/components/ui/button';
+import { cn } from '@/lib/utils';
 import { Badge } from '@/components/ui/badge';
 import { getInternalAffiliateLink, SPONSORED_REL } from '@/lib/affiliates';
 import { JsonLd } from '@/components/JsonLd';
@@ -91,15 +92,11 @@ export default function EightSleepF1Guide() {
                 Read the UK notes for the cover: what Eight Sleep describes, the listed price, and what this site has not checked.
               </p>
               <div className="flex flex-col sm:flex-row gap-3">
-                <Link href="/reviews/eight-sleep-pod-6">
-                  <Button size="lg" className="w-full sm:w-auto">
-                    Read the Pod 6 notes <ArrowRight className="ml-2 h-4 w-4" />
-                  </Button>
+                <Link href="/reviews/eight-sleep-pod-6" className={cn(buttonVariants({ size: 'lg' }), 'w-full sm:w-auto')}>
+                  Read the Pod 6 notes <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
-                <a href={affiliateLink} target="_blank" rel={SPONSORED_REL}>
-                  <Button size="lg" variant="outline" className="w-full sm:w-auto">
-                    Shop Eight Sleep UK
-                  </Button>
+                <a href={affiliateLink} target="_blank" rel={SPONSORED_REL} className={cn(buttonVariants({ size: 'lg', variant: 'outline' }), 'w-full sm:w-auto')}>
+                  Shop Eight Sleep UK
                 </a>
               </div>
               <p className="text-xs text-muted-foreground mt-3">
@@ -124,8 +121,8 @@ export default function EightSleepF1Guide() {
                   <div className="font-semibold mb-1">Eight Sleep Pod 6</div>
                   <div className="text-sm text-muted-foreground mb-3">Temperature-controlled cover. Not tested on this site.</div>
                   <div className="text-2xl font-semibold tracking-tight">Listed from £2,099 (was £2,499, 24 Nov 2026)</div>
-                  <a href={affiliateLink} target="_blank" rel={SPONSORED_REL} className="mt-3 block">
-                    <Button className="w-full">Shop Eight Sleep UK</Button>
+                  <a href={affiliateLink} target="_blank" rel={SPONSORED_REL} className={cn(buttonVariants(), 'mt-3 w-full')}>
+                    Shop Eight Sleep UK
                   </a>
                 </div>
               </div>

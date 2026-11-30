@@ -33,7 +33,7 @@ export function ProductCard({ product, showBestFor = true }: ProductCardProps) {
         <div>
           <div className="flex items-start justify-between gap-2">
             <div>
-              <h3 className="font-semibold text-lg leading-tight tracking-tight">{product.name}</h3>
+              <div className="font-semibold text-lg leading-tight tracking-tight">{product.name}</div>
               <p className="text-sm text-muted-foreground mt-0.5">{product.price}</p>
             </div>
           </div>

@@ -2,7 +2,8 @@ import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Check, X, ArrowLeft } from 'lucide-react';
-import { Button } from '@/components/ui/button';
+import { buttonVariants } from '@/components/ui/button';
+import { cn } from '@/lib/utils';
 import { Badge } from '@/components/ui/badge';
 import { Separator } from '@/components/ui/separator';
 
@@ -195,9 +196,9 @@ export default async function ProductReviewPage({ params }: Props) {
                   href={getInternalAffiliateLink(product.slug)}
                   target="_blank"
                   rel={SPONSORED_REL}
-                  className="mt-5 block"
+                  className={cn(buttonVariants({ size: 'lg' }), 'mt-5 w-full text-base h-12')}
                 >
-                  <Button size="lg" className="w-full text-base h-12">{productShopLabel(product)}</Button>
+                  {productShopLabel(product)}
                 </a>
                 <div className="mt-3">
                   <AffiliateDisclosure />
