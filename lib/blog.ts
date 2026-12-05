@@ -1,6 +1,7 @@
 import { round7Posts } from './round7-posts';
 import { round9Posts } from './round9-posts';
 import { round10Posts } from './round10-posts';
+import { round11Posts } from './round11-posts';
 
 export type BlogPost = {
   slug: string;
@@ -1746,7 +1747,7 @@ Put a thermometer in the bedroom for two or three nights. Read it an hour after 
 - **The heating goes off and you wake cold, or the room is draughty.** 13.5 tog. Which? says that is warm enough for most British winters. 15 tog exists. Which? calls 15 the top of the scale, not the default.
 - **The room swings, or two people disagree.** An all-season pair, used separately or clipped together. Which? says that pair is usually about 4.5 plus about 9. We did not find a buy-box price for a combined set on 14 November 2026, so this guide does not link one. Two different single duvets, one each, is the other way couples stop arguing. That is ordinary advice, not a trial.
 
-A duvet does not set the height of your neck. If you wake with a stiff neck, do the photo check in the [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers) guide before you change tog. If the whole room is hot, the [hot sleepers guide](/blog/hot-sleepers-temperature-solutions) covers the window, the sheets, and a cooling cover. The duvet is one layer in that, not the whole fix.
+A duvet does not set the height of your neck. If you wake with a stiff neck, do the photo check in the [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers) guide before you change tog. The feel of the mattress under the duvet is a separate choice: [best mattress topper UK](/blog/best-mattress-topper-uk). If the whole room is hot, the [hot sleepers guide](/blog/hot-sleepers-temperature-solutions) covers the window, the sheets, and a cooling cover. The duvet is one layer in that, not the whole fix.
 
 ## Three Silentnight doubles that were in stock
 
@@ -1760,7 +1761,7 @@ Buy this if you already know a winter duvet is too much. Do not buy it in a cold
 
 ### Room stays comfortable: Silentnight 10.5 tog
 
-The [Deep Sleep 10.5 tog](/reviews/silentnight-105-tog-duvet) (ASIN B075X1QXK6, model 444736GE) is titled as a 200 × 200 cm double. On 30 November 2026 the buy box was £26.59 and in stock, sold by Amazon. The bullets say 10.5 tog is for all year, it is made in the UK, and there is a 5-year guarantee. The details table on the same page says a two-year warranty. The product description says machine washable at 40°C. The seasons field says Spring. The warmth field says Heavyweight. Those fields do not match the bullet. Amazon showed 4.7 out of 5 from 9,169 ratings. [Shop the 10.5 tog double](/go/silentnight-105-tog-duvet).
+The [Deep Sleep 10.5 tog](/reviews/silentnight-105-tog-duvet) (ASIN B075X1QXK6, model 444736GE) is titled as a 200 × 200 cm double. On 30 November 2026 the buy box was £26.59 and in stock, sold by Amazon. On 5 December 2026 the same page had no featured offer, so that £26.59 figure is not a price you can pay until a seller is listed again. The bullets say 10.5 tog is for all year, it is made in the UK, and there is a 5-year guarantee. The details table on the same page says a two-year warranty. The product description says machine washable at 40°C. The seasons field says Spring. The warmth field says Heavyweight. Those fields do not match the bullet. On 5 December 2026 Amazon showed 4.7 out of 5 from 9,190 ratings. [Shop the 10.5 tog double](/go/silentnight-105-tog-duvet).
 
 Buy this if the thermometer sits around 16 to 18°C and you are not the cold one in the bed. If you wake cold in January, the 13.5 is the closer match to Which?’s “most people” winter line. If you wake hot, go to the 4.5.
 
@@ -1804,7 +1805,7 @@ The mattress underneath is a separate purchase. Notes on that, and on these thre
     faqs: [
       {
         q: 'What tog duvet do I need in the UK?',
-        a: 'It depends on the room after the heating goes off. Which? puts summer at 1 to 4 tog, winter at 10.5 to 15, and says most people find 13.5 enough for a British winter. The Sleep Charity puts a good bedroom at about 16 to 18°C and says to use a lower tog when it is hot. On 30 November 2026 a Silentnight 4.5 tog double was £20.99 and in stock, a 13.5 was £25.98 and in stock, and the 10.5 was £26.59 and in stock. We have not slept under them.',
+        a: 'It depends on the room after the heating goes off. Which? puts summer at 1 to 4 tog, winter at 10.5 to 15, and says most people find 13.5 enough for a British winter. The Sleep Charity puts a good bedroom at about 16 to 18°C and says to use a lower tog when it is hot. On 30 November 2026 a Silentnight 4.5 tog double was £20.99 and in stock, a 13.5 was £25.98 and in stock, and the 10.5 was £26.59 and in stock. On 5 December 2026 the 10.5 listing had no featured offer. We have not slept under them.',
       },
       {
         q: 'What tog duvet is best for winter?',
@@ -1903,6 +1904,8 @@ Stomach sleeping will not be rescued by a side-sleeper pillow. The NHS leaflets 
 The [Eight Sleep pillow cover](/reviews/eight-sleep-pillow-cover) is about £999 and only works with an Eight Sleep Pod. It changes temperature. It does not set the height of your neck. Skip it unless you already own the Pod.
 
 Light is a different problem from pillow height. If the room is still bright after the curtains are closed, the buying notes are in [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers). A mask will not hold your neck up. Noise is a third problem. If a plug hurts the ear that is on the pillow, the buying notes are in [best earplugs for side sleepers](/blog/best-earplugs-for-side-sleepers).
+
+The mattress under the pillow changes how far the shoulder sinks. A topper is that layer. The buying notes are in [best mattress topper UK](/blog/best-mattress-topper-uk). A topper will not hold your neck up.
 
 A stack of soft hotel pillows feels fine for a night and then collapses. If you wake with a stiff neck, check height first, then whether the fill has gone flat. The mattress underneath changes the gap too. A thick soft mattress lets the shoulder sink, so you need less pillow. That is covered on the [mattresses page](/categories/mattresses), including the Tempur notes. Heat is a different problem: the [hot sleepers guide](/blog/hot-sleepers-temperature-solutions) is the place for room temperature, and [what tog duvet do I need](/blog/what-tog-duvet) is the place for the duvet. The Ultragel pillow is only one small piece of that.
 
@@ -2023,7 +2026,7 @@ These are live listings we checked, not a ranking from a private lab test, and n
 - **Nasal strip, for a blocked or narrow nose:** [Breathe Right Clear](/reviews/breathe-right-clear). £8.98 for 20 clear small/medium strips (two packs of 10) on Amazon UK when checked on 30 November 2026. [Shop Breathe Right](/go/breathe-right-clear).
 - **Reusable dilator, for the same cause:** [Mute](/reviews/nasal-dilator-pro), small 3-pack, about £19.99. Rinse it. [Shop Mute](/go/nasal-dilator-pro).
 - **Mouth tape, firmer hold, only if the cautions above do not apply:** [Hostage Tape](/reviews/hostage-tape). On 30 November 2026 the old ASIN opened a 30-pack titled “for Women”, colour Rose, at £12.90. A £17.75 crossed-out price was not shown on this check. The bullets still say beard-friendly and PAP-friendly. [Shop Hostage Tape](/go/hostage-tape).
-- **Mouth tape that surrounds the lips instead of sealing them:** [MyoTape](/reviews/mytape). The button is the sensitive-skin, medium pack, 30 nights (B0G54CZM1F). On 30 November 2026 that page showed £14.99 and said it was in stock. The beard pack was also £14.99 and in stock; the shop button still opens the medium pack, not the beard pack. It is not the kids product. [Shop MyoTape](/go/mytape).
+- **Mouth tape that surrounds the lips instead of sealing them:** [MyoTape](/reviews/mytape). The button is the sensitive-skin, medium pack, 30 nights (B0G54CZM1F). On 5 December 2026 that page showed £14.99 and said temporarily out of stock. The beard pack (B0G54DFVX7) was £14.99 and in stock that day, and its page also showed a customs-and-duties line. The shop button still opens the medium pack, not the beard pack. It is not the kids product. [Shop MyoTape](/go/mytape).
 
 Dream Recovery and SayLess are real brands, but they sell from their own sites rather than Amazon UK, and we do not have affiliate codes for them. ZzzTape is in the same position. If you follow those reviews, read the note under the button so you know the click is not commissioned.
 
@@ -2095,7 +2098,7 @@ Mouth tape is only worth buying if you can already breathe through your nose whi
 ## How the designs differ
 
 - **Strip over the lips.** [Hostage Tape](/reviews/hostage-tape) covers the mouth. On 30 November 2026 the listing that opened was a 30-pack titled “for Women”, colour Rose, at £12.90. The bullets still call it beard-friendly and PAP-friendly. [Shop Hostage Tape](/go/hostage-tape).
-- **Strip around the lips.** [MyoTape](/reviews/mytape) is Oxygen Advantage’s design, meant to surround the mouth with elastic tension rather than seal it. The Amazon button is the sensitive-skin, medium pack, 30 nights (B0G54CZM1F). On 30 November 2026 it showed £14.99 and was in stock. The beard pack was also £14.99 and in stock; the shop button still opens the medium pack, not the beard pack. This is not a kids pack. [Shop MyoTape](/go/mytape).
+- **Strip around the lips.** [MyoTape](/reviews/mytape) is Oxygen Advantage’s design, meant to surround the mouth with elastic tension rather than seal it. The Amazon button is the sensitive-skin, medium pack, 30 nights (B0G54CZM1F). On 5 December 2026 it showed £14.99 and was temporarily out of stock. The beard pack was £14.99 and in stock that day; the shop button still opens the medium pack, not the beard pack. This is not a kids pack. [Shop MyoTape](/go/mytape).
 - **Vented strip.** [SomniFix](/reviews/somnifix) has a small hole in the centre. Amazon UK’s listing (B076CQ1NR8) was re-opened later on 30 November 2026 and was still currently unavailable. The button goes to SomniFix’s own UK shop and is not commissioned.
 - **Brand sites without a code.** Dream Recovery, ZzzTape, and SayLess sell from their own sites. We do not have affiliate codes, and we are not going to invent a winner from a test we did not run. Read the note under each button.
 
@@ -3032,7 +3035,7 @@ Those are the Charity’s suggestions, not a test this site ran. Only open a win
 
 Then look at the duvet. A thick tog in a warm room works against you. The [what tog duvet do I need](/blog/what-tog-duvet) guide sets out the usual shop weights. A [4.5 tog](/reviews/silentnight-45-tog-duvet) is the light Silentnight option checked on this site in November 2026. A [13.5 tog](/reviews/silentnight-135-tog-duvet) is a winter weight. Breathable sheets (cotton percale is a common shop label) are a comfort choice. This site has not tested bamboo or eucalyptus claims, and it does not rank a fabric winner.
 
-A pillow that does not collapse can also matter for comfort if you sleep on your side, but it will not cool a hot room. The gel-foam option is in the [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers) guide. Silentnight’s “cooler than memory foam” line is their claim, not a test this site ran.
+A pillow that does not collapse can also matter for comfort if you sleep on your side, but it will not cool a hot room. The gel-foam option is in the [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers) guide. Silentnight’s “cooler than memory foam” line is their claim, not a test this site ran. Which? says memory foam can feel warmer as you lie on it, so a thick foam topper is not a cooling plan. See [best mattress topper UK](/blog/best-mattress-topper-uk).
 
 ## Gadgets, and what this site has not tested
 
@@ -3242,4 +3245,5 @@ Mouth tape, a supplement, or a new gadget is not a habit-change plan, and none o
   ...round7Posts,
   ...round9Posts,
   ...round10Posts,
+  ...round11Posts,
 ];

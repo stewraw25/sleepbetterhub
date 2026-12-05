@@ -2,6 +2,33 @@
 
 Weekly log for Sleep Better Hub (https://sleepmask.tech). Newest week first.
 
+## Week of 5 December 2026
+
+Search phrase: “best mattress topper UK”, with the related autocomplete “best mattress topper for side sleepers” / “best mattress topper uk for side sleepers”. Google UK suggest queries (`hl=en`, `gl=uk`) on 5 December 2026. Search Console for https://sleepmask.tech/ (1 September–3 December 2026) is still thin and is mostly sleep-mask queries the site already has pages for, so this week’s new URL is the topper phrase, not another mask page. The earplugs-for-side-sleepers guide was left as it is.
+
+New guide: `/blog/best-mattress-topper-uk`. Which? (page dated 13 October 2026, last checked July 2026, opened 5 December 2026), The Sleep Charity sleep-environment page, and the NHS back-pain page (last reviewed 5 March 2026). No Best Buy claim, because Which? scores are behind a login. No Product, Offer, Review, or AggregateRating schema. Article and FAQ schema come from the existing blog template.
+
+Three Silentnight double listings, read on Amazon UK on 5 December 2026, sold by Branded_Bedding, each tagged `stewraw25-21`:
+
+| Listing | ASIN | Buy box |
+| --- | --- | --- |
+| Impress 2.5cm | B00E9ZCYRE | £64.99, in stock. Bullet says front or back, not side. |
+| Impress 5cm | B006DDGCSC | £89.99, list £134.00, in stock. Bullet says back or side. |
+| Impress 7cm | B07BDYHY2M | £112.99, list £118.99, in stock. Title says 7cm; one bullet still says 5cm. |
+
+TEMPUR EASE (B0DYL16MFF) was still £339.99 that day, only 8 left, no crossed-out price. One bullet says washable at 60°C and a heading says up to 40°C. It is still the topper, not the TEMPUR Adapt mattress.
+
+Amazon link check the same day: every `amazon.co.uk` URL already in the repo carried `tag=stewraw25-21`. None pointed at amazon.com. `/go/[slug]` still runs destinations through `withAmazonTag`. Brand sites stay untagged because there is no brand affiliate code on file. No untagged Amazon link was found, so none was rewritten for the tag.
+
+Two listings were no longer buyable. The buttons stay on the same ASINs.
+
+- MyoTape sensitive-skin medium (B0G54CZM1F) showed £14.99 and “temporarily out of stock”. The beard pack (B0G54DFVX7) was £14.99 and in stock, with a customs-and-duties line. The site button still opens the medium pack.
+- Silentnight 10.5 tog double (B075X1QXK6) had no featured offer. The 30 November £26.59 in-stock figure is kept as a dated sentence and is no longer a price you can pay.
+
+Other buy boxes had moved since 30 November. Those older sentences stay dated. They were not rewritten from a second-hand price list.
+
+The Associates account is still recorded as closed on 30 November 2026. Tagged links stay. This week does not claim commission. Nothing was deployed.
+
 ## Round 8 (30 November 2026, evening)
 
 Search Console (3–30 November 2026, UK and US, `dataState=all`) was used to pick five query clusters where a page already on the site ranked about 8–30, or where off-topic queries were landing on an existing page. No new URLs were added, to avoid duplicates.
