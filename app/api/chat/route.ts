@@ -43,6 +43,13 @@ export async function POST(req: NextRequest) {
     const mouthTapes = allProducts.filter((p) => p.category === 'mouth-tape').slice(0, 3);
     reply = 'The mouth-tape hub compares strips listed for side sleepers, beards, CPAP users, and sensitive skin. Read the safety notes before you try one. This site has not tested the tapes, and mouth tape is not a treatment.';
     suggestions = mouthTapes.map((p) => productLink(p.slug, p.name));
+  } else if (lower.includes('mattress topper') || lower.includes('topper')) {
+    reply = 'The UK mattress topper guide covers depth, side sleeping, and three Silentnight prices checked on Amazon UK on 5 December 2026. A topper is not a treatment for back pain, and Which? says it may not help a mattress that is already sagging. This site has not slept on them.';
+    suggestions = [
+      { slug: 'best-mattress-topper-uk', name: 'Best mattress topper UK', link: '/blog/best-mattress-topper-uk' },
+      productLink('silentnight-impress-5-topper', 'Silentnight Impress 5cm'),
+      productLink('tempur-pedic-adapt', 'TEMPUR EASE topper'),
+    ];
   } else if (lower.includes('side sleep') || lower.includes('side sleeper') || lower.includes('pillow')) {
     reply = 'For side sleeping, start with the pillow-height guide. If the pillow presses a plug into your ear, use the earplug guide. This site has not tested those products.';
     suggestions = [
@@ -75,7 +82,7 @@ export async function POST(req: NextRequest) {
       { slug: 'bedding', name: 'Eight Sleep accessories', link: '/categories/bedding' },
     ];
   } else if (lower.includes('duvet') || lower.includes('tog')) {
-    reply = 'The duvet guide matches tog to the bedroom, using Which? and The Sleep Charity, plus three Silentnight prices checked on 30 November 2026. The 10.5 tog buy box that day was £26.59 and in stock. This site has not slept under them.';
+    reply = 'The duvet guide matches tog to the bedroom, using Which? and The Sleep Charity, plus three Silentnight prices checked on 30 November 2026. The 10.5 tog buy box that day was £26.59 and in stock. On 5 December 2026 the same 10.5 listing had no featured offer. This site has not slept under them.';
     suggestions = [{ slug: 'what-tog-duvet', name: 'What tog duvet', link: '/blog/what-tog-duvet' }];
   } else {
     const recentPosts = getPublishedPosts().slice(0, 2);

@@ -70,6 +70,7 @@ const CHOICES: Choice[] = [
     intro: 'A pillow should keep your head level with your spine in the position you actually sleep in. The guide explains a simple photo check. This site has not slept on the listings.',
     links: [
       { href: '/blog/best-pillow-for-side-sleepers', label: 'Pillows for side sleepers', note: 'Height first, then the listing notes.' },
+      { href: '/blog/best-mattress-topper-uk', label: 'Mattress toppers (UK)', note: 'A layer on the mattress. Not a treatment for a stiff neck.' },
     ],
   },
   {

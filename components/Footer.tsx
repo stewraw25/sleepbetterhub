@@ -33,6 +33,7 @@ export function Footer() {
             <li><Link href="/blog" className="hover:text-foreground">Sleep Guides &amp; Research</Link></li>
             <li><Link href="/blog/mouth-tape-vs-nasal-strips-for-snoring" className="hover:text-foreground">Tape vs Nasal Strips</Link></li>
             <li><Link href="/blog/best-pillow-for-side-sleepers" className="hover:text-foreground">Pillow for Side Sleepers</Link></li>
+            <li><Link href="/blog/best-mattress-topper-uk" className="hover:text-foreground">Mattress Topper (UK)</Link></li>
             <li><Link href="/blog/what-tog-duvet" className="hover:text-foreground">What Tog Duvet</Link></li>
             <li><Link href="/blog/weighted-blankets-uk" className="hover:text-foreground">Weighted Blankets (UK)</Link></li>
             <li><Link href="/blog/hot-water-bottle-vs-electric-blanket" className="hover:text-foreground">Hot Water Bottle vs Electric Blanket</Link></li>

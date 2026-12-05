@@ -17,7 +17,7 @@ const PRICE_NOTES: Record<string, string> = {
   zzztape:
     'Sold on the brand site. This page does not have a dated shop-price check on file. Confirm the current price on the linked site before you buy.',
   mytape:
-    'On 30 November 2026 the Amazon UK buy box for the medium sensitive-skin pack was £14.99 and the page said in stock. Confirm the current buy box, and that you have the right pack, before you pay.',
+    'On 5 December 2026 the Amazon UK page for the medium sensitive-skin pack showed £14.99 and said temporarily out of stock. The beard pack was in stock that day. This button still opens the medium pack. Confirm the current stock before you pay.',
   sayless:
     'Sold on the brand site, with a price shown as from $26.95 / 30. This page does not have a dated shop-price check on file. Confirm the current price on the linked site before you buy.',
   'breathe-right-clear':
@@ -35,7 +35,7 @@ const PRICE_NOTES: Record<string, string> = {
   'eight-sleep-pillow-cover':
     'Listed as £999 on this page. This site does not have a dated re-check on file for this accessory. Confirm the current price on Eight Sleep’s site.',
   'tempur-pedic-adapt':
-    'On 30 November 2026 the linked shop price shown on this page was £339.99. This page is about the TEMPUR EASE topper made from TEMPUR Adapt material, not the TEMPUR Adapt mattress. Confirm the current price and the exact model before you pay.',
+    'On 5 December 2026 the Amazon UK buy box was £339.99 and the page said only 8 left in stock. This page is about the TEMPUR EASE topper, not the TEMPUR Adapt mattress. Confirm the current price and the exact model before you pay.',
   'silentnight-adjustable-pillow':
     'On 30 November 2026 the Amazon UK price shown on this page was £38.24 for a 2 pack. Confirm the current buy box before you pay.',
   'silentnight-ultragel-pillow':
@@ -45,7 +45,7 @@ const PRICE_NOTES: Record<string, string> = {
   'silentnight-45-tog-duvet':
     'On 30 November 2026 the Amazon UK price shown on this page was £20.99. Confirm the current buy box and tog before you pay.',
   'silentnight-105-tog-duvet':
-    'On 30 November 2026 the Amazon UK price shown on this page was £26.59. Confirm the current buy box and tog before you pay.',
+    'On 30 November 2026 the Amazon UK buy box was £26.59 and in stock. On 5 December 2026 the same listing had no featured offer. Confirm whether a seller is offering it before you pay.',
   'silentnight-135-tog-duvet':
     'On 30 November 2026 the Amazon UK price shown on this page was £25.98. Confirm the current buy box and tog before you pay.',
   'manta-pro-sleep-mask':
@@ -66,6 +66,12 @@ const PRICE_NOTES: Record<string, string> = {
     'On 30 November 2026 the Amazon UK buy box for Time Health Apigenin 50mg, 120 capsules, was £18.26, against a list price of £21.49, and the page said in stock. Confirm the current price and the milligrams on the label before you buy.',
   'l-theanine-200mg':
     'On 30 November 2026 the Amazon UK buy box for Nature’s Best L-Theanine 200mg, 60 capsules, was £11.00, against a list price of £13.75, and the page said in stock. Confirm the current price and the milligrams on the label before you buy.',
+  'silentnight-impress-25-topper':
+    'On 5 December 2026 the Amazon UK buy box was £64.99 and the page said in stock. The bullet says front or back sleeping. Confirm the title still says 2.5cm before you pay.',
+  'silentnight-impress-5-topper':
+    'On 5 December 2026 the Amazon UK buy box was £89.99, against a list price of £134.00, and the page said in stock. The bullet says back or side sleeping. Confirm the title still says 5cm and Double.',
+  'silentnight-impress-7-topper':
+    'On 5 December 2026 the Amazon UK buy box was £112.99, against a list price of £118.99, and the page said in stock. The title says 7cm and one bullet says 5cm. Confirm the depth before you pay.',
 };
 
 export function reviewPriceNote(product: Product): string {

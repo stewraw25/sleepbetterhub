@@ -30,7 +30,7 @@ const FAQS = [
   },
   {
     q: 'What is the best mouth tape for beards?',
-    a: 'Hostage Tape and SomniFix are the listings tagged for beards on this site. That is a label, not a hold test. On 30 November 2026, Hostage Tape’s Amazon title said “for Women” while the bullets still talked about facial hair, so read both before you buy. MyoTape’s beard pack was £14.99 and in stock that day; the button here is still the sensitive-skin medium pack, not the beard pack.',
+    a: 'Hostage Tape and SomniFix are the listings tagged for beards on this site. That is a label, not a hold test. On 30 November 2026, Hostage Tape’s Amazon title said “for Women” while the bullets still talked about facial hair, so read both before you buy. On 5 December 2026 MyoTape’s medium sensitive-skin pack was temporarily out of stock at £14.99, and the beard pack was £14.99 and in stock. The button here is still the medium pack, not the beard pack.',
   },
   {
     q: 'Can mouth tape stop snoring?',
@@ -126,7 +126,7 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
         <section>
           <h2 className="text-2xl font-semibold tracking-tight">Beards and stubble</h2>
           <p className="mt-3 text-muted-foreground">
-            Hostage Tape and SomniFix are the listings tagged for beards on this site. That is a label, not a hold test. On 30 November 2026, Hostage Tape’s Amazon title said “for Women” while the bullets still talked about facial hair, so read both before you buy. MyoTape’s beard pack was £14.99 and in stock that day; the button here is still the sensitive-skin medium pack, not the beard pack.
+            Hostage Tape and SomniFix are the listings tagged for beards on this site. That is a label, not a hold test. On 30 November 2026, Hostage Tape’s Amazon title said “for Women” while the bullets still talked about facial hair, so read both before you buy. On 5 December 2026 MyoTape’s medium sensitive-skin pack was temporarily out of stock at £14.99, and the beard pack was £14.99 and in stock. The button here is still the medium pack, not the beard pack.
           </p>
         </section>
 

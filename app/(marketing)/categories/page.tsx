@@ -17,7 +17,7 @@ export default function CategoriesIndex() {
     <div className="container py-12">
       <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Categories', path: '/categories' }]} />
       <h1 className="text-4xl font-semibold tracking-tighter mb-3">All Sleep Categories</h1>
-      <p className="text-muted-foreground max-w-prose mb-10">Product notes by category. Mouth tape, pillows, duvet tog, sleep masks, and earplugs have their own guides.</p>
+      <p className="text-muted-foreground max-w-prose mb-10">Product notes by category. Mouth tape, pillows, mattress toppers, duvet tog, sleep masks, and earplugs have their own guides.</p>
 
       <div className="grid md:grid-cols-2 gap-5">
         {categorySlugs.map((slug) => {
@@ -36,6 +36,8 @@ export default function CategoriesIndex() {
         Also: <Link href="/mouth-tape" className="text-primary underline underline-offset-2">mouth tape comparison</Link>
         {' · '}
         <Link href="/blog/best-pillow-for-side-sleepers" className="text-primary underline underline-offset-2">pillow guide</Link>
+        {' · '}
+        <Link href="/blog/best-mattress-topper-uk" className="text-primary underline underline-offset-2">mattress topper guide</Link>
         {' · '}
         <Link href="/blog/what-tog-duvet" className="text-primary underline underline-offset-2">duvet tog guide</Link>
         {' · '}

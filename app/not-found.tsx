@@ -25,6 +25,7 @@ export default function NotFound() {
         <li><Link href="/blog/best-earplugs-for-side-sleepers" className="underline underline-offset-2">Best earplugs for side sleepers</Link></li>
         <li><Link href="/blog/best-sleep-mask-for-side-sleepers" className="underline underline-offset-2">Best sleep mask for side sleepers</Link></li>
         <li><Link href="/blog/best-pillow-for-side-sleepers" className="underline underline-offset-2">Best pillow for side sleepers</Link></li>
+        <li><Link href="/blog/best-mattress-topper-uk" className="underline underline-offset-2">Best mattress topper UK</Link></li>
         <li><Link href="/blog/mouth-tape-vs-nasal-strips-for-snoring" className="underline underline-offset-2">Mouth tape vs nasal strips for snoring</Link></li>
         <li><Link href="/blog" className="underline underline-offset-2">All guides</Link></li>
       </ul>

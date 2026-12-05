@@ -175,6 +175,9 @@ export default async function ProductReviewPage({ params }: Props) {
                 <p>
                   Pillow height and the mattress are separate choices. The buying guide is <Link href="/blog/best-pillow-for-side-sleepers" className="text-primary underline underline-offset-2">best pillow for side sleepers</Link>.
                   The duvet is a third choice: <Link href="/blog/what-tog-duvet" className="text-primary underline underline-offset-2">what tog duvet do I need</Link>.
+                  {(product.slug.includes('topper') || product.slug === 'tempur-pedic-adapt') && (
+                    <> Depth and side sleeping are in <Link href="/blog/best-mattress-topper-uk" className="text-primary underline underline-offset-2">best mattress topper UK</Link>.</>
+                  )}
                 </p>
               )}
               {product.slug === 'eight-sleep-pillow-cover' && (

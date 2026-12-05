@@ -48,6 +48,7 @@ const postHubs: Record<string, HubId> = {
   'sleep-supplements-stack-2026': 'supplements',
   'what-tog-duvet': 'bedroom',
   'best-pillow-for-side-sleepers': 'bedroom',
+  'best-mattress-topper-uk': 'bedroom',
   'weighted-blankets-uk': 'bedroom',
   'hot-water-bottle-vs-electric-blanket': 'bedroom',
   'best-bedroom-temperature-uk': 'bedroom',
