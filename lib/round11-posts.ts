@@ -29,7 +29,7 @@ Which? also says that if the mattress is already sagging, or has softened a lot,
 
 ## A topper is not a protector
 
-Which? separates the two. A mattress protector is a thin washable layer meant to shield the mattress from stains and fluids. It will not change how firm the bed feels. A topper is the layer that can change the feel. Which? also says toppers give some protection from stains and wear, but will probably not be waterproof.
+Which? separates the two. A mattress protector is a thin washable layer meant to shield the mattress from stains and fluids. It will not change how firm the bed feels. A topper is the layer that can change the feel. Which? also says toppers give some protection from stains and wear, but will probably not be waterproof. The buying notes for a washable cover are in [best mattress protector UK](/blog/best-mattress-protector-uk).
 
 Memory foam is the type on every listing below. Which? says memory foam reacts to body heat and contours to your shape, and that it can feel warmer as you lie on it. If you already throw the covers off, read [hot sleepers](/blog/hot-sleepers-temperature-solutions) before you add a thick foam layer. A cooler room and a lighter tog come first.
 
@@ -95,6 +95,7 @@ The notes sit on the [mattresses page](/categories/mattresses). This page is not
     category: 'Guides',
     readTime: '11 min',
     date: '2026-12-05',
+    updated: '2026-12-12',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/mattress.jpg',
     imageAlt: 'A made bed. This is not a photograph of a mattress topper.',
@@ -121,7 +122,7 @@ The notes sit on the [mattresses page](/categories/mattresses). This page is not
       },
       {
         q: 'Is a mattress topper the same as a mattress protector?',
-        a: 'No. Which? says a protector is a thin washable layer that shields the mattress and does not change how firm the bed feels. A topper is the layer that can change the feel. Toppers are probably not waterproof.',
+        a: 'No. Which? says a protector is a thin washable layer that shields the mattress and does not change how firm the bed feels. A topper is the layer that can change the feel. Toppers are probably not waterproof. Protector listings, including which field says waterproof, are on the mattress protector guide.',
       },
     ],
   },

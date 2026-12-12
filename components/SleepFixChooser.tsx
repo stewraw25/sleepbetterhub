@@ -71,6 +71,7 @@ const CHOICES: Choice[] = [
     links: [
       { href: '/blog/best-pillow-for-side-sleepers', label: 'Pillows for side sleepers', note: 'Height first, then the listing notes.' },
       { href: '/blog/best-mattress-topper-uk', label: 'Mattress toppers (UK)', note: 'A layer on the mattress. Not a treatment for a stiff neck.' },
+      { href: '/blog/best-mattress-protector-uk', label: 'Mattress protectors (UK)', note: 'A washable cover under the sheet. Not a topper.' },
     ],
   },
   {

@@ -2,6 +2,31 @@
 
 Weekly log for Sleep Better Hub (https://sleepmask.tech). Newest week first.
 
+## Week of 12 December 2026
+
+Search phrase: “best mattress protector UK”. Google UK suggest for “best mattress protector” on 12 December 2026 also offered waterproof, hot sleepers, bed wetting, and bed bugs. “best mattress protector uk” itself suggested reviews, Reddit, hot sleepers, king size, and 2026, and then “best mattress topper uk”. The site already had the topper guide from 5 December, and that guide already said a protector is a different product. There was no protector URL. No Search Console property is connected, so the phrase came from that suggest list and from Which?, not from query data.
+
+New guide: `/blog/best-mattress-protector-uk`. Sources opened on 12 December 2026: Which?’s mattress-cleaning guide (page dated 1 June 2026) and bedding-wash guide (page dated 12 March 2026), and Cambridge University Hospitals’ dust-mite leaflet (approved 12 March 2024). No Best Buy claim. No Product, Offer, Review, or AggregateRating schema. Article and FAQ schema come from the existing blog template. The hospital leaflet is for people who already have a dust-mite diagnosis, and it asks for a cover that completely encloses the mattress. None of the three listings is a zip-around encasement.
+
+Three Silentnight doubles, read on Amazon UK on 12 December 2026, each tagged `stewraw25-21`:
+
+| Listing | ASIN | Buy box |
+| --- | --- | --- |
+| Waterproof fitted skirt | B08FRKXJ9R | £16.99, list £26.99, in stock. Sold by Amazon. Water-resistance field says Waterproof. |
+| Supersoft quilted | B076H4XGH9 | £18.99, in stock, sold by Branded_Bedding. Title says waterproof. Special-feature field says Water-Resistant. |
+| Anti-allergy, straps | B076HGVP88 | £14.99, in stock, sold by Amazon. Water-resistance field says Water Repellent. Wash line says 40°C. |
+
+Amazon link check the same day: every real `amazon.co.uk` URL in the repo already carried `tag=stewraw25-21`. None pointed at amazon.com. A plain fetch from this machine was blocked (503 or a captcha). The product pages were opened with a browser-style fetch instead. Brand sites (Dream Recovery, SomniFix, ZzzTape, SayLess, four Eight Sleep URLs) returned HTTP 200 and still have no affiliate code.
+
+Two shop buttons needed a correction. The others still resolved to the product they name. Older dated prices were left as dated readings.
+
+- Oura `B0CSRFCBJH` no longer opened Heritage silver size 6. On 12 December 2026 it opened Heritage silver size 9 (page ASIN B0CSRLTZGL) and said currently unavailable. The button now opens the Gen3 sizing kit `B0CSRF8JG7`, which was £10 and in stock, sold by Amazon. It is not the ring. The 30 November £191.74 size-6 total stays in the note as a past reading.
+- Silentnight 10.5 tog `B075X1QXK6` had a buy box again: £17.99, only 8 left, sold by NEEHAM LTD. The 5 December “no featured offer” line is kept as history and is no longer the latest stock note.
+
+MyoTape sensitive-skin medium (`B0G54CZM1F`) was still £14.99 and temporarily out of stock. The button stays on that ASIN. TEMPUR EASE (`B0DYL16MFF`) was still £339.99, now only 7 left. The 60°C bullet and the 40°C heading were still both on the page.
+
+Nothing was deployed. The Associates account is still recorded as closed on 30 November 2026. This week does not claim commission.
+
 ## Week of 5 December 2026
 
 Search phrase: “best mattress topper UK”, with the related autocomplete “best mattress topper for side sleepers” / “best mattress topper uk for side sleepers”. Google UK suggest queries (`hl=en`, `gl=uk`) on 5 December 2026. Search Console for https://sleepmask.tech/ (1 September–3 December 2026) is still thin and is mostly sleep-mask queries the site already has pages for, so this week’s new URL is the topper phrase, not another mask page. The earplugs-for-side-sleepers guide was left as it is.

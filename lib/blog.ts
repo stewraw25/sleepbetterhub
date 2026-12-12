@@ -2,6 +2,7 @@ import { round7Posts } from './round7-posts';
 import { round9Posts } from './round9-posts';
 import { round10Posts } from './round10-posts';
 import { round11Posts } from './round11-posts';
+import { round12Posts } from './round12-posts';
 
 export type BlogPost = {
   slug: string;
@@ -1747,7 +1748,7 @@ Put a thermometer in the bedroom for two or three nights. Read it an hour after 
 - **The heating goes off and you wake cold, or the room is draughty.** 13.5 tog. Which? says that is warm enough for most British winters. 15 tog exists. Which? calls 15 the top of the scale, not the default.
 - **The room swings, or two people disagree.** An all-season pair, used separately or clipped together. Which? says that pair is usually about 4.5 plus about 9. We did not find a buy-box price for a combined set on 14 November 2026, so this guide does not link one. Two different single duvets, one each, is the other way couples stop arguing. That is ordinary advice, not a trial.
 
-A duvet does not set the height of your neck. If you wake with a stiff neck, do the photo check in the [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers) guide before you change tog. The feel of the mattress under the duvet is a separate choice: [best mattress topper UK](/blog/best-mattress-topper-uk). If the whole room is hot, the [hot sleepers guide](/blog/hot-sleepers-temperature-solutions) covers the window, the sheets, and a cooling cover. The duvet is one layer in that, not the whole fix.
+A duvet does not set the height of your neck. If you wake with a stiff neck, do the photo check in the [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers) guide before you change tog. The feel of the mattress under the duvet is a separate choice: [best mattress topper UK](/blog/best-mattress-topper-uk). A washable cover under the sheet is a different product: [best mattress protector UK](/blog/best-mattress-protector-uk). If the whole room is hot, the [hot sleepers guide](/blog/hot-sleepers-temperature-solutions) covers the window, the sheets, and a cooling cover. The duvet is one layer in that, not the whole fix.
 
 ## Three Silentnight doubles that were in stock
 
@@ -1761,7 +1762,7 @@ Buy this if you already know a winter duvet is too much. Do not buy it in a cold
 
 ### Room stays comfortable: Silentnight 10.5 tog
 
-The [Deep Sleep 10.5 tog](/reviews/silentnight-105-tog-duvet) (ASIN B075X1QXK6, model 444736GE) is titled as a 200 × 200 cm double. On 30 November 2026 the buy box was £26.59 and in stock, sold by Amazon. On 5 December 2026 the same page had no featured offer, so that £26.59 figure is not a price you can pay until a seller is listed again. The bullets say 10.5 tog is for all year, it is made in the UK, and there is a 5-year guarantee. The details table on the same page says a two-year warranty. The product description says machine washable at 40°C. The seasons field says Spring. The warmth field says Heavyweight. Those fields do not match the bullet. On 5 December 2026 Amazon showed 4.7 out of 5 from 9,190 ratings. [Shop the 10.5 tog double](/go/silentnight-105-tog-duvet).
+The [Deep Sleep 10.5 tog](/reviews/silentnight-105-tog-duvet) (ASIN B075X1QXK6, model 444736GE) is titled as a 200 × 200 cm double. On 30 November 2026 the buy box was £26.59 and in stock, sold by Amazon. On 5 December 2026 the same page had no featured offer. On 12 December 2026 a buy box was back at £17.99, with only 8 left, sold by NEEHAM LTD. The £26.59 figure is the 30 November reading. The bullets say 10.5 tog is for all year, it is made in the UK, and there is a 5-year guarantee. The details table on the same page says a two-year warranty. The product description says machine washable at 40°C. The seasons field says Spring. The warmth field says Heavyweight. Those fields do not match the bullet. On 5 December 2026 Amazon showed 4.7 out of 5 from 9,190 ratings. [Shop the 10.5 tog double](/go/silentnight-105-tog-duvet).
 
 Buy this if the thermometer sits around 16 to 18°C and you are not the cold one in the bed. If you wake cold in January, the 13.5 is the closer match to Which?’s “most people” winter line. If you wake hot, go to the 4.5.
 
@@ -1795,7 +1796,7 @@ The mattress underneath is a separate purchase. Notes on that, and on these thre
     category: 'Guides',
     readTime: '12 min',
     date: '2026-11-14',
-    updated: '2026-11-30',
+    updated: '2026-12-12',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom with a made bed. Not a photo of a specific duvet.',
@@ -1805,7 +1806,7 @@ The mattress underneath is a separate purchase. Notes on that, and on these thre
     faqs: [
       {
         q: 'What tog duvet do I need in the UK?',
-        a: 'It depends on the room after the heating goes off. Which? puts summer at 1 to 4 tog, winter at 10.5 to 15, and says most people find 13.5 enough for a British winter. The Sleep Charity puts a good bedroom at about 16 to 18°C and says to use a lower tog when it is hot. On 30 November 2026 a Silentnight 4.5 tog double was £20.99 and in stock, a 13.5 was £25.98 and in stock, and the 10.5 was £26.59 and in stock. On 5 December 2026 the 10.5 listing had no featured offer. We have not slept under them.',
+        a: 'It depends on the room after the heating goes off. Which? puts summer at 1 to 4 tog, winter at 10.5 to 15, and says most people find 13.5 enough for a British winter. The Sleep Charity puts a good bedroom at about 16 to 18°C and says to use a lower tog when it is hot. On 30 November 2026 a Silentnight 4.5 tog double was £20.99 and in stock, a 13.5 was £25.98 and in stock, and the 10.5 was £26.59 and in stock. On 5 December 2026 the 10.5 listing had no featured offer. On 12 December 2026 the 10.5 buy box was £17.99, with only 8 left, sold by NEEHAM LTD. We have not slept under them.',
       },
       {
         q: 'What tog duvet is best for winter?',
@@ -1905,7 +1906,7 @@ The [Eight Sleep pillow cover](/reviews/eight-sleep-pillow-cover) is about £999
 
 Light is a different problem from pillow height. If the room is still bright after the curtains are closed, the buying notes are in [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers). A mask will not hold your neck up. Noise is a third problem. If a plug hurts the ear that is on the pillow, the buying notes are in [best earplugs for side sleepers](/blog/best-earplugs-for-side-sleepers).
 
-The mattress under the pillow changes how far the shoulder sinks. A topper is that layer. The buying notes are in [best mattress topper UK](/blog/best-mattress-topper-uk). A topper will not hold your neck up.
+The mattress under the pillow changes how far the shoulder sinks. A topper is that layer. The buying notes are in [best mattress topper UK](/blog/best-mattress-topper-uk). A washable cover that is not there to change the feel is [best mattress protector UK](/blog/best-mattress-protector-uk). A topper will not hold your neck up.
 
 A stack of soft hotel pillows feels fine for a night and then collapses. If you wake with a stiff neck, check height first, then whether the fill has gone flat. The mattress underneath changes the gap too. A thick soft mattress lets the shoulder sink, so you need less pillow. That is covered on the [mattresses page](/categories/mattresses), including the Tempur notes. Heat is a different problem: the [hot sleepers guide](/blog/hot-sleepers-temperature-solutions) is the place for room temperature, and [what tog duvet do I need](/blog/what-tog-duvet) is the place for the duvet. The Ultragel pillow is only one small piece of that.
 
@@ -3246,4 +3247,5 @@ Mouth tape, a supplement, or a new gadget is not a habit-change plan, and none o
   ...round9Posts,
   ...round10Posts,
   ...round11Posts,
+  ...round12Posts,
 ];
