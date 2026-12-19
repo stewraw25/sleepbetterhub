@@ -25,7 +25,7 @@ const PRICE_NOTES: Record<string, string> = {
   'nasal-dilator-pro':
     'On 30 November 2026 the Amazon UK listing for the small 3-pack was £19.99 and in stock. Confirm the current buy box and size before you pay.',
   'oura-ring-gen3':
-    'On 30 November 2026 the linked Amazon UK page was Heritage silver, size 6, at £191.74 (including estimated import charges) with only 1 left in stock. That figure is for that size and finish. Confirm the current price and size before you pay.',
+    'On 12 December 2026 the old ring URL opened Heritage silver size 9 and said it was currently unavailable. The button now opens the Gen3 sizing kit, which was £10 and in stock. That is not a ring. Confirm the current kit price before you pay.',
   'eight-sleep-pod-6':
     'On 30 November 2026, Eight Sleep’s UK site listed the Pod 6 Cover at £2,099, against a standard price of £2,499, during a Cyber Monday sale, plus Autopilot membership. Confirm the current price, membership, and delivery date on Eight Sleep’s site.',
   'eight-sleep-base':
@@ -45,7 +45,7 @@ const PRICE_NOTES: Record<string, string> = {
   'silentnight-45-tog-duvet':
     'On 30 November 2026 the Amazon UK price shown on this page was £20.99. Confirm the current buy box and tog before you pay.',
   'silentnight-105-tog-duvet':
-    'On 30 November 2026 the Amazon UK buy box was £26.59 and in stock. On 5 December 2026 the same listing had no featured offer. Confirm whether a seller is offering it before you pay.',
+    'On 12 December 2026 the Amazon UK buy box was £17.99, with only 8 left, sold by NEEHAM LTD. On 5 December 2026 the same listing had no featured offer. The 30 November figure of £26.59 is not the later price. Confirm the seller and the tog before you pay.',
   'silentnight-135-tog-duvet':
     'On 30 November 2026 the Amazon UK price shown on this page was £25.98. Confirm the current buy box and tog before you pay.',
   'manta-pro-sleep-mask':
@@ -72,6 +72,12 @@ const PRICE_NOTES: Record<string, string> = {
     'On 5 December 2026 the Amazon UK buy box was £89.99, against a list price of £134.00, and the page said in stock. The bullet says back or side sleeping. Confirm the title still says 5cm and Double.',
   'silentnight-impress-7-topper':
     'On 5 December 2026 the Amazon UK buy box was £112.99, against a list price of £118.99, and the page said in stock. The title says 7cm and one bullet says 5cm. Confirm the depth before you pay.',
+  'silentnight-waterproof-protector':
+    'On 12 December 2026 the Amazon UK buy box was £16.99, against a list price of £26.99, and the page said in stock. The water-resistance field says Waterproof. Confirm the title still says Double and 1 Pack.',
+  'silentnight-supersoft-protector':
+    'On 12 December 2026 the Amazon UK buy box was £18.99 and the page said in stock. The title says waterproof and the special-feature field says Water-Resistant. Confirm both before you pay.',
+  'silentnight-anti-allergy-protector':
+    'On 12 December 2026 the Amazon UK buy box was £14.99 and the page said in stock. The water-resistance field says Water Repellent and the wash line says 40°C. Confirm the title still says straps and Double.',
 };
 
 export function reviewPriceNote(product: Product): string {

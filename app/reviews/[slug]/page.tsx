@@ -176,7 +176,10 @@ export default async function ProductReviewPage({ params }: Props) {
                   Pillow height and the mattress are separate choices. The buying guide is <Link href="/blog/best-pillow-for-side-sleepers" className="text-primary underline underline-offset-2">best pillow for side sleepers</Link>.
                   The duvet is a third choice: <Link href="/blog/what-tog-duvet" className="text-primary underline underline-offset-2">what tog duvet do I need</Link>.
                   {(product.slug.includes('topper') || product.slug === 'tempur-pedic-adapt') && (
-                    <> Depth and side sleeping are in <Link href="/blog/best-mattress-topper-uk" className="text-primary underline underline-offset-2">best mattress topper UK</Link>.</>
+                    <> Depth and side sleeping are in <Link href="/blog/best-mattress-topper-uk" className="text-primary underline underline-offset-2">best mattress topper UK</Link>. A washable cover is a different product: <Link href="/blog/best-mattress-protector-uk" className="text-primary underline underline-offset-2">best mattress protector UK</Link>.</>
+                  )}
+                  {product.slug.includes('protector') && (
+                    <> Which listing says waterproof, and which field says water-repellent, is in <Link href="/blog/best-mattress-protector-uk" className="text-primary underline underline-offset-2">best mattress protector UK</Link>. A layer that changes how the bed feels is <Link href="/blog/best-mattress-topper-uk" className="text-primary underline underline-offset-2">best mattress topper UK</Link>.</>
                   )}
                 </p>
               )}
