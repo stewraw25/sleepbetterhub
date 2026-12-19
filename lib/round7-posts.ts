@@ -133,46 +133,129 @@ This guide sits with the [sleep gadgets](/categories/gadgets) notes. Related: [w
   },
   {
     slug: 'sunrise-alarm-clocks-uk',
-    title: 'Sunrise Alarm Clocks: A UK Buying Guide',
+    title: 'Best Sunrise Alarm Clock UK',
     excerpt:
-      'A sunrise alarm slowly brightens before the alarm time. How that differs from a SAD light box, and three Amazon UK listings rechecked on 30 November 2026. This site has not tested them.',
-    content: `**Affiliate disclosure.** The product links below go to Amazon UK with our Associates tag. Prices were read off those listings on 30 November 2026 and will change. We have not used these clocks. This site does not publish star ratings for them.
+      'How to choose a sunrise alarm clock, wake-up light or sunrise lamp in the UK, including the searches for a SAD alarm clock. Three Amazon UK listings were in stock on 19 December 2026. This site has not tested them, and they are not a SAD treatment.',
+    content: `This is the UK buying guide for a sunrise alarm clock, also sold as a wake-up light, a daylight alarm clock, a dawn simulator, or a sunrise lamp. It is written for dark winter mornings. It is not a ranking, and it is not a treatment for seasonal affective disorder.
 
 The picture at the top is a dim bedroom. It is not a photograph of a sunrise alarm.
 
-A sunrise alarm, or wake-up light, is a bedside lamp that brightens slowly in the half hour or so before the alarm. Some models also dim at bedtime, play a sound, or include a radio. The idea is a gentler start than a sudden beep in a dark room. This site has not tested whether that helps anyone wake, and it does not rank a winner.
+**Affiliate disclosure.** The shop links go to Amazon UK with our Associates tag. Prices were read off those listings on 19 December 2026 and will change. We have not used these clocks. This site does not publish star ratings for them.
 
-It is not the same product as a bright SAD lamp or light box. [The NHS page on seasonal affective disorder](https://www.nhs.uk/conditions/seasonal-affective-disorder-sad/) describes light therapy as a bright light, sometimes called a SAD lamp or light box, to simulate daylight in winter. It says this is not usually available on the NHS, because there is not enough evidence to tell whether it is effective, and to speak to a GP before trying light therapy, especially if you have a condition that affects the eyes or you take medicine that makes you more sensitive to light. A sunrise alarm is a wake-up light, not that treatment. This page does not claim it treats SAD, insomnia, or depression.
+If you are reading this in the United States, the choosing notes still apply, but the shop buttons and prices are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over.
 
-If the room is still bright at night, start with [blackout curtains](/blog/blackout-curtains-uk) or a [sleep mask](/blog/best-sleep-mask-uk), not with a new alarm. For a regular get-up time, the [bedtime routine](/blog/bedtime-routine-uk) and [habits](/blog/building-sleep-habits-that-stick) guides follow NHS advice on keeping a similar schedule.
+A sunrise alarm is a bedside lamp that brightens slowly before the alarm time. Some models also dim at bedtime, play a sound, or include a radio. The idea the makers describe is a gentler start than a sudden beep in a dark room. This site has not tested whether that helps anyone wake.
 
-## Three listings checked on 30 November 2026
+If the room is still bright at night, start with [blackout curtains](/blog/blackout-curtains-uk) or a [sleep mask](/blog/best-sleep-mask-uk), not with a new alarm. For a regular get-up time, the [bedtime routine](/blog/bedtime-routine-uk) and [habits](/blog/building-sleep-habits-that-stick) guides follow NHS advice on keeping a similar schedule. Dark mornings after a night shift are a different problem: that is [daytime sleep for shift workers](/blog/shift-worker-daytime-sleep).
 
-These are Amazon UK product pages. The notes are what the page itself said.
+## What is the best sunrise alarm clock in the UK?
 
-- [Lumie Sunrise Alarm](https://www.amazon.co.uk/dp/B07GB2MMK5?tag=stewraw25-21). The bullets say a smooth sunrise starts 30 minutes before the alarm time, and that there is a sunset sleep feature, sounds, and mood lighting. Buy box £29.99, against a £49.99 list price. In stock.
-- [Famgoods sunrise alarm clock](https://www.amazon.co.uk/dp/B0HDS2QFQX?tag=stewraw25-21). The title also mentions white noise. Buy box £26.34, against a £30.99 list price. Sold by BLR GROUP LTD. In stock.
-- [Dekala sunrise alarm clock](https://www.amazon.co.uk/dp/B0FCFRJG3K?tag=stewraw25-21). The title says dual alarm, sunrise and sunset simulation, FM radio, seven natural sounds, and a full-screen touch display, and that it is a bedside clock for adults and kids. Buy box £19.19, against a £27.99 list price. Sold by Dekala Clocks UK. In stock.
+There is not one best sunrise alarm clock in the UK. Start with the job: a gradual light before a set get-up time. Then check the listing for the sunrise length, whether there is a sound alarm as well as the light, and whether a second alarm or a sunset dim is actually on the page. This site has not used the clocks below, and it does not name a winner.
 
-Confirm the buy box and the features you actually want — a radio, a second alarm, or a sunset dim — before you pay. This site has not measured brightness or sound quality.
+Shops also use “wake-up light”, “light alarm clock”, “daylight alarm clock” and “sunrise lamp” for the same kind of product. A search for “best sunrise alarm clock UK” is asking for that chooser, not for a medical lamp.
 
-Some clocks also play a steady sound. That overlaps with the [white noise machines](/blog/white-noise-machines-uk) guide; it is not a second treatment. Keep volume comfortable, and do not put a speaker in a cot.
+## Is a SAD alarm clock the same as a sunrise alarm?
 
-This guide sits with the [sleep gadgets](/categories/gadgets) notes. Related: [sleep headphones and sleep buds](/blog/sleep-headphones-uk), [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk), and [a simple UK bedtime routine](/blog/bedtime-routine-uk).`,
+No. People searching for a “SAD alarm clock” or a “sunrise lamp” are often looking at two different products.
+
+A sunrise alarm slowly brightens before wake-up time. [The NHS page on seasonal affective disorder](https://www.nhs.uk/conditions/seasonal-affective-disorder-sad/), opened on 19 December 2026, describes light therapy as a bright light, sometimes called a SAD lamp or light box, to simulate daylight in winter. The page was last reviewed on 17 December 2025. It says light therapy is not usually available on the NHS, because there is not enough evidence to tell whether it is effective. It says to speak to a GP before trying light therapy, especially if you have a condition that affects the eyes or you take medicine that makes you more sensitive to light. If you buy a light box or SAD lamp, the same NHS page says to make sure it is bright enough (10,000 lux is standard), UV-free, and has a UKCA or CE mark, and to follow the manufacturer’s instructions.
+
+A sunrise alarm is a wake-up light, not that treatment. Some Lumie listings say the clock is a certified medical device and that it is “proven to help treat SAD/winter blues”. Those are the maker’s words. This page does not repeat them as a finding, and it does not claim a wake-up light treats SAD, insomnia, or depression. The NHS self-care list for SAD includes getting as much natural daylight as you can, regular exercise, staying in contact with people, keeping up usual activities, and going to bed and waking at the same time every day. A shop button is not on that list. If you think you might have SAD, see a GP.
+
+## What to look for on a UK listing
+
+These are buying checks, not a lab test.
+
+- **Sunrise length.** Some listings name one 30-minute sunrise. Others let you pick 20, 30 or 45 minutes, or a wider range. Read the bullet, not the lifestyle photo.
+- **A sound as well as the light.** Many clocks add a beep or a nature sound at the alarm time. If you already use a steady sound at night, that overlaps with the [white noise machines](/blog/white-noise-machines-uk) guide. Keep the volume comfortable, and do not put a speaker in a cot.
+- **A second alarm.** Useful if two people share a room, or if weekdays and weekends differ. Confirm the listing actually says dual alarm.
+- **Sunset dim.** Some models fade the light at bedtime. That is a convenience, not a sleep treatment.
+- **Radio, Bluetooth, or a phone.** A radio can replace a phone alarm. Bluetooth that pulls the phone back onto the bedside table works against the usual advice to keep the phone quiet and out of the way. See [sleep and screens](/blog/sleep-and-screens).
+- **The display at night.** A bright clock face is leftover light. The Sleep Charity names light from an alarm clock as something that can matter. Look for a display you can dim or turn off.
+- **Mains power.** Several of these clocks need a socket. Check the listing before you assume batteries.
+
+This site has not measured brightness, colour, or sound quality.
+
+## UK comparison, checked 19 December 2026
+
+These are Amazon UK product pages. The notes are what the page itself said. Confirm the buy box, the seller, and the features you actually want before you pay.
+
+{{listing-table:sunrise}}
+
+The Dekala sunrise alarm clock that this page listed on 30 November 2026 (ASIN B0FCFRJG3K) was currently unavailable on 19 December 2026. Amazon said it did not know when or if the item would be back. That listing is not a shop button on this page today.
+
+## Best for: which listing matches which job
+
+These are “best for” notes from the listing text, not a test this site ran.
+
+### If you want the cheaper Lumie already on this site: Lumie Sunrise Alarm
+
+The [Lumie Sunrise Alarm](https://www.amazon.co.uk/dp/B07GB2MMK5?tag=stewraw25-21) is titled as a sunrise wake-up alarm with a sunset sleep feature, sounds and mood lighting, in white. On 19 December 2026 the buy box was £29.99, against a £49.99 list price, and the page said in stock. The bullets say a smooth sunrise starts 30 minutes before the alarm time, that you can add a beep or one of 5 natural sounds, that snooze allows an extra 5 minutes, and that there is a 30-minute dimming sunset. The display can be high, low or off at night. The bullets also say 10 light levels for use as a dimmable bedside light, and a 3-year warranty from Lumie. Amazon showed 4.2 out of 5 from 3,467 ratings, and the page said 20K+ bought in the past month. Those figures are Amazon’s.
+
+**Pros, from the listing.** A named UK brand, a 30-minute sunrise, a sunset dim, a display that can be turned off, and the lowest of the three buy boxes that day.
+
+**Cons.** The sunrise length on the bullets is 30 minutes, not a 20/30/45 choice. This site has not checked how bright the finished light is. Some shopper comments on the page talk about fiddly buttons; that is not a test we ran.
+
+Buy this if you want the cheaper Lumie wake-up light and a 30-minute sunrise is enough. Skip it if you specifically wanted a longer or shorter sunrise on the listing.
+
+### If you want dual alarms and a sleep-sound timer: Famgoods sunrise alarm clock
+
+The [Famgoods sunrise alarm clock](https://www.amazon.co.uk/dp/B0HDS2QFQX?tag=stewraw25-21) is titled as a wake-up light with white noise. On 19 December 2026 the buy box was £35.99 and the page said in stock, sold by BLR GROUP LTD. On 30 November 2026 the same listing had been £26.34, against a £30.99 list price. The title now mentions weekday/weekend dual alarms, 30 nature sounds, snooze, a 10–480 minute sleep timer, 18 mood lights, and Bluetooth. The bullets say the sunrise can start 10–60 minutes before the alarm, that there are two alarms with Daily, Weekdays and Weekends options, and that the clock needs a power outlet and does not support battery operation. One bullet says Bluetooth can play music or bedtime stories from a phone. Amazon showed 4.9 out of 5 from 36 ratings, and the page said 1K+ bought in the past month.
+
+**Pros, from the listing.** Dual alarms, a named weekday/weekend split, a sleep-sound timer, and a sunrise window the bullets put at 10–60 minutes.
+
+**Cons.** The buy box had risen since 30 November. The rating count is small. Bluetooth brings the phone back into the routine. The “gradually improving your sleep cycle” line is the seller’s wording.
+
+Buy this if the listing’s dual alarm and sleep timer are the features you came for. Skip it if you wanted the cheaper Lumie, or if you do not want Bluetooth on the bedside table.
+
+### If you want a choice of sunrise length: Lumie Bodyclock Glow 150
+
+The [Lumie Bodyclock Glow 150](https://www.amazon.co.uk/dp/B07HWGS78Y?tag=stewraw25-21) is titled as a wake-up light alarm clock with 10 sounds and a sleep sunset, in white. On 19 December 2026 the buy box was £84.79, against a £119.00 list price, and the page said in stock. The bullets say you can choose a 20, 30 or 45-minute sunrise and the final light intensity, add a wake sound, and use tap-control snooze. They also say you can choose a 20, 30 or 45-minute sunset, with fade-to-off or fade-to nightlight, a light-sensitive auto-dimming display, and 10 sleep/wake sounds including white noise. Amazon showed 4.4 out of 5 from 1,328 ratings, and the page said 5K+ bought in the past month.
+
+**Pros, from the listing.** A choice of sunrise and sunset length, an auto-dimming display, and a named white-noise sound among the 10.
+
+**Cons.** It costs more than the Lumie Sunrise Alarm. The listing also says “Proven to help treat sad/winter blues, certified medical device (class I)”. That is Lumie’s claim. It is not an NHS treatment recommendation, and this site has not tested it.
+
+Buy this if you want the listing that actually offers 20, 30 or 45 minutes. Skip it if the cheaper 30-minute Lumie already covers the job.
+
+A related Lumie, the Bodyclock Spark 100 (ASIN B07CN5P1RJ), was also in stock on 19 December 2026 at £71.00, against a £99.00 list price. Its bullets name a 30-minute sunrise and a 30-minute sunset, and they do not list the Glow 150’s 10 sounds. It is not one of the three shop rows above.
+
+## A simple way to choose
+
+1. If low mood in winter is the reason you are shopping, use the NHS SAD page and speak to a GP. A sunrise alarm is not light therapy.
+2. Darken the room at night first. Curtains, then a mask if light still gets in.
+3. Keep a regular get-up time. The habits guide follows NHS advice on that.
+4. If you want the cheaper Lumie with a 30-minute sunrise, that is the Lumie Sunrise Alarm at £29.99 on 19 December 2026.
+5. If you want dual alarms and a sleep-sound timer, that is the Famgoods listing at £35.99 that day, sold by BLR GROUP LTD. Check the price: it had moved since 30 November.
+6. If you want 20, 30 or 45 minutes on the listing, that is the Bodyclock Glow 150 at £84.79 that day.
+7. Confirm the buy box, the seller, and whether the display can be dimmed, before you pay.
+
+Some clocks also play a steady sound. That is not a second treatment. Keep volume comfortable, and do not put a speaker in a cot. For leftover noise, see [white noise machines](/blog/white-noise-machines-uk) and [sleep headphones](/blog/sleep-headphones-uk). For the wider bedroom, see the [bedroom environment](/guides/bedroom-environment) hub and [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).
+
+This guide sits with the [sleep gadgets](/categories/gadgets) notes. It is not medical advice.`,
     category: 'Guides',
-    readTime: '6 min',
+    readTime: '11 min',
     date: '2026-11-30',
+    updated: '2026-12-19',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sunrise alarm clock.',
-    seoTitle: 'Sunrise Alarm Clocks: A UK Guide',
+    seoTitle: 'Best Sunrise Alarm Clock UK',
     seoDescription:
-      'How a sunrise alarm differs from a SAD light box, with dated Amazon UK prices. This site has not tested the clocks, and it does not claim they treat SAD.',
-    tags: ['sunrise alarm', 'wake-up light', 'gadgets', 'bedroom'],
+      'Compare UK sunrise alarm clocks, SAD alarm clocks and sunrise lamps, with NHS notes and Amazon UK prices checked on 19 December 2026.',
+    tags: ['sunrise alarm', 'wake-up light', 'SAD alarm clock', 'sunrise lamp', 'gadgets', 'UK'],
     faqs: [
       {
-        q: 'Is a sunrise alarm the same as a SAD light box?',
-        a: 'No. A sunrise alarm slowly brightens before wake-up time. The NHS SAD page describes light therapy as a bright lamp or light box, says it is not usually available on the NHS, and says to speak to a GP before trying it. This guide is about wake-up lights, not that treatment.',
+        q: 'What is the best sunrise alarm clock in the UK?',
+        a: 'There is not one winner on this page. On 19 December 2026 three Amazon UK listings were in stock: the Lumie Sunrise Alarm at £29.99, whose bullets name a 30-minute sunrise; the Famgoods wake-up light at £35.99, sold by BLR GROUP LTD, whose title names dual alarms; and the Lumie Bodyclock Glow 150 at £84.79, whose bullets offer a 20, 30 or 45-minute sunrise. This site has not used them. Confirm the buy box before you pay.',
+      },
+      {
+        q: 'Is a SAD alarm clock the same as a sunrise alarm?',
+        a: 'No. A sunrise alarm slowly brightens before wake-up time. The NHS SAD page describes light therapy as a bright lamp or light box, says 10,000 lux is the standard brightness if you buy one, says it is not usually available on the NHS, and says to speak to a GP before trying it. This guide is about wake-up lights, not that treatment.',
+      },
+      {
+        q: 'Is a sunrise lamp a SAD lamp?',
+        a: 'Not necessarily. Shops use “sunrise lamp”, “wake-up light” and “sunrise alarm clock” for a bedside light that brightens before the alarm. A SAD lamp or light box is the brighter light-therapy product the NHS page describes. Read the listing, and do not treat a wake-up light as SAD treatment.',
       },
       {
         q: 'Do sunrise alarm clocks help you wake more gently?',
@@ -180,7 +263,7 @@ This guide sits with the [sleep gadgets](/categories/gadgets) notes. Related: [s
       },
       {
         q: 'Which sunrise alarm clock is best in the UK?',
-        a: 'This site does not name a winner. The three listings below were in stock on Amazon UK on 30 November 2026, at the prices shown. Confirm the buy box before you pay.',
+        a: 'This site does not name a winner. Match the listing to the job: a 30-minute Lumie sunrise, dual alarms, or a choice of 20, 30 or 45 minutes. The three listings above were in stock on Amazon UK on 19 December 2026, at the prices shown.',
       },
     ],
   },

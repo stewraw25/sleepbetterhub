@@ -17,6 +17,7 @@ const groups = [
       { href: '/blog/best-bedroom-temperature-uk', label: 'Best bedroom temperature in the UK' },
       { href: '/blog/blackout-curtains-uk', label: 'Blackout curtains and blinds' },
       { href: '/blog/white-noise-machines-uk', label: 'White noise machines' },
+      { href: '/blog/sunrise-alarm-clocks-uk', label: 'Sunrise alarm clocks (UK)' },
       { href: '/blog/best-earplugs-uk', label: 'How to choose earplugs' },
       { href: '/blog/hot-sleepers-temperature-solutions', label: 'Notes for hot sleepers' },
     ],

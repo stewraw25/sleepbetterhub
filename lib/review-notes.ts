@@ -17,7 +17,7 @@ const PRICE_NOTES: Record<string, string> = {
   zzztape:
     'Sold on the brand site. This page does not have a dated shop-price check on file. Confirm the current price on the linked site before you buy.',
   mytape:
-    'On 5 December 2026 the Amazon UK page for the medium sensitive-skin pack showed £14.99 and said temporarily out of stock. The beard pack was in stock that day. This button still opens the medium pack. Confirm the current stock before you pay.',
+    'On 19 December 2026 the Amazon UK page for the medium sensitive-skin pack showed £14.99 and said temporarily out of stock. The beard pack was £14.99 and in stock that day. This button still opens the medium pack. Confirm the current stock before you pay.',
   sayless:
     'Sold on the brand site, with a price shown as from $26.95 / 30. This page does not have a dated shop-price check on file. Confirm the current price on the linked site before you buy.',
   'breathe-right-clear':
@@ -25,7 +25,7 @@ const PRICE_NOTES: Record<string, string> = {
   'nasal-dilator-pro':
     'On 30 November 2026 the Amazon UK listing for the small 3-pack was £19.99 and in stock. Confirm the current buy box and size before you pay.',
   'oura-ring-gen3':
-    'On 30 November 2026 the linked Amazon UK page was Heritage silver, size 6, at £191.74 (including estimated import charges) with only 1 left in stock. That figure is for that size and finish. Confirm the current price and size before you pay.',
+    'On 19 December 2026 the shop button opened the Oura Gen3 sizing kit at £4.23, not a ring. The previous ring ASIN opened Heritage silver size 9 and said currently unavailable. Confirm the current price and size before you pay.',
   'eight-sleep-pod-6':
     'On 30 November 2026, Eight Sleep’s UK site listed the Pod 6 Cover at £2,099, against a standard price of £2,499, during a Cyber Monday sale, plus Autopilot membership. Confirm the current price, membership, and delivery date on Eight Sleep’s site.',
   'eight-sleep-base':
@@ -45,7 +45,7 @@ const PRICE_NOTES: Record<string, string> = {
   'silentnight-45-tog-duvet':
     'On 30 November 2026 the Amazon UK price shown on this page was £20.99. Confirm the current buy box and tog before you pay.',
   'silentnight-105-tog-duvet':
-    'On 30 November 2026 the Amazon UK buy box was £26.59 and in stock. On 5 December 2026 the same listing had no featured offer. Confirm whether a seller is offering it before you pay.',
+    'On 30 November 2026 the Amazon UK buy box was £26.59 and in stock. On 5 December 2026 the same listing had no featured offer. On 19 December 2026 the buy box was back at £23.99, in stock, sold by Branded_Bedding. Confirm the current buy box before you pay.',
   'silentnight-135-tog-duvet':
     'On 30 November 2026 the Amazon UK price shown on this page was £25.98. Confirm the current buy box and tog before you pay.',
   'manta-pro-sleep-mask':

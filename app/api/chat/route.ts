@@ -82,8 +82,14 @@ export async function POST(req: NextRequest) {
       { slug: 'bedding', name: 'Eight Sleep accessories', link: '/categories/bedding' },
     ];
   } else if (lower.includes('duvet') || lower.includes('tog')) {
-    reply = 'The duvet guide matches tog to the bedroom, using Which? and The Sleep Charity, plus three Silentnight prices checked on 30 November 2026. The 10.5 tog buy box that day was £26.59 and in stock. On 5 December 2026 the same 10.5 listing had no featured offer. This site has not slept under them.';
+    reply = 'The duvet guide matches tog to the bedroom, using Which? and The Sleep Charity, plus three Silentnight prices checked on 30 November 2026. The 10.5 tog buy box that day was £26.59 and in stock. On 5 December 2026 the same 10.5 listing had no featured offer. On 19 December 2026 it was in stock again at £23.99, sold by Branded_Bedding. This site has not slept under them.';
     suggestions = [{ slug: 'what-tog-duvet', name: 'What tog duvet', link: '/blog/what-tog-duvet' }];
+  } else if (lower.includes('sunrise') || lower.includes('wake-up light') || lower.includes('wake up light') || lower.includes('sad alarm') || lower.includes('sad lamp') || lower.includes('sunrise lamp')) {
+    reply = 'The UK sunrise alarm clock guide compares wake-up lights and explains that a sunrise alarm is not a SAD lamp. Three Amazon UK listings were in stock on 19 December 2026. This site has not tested them, and it does not claim they treat SAD.';
+    suggestions = [
+      { slug: 'sunrise-alarm-clocks-uk', name: 'Best sunrise alarm clock UK', link: '/blog/sunrise-alarm-clocks-uk' },
+      { slug: 'gadgets', name: 'Sleep gadgets', link: '/categories/gadgets' },
+    ];
   } else {
     const recentPosts = getPublishedPosts().slice(0, 2);
     reply = 'Try a product name or a guide title, or say mouth tape, pillow, duvet, sleep mask, earplugs, or supplements. This assistant only points at pages on the site. It is not medical advice and it has not tested products.';

@@ -1112,7 +1112,7 @@ The shop links go to Amazon UK with our Associates tag. Prices will change. Conf
 
 Do not put a speaker in a cot, and do not place a machine where a child can pull it down. There is a longer note on [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights). If the noise is a person snoring, see [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores).
 
-For leftover light, see [blackout curtains and blinds](/blog/blackout-curtains-uk) and the [UK sleep mask guide](/blog/best-sleep-mask-uk). For a wider routine, see the [sleep hygiene checklist](/blog/sleep-hygiene-2026). This page is not medical advice.`,
+For leftover light, see [blackout curtains and blinds](/blog/blackout-curtains-uk) and the [UK sleep mask guide](/blog/best-sleep-mask-uk). For a gradual wake-up light on a dark morning, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). For a wider routine, see the [sleep hygiene checklist](/blog/sleep-hygiene-2026). This page is not medical advice.`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
@@ -1184,7 +1184,7 @@ The Sleep Charity names shift workers who are trying to sleep in daylight as a r
 
 In a child’s room, darkening the window is still about the curtains or the blind. Do not use an adult sleep mask on a baby, and do not buy an adult mask for a child unless the listing says it is suitable. If you are unsure about a baby’s sleep, use NHS Start for Life or speak to a health visitor, not a shop page. There is a longer guide to [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights).
 
-For noise that remains after the room is dark, see [earplugs](/blog/best-earplugs-uk) and [white noise machines](/blog/white-noise-machines-uk). This page is not medical advice.`,
+For noise that remains after the room is dark, see [earplugs](/blog/best-earplugs-uk) and [white noise machines](/blog/white-noise-machines-uk). For a wake-up light after a dark winter night, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). This page is not medical advice.`,
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
@@ -1324,6 +1324,7 @@ Times are examples, not prescriptions. Move them to fit the time you actually ha
 4. **Match the duvet to the room, not to the season printed on the packet.** [What tog duvet do I need](/blog/what-tog-duvet) uses The Sleep Charity’s 16 to 18°C range and Which?’s tog bands.
 5. **Do the same short wind-down most nights.** A wash, stretching, reading on paper, or another calm activity is enough. This site has not ranked a wind-down, and it does not sell a “sleep stack” as a routine. Notes on supplements, which are not part of this routine, are on the [supplements page](/blog/sleep-supplements-stack-2026) and come with the usual caution: they are not a treatment for insomnia, and you should speak to a GP or pharmacist before you take one.
 6. **If you are still awake, get up.** Sit somewhere dim and do something quiet until you feel sleepy, then go back to bed. That is the NHS advice, not a productivity tip.
+7. **Get up at a similar time, including on dark winter mornings.** A [sunrise alarm clock](/blog/sunrise-alarm-clocks-uk) is a wake-up light some people add after the routine is already steady. It is not a SAD treatment.
 
 Caffeine late in the day, alcohol as a way to fall asleep, and a heavy meal right before bed are the usual things people drop first. This page does not add a new rule of hours, because official NHS pages do not all give the same cut-off. The longer attributed note is [caffeine and sleep](/blog/caffeine-and-sleep). [How much sleep do I need](/blog/how-much-sleep-do-i-need) sets out the NHS 7 to 9 hours figure for most healthy adults, which is not a target this site sets. Screens have their own attributed note: [sleep and screens](/blog/sleep-and-screens). So do [alcohol and sleep](/blog/alcohol-and-sleep) and [exercise and sleep](/blog/exercise-and-sleep).
 
@@ -1537,7 +1538,7 @@ The [Umisleep mask](/reviews/umisleep-side-sleeper-mask) (ASIN B09DXYX7BQ, model
 4. If the listing’s point is cups that sit flat against the temple, that is the Manta Pro page. It was also the expensive one of the three.
 5. Do not use a mask if you cannot take it off yourself. Read the safety line on the listing, and do not buy an adult mask for a child unless the page says it is suitable.
 
-The product notes, and the same three shop buttons, are also on the [sleep masks category page](/categories/sleep-masks). This page is not medical advice.`,
+The product notes, and the same three shop buttons, are also on the [sleep masks category page](/categories/sleep-masks). If mornings are dark and you want a gradual light rather than a sudden beep, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). This page is not medical advice.`,
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-24',
@@ -1668,7 +1669,7 @@ A dark room is also not a cure. The NHS page above is sleep hygiene. If you are 
 5. If £5 is the ceiling, the Umisleep title and first bullet say side sleepers. The materials line does not agree with itself.
 6. Shift work in daylight is the case The Sleep Charity names for an eye mask. Keep using it only if you can take it off, and only after the room is as dark as the curtains allow.
 
-The notes on these three are on the [sleep masks page](/categories/sleep-masks). This page is not medical advice.`,
+The notes on these three are on the [sleep masks page](/categories/sleep-masks). For a wake-up light on a dark morning, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). This page is not medical advice.`,
     category: 'Guides',
     readTime: '11 min',
     date: '2026-11-21',
@@ -1761,7 +1762,7 @@ Buy this if you already know a winter duvet is too much. Do not buy it in a cold
 
 ### Room stays comfortable: Silentnight 10.5 tog
 
-The [Deep Sleep 10.5 tog](/reviews/silentnight-105-tog-duvet) (ASIN B075X1QXK6, model 444736GE) is titled as a 200 × 200 cm double. On 30 November 2026 the buy box was £26.59 and in stock, sold by Amazon. On 5 December 2026 the same page had no featured offer, so that £26.59 figure is not a price you can pay until a seller is listed again. The bullets say 10.5 tog is for all year, it is made in the UK, and there is a 5-year guarantee. The details table on the same page says a two-year warranty. The product description says machine washable at 40°C. The seasons field says Spring. The warmth field says Heavyweight. Those fields do not match the bullet. On 5 December 2026 Amazon showed 4.7 out of 5 from 9,190 ratings. [Shop the 10.5 tog double](/go/silentnight-105-tog-duvet).
+The [Deep Sleep 10.5 tog](/reviews/silentnight-105-tog-duvet) (ASIN B075X1QXK6, model 444736GE) is titled as a 200 × 200 cm double. On 30 November 2026 the buy box was £26.59 and in stock, sold by Amazon. On 5 December 2026 the same page had no featured offer, so that £26.59 figure is not a price you can pay until a seller is listed again. On 19 December 2026 the buy box was back, at £23.99, in stock, sold by Branded_Bedding. The bullets say 10.5 tog is for all year, it is made in the UK, and there is a 5-year guarantee. The details table on the same page says a two-year warranty. The product description says machine washable at 40°C. The seasons field says Spring. The warmth field says Heavyweight. Those fields do not match the bullet. On 5 December 2026 Amazon showed 4.7 out of 5 from 9,190 ratings. [Shop the 10.5 tog double](/go/silentnight-105-tog-duvet).
 
 Buy this if the thermometer sits around 16 to 18°C and you are not the cold one in the bed. If you wake cold in January, the 13.5 is the closer match to Which?’s “most people” winter line. If you wake hot, go to the 4.5.
 
@@ -1805,7 +1806,7 @@ The mattress underneath is a separate purchase. Notes on that, and on these thre
     faqs: [
       {
         q: 'What tog duvet do I need in the UK?',
-        a: 'It depends on the room after the heating goes off. Which? puts summer at 1 to 4 tog, winter at 10.5 to 15, and says most people find 13.5 enough for a British winter. The Sleep Charity puts a good bedroom at about 16 to 18°C and says to use a lower tog when it is hot. On 30 November 2026 a Silentnight 4.5 tog double was £20.99 and in stock, a 13.5 was £25.98 and in stock, and the 10.5 was £26.59 and in stock. On 5 December 2026 the 10.5 listing had no featured offer. We have not slept under them.',
+        a: 'It depends on the room after the heating goes off. Which? puts summer at 1 to 4 tog, winter at 10.5 to 15, and says most people find 13.5 enough for a British winter. The Sleep Charity puts a good bedroom at about 16 to 18°C and says to use a lower tog when it is hot. On 30 November 2026 a Silentnight 4.5 tog double was £20.99 and in stock, a 13.5 was £25.98 and in stock, and the 10.5 was £26.59 and in stock. On 5 December 2026 the 10.5 listing had no featured offer. On 19 December 2026 the 10.5 buy box was back at £23.99, sold by Branded_Bedding. We have not slept under them.',
       },
       {
         q: 'What tog duvet is best for winter?',
@@ -2453,7 +2454,7 @@ Every Mind Matters says you may find it easier to sleep in a room that is quiet,
 
 The Sleep Charity puts an ideal bedroom temperature at around 16-18°C (60-65°F). It says temperatures over 24°C (71°F) are likely to cause restlessness, and a cold room of about 12°C (53°F) can make it difficult to drop off. Those are the figures this site uses. This page does not use a 15-19°C range.
 
-The [bedroom environment](/guides/bedroom-environment) hub points to the [temperature](/blog/best-bedroom-temperature-uk), [duvet tog](/blog/what-tog-duvet), [blackout curtains](/blog/blackout-curtains-uk), and [white noise machines](/blog/white-noise-machines-uk) guides. A mask or a pair of earplugs can block leftover light or reduce noise after you have already darkened and quietened the room. They are not a treatment for insomnia.
+The [bedroom environment](/guides/bedroom-environment) hub points to the [temperature](/blog/best-bedroom-temperature-uk), [duvet tog](/blog/what-tog-duvet), [blackout curtains](/blog/blackout-curtains-uk), [white noise machines](/blog/white-noise-machines-uk), and [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk) guides. A mask or a pair of earplugs can block leftover light or reduce noise after you have already darkened and quietened the room. They are not a treatment for insomnia.
 
 ## If you are still awake after around 20 minutes
 

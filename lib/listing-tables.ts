@@ -12,7 +12,7 @@ export type ListingTable = {
   rows: ListingTableRow[];
 };
 
-export const listingTables: Record<string, ListingTable> & Record<'sleep-masks' | 'silk-masks' | 'earplugs' | 'white-noise' | 'blackout', ListingTable> = {
+export const listingTables: Record<string, ListingTable> & Record<'sleep-masks' | 'silk-masks' | 'earplugs' | 'white-noise' | 'blackout' | 'sunrise', ListingTable> = {
   'sleep-masks': {
     caption: 'Sleep mask listings already on this site',
     checkedOn: '30 November 2026',
@@ -114,6 +114,32 @@ export const listingTables: Record<string, ListingTable> & Record<'sleep-masks' 
         href: 'https://www.amazon.co.uk/dp/B098XX32MB?tag=stewraw25-21',
         price: '£29.98',
         note: 'In stock. The listing describes 30 sounds, a 7-colour night light, and a rechargeable, battery-powered unit. “Award Winning” in the Amazon title is the seller’s wording, not a prize this site has checked. Sold by Zello Sleep.',
+      },
+    ],
+  },
+  sunrise: {
+    caption: 'Sunrise alarm clock listings checked for the UK guide',
+    checkedOn: '19 December 2026',
+    rows: [
+      {
+        name: 'Lumie Sunrise Alarm',
+        href: 'https://www.amazon.co.uk/dp/B07GB2MMK5?tag=stewraw25-21',
+        price: '£29.99',
+        was: '£49.99',
+        note: 'In stock. Bullets say a 30-minute sunrise, a 30-minute sunset, 5 natural sounds, and a display that can be high, low or off at night.',
+      },
+      {
+        name: 'Famgoods sunrise alarm clock',
+        href: 'https://www.amazon.co.uk/dp/B0HDS2QFQX?tag=stewraw25-21',
+        price: '£35.99',
+        note: 'In stock. Title names weekday/weekend dual alarms, 30 nature sounds, a sleep timer and Bluetooth. Sold by BLR GROUP LTD. Needs a power outlet.',
+      },
+      {
+        name: 'Lumie Bodyclock Glow 150',
+        href: 'https://www.amazon.co.uk/dp/B07HWGS78Y?tag=stewraw25-21',
+        price: '£84.79',
+        was: '£119.00',
+        note: 'In stock. Bullets say a 20, 30 or 45-minute sunrise and sunset, 10 sounds including white noise, and an auto-dimming display. SAD wording on the listing is Lumie’s claim.',
       },
     ],
   },
