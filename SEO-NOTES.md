@@ -2,6 +2,31 @@
 
 Weekly log for Sleep Better Hub (https://sleepmask.tech). Newest week first.
 
+## Week of 19 December 2026
+
+Search Console for https://sleepmask.tech/ (20 November–18 December 2026) showed near-Page-1 pages with impressions and 0 clicks. `/blog/sunrise-alarm-clocks-uk` had 171 impressions, average position 17.3, including “sunrise alarm clock”, “sad alarm clock” and “sunrise lamp”. Mid-December is peak UK winter darkness. The page was last dated 30 November 2026, had no comparison table, and was not on the homepage popular-guides line. This week refreshes that URL. The mattress-protector guide from 12 December stays on the site.
+
+The refreshed guide targets “best sunrise alarm clock UK”, “SAD alarm clock” and “sunrise lamp”, keeps the NHS SAD distinction (page last reviewed 17 December 2025, opened 19 December 2026), and does not claim a wake-up light treats SAD. Title: “Best Sunrise Alarm Clock UK”. Last reviewed 19 December 2026. Article, FAQ and BreadcrumbList schema stay on the existing blog template. No Product, Offer, Review or AggregateRating schema.
+
+Three Amazon UK listings, read on 19 December 2026, each tagged `stewraw25-21`:
+
+| Listing | ASIN | Buy box |
+| --- | --- | --- |
+| Lumie Sunrise Alarm | B07GB2MMK5 | £29.99, list £49.99, in stock |
+| Famgoods sunrise alarm clock | B0HDS2QFQX | £35.99, in stock, sold by BLR GROUP LTD |
+| Lumie Bodyclock Glow 150 | B07HWGS78Y | £84.79, list £119.00, in stock |
+
+Dekala `B0FCFRJG3K`, listed on 30 November, was currently unavailable on 19 December and is no longer a shop button. Lumie Bodyclock Spark 100 `B07CN5P1RJ` was in stock at £71.00 and is mentioned, not tabled.
+
+Amazon link check the same day: every live `amazon.co.uk/dp/` URL in the repo carried `tag=stewraw25-21`. None pointed at amazon.com. `/go/[slug]` still runs destinations through `withAmazonTag`. Two shop destinations were no longer buyable as previously described:
+
+- Oura Ring Gen3: previous ASIN `B0CSRFCBJH` opened Heritage silver size 9 and said currently unavailable. The shop button now opens the Gen3 sizing kit `B0CSRF8JG7` at £4.23, in stock. The button label says it is the sizing kit, not the ring.
+- MyoTape sensitive-skin medium `B0G54CZM1F` was still £14.99 and temporarily out of stock. The beard pack `B0G54DFVX7` was £14.99 and in stock. The site button still opens the medium pack.
+
+Silentnight 10.5 tog double `B075X1QXK6` had a buy box again on 19 December 2026: £23.99, in stock, sold by Branded_Bedding.
+
+The Associates account is still recorded as closed on 30 November 2026. Tagged links stay. This week does not claim commission. Nothing was deployed.
+
 ## Week of 12 December 2026
 
 Search phrase: “best mattress protector UK”. Google UK suggest for “best mattress protector” on 12 December 2026 also offered waterproof, hot sleepers, bed wetting, and bed bugs. “best mattress protector uk” itself suggested reviews, Reddit, hot sleepers, king size, and 2026, and then “best mattress topper uk”. The site already had the topper guide from 5 December, and that guide already said a protector is a different product. There was no protector URL. No Search Console property is connected, so the phrase came from that suggest list and from Which?, not from query data.

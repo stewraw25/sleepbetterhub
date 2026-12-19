@@ -9,7 +9,6 @@
  *   node scripts/check-schema-uniqueness.mjs /tmp/page.html
  */
 import { readFile } from 'node:fs/promises';
-import { pathToFileURL } from 'node:url';
 
 const FORBIDDEN = new Set(['Review', 'AggregateRating']);
 
