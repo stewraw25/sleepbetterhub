@@ -219,7 +219,7 @@ export default function EightSleepPod6Review() {
               </p>
               <p className="text-sm">
                 <Link href="/guides/eight-sleep-f1" className="text-primary hover:underline">
-                  Read more: Eight Sleep and Formula 1 — What's the Connection? →
+                  Read more: Eight Sleep and Formula 1 — What is the Connection? →
                 </Link>
               </p>
 
@@ -265,7 +265,7 @@ export default function EightSleepPod6Review() {
                 <AlertTitle className="font-semibold">Important Notes</AlertTitle>
                 <AlertDescription className="text-sm leading-relaxed">
                   The Pod 6 is a temperature regulation device, not a medical device. Consult your doctor before use if you have 
-                  circulation disorders, temperature sensitivity conditions, or are pregnant. Always follow Eight Sleep's setup and 
+                  circulation disorders, temperature sensitivity conditions, or are pregnant. Always follow Eight Sleep&apos;s setup and 
                   maintenance guidelines.
                 </AlertDescription>
               </Alert>
@@ -337,7 +337,7 @@ export default function EightSleepPod6Review() {
               </div>
 
               <div>
-                <Link href="/guides/eight-sleep-f1" className="text-sm underline text-primary">Eight Sleep & F1: What's the Connection? →</Link>
+                <Link href="/guides/eight-sleep-f1" className="text-sm underline text-primary">Eight Sleep & F1: What is the Connection? →</Link>
               </div>
               <div>
                 <Link href="/blog/hot-sleepers-temperature-solutions" className="text-sm underline text-primary">More solutions for hot sleepers →</Link>

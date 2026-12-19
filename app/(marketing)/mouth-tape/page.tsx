@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useMemo, useEffect } from 'react';
+import { useState, useMemo, useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import { Button, buttonVariants } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
@@ -14,18 +14,28 @@ import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
 
 type SortOption = 'listed' | 'price-low' | 'price-high';
 
+function subscribeToSearch() {
+  return () => {};
+}
+
+function readIncomingQuery() {
+  const params = new URLSearchParams(window.location.search);
+  return params.get('q') || params.get('search') || '';
+}
+
+function readServerQuery() {
+  return '';
+}
+
 export default function MouthTapeHub() {
   const [selectedFilters, setSelectedFilters] = useState<string[]>([]);
-  const [searchQuery, setSearchQuery] = useState('');
+  // Read ?q= from the URL without useSearchParams(), which made the whole
+  // comparison render client-side only and left the server HTML without cards.
+  const incomingQuery = useSyncExternalStore(subscribeToSearch, readIncomingQuery, readServerQuery);
+  const [searchOverride, setSearchOverride] = useState<string | null>(null);
+  const searchQuery = searchOverride ?? incomingQuery;
   const [sortBy, setSortBy] = useState<SortOption>('listed');
   const [view, setView] = useState<'cards' | 'table'>('cards');
-  // Read ?q= after mount. useSearchParams() here made the whole comparison
-  // render client-side only, so the server HTML had no product cards or links.
-  useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    const incoming = params.get('q') || params.get('search');
-    if (incoming) setSearchQuery(incoming);
-  }, []);
 
   // Filter + search + sort logic
   const filteredProducts = useMemo(() => {
@@ -73,7 +83,7 @@ export default function MouthTapeHub() {
 
   const clearFilters = () => {
     setSelectedFilters([]);
-    setSearchQuery('');
+    setSearchOverride('');
   };
 
   return (
@@ -117,7 +127,7 @@ export default function MouthTapeHub() {
                 id="mouth-tape-search"
                 placeholder="Search name or benefit..."
                 value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
+                onChange={(e) => setSearchOverride(e.target.value)}
                 className="w-full sm:w-64 h-10"
               />
             </div>

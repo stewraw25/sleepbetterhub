@@ -261,10 +261,6 @@ This guide sits with the [sleep gadgets](/categories/gadgets) notes. It is not m
         q: 'Do sunrise alarm clocks help you wake more gently?',
         a: 'That is the idea the makers describe. This site has not tested it and does not rank a model. A regular get-up time still matters; the habits guide follows NHS advice on that.',
       },
-      {
-        q: 'Which sunrise alarm clock is best in the UK?',
-        a: 'This site does not name a winner. Match the listing to the job: a 30-minute Lumie sunrise, dual alarms, or a choice of 20, 30 or 45 minutes. The three listings above were in stock on Amazon UK on 19 December 2026, at the prices shown.',
-      },
     ],
   },
   {

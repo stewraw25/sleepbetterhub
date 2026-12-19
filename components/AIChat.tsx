@@ -46,7 +46,7 @@ export function AIChat({ initialOpen = false }: { initialOpen?: boolean }) {
       };
 
       setMessages(prev => [...prev, assistantMessage]);
-    } catch (error) {
+    } catch {
       setMessages(prev => [...prev, { 
         role: 'assistant', 
         content: "I'm having trouble connecting right now. In the meantime, try our Sleep Quiz or browse the Mouth Tape Hub!" 
