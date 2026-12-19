@@ -26,6 +26,7 @@ const groups = [
     heading: 'Bedding',
     links: [
       { href: '/blog/what-tog-duvet', label: 'What tog duvet do I need?' },
+      { href: '/blog/best-mattress-protector-uk', label: 'Best mattress protector (UK)' },
       { href: '/blog/best-mattress-topper-uk', label: 'Best mattress topper (UK)' },
       { href: '/blog/best-pillow-for-side-sleepers', label: 'Pillow for side sleepers' },
       { href: '/blog/weighted-blankets-uk', label: 'Weighted blankets (UK)' },
