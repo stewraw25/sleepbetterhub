@@ -1547,8 +1547,8 @@ The product notes, and the same three shop buttons, are also on the [sleep masks
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask.',
-    seoTitle: 'Best Sleep Mask & Eye Mask UK Guide',
-    seoDescription: 'How to choose a sleep mask or eye mask for sleeping in the UK, from NHS and Sleep Charity advice, plus three Amazon listings last checked on 30 November 2026. Not a wear test.',
+    seoTitle: 'Best Sleep Masks UK: Blackout & Comfort',
+    seoDescription: 'Best sleep masks for UK buyers: how to pick a blackout, comfortable mask for side sleepers, with three Amazon UK eye mask picks compared. Not a wear test.',
     tags: ['sleep masks', 'eye mask', 'blackout', 'side sleepers', 'UK buying guide'],
     faqs: [
       {

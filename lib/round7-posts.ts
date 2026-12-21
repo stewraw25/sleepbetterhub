@@ -240,9 +240,9 @@ This guide sits with the [sleep gadgets](/categories/gadgets) notes. It is not m
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sunrise alarm clock.',
-    seoTitle: 'Best Sunrise Alarm Clock UK',
+    seoTitle: 'Best Sunrise Alarm Clocks UK for Winter',
     seoDescription:
-      'Compare UK sunrise alarm clocks, SAD alarm clocks and sunrise lamps, with NHS notes and Amazon UK prices checked on 19 December 2026.',
+      'Best sunrise alarm clocks for UK winter mornings: compare wake-up lights, SAD alarm clocks and sunrise lamps, with Amazon UK prices checked 19 Dec 2026.',
     tags: ['sunrise alarm', 'wake-up light', 'SAD alarm clock', 'sunrise lamp', 'gadgets', 'UK'],
     faqs: [
       {
