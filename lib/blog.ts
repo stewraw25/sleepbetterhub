@@ -3,6 +3,7 @@ import { round9Posts } from './round9-posts';
 import { round10Posts } from './round10-posts';
 import { round11Posts } from './round11-posts';
 import { round12Posts } from './round12-posts';
+import { round13Posts } from './round13-posts';
 
 export type BlogPost = {
   slug: string;
@@ -3249,4 +3250,5 @@ Mouth tape, a supplement, or a new gadget is not a habit-change plan, and none o
   ...round10Posts,
   ...round11Posts,
   ...round12Posts,
+  ...round13Posts,
 ];
