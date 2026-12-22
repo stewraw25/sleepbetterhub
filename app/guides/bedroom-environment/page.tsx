@@ -48,6 +48,7 @@ const groups = [
       { href: '/blog/teen-sleep', label: 'Sleep for teenagers' },
       { href: '/blog/kids-blackout-and-night-lights', label: 'Children’s bedrooms, blackout and night lights' },
       { href: '/blog/sleeping-with-a-partner-who-snores', label: 'Sleeping next to someone who snores' },
+      { href: '/blog/sleep-myths-debunked-2026', label: 'Sleep myths checked against NHS advice' },
     ],
   },
 ];

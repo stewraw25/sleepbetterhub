@@ -4,6 +4,7 @@ import { getProductsByCategory } from '@/lib/products';
 import { ProductCard } from '@/components/ProductCard';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { EvaluationNote } from '@/components/EvaluationNote';
 import { ListingNotesTable } from '@/components/ListingNotesTable';
 
 export const metadata: Metadata = pageMeta({
@@ -30,6 +31,7 @@ export default function SleepMasksCategory() {
           Pillow height is a different problem: <Link href="/blog/best-pillow-for-side-sleepers" className="text-primary underline underline-offset-2">best pillow for side sleepers</Link>.
           Noise is another: <Link href="/blog/best-earplugs-for-side-sleepers" className="text-primary underline underline-offset-2">best earplugs for side sleepers</Link>. Type pages also cover <Link href="/blog/contoured-sleep-mask" className="text-primary underline underline-offset-2">contoured masks</Link>, <Link href="/blog/silk-sleep-mask" className="text-primary underline underline-offset-2">silk</Link>, <Link href="/blog/best-sleep-mask-for-travel" className="text-primary underline underline-offset-2">travel</Link>, and <Link href="/blog/how-to-wash-a-sleep-mask" className="text-primary underline underline-offset-2">how to wash a sleep mask</Link>.
         </p>
+        <EvaluationNote className="mt-3 max-w-prose" />
       </div>
 
       <h2 className="text-2xl font-semibold tracking-tight mb-3">Listing notes at a glance</h2>

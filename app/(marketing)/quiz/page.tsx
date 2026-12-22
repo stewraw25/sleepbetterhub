@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import QuizClient from '@/components/QuizClient';
 import { pageMeta } from '@/lib/seo';
+import { Breadcrumbs } from '@/components/Breadcrumbs';
 
 export const metadata: Metadata = pageMeta({
   title: 'Mouth Tape Sleep Quiz',
@@ -9,5 +10,12 @@ export const metadata: Metadata = pageMeta({
 });
 
 export default function QuizPage() {
-  return <QuizClient />;
+  return (
+    <>
+      <div className="container pt-8">
+        <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Mouth tape', path: '/mouth-tape' }, { name: 'Sleep quiz', path: '/quiz' }]} />
+      </div>
+      <QuizClient />
+    </>
+  );
 }

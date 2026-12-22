@@ -4,6 +4,7 @@ import { getProductsByCategory } from '@/lib/products';
 import { ProductCard } from '@/components/ProductCard';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { EvaluationNote } from '@/components/EvaluationNote';
 
 export const metadata: Metadata = pageMeta({
   title: 'Mattresses, Toppers and Duvets',
@@ -28,6 +29,7 @@ export default function MattressesCategory() {
           Pillow height is a third: <Link href="/blog/best-pillow-for-side-sleepers" className="text-primary underline underline-offset-2">best pillow for side sleepers</Link>.
           If the room itself is hot, read the <Link href="/reviews/eight-sleep-pod-6" className="text-primary underline underline-offset-2">Eight Sleep Pod 6 review</Link> and the <Link href="/blog/hot-sleepers-temperature-solutions" className="text-primary underline underline-offset-2">hot sleepers guide</Link>.
         </p>
+        <EvaluationNote className="mt-3 max-w-prose" />
       </div>
 
       <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-5">

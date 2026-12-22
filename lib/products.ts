@@ -263,9 +263,8 @@ export const mouthTapeProducts: Product[] = [
     bestFor: ['Side Sleepers', 'Value', 'Everyday Use'],
     pros: [
       'Listed for everyday use',
-      'Soft fabric that contours well',
-      'Listed for side sleepers',
-      'Clean minimalist branding',
+      'Sold on the brand site rather than Amazon UK',
+      'The shop button has no affiliate code',
     ],
     cons: [
       'Not listed here for beards',
@@ -275,12 +274,13 @@ export const mouthTapeProducts: Product[] = [
     description: 'SayLess Night Lips, sold on the brand site. This page has not tested hold, comfort, or value.',
     longDescription: 'SayLess Night Lips is a mouth tape sold directly on the brand website rather than Amazon UK, and the shop button on this page carries no affiliate code. This page is a buying note, not a wear test: SleepBetterHub has not tested adhesion, skin comfort, removal residue, or sleep outcomes, and does not publish a star rating or review count. Because the brand lists prices in US dollars, UK buyers should check current GBP checkout totals, international shipping rates, and delivery times before ordering. Mouth tape should only be considered if you can breathe comfortably through your nose while awake. It is not a treatment for sleep apnoea; if you snore heavily, wake gasping, or use CPAP, speak to a GP or sleep clinic first.',
     safetyNotes: [
-      'Standard mouth taping safety applies.',
-      'Good middle-ground option.',
+      'Do not use mouth tape if you cannot comfortably breathe through your nose while awake, including during a cold, an allergy flare, or a blocked nose.',
+      'If you use CPAP, or you have or may have sleep apnoea, ask the clinician who looks after you before adding a strip.',
+      'This site has not tested the product. If the listing does not match what you need, or you are unsure, skip it and speak to a clinician where the safety notes say you should.',
     ],
     howToUse: [
-      'Standard application.',
-      'Works well with most sleep positions.',
+      'Follow the instructions supplied with the pack. This site has not applied the strip, so it does not add steps of its own.',
+      'Take a strip off at once if you feel anxious, blocked, or short of breath.',
     ],
     affiliateLink: 'https://getsayless.com/products/night-lips',
     linkNote: 'SayLess says Night Lips is sold on its own site, not Amazon. This button has no affiliate code.',

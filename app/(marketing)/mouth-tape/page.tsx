@@ -163,7 +163,16 @@ export default function MouthTapeHub() {
             Showing <span className="font-medium text-foreground">{filteredProducts.length}</span> of {mouthTapeProducts.length} products
             {selectedFilters.length > 0 && ` • ${selectedFilters.join(', ')}`}
           </div>
-          <Link href="#table" className="text-primary hidden md:block">Jump to full comparison table ↓</Link>
+          <button
+            type="button"
+            className="text-primary hidden md:block"
+            onClick={() => {
+              setView('table');
+              requestAnimationFrame(() => document.getElementById('table')?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+            }}
+          >
+            Jump to full comparison table ↓
+          </button>
         </div>
 
         {/* CARDS VIEW */}

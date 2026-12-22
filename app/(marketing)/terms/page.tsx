@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ContactEmail } from '@/components/ContactEmail';
 import { pageMeta } from '@/lib/seo';
+import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { DATA_CONTROLLER_NAME } from '@/lib/site';
 
 export const metadata: Metadata = pageMeta({
@@ -13,6 +14,7 @@ export const metadata: Metadata = pageMeta({
 export default function TermsPage() {
   return (
     <div className="container max-w-3xl py-12">
+      <div className="mb-6"><Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Terms', path: '/terms' }]} /></div>
       <h1 className="text-4xl font-semibold tracking-tighter">Terms</h1>
       <p className="mt-3 text-xl text-muted-foreground">
         Plain terms for using the site. They describe what the pages do. They are not a solicitor’s document.
