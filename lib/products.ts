@@ -369,6 +369,20 @@ export const allProducts: Product[] = [
     linkNote: 'Mute small 3-pack. £19.99 and in stock on Amazon UK on 30 November 2026.',
     image: '/images/nasal-dilator.jpg',
     inStock: true,
+    faqs: [
+      {
+        q: 'What size Mute should I buy?',
+        a: 'The shop button on this page opens the small 3-pack on Amazon UK. If small does not fit comfortably, Rhinomed also sells a starter pack with more than one size, so check which pack the listing shows before you pay.',
+      },
+      {
+        q: 'How is Mute different from a nasal strip?',
+        a: 'Mute is an internal dilator: soft stents sit inside the nostrils. A strip such as Breathe Right Clear is an external adhesive band worn across the outside of the nose. Mute is reusable and needs rinsing, while strips are single-use.',
+      },
+      {
+        q: 'Can I share a Mute nasal dilator?',
+        a: 'No. The care notes on this page say to rinse it after each use and not to share it. It is for one person only.',
+      },
+    ],
   },
   // Gadgets
   {

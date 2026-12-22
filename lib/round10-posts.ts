@@ -94,6 +94,8 @@ For teenagers, screens and a later body clock have their own note: [sleep for te
 
 This is not medical advice. If sleep problems last, speak to a GP.
 
+If the phone is away but you still cannot drop off, [how to fall asleep faster naturally](/blog/how-to-fall-asleep-fast-naturally) covers wake times, room temperature and the 20-minute reset, and the [sleep hygiene checklist](/blog/sleep-hygiene-2026) covers the wider daytime and bedroom habits.
+
 If you lie awake scrolling and your mind starts racing, [sleep anxiety remedies](/blog/sleep-anxiety-remedies) looks at worry at bedtime separately from screen light.
 `,
     category: 'Guides',

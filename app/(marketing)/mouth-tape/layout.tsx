@@ -106,7 +106,8 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
         <section>
           <h2 className="text-2xl font-semibold tracking-tight">What is the best mouth tape?</h2>
           <p className="mt-3 text-muted-foreground">
-            There is not one best mouth tape. Choose by shape: a strip over the lips, a strip around the lips, or a vented strip. Then check whether the listing mentions a beard or a CPAP mask, and whether you can breathe through your nose while awake. This site does not rank a winner and has not tested the products.
+            There is not one best mouth tape. Choose by shape: a strip over the lips, a strip around the lips, or a vented strip. Then check whether the listing mentions a beard or a CPAP mask, and whether you can breathe through your nose while awake. This site does not rank a winner and has not tested the products. Before buying, the{' '}
+            <Link href="/blog/mouth-taping-benefits-risks" className="text-primary underline underline-offset-2">mouth taping benefits and risks</Link> guide explains how to weigh the claims sellers make.
           </p>
         </section>
 

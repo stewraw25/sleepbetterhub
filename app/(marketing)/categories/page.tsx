@@ -216,7 +216,7 @@ export default function CategoriesIndex() {
               <tr>
                 <td className="py-3 px-4 font-medium"><Link href="/categories/nasal" className="text-primary underline underline-offset-2">Nasal strips and dilators</Link></td>
                 <td className="py-3 px-4 text-muted-foreground">Whether the product sits on the outside of the nose or inside the nostrils, sizes supplied, and skin or fit cautions.</td>
-                <td className="py-3 px-4 text-muted-foreground">Pack count, because strips are usually single use. See <Link href="/blog/mouth-tape-vs-nasal-strips-for-snoring" className="text-primary underline underline-offset-2">mouth tape vs nasal strips</Link>.</td>
+                <td className="py-3 px-4 text-muted-foreground">Pack count, because strips are usually single use. See <Link href="/blog/mouth-tape-vs-nasal-strips-for-snoring" className="text-primary underline underline-offset-2">mouth tape vs nasal strips</Link>, or the reusable <Link href="/reviews/nasal-dilator-pro" className="text-primary underline underline-offset-2">Mute nasal dilator notes</Link>.</td>
               </tr>
               <tr>
                 <td className="py-3 px-4 font-medium"><Link href="/categories/gadgets" className="text-primary underline underline-offset-2">Sleep tech and gadgets</Link></td>
