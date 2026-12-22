@@ -9,6 +9,7 @@ type PageMetaInput = {
   type?: 'website' | 'article';
   /** Ignore the layout title template. Use on the homepage. */
   absoluteTitle?: boolean;
+  robots?: Metadata['robots'];
 };
 
 const TITLE_SUFFIX = ' | SleepBetterHub';
@@ -41,6 +42,7 @@ export function pageMeta({
   image,
   type = 'website',
   absoluteTitle = false,
+  robots,
 }: PageMetaInput): Metadata {
   const site = getSiteUrl();
   const url = `${site}${path === '/' ? '' : path}`;
@@ -53,6 +55,7 @@ export function pageMeta({
 
   return {
     title: absoluteTitle ? { absolute: visibleTitle } : visibleTitle,
+    ...(robots ? { robots } : {}),
     description: visibleDescription,
     alternates: {
       canonical: url,

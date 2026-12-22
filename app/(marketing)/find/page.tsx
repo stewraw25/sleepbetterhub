@@ -8,6 +8,7 @@ export const metadata: Metadata = pageMeta({
   title: 'Find a sleep guide',
   description: 'A short chooser that points you to a Sleep Better Hub guide for light, noise, mouth tape, bedding, or pillows. It does not diagnose a problem or name a winning product.',
   path: '/find',
+  robots: { index: false, follow: true },
 });
 
 export default function FindPage() {

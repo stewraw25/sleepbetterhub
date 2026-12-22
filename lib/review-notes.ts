@@ -87,7 +87,198 @@ export function reviewPriceNote(product: Product): string {
   );
 }
 
+
+const AUDIENCE_OVERRIDES: Record<string, { whoItsFor: string[]; whoShouldSkip: string[] }> = {
+  'dream-recovery': {
+    whoItsFor: [
+      'Adults who already breathe clearly through their nose when awake and are comparing brand-direct fabric mouth strips.',
+      'Side sleepers checking soft, silk-style strips marketed for sensitive skin who are happy to order directly outside Amazon UK.',
+      'Buyers willing to verify current GBP checkout totals, pack size, and international shipping before ordering.',
+    ],
+    whoShouldSkip: [
+      'Anyone with nasal congestion, a deviated septum, hay-fever blockage, or difficulty breathing through the nose during the day.',
+      'People with suspected or diagnosed sleep apnoea, or CPAP users who have not cleared taping with their sleep clinic.',
+      'Shoppers who want next-day Amazon UK dispatch or a published third-party wear test.',
+    ],
+  },
+  zzztape: {
+    whoItsFor: [
+      'Adults with clear daytime nasal breathing who want to inspect ZzzTape’s brand-direct strip format before choosing a mouth tape.',
+      'Readers comparing smaller direct-to-consumer tape brands against UK-stocked strips like MyoTape or Hostage Tape.',
+    ],
+    whoShouldSkip: [
+      'Anyone who wakes gasping, snores heavily, or cannot comfortably breathe through their nose while awake.',
+      'UK shoppers who require a dated GBP retail price check or local Amazon UK returns before ordering.',
+      'Children, or anyone who cannot remove a strip immediately on their own.',
+    ],
+  },
+  sayless: {
+    whoItsFor: [
+      'Adults with an unobstructed nose comparing SayLess Night Lips against other brand-direct everyday mouth strips.',
+      'Buyers comfortable checking USD-to-GBP conversion ($26.95/30 listed) and international postage times at checkout.',
+    ],
+    whoShouldSkip: [
+      'Bearded or heavy-stubble sleepers — this listing is not pitched for facial hair.',
+      'Anyone with nasal blockage, untreated sleep apnoea, or CPAP use without clinician sign-off.',
+      'Buyers who prefer UK-fulfilled strips with straightforward local returns.',
+    ],
+  },
+  mytape: {
+    whoItsFor: [
+      'Adults who dislike a full-seal strip across the lips and want an elastic cotton frame that surrounds the mouth instead.',
+      'UK Amazon shoppers looking for a 30-night sensitive-skin medium pack from Oxygen Advantage (check current stock first).',
+    ],
+    whoShouldSkip: [
+      'Sleepers with beards or coarse stubble — check the dedicated MyoTape beard pack (B0G54DFVX7) rather than the medium sensitive-skin pack.',
+      'Anyone who cannot nose-breathe comfortably while awake, or who uses CPAP without clinic advice.',
+    ],
+  },
+  'hostage-tape': {
+    whoItsFor: [
+      'Adults with clear nasal airflow comparing a stronger-hold fabric strip stocked on Amazon UK (£12.90/30 checked 30 Nov 2026).',
+      'Bearded sleepers checking wider, high-tack strips designed around facial hair (do a daytime skin test first).',
+    ],
+    whoShouldSkip: [
+      'Anyone with fragile or easily irritated lip skin who prefers a low-tack or open-centre strip.',
+      'People with nasal obstruction, colds, allergy flares, or suspected sleep apnoea.',
+    ],
+  },
+  somnifix: {
+    whoItsFor: [
+      'Adults who prefer a central micro-vent slit rather than an unvented seal across the lips.',
+      'UK buyers willing to order from SomniFix’s brand site (30-strip plan checked 30 Nov 2026) while Amazon UK stock is unavailable.',
+    ],
+    whoShouldSkip: [
+      'Anyone relying on a tiny vent as a substitute for clear nasal breathing — a vent does not make taping safe with a blocked nose.',
+      'CPAP users who have not asked their prescribing clinician before adding a strip.',
+    ],
+  },
+  'silentnight-supersoft-protector': {
+    whoItsFor: [
+      'UK double-bed buyers wanting a softer, quilted-feel surface layer rather than a bare plastic-feeling sheet.',
+      'Shoppers comparing mid-priced (£18.99 check) protectors who will verify whether they need true waterproof or water-resistant cover.',
+    ],
+    whoShouldSkip: [
+      'Households needing guaranteed full-liquid spill protection — the listing title says waterproof while the spec field says Water-Resistant.',
+      'Very hot sleepers who find quilted microfibre layers trap extra warmth.',
+    ],
+  },
+  'silentnight-waterproof-protector': {
+    whoItsFor: [
+      'UK double-bed owners whose top priority is blocking spills, sweat, or night-time accidents from reaching the mattress core.',
+      'Buyers comparing a dedicated waterproof barrier (£16.99 check) who can follow gentle wash/dry rules to preserve the backing.',
+    ],
+    whoShouldSkip: [
+      'Light sleepers highly sensitive to faint membrane rustle or slightly reduced airflow compared with plain cotton protectors.',
+      'Anyone expecting a waterproof sheet to cool down a warm memory-foam mattress.',
+    ],
+  },
+  'silentnight-anti-allergy-protector': {
+    whoItsFor: [
+      'UK double-bed buyers wanting a budget (£14.99 check) corner-strap hollowfibre layer marketed around anti-allergy fibres.',
+      'Shoppers who prefer quick elastic corner straps rather than lifting the whole mattress for a deep fitted skirt.',
+    ],
+    whoShouldSkip: [
+      'Anyone needing a waterproof barrier — this listing is Water Repellent only, not waterproof.',
+      'People with a diagnosed dust-mite allergy seeking a 60°C-washable, fully zipped mattress encasement (this washes at 40°C and uses straps).',
+    ],
+  },
+  'silentnight-impress-25-topper': {
+    whoItsFor: [
+      'Front or back sleepers on a sound UK double mattress who want a light 2.5cm cushioning tweak without deep sink.',
+      'Buyers keeping costs lower (£64.99 check) and wanting existing standard-depth fitted sheets to keep fitting.',
+    ],
+    whoShouldSkip: [
+      'Side sleepers with sharp shoulder or hip pressure — the listing targets front/back sleeping, not side sleeping.',
+      'Anyone trying to fix a sagging, dipped, or worn-out mattress.',
+    ],
+  },
+  'silentnight-impress-5-topper': {
+    whoItsFor: [
+      'Back or side sleepers on a firm UK double mattress who want balanced 5cm memory-foam pressure relief (£89.99 check).',
+      'Couples stepping up from a thin 2.5cm pad without committing to a bulky 7cm extra-deep slab.',
+    ],
+    whoShouldSkip: [
+      'Stomach sleepers who may sink too far at the hips on 5cm of memory foam.',
+      'Hot sleepers who struggle with foam heat retention, or buyers with shallow fitted sheets that will not stretch over an extra 5cm.',
+    ],
+  },
+  'silentnight-impress-7-topper': {
+    whoItsFor: [
+      'Side sleepers on a very firm, structurally sound UK double mattress looking for the deepest cushioning in Silentnight’s Impress range.',
+      'Buyers willing to verify the depth discrepancy on Amazon UK (title says 7cm, one bullet says 5cm) before checkout.',
+    ],
+    whoShouldSkip: [
+      'Front sleepers, hot sleepers sensitive to thick memory foam, or anyone without deep-pocket fitted sheets.',
+      'Shoppers expecting a thick topper to repair a collapsed mattress.',
+    ],
+  },
+  'magnesium-glycinate-sleep': {
+    whoItsFor: [
+      'UK adults comparing chelated magnesium glycinate capsules (EVO Nutrition, 120 caps, £7.60 check) rather than magnesium oxide.',
+      'Buyers who check elemental magnesium per serving against the NHS 400mg supplemental upper limit and count other multivitamins.',
+    ],
+    whoShouldSkip: [
+      'Anyone looking for an insomnia cure — supplements do not treat chronic insomnia.',
+      'People who are pregnant, breastfeeding, have kidney conditions, or take prescription medicines without speaking to a GP or pharmacist first.',
+    ],
+  },
+  'l-theanine-200mg': {
+    whoItsFor: [
+      'UK adults checking a standalone 200mg L-theanine capsule (Nature’s Best, 60 caps, £11.00 check) without added caffeine or herbal blends.',
+      'Readers comparing tea-derived amino-acid listings while keeping realistic expectations about emerging sleep research.',
+    ],
+    whoShouldSkip: [
+      'Anyone treating persistent sleep onset or waking issues without speaking to a GP.',
+      'Pregnant or breastfeeding readers, or anyone on blood-pressure or sedative medicines without pharmacist advice.',
+    ],
+  },
+  'apigenin-50mg': {
+    whoItsFor: [
+      'UK adults inspecting a single-ingredient 50mg apigenin flavonoid capsule (Time Health, 120 caps, £18.26 check).',
+      'Buyers who want transparent milligram labelling and understand that human sleep-trial evidence for apigenin remains limited.',
+    ],
+    whoShouldSkip: [
+      'Anyone expecting a proven clinical sleep aid or substitute for CBT-I and NHS sleep hygiene.',
+      'Readers who are pregnant, trying to conceive, breastfeeding, or taking interacting medications without clinician guidance.',
+    ],
+  },
+  'eight-sleep-base': {
+    whoItsFor: [
+      'Existing or planned Eight Sleep Pod 4/5/6 owners who want a matched £1,699 foundation with purpose-built cable routing and Hub airflow.',
+      'UK buyers who have checked bedroom door/stair delivery clearance and exact UK mattress-size compatibility.',
+    ],
+    whoShouldSkip: [
+      'Anyone who does not own or plan to buy a compatible Eight Sleep Pod cover.',
+      'Budget-conscious buyers whose existing sturdy slatted or divan UK bed frame already supports a mattress cleanly.',
+    ],
+  },
+  'eight-sleep-blanket': {
+    whoItsFor: [
+      'Eight Sleep Pod owners wanting a matched breathable top blanket (£799 listed) designed to pair visually and thermally with a Pod cover.',
+      'Buyers who understand this is a passive top layer rather than an independently water-cooled unit.',
+    ],
+    whoShouldSkip: [
+      'Shoppers who do not own a Pod and simply want a cooler UK summer duvet — a 4.5 tog breathable duvet costs a small fraction of £799.',
+      'Anyone expecting active water-cooling pipes inside the blanket itself.',
+    ],
+  },
+  'eight-sleep-pillow-cover': {
+    whoItsFor: [
+      'Eight Sleep Pod owners looking specifically for the brand’s £999 head-and-neck layer to extend their existing Pod ecosystem.',
+      'UK buyers who have verified exact pillow dimensions (UK standard 50×75cm vs US sizing) and Pod-generation compatibility.',
+    ],
+    whoShouldSkip: [
+      'Anyone without a compatible Eight Sleep Pod Hub.',
+      'Shoppers looking for an ordinary breathable cotton or gel-feel UK pillowcase.',
+    ],
+  },
+};
+
 export function reviewAudience(product: Product): { whoItsFor: string[]; whoShouldSkip: string[] } {
+  if (AUDIENCE_OVERRIDES[product.slug]) {
+    return AUDIENCE_OVERRIDES[product.slug];
+  }
   const category = categoryLabels[product.category];
   const listingPoints =
     product.bestFor.length > 0
