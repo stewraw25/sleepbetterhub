@@ -5,6 +5,7 @@ import { ProductCard } from '@/components/ProductCard';
 import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { EvaluationNote } from '@/components/EvaluationNote';
 
 export const metadata: Metadata = pageMeta({
   title: 'Nasal Strips and Dilators',
@@ -26,6 +27,7 @@ export default function NasalCategory() {
           <Link href="/blog/mouth-tape-vs-nasal-strips-for-snoring" className="text-primary underline underline-offset-2">Mouth tape vs nasal strips for snoring</Link>
           {' '}explains which one to buy first.
         </p>
+        <EvaluationNote className="mt-3 max-w-prose" />
       </div>
 
       <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-5">

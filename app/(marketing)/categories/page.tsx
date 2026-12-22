@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { getProductsByCategory, categoryLabels } from '@/lib/products';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { EvaluationNote } from '@/components/EvaluationNote';
 
 export const metadata: Metadata = pageMeta({
   title: 'Sleep Product Categories',
@@ -18,6 +19,7 @@ export default function CategoriesIndex() {
       <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Categories', path: '/categories' }]} />
       <h1 className="text-4xl font-semibold tracking-tighter mb-3">All Sleep Categories</h1>
       <p className="text-muted-foreground max-w-prose mb-10">Product notes by category. Mouth tape, pillows, mattress protectors, mattress toppers, duvet tog, sleep masks, and earplugs have their own guides.</p>
+      <EvaluationNote className="-mt-6 mb-10 max-w-prose" />
 
       <div className="grid md:grid-cols-2 gap-5">
         {categorySlugs.map((slug) => {

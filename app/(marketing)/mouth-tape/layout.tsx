@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { EvaluationNote } from '@/components/EvaluationNote';
 import { JsonLd } from '@/components/JsonLd';
 import { faqJsonLd } from '@/lib/schema';
 import { UsReaderNote } from '@/components/UsReaderNote';
@@ -73,6 +74,7 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
               There is not one best mouth tape for sleeping. The useful choice is the shape — a strip over the lips, a strip around them, or a vented strip — plus whether the listing is tagged for a beard or a CPAP mask, and whether you can already breathe through your nose while you are awake. This hub compares those types and the safety notes that apply before anyone tries a tape. It does not rank a winner, and this site has not tested the products. For a step-by-step way to choose a design, read the{' '}
               <Link href="/blog/best-mouth-tape-2026" className="text-primary underline underline-offset-2">2026 buying guide</Link>.
             </p>
+            <EvaluationNote className="mt-4" />
           </div>
         </div>
       </div>

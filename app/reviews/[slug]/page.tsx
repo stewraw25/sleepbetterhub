@@ -65,9 +65,14 @@ export default async function ProductReviewPage({ params }: Props) {
   const priceNote = reviewPriceNote(product);
   const audience = reviewAudience(product);
 
-  const related = allProducts
-    .filter((p) => p.category === product.category && p.id !== product.id)
-    .slice(0, 3);
+  // Walk forward through the same category so every product note is linked
+  // from its neighbours. Taking the first three of the category left the
+  // later notes with no links in from related products.
+  const peers = allProducts.filter((p) => p.category === product.category);
+  const peerIndex = peers.findIndex((p) => p.id === product.id);
+  const related = Array.from({ length: Math.min(3, peers.length - 1) }, (_, i) =>
+    peers[(peerIndex + i + 1) % peers.length],
+  );
 
   const catInfo = categoryMeta[product.category] || { backLink: '/categories', backText: 'Back to Categories' };
   const categoryPath = product.category === 'mouth-tape'

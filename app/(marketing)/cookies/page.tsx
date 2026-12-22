@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ContactEmail } from '@/components/ContactEmail';
 import { pageMeta } from '@/lib/seo';
+import { Breadcrumbs } from '@/components/Breadcrumbs';
 
 export const metadata: Metadata = pageMeta({
   title: 'Cookies',
@@ -12,6 +13,7 @@ export const metadata: Metadata = pageMeta({
 export default function CookiesPage() {
   return (
     <div className="container max-w-3xl py-12">
+      <div className="mb-6"><Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Cookies', path: '/cookies' }]} /></div>
       <h1 className="text-4xl font-semibold tracking-tighter">Cookies</h1>
       <p className="mt-3 text-xl text-muted-foreground">
         What the site code does with cookies, and what it does not.

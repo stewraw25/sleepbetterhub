@@ -5,6 +5,7 @@ import { ProductCard } from '@/components/ProductCard';
 import { UsReaderNote } from '@/components/UsReaderNote';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { EvaluationNote } from '@/components/EvaluationNote';
 
 export const metadata: Metadata = pageMeta({
   title: 'Sleep Trackers and Gadgets',
@@ -28,6 +29,7 @@ export default function GadgetsCategory() {
           <Link href="/blog/sleep-trackers-what-they-mean" className="text-primary underline underline-offset-2">what sleep-tracker numbers can mean</Link>.
         </p>
         <UsReaderNote />
+        <EvaluationNote className="mt-3 max-w-prose" />
       </div>
 
       <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-5">

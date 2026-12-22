@@ -4,6 +4,7 @@ import { getProductsByCategory } from '@/lib/products';
 import { ProductCard } from '@/components/ProductCard';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { EvaluationNote } from '@/components/EvaluationNote';
 import { ListingNotesTable } from '@/components/ListingNotesTable';
 
 export const metadata: Metadata = pageMeta({
@@ -29,6 +30,7 @@ export default function EarplugsCategory() {
           Light is a different problem: <Link href="/blog/best-sleep-mask-for-side-sleepers" className="text-primary underline underline-offset-2">best sleep mask for side sleepers</Link>.
           Neck height is a third: <Link href="/blog/best-pillow-for-side-sleepers" className="text-primary underline underline-offset-2">best pillow for side sleepers</Link>.
         </p>
+        <EvaluationNote className="mt-3 max-w-prose" />
       </div>
 
       <h2 className="text-2xl font-semibold tracking-tight mb-3">Listing notes at a glance</h2>
