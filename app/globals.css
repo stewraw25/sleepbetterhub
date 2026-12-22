@@ -214,3 +214,19 @@ input:focus-visible, textarea:focus-visible {
     @apply py-12;
   }
 }
+
+/* Wave 9 (22 Dec 2026): on phones the chat button is smaller and tucked into the
+   corner. Sideways-scrolling tables get end clearance so the last column can be
+   scrolled clear of it, and the page end gets bottom clearance so the last lines
+   of an article can scroll above it. Desktop is unchanged. */
+@media (max-width: 639px) {
+  html {
+    scroll-padding-bottom: 4rem;
+  }
+  footer {
+    padding-bottom: 4rem;
+  }
+  main .overflow-x-auto > table {
+    margin-inline-end: 3.75rem;
+  }
+}
