@@ -6,7 +6,7 @@ import { DATA_CONTROLLER_NAME } from '@/lib/site';
 
 export const metadata: Metadata = pageMeta({
   title: 'Terms',
-  description: 'How SleepBetterHub works: guides and shop links, Amazon Associates tag stewraw25-21, no product tests, and no medical advice.',
+  description: 'How SleepBetterHub works: UK sleep guides, shop-link disclosures (Amazon tag closed 30 Nov 2026), no product tests, and no medical advice.',
   path: '/terms',
 });
 
@@ -31,7 +31,7 @@ export default function TermsPage() {
 
         <h2>Affiliate links</h2>
         <p>
-          Some buttons are affiliate links. Amazon buttons use the Associates tag <code>stewraw25-21</code> on Amazon UK. You should not pay more because you used them. Some buttons go to a brand site with no affiliate code, and the page says so. A purchase is a contract with Amazon or that brand, not with this site.
+          Some shop buttons still carry the legacy Amazon UK Associates tag <code>stewraw25-21</code>. That Amazon UK Associates account was closed on 30 November 2026, so those clicks may not currently earn a commission. This site does not claim that they do, and you should not pay more because you clicked through. Some buttons go to a brand site with no affiliate code, and the page says so. A purchase is a contract with Amazon or that brand, not with this site.
         </p>
 
         <h2>What the pages do not claim</h2>

@@ -53,5 +53,7 @@ export async function GET(
   // url.searchParams.set('utm_campaign', slug);
 
   // 302 temporary redirect is standard and fine for affiliates
-  return NextResponse.redirect(url.toString(), 302);
+  const res = NextResponse.redirect(url.toString(), 302);
+  res.headers.set('X-Robots-Tag', 'noindex, nofollow');
+  return res;
 }

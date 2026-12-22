@@ -77,7 +77,7 @@ export default function Home() {
         <div className="container flex flex-wrap items-center gap-x-8 gap-y-4 text-sm text-muted-foreground">
           <div className="flex items-center gap-1.5"><Shield className="h-4 w-4" /> Safety notes on every mouth-tape page</div>
           <div className="flex items-center gap-1.5"><Award className="h-4 w-4" /> Prices checked against the live listing</div>
-          <div className="flex items-center gap-1.5"><Users className="h-4 w-4" /> Amazon links use our Associates tag</div>
+          <div className="flex items-center gap-1.5"><Users className="h-4 w-4" /> Research-based UK guides, not wear tests</div>
         </div>
       </section>
 
@@ -118,7 +118,7 @@ export default function Home() {
                 Mouth tape for sleep.<br />Beards, sensitive skin, and CPAP.
               </h2>
               <p className="max-w-lg text-lg text-muted-foreground mb-6">
-                A comparison of the strips people actually ask about, with safety notes and a clear label when a shop button is not an affiliate link.
+                A comparison of the strips people actually ask about, with safety notes and clear shop-link disclosures.
               </p>
               <div className="flex gap-3">
                 <Link href="/mouth-tape" prefetch={false} className={cn(buttonVariants({ size: 'lg' }))}>
@@ -177,9 +177,9 @@ export default function Home() {
                 <Link href="/reviews/eight-sleep-pod-6" className={cn(buttonVariants({ size: 'lg' }))}>
                   Read Full Review
                 </Link>
-                <Link href="/go/eight-sleep-pod-6" target="_blank" rel={SPONSORED_REL} className={cn(buttonVariants({ size: 'lg', variant: 'outline' }))}>
+                <a href="/go/eight-sleep-pod-6" target="_blank" rel={SPONSORED_REL} className={cn(buttonVariants({ size: 'lg', variant: 'outline' }))}>
                   Shop Eight Sleep UK
-                </Link>
+                </a>
               </div>
               <p className="mt-3 text-xs text-muted-foreground">
                 Link to Eight Sleep. No affiliate code is attached yet.{' '}
@@ -195,21 +195,21 @@ export default function Home() {
               <Link href="/categories/bedding" className="text-xs text-primary hover:underline">View all →</Link>
             </div>
             <div className="grid grid-cols-3 gap-3">
-              <Link href="/go/eight-sleep-base" target="_blank" rel={SPONSORED_REL} className="rounded-lg border bg-card p-3 hover:bg-muted/40 transition text-center">
+              <a href="/go/eight-sleep-base" target="_blank" rel={SPONSORED_REL} className="rounded-lg border bg-card p-3 hover:bg-muted/40 transition text-center">
                 <div className="text-sm font-medium">Base</div>
                 <div className="text-lg font-semibold tracking-tight">£1,699</div>
                 <div className="text-[10px] text-muted-foreground">Pod bed frame</div>
-              </Link>
-              <Link href="/go/eight-sleep-blanket" target="_blank" rel={SPONSORED_REL} className="rounded-lg border bg-card p-3 hover:bg-muted/40 transition text-center">
+              </a>
+              <a href="/go/eight-sleep-blanket" target="_blank" rel={SPONSORED_REL} className="rounded-lg border bg-card p-3 hover:bg-muted/40 transition text-center">
                 <div className="text-sm font-medium">Blanket</div>
                 <div className="text-lg font-semibold tracking-tight">£799</div>
                 <div className="text-[10px] text-muted-foreground">Pod 5/6 only</div>
-              </Link>
-              <Link href="/go/eight-sleep-pillow-cover" target="_blank" rel={SPONSORED_REL} className="rounded-lg border bg-card p-3 hover:bg-muted/40 transition text-center">
+              </a>
+              <a href="/go/eight-sleep-pillow-cover" target="_blank" rel={SPONSORED_REL} className="rounded-lg border bg-card p-3 hover:bg-muted/40 transition text-center">
                 <div className="text-sm font-medium">Pillow Cover</div>
                 <div className="text-lg font-semibold tracking-tight">£999</div>
                 <div className="text-[10px] text-muted-foreground">Head cooling</div>
-              </Link>
+              </a>
             </div>
             <p className="text-xs text-muted-foreground mt-2 text-center">Brand-site links with no affiliate code yet. Accessories require a Pod system.</p>
           </div>
@@ -229,7 +229,7 @@ export default function Home() {
               { label: "Safety notes", desc: "Mouth-tape pages say who should not use it" },
               { label: "Live prices", desc: "A price on the page was read off the listing" },
               { label: "No fake clinic", desc: "We do not invent doctors or tester panels" },
-              { label: "Affiliate labels", desc: "Amazon links carry the Associates tag" },
+              { label: "Affiliate labels", desc: "Shop links labelled; Amazon tag closed 30 Nov 2026" },
             ].map((stat, i) => (
               <div key={i} className="rounded-2xl border bg-card p-6 flex gap-4">
                 <div className="mt-1 shrink-0">

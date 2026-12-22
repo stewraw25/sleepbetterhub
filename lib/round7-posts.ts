@@ -77,7 +77,7 @@ This guide sits with the [mouth-tape hub](/mouth-tape). Related: [is mouth tape 
     title: 'Sleep Headphones and Sleep Buds: A UK Guide',
     excerpt:
       'How sleep headbands, mask headphones and sleep buds differ, and three Amazon UK listings rechecked on 30 November 2026. This site has not worn them, and they are not a treatment for insomnia or tinnitus.',
-    content: `**Affiliate disclosure.** The product links below go to Amazon UK with our Associates tag. Prices were read off those listings on 30 November 2026 and will change. We have not worn these headphones. This site does not publish star ratings for them.
+    content: `**Affiliate disclosure.** The product links below go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not worn these headphones. This site does not publish star ratings for them.
 
 The picture at the top is a dim bedroom. It is not a photograph of sleep headphones.
 
@@ -140,7 +140,7 @@ This guide sits with the [sleep gadgets](/categories/gadgets) notes. Related: [w
 
 The picture at the top is a dim bedroom. It is not a photograph of a sunrise alarm.
 
-**Affiliate disclosure.** The shop links go to Amazon UK with our Associates tag. Prices were read off those listings on 19 December 2026 and will change. We have not used these clocks. This site does not publish star ratings for them.
+**Affiliate disclosure.** The shop links go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 19 December 2026 and will change. We have not used these clocks. This site does not publish star ratings for them.
 
 If you are reading this in the United States, the choosing notes still apply, but the shop buttons and prices are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over.
 
@@ -268,7 +268,7 @@ This guide sits with the [sleep gadgets](/categories/gadgets) notes. It is not m
     title: 'Weighted Blankets: A UK Guide',
     excerpt:
       'What a weighted blanket is, the safety notes on a published NHS children’s page, and two Silentnight adult listings rechecked on Amazon UK on 30 November 2026. This site has not tested them, and they are not a treatment.',
-    content: `**Affiliate disclosure.** The product links below go to Amazon UK with our Associates tag. Prices were read off those listings on 30 November 2026 and will change. We have not slept under these blankets. This site does not publish star ratings for them, and it does not repeat treatment claims that appear in some listing titles.
+    content: `**Affiliate disclosure.** The product links below go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not slept under these blankets. This site does not publish star ratings for them, and it does not repeat treatment claims that appear in some listing titles.
 
 The picture at the top is a dim bedroom. It is not a photograph of a weighted blanket.
 
@@ -330,7 +330,7 @@ This guide sits with the [bedroom environment](/guides/bedroom-environment) note
     title: 'Hot Water Bottle vs Electric Blanket: UK Running Costs',
     excerpt:
       'Running costs worked from Ofgem’s 1 October to 31 December 2026 electricity cap and, for a full kettle, Energy Saving Trust’s 0.2 kWh figure. Safety notes are from Electrical Safety First. This site has not metered a kettle or a blanket.',
-    content: `**Affiliate disclosure.** The product links below go to Amazon UK with our Associates tag. Prices were read off those listings on 30 November 2026 and will change. We have not used these products as a heat test.
+    content: `**Affiliate disclosure.** The product links below go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not used these products as a heat test.
 
 The picture at the top is a dim bedroom. It is not a photograph of a hot water bottle or an electric blanket.
 
