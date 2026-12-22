@@ -2353,6 +2353,35 @@ If you can already breathe cleanly through your nose while awake and are still c
 | Full-lip strips ([Dream Recovery](/reviews/dream-recovery), [Hostage Tape](/reviews/hostage-tape), [SayLess](/reviews/sayless), [ZzzTape](/reviews/zzztape)) | Solid fabric/adhesive strip across lips | Clear-nose adults comparing hold vs skin feel | Check UK landed cost on brand-direct USD stores; patch-test skin first |
 
 None of the listings above has been wear-tested by SleepBetterHub, and none treats obstructive sleep apnoea. See our full [mouth tape comparison hub](/mouth-tape) for side-by-side safety notes.
+
+## Match what you notice to the first check
+
+People describe mouth breathing at night in different ways, and the useful next step is not always the same. The table sorts common situations by where to start. It is a way of organising the checks already on this page, not a diagnosis, and a partner’s report is a clue rather than proof.
+
+| What you notice | Where to start | What not to do |
+| --- | --- | --- |
+| Your nose feels blocked while you are awake, or congestion keeps coming back | A pharmacist or GP, as the opening of this page says | Do not start mouth tape while the nose is blocked |
+| You wake with a dry mouth, but your nose feels clear in the daytime | Note when it happens and read [is mouth tape safe](/blog/is-mouth-tape-safe) before considering any strip | Do not assume a dry mouth has one single cause |
+| A partner hears snoring, or you wake with a sore throat | The [NHS snoring page](https://www.nhs.uk/symptoms/snoring/) and its everyday changes, including side sleeping | Do not treat snoring as a shopping problem first |
+| Snoring with pauses, gasping, choking, or daytime sleepiness | A GP, because these can be signs of sleep apnoea | Do not use tape to cover up or treat those symptoms |
+| Hay fever or allergy symptoms that block the nose at certain times of year | A pharmacist for advice on the allergy itself | Do not rely on a strip to deal with the underlying allergy |
+| The bedroom is dry or heavily heated | Comfort steps for the room, such as the 16-18°C range from The Sleep Charity | Do not treat room comfort as a cure for mouth breathing |
+
+## A one-week note before you buy anything
+
+If you are not sure which row fits, a short written note can make a GP or pharmacist conversation clearer. This is a record-keeping idea, not a treatment and not something this site has tested. For about a week, jot down:
+
+1. Whether your nose felt clear or blocked when you went to bed, and again when you woke.
+2. Whether you or a partner noticed a dry mouth or snoring in the morning.
+3. Anything that changed that night, such as a cold, hay fever, [alcohol](/blog/alcohol-and-sleep), a late meal, or a very warm room.
+4. How you felt the next day, especially any unusual sleepiness.
+5. Any medicine you take that a pharmacist might want to know about, such as a decongestant spray used for more than a few days.
+
+Take the note with you if you speak to a pharmacist or GP. If the note shows pauses in breathing, gasping or daytime sleepiness, do not wait to finish the week before asking a GP.
+
+## If your child breathes through their mouth at night
+
+This page and the listings on this site are for adults. Children are not small adults for this purpose: do not put adult mouth tape on a child, and do not buy a strip sized for adults to try on them. If a child regularly breathes through their mouth, snores, or seems very sleepy in the day, speak to a GP or health visitor rather than trying a product. The room advice for children is also different in places, and the [kids’ blackout and night lights](/blog/kids-blackout-and-night-lights) guide covers the bedroom side.
 ` ,
     category: 'Guides',
     readTime: '4 min',
@@ -2379,6 +2408,14 @@ None of the listings above has been wear-tested by SleepBetterHub, and none trea
       {
         q: 'Can children follow this guide?',
         a: 'No. The listings and the tape notes on this site are for adults. Do not use adult mouth tape on a child.',
+      },
+      {
+        q: 'Why do I wake up with a dry mouth?',
+        a: 'A dry mouth on waking can have several causes, including breathing through the mouth, a blocked nose, a dry room, alcohol or some medicines. This site cannot tell which applies to you. Note when it happens, and ask a pharmacist or GP if it keeps happening.',
+      },
+      {
+        q: 'Should I try a nasal strip before mouth tape?',
+        a: 'If your nose feels narrow or slightly blocked, the NHS snoring page lists nasal strips or dilators among everyday options where the nose is the narrow point. A strip does not go on the lips. If you cannot breathe comfortably through your nose while awake, do not use mouth tape, and speak to a pharmacist or GP if congestion keeps coming back.',
       },
     ],
   },
