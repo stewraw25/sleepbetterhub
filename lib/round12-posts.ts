@@ -75,6 +75,32 @@ The [Silentnight anti-allergy protector](/reviews/silentnight-anti-allergy-prote
 
 Buy this only if you have read the water-repellent field, the 40°C wash line, and the fact that straps do not zip around the mattress. Do not buy it because the title says it is ideal for asthma. If you have been diagnosed with a dust-mite allergy, use the hospital leaflet and your clinic, not a shop bullet.
 
+### Match why you are shopping to what to check
+
+| Why you are looking for a protector | What to check first | Where it is covered |
+| --- | --- | --- |
+| Spills or sweat on the mattress | The water-resistance field on the listing, not only the word in the title | The waterproof section above |
+| Washing the mattress less often | That the cover is machine washable, and its wash temperature | Which?’s bedding-wash advice above |
+| A diagnosed dust-mite allergy | Whether the cover zips around and fully encloses the mattress, and whether it has been tested | The Cambridge University Hospitals leaflet above |
+| A mattress that feels wrong | A protector does not change the feel; a topper is the padded layer | [Best mattress topper UK](/blog/best-mattress-topper-uk) |
+| A topper already on the bed | The skirt depth against the mattress plus the topper | The fitted-skirt and Supersoft notes above |
+| Sleeping hot | The room and the duvet tog before adding a quilted padded layer | [Hot sleepers](/blog/hot-sleepers-temperature-solutions) |
+
+## Before you order: a mattress protector checklist
+
+These checks come from the listing details and published advice already on this page. They add no new prices.
+
+- Decide the job first: a washable cover under the sheet, which is what Which? describes, or a padded layer that changes the feel, which is a [topper](/blog/best-mattress-topper-uk).
+- If you need waterproof, read the water-resistance field, not only the title. On 12 December 2026 the fitted-skirt listing’s field said Waterproof, the Supersoft title said waterproof while its special-feature field said Water-Resistant, and the anti-allergy field said Water Repellent.
+- Check the size and pack count in the title. The fitted-skirt listing’s pack menu also lists 2, 3 and 4 packs.
+- Check how it stays on: a fitted skirt or corner straps. The anti-allergy listing is available with either, and its title for this ASIN says straps.
+- If you use a topper, check the skirt depth against the mattress plus the topper. The fitted-skirt listing says a 30cm skirt, and the Supersoft description says the skirt fits mattresses up to 30cm deep.
+- Read the seller line before you pay, because the pages print that items can be dispatched from and sold by different sellers.
+- Check the wash temperature on the care label. The anti-allergy listing says machine wash at 40°C; the other two say machine wash without a temperature.
+- If a diagnosed dust-mite allergy is the reason, follow the hospital leaflet and your clinic. None of these three is described as a zip-around encasement.
+
+Once the cover is on, the mattress underneath still matters: a sagging mattress is covered in the [mattresses category](/categories/mattresses), and how warm the bed is in [what tog duvet do I need](/blog/what-tog-duvet).
+
 ## A simple way to choose
 
 1. If you want a cover under the sheet so you wash the mattress less often, that is the job Which? describes. Follow the care label. Which? says about every two to three months, usually somewhere between 40°C and 60°C, and dry it fully.
@@ -116,6 +142,10 @@ The notes sit on the [mattresses page](/categories/mattresses). This page is not
       {
         q: 'What is the best mattress protector for hot sleepers?',
         a: 'This site has not slept on these protectors and did not open a listing sold as a cooling protector. A quilted hollowfibre layer is more padding. If the room runs hot, start with the bedroom temperature and the duvet tog, then the hot sleepers guide. A protector does not set the room temperature.',
+      },
+      {
+        q: 'How often should I wash a mattress protector?',
+        a: 'Which? says to wash a mattress protector about once every two to three months and to follow the care label. It says most protectors are machine-washable between 40°C and 60°C, then tumble-dried on low or air-dried until completely dry. The Silentnight anti-allergy listing says 40°C.',
       },
     ],
   },

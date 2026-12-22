@@ -1947,6 +1947,29 @@ The mattress under the pillow changes how far the shoulder sinks. A topper is th
 
 A stack of soft hotel pillows feels fine for a night and then collapses. If you wake with a stiff neck, check height first, then whether the fill has gone flat. The mattress underneath changes the gap too. A thick soft mattress lets the shoulder sink, so you need less pillow. That is covered on the [mattresses page](/categories/mattresses), including the Tempur notes. Heat is a different problem: the [hot sleepers guide](/blog/hot-sleepers-temperature-solutions) is the place for room temperature, and [what tog duvet do I need](/blog/what-tog-duvet) is the place for the duvet. The Ultragel pillow is only one small piece of that.
 
+## Match the photo to the next step
+
+The photo test above gives one of a few results. This table says what each result points to, using the leaflet advice and listing notes already on this page.
+
+| What the photo from behind shows | What it points to | Next step |
+| --- | --- | --- |
+| Your head drops towards the mattress | The pillow is too thin for your shoulder | Add height with a towel inside the case for a few nights, as East Lancashire’s leaflet suggests, before buying |
+| Your neck bends up towards the ceiling | The pillow is too thick | Remove filling if the pillow is adjustable, or try a lower pillow |
+| Your ear, shoulder and hip sit on a roughly level line | The height is about right | Check whether the fill stays up overnight before changing anything |
+| Your lower arm is tucked under the pillow | The arm is acting as a prop | Gloucestershire’s leaflet says that arm should rest in front of the chest; a stable pillow of the right height can make the arm unnecessary |
+| The pillow looks right at night but is flat in the morning | The fill collapses | Look at a pillow whose maker says it holds its shape, such as the Ultragel, and check the photo again after a week |
+| You cannot tell which height you need | You are between sizes | An adjustable pillow lets you add or remove fill; start with more fill, then take some out |
+
+### Checklist before you order a side-sleeper pillow
+
+- Do the photo test on the pillow you already own.
+- Try adding or removing a towel for a few nights before spending anything.
+- If you choose the adjustable Silentnight, remember the shop button opens the 2-pack.
+- If you choose the Ultragel, note that the title says firm support while the firmness field says Medium, and that it cannot be unzipped to change the height.
+- If you choose the Slumberdown 2-pack, confirm the size, because the title says 38 × 64 cm and the description says L74 × W48 cm.
+- Check the return terms before opening any hygiene seal.
+- Keep the old pillow until the new one has lasted a week.
+
 ## A sensible order
 
 1. Do the photo test on the pillow you have.
@@ -1986,6 +2009,10 @@ This page is not medical advice.`,
       {
         q: 'I sleep with my arm under the pillow. Which pillow fixes that?',
         a: 'No pillow “fixes” the habit, but a higher, stable pillow can make the arm unnecessary. Gloucestershire’s neck-pain leaflet says the arm you lie on should rest in front of the chest, not underneath you. Use the adjustable fill until your head is level without the arm as a prop.',
+      },
+      {
+        q: 'Can I make my current pillow higher instead of buying a new one?',
+        a: 'East Lancashire Hospitals says a rolled towel inside the pillowcase can fill the hollow between the head and shoulders if the pillow is flat. Try that for a few nights and repeat the photo test before buying.',
       },
     ],
   },

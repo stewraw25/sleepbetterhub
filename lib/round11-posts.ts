@@ -81,6 +81,33 @@ The [TEMPUR EASE](/reviews/tempur-pedic-adapt) (ASIN B0DYL16MFF, model 83200459)
 
 That is the dear one, and it is a topper, not the TEMPUR Adapt mattress. At this price, Which?’s point about comparing a topper with the cost of a mattress is worth reading before you pay.
 
+### Match the problem to the next step
+
+| What is wrong with the bed | What the published advice or listing says | Next step |
+| --- | --- | --- |
+| The mattress has sagged or softened a lot | Which? says a topper may not make much difference and a new mattress is probably better | See the [mattresses category](/categories/mattresses) |
+| The surface feels too firm at the shoulder or hip on your side | The Sleep Charity names pressure on hips and shoulders from a mattress that is too firm; the 5cm bullet names back or side | Check the 5cm listing’s own wording |
+| You mostly sleep on your front or back and want a thin layer | The 2.5cm bullet says that depth is ideal for people who mostly sleep on their front or back | Check the title still says 2.5cm |
+| You want the thickest option | The 7cm title and one bullet that still says 5cm disagree | Read the title, bullet and description before paying |
+| You sleep hot | Which? says memory foam can feel warmer as you lie on it | Sort the room and the [duvet tog](/blog/what-tog-duvet) first |
+| Back pain is the reason | The NHS back-pain page does not list a topper | Follow the NHS advice; see a GP if pain lasts |
+
+## Before you order: a mattress topper checklist
+
+These checks come from the listing details and published advice already on this page. They add no new prices.
+
+- Press the middle of your mattress. If it has already sagged, Which? says a topper may not make much difference, and the TEMPUR bullet says the surface should already be in good condition.
+- Match the depth to how you sleep, using the listing’s own words. The 2.5cm bullet names front or back; the 5cm bullet names back or side.
+- If you are looking at the 7cm title, read the bullet that still says 5cm, and check the item-type name and description, which say 7cm.
+- Check the size in the title says Double if that is what you need, and look at the style menu, which lists Deep, Extra Deep and, on the 5cm, Standard.
+- Read the seller line before you pay. Each page’s buy box was Branded_Bedding on 5 December 2026, and each page said items are dispatched from and sold by different sellers.
+- Check whether the topper has straps. The 5cm bullets say elasticated straps; the 2.5cm bullets do not mention them.
+- Check the wash instructions. The 2.5cm description says 40°C; the 5cm and 7cm pages we read gave no temperature; the TEMPUR page says both 60°C and 40°C.
+- Plan to protect the topper with a washable cover if spills are likely, because Which? says toppers will probably not be waterproof. See [best mattress protector UK](/blog/best-mattress-protector-uk).
+- If you sleep hot, remember Which?’s line that memory foam can feel warmer, and sort the room and the [duvet tog](/blog/what-tog-duvet) first.
+
+If you sleep on your side, check the pillow as well, because a topper does not set the height of your neck. See [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers).
+
 ## A simple way to choose
 
 1. Press the middle of the mattress you have. If it has already sagged, Which? says a topper may not help much. The TEMPUR bullet says the surface should already be in good condition.
@@ -123,6 +150,10 @@ The notes sit on the [mattresses page](/categories/mattresses). This page is not
       {
         q: 'Is a mattress topper the same as a mattress protector?',
         a: 'No. Which? says a protector is a thin washable layer that shields the mattress and does not change how firm the bed feels. A topper is the layer that can change the feel. Toppers are probably not waterproof. Protector listings, including which field says waterproof, are on the mattress protector guide.',
+      },
+      {
+        q: 'Should I put a mattress protector over a topper?',
+        a: 'Which? says toppers give some protection from stains and wear but will probably not be waterproof. A washable protector over the topper keeps spills off it. Check the protector skirt is deep enough for the mattress plus the topper.',
       },
     ],
   },

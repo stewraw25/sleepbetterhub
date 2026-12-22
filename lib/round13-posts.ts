@@ -66,6 +66,31 @@ Morning light is the part that is hardest in a UK January, because sunrise is la
 
 Weekend lie-ins can undo some of the progress. The Sleep Charity suggests keeping weekend wake-up times within an hour of weekdays.
 
+## Match what you notice in January to the first step
+
+The Sleep Charity lists the January signs that follow a shifted body clock: difficulty waking, feeling tired but “wired” at bedtime, broken sleep and more reliance on caffeine. This table pairs each sign with the tip on the same page that fits it. It is a way to choose where to start, not a diagnosis.
+
+| What you notice in January | Where to start, from The Sleep Charity’s tips | Guide on this site |
+| --- | --- | --- |
+| The alarm goes off and you struggle to get up | Move bedtime and wake-up time earlier by 15 to 30 minutes every few days, not all at once | [A simple UK bedtime routine](/blog/bedtime-routine-uk) |
+| Tired in the evening but “wired” once you are in bed | Wind down for the last hour: dim the lights, cut back on screens and do something calming | [Sleep and screens](/blog/sleep-and-screens) |
+| Broken or poor-quality sleep | Look at alcohol, which can disrupt sleep quality even if it makes you sleepy at first | [Alcohol and sleep](/blog/alcohol-and-sleep) |
+| Needing more caffeine to get through the day | Limit caffeine after early afternoon | [Caffeine and sleep](/blog/caffeine-and-sleep) |
+| Dark mornings making it hard to feel awake | Get natural daylight soon after waking: open the curtains or step outside | [Sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk) |
+| A good week undone by a weekend lie-in | Keep weekend wake-up times within an hour of weekdays | [Sleep habits that stick](/blog/building-sleep-habits-that-stick) |
+
+### A checklist for the first week back
+
+- Write down the wake-up time you need on your first working or school day.
+- Move the alarm earlier by 15 to 30 minutes, then again a few days later.
+- Open the curtains, or step outside, soon after getting up.
+- Keep weekend wake-up times within an hour of weekdays.
+- Limit caffeine after early afternoon.
+- Dim the lights and put screens away for the last hour before bed.
+- Speak to a GP if poor sleep lasts for weeks or starts to affect daily life.
+
+Working nights change the picture, because daylight and darkness work the other way round. See [daytime sleep for shift workers](/blog/shift-worker-daytime-sleep). If you lie awake worrying about sleep itself, [sleep anxiety routines](/blog/sleep-anxiety-remedies) covers that separately.
+
 ## Looking ahead to the March clock change
 
 The next UK clock change is on Sunday 28 March 2027, when the clocks go forward one hour, according to [GOV.UK](https://www.gov.uk/when-do-the-clocks-change). If you are still settling a routine, the later [clocks go forward sleep guide](/blog/clocks-go-forward-sleep-2027) explains how to prepare for that hour.
@@ -101,6 +126,10 @@ The picture of a healthy routine is repeated across the site; [how to build slee
       {
         q: 'Can I catch up with a lie-in at the weekend?',
         a: 'The Sleep Charity suggests keeping wake-up times within an hour of the weekday routine, even at weekends, to avoid social jet lag.',
+      },
+      {
+        q: 'What should I change first if January mornings feel impossible?',
+        a: 'Start with the wake-up time. The Sleep Charity suggests moving bedtime and wake-up time earlier by 15 to 30 minutes every few days, getting natural daylight soon after waking, and keeping weekend wake-up times within an hour of weekdays.',
       },
     ],
   },
@@ -161,6 +190,28 @@ The lighter evenings are the upside of the change. The darker mornings in the fi
 
 Children can find the lost hour hard too, because their bedtime on the clock stays the same while their body clock lags. The gradual approach above can be used for children as well, with the same small steps over several days. For children’s rooms, see [kids’ bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights). For teenagers, see [sleep for teenagers](/blog/teen-sleep).
 
+## After the change: the first week of British Summer Time
+
+The plan above stops on Sunday 28 March. The days after matter too, because GOV.UK says British Summer Time brings more daylight in the evenings and less in the mornings. Bupa’s advice to spend time outside in daylight and to keep the same routine on weekdays and weekends still applies once the clocks have moved.
+
+| What you notice after 28 March | What to try, based on Bupa’s advice | Guide on this site |
+| --- | --- | --- |
+| Still sleepy when the alarm goes on Monday | Get up at your usual clock time and get outside in daylight during the day | [Sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk) |
+| Not sleepy at the new, earlier bedtime | Keep the routine steady and try relaxation such as deep breathing if winding down is hard | [How to fall asleep faster](/blog/how-to-fall-asleep-fast-naturally) |
+| Light evenings keeping the bedroom bright | Limit unwanted light in the bedroom, as Bupa suggests | [Blackout curtains and blinds](/blog/blackout-curtains-uk) |
+| A late weekend undoing the week | Keep the same sleep routine on weekdays and weekends | [Sleep habits that stick](/blog/building-sleep-habits-that-stick) |
+| Leaning on coffee or a nightcap | Avoid caffeine at least six hours before bed and limit alcohol | [Caffeine and sleep](/blog/caffeine-and-sleep) |
+
+### Checklist for the weekend of 27 and 28 March 2027
+
+- On Saturday evening, check any clock that does not change itself, such as an oven, a car clock or an older alarm clock.
+- Keep devices out of the last 30 minutes before sleep, as Bupa suggests.
+- On Sunday, get up at your usual clock time if you can.
+- Spend time outside in daylight on Sunday and the days after.
+- Keep the bedroom dark in the lighter evenings.
+- Keep the following weekend’s wake-up times close to weekdays.
+- If sleep trouble carries on and affects daily life, speak to a GP.
+
 ## What will not fix it
 
 A sleep mask, blackout curtains or earplugs can make the room darker or quieter, but they do not move the body clock. See [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk) if light in the evening is the problem. This site has not tested any product for adjusting to the clock change.
@@ -196,6 +247,10 @@ Bupa says that if you are struggling with your sleep and it is affecting your me
       {
         q: 'Why do I feel so tired after the clock change?',
         a: 'Bupa explains that circadian rhythms rely on the natural light-to-dark cycle, and that the clock change alters the hours of natural light exposure. It says some research links the spring change to sleep loss and sleep debt.',
+      },
+      {
+        q: 'What should I do in the days after the clocks go forward?',
+        a: 'Bupa suggests spending time outside in daylight and keeping the same sleep routine on weekdays and weekends. GOV.UK says British Summer Time brings lighter evenings, so keeping the bedroom dark in the evening can help.',
       },
     ],
   },
@@ -249,6 +304,29 @@ The mattress matters as well. If the mattress is too firm or too soft, see [best
 | Medium mattress | Low-to-medium loft | Neck keeps its natural gentle curve | Adjustable-fill pillows let you remove handfuls of fibre |
 | Soft / pillow-top mattress (shoulders sink) | Lower loft | Head stays in line with upper spine | Check washability and return terms before breaking hygiene seals |
 
+## Match what you notice on your back to the next step
+
+This table turns the checks above into a short decision list. It uses the leaflet advice already quoted on this page and adds no measurements.
+
+| What you notice lying on your back | What it may suggest | What to try first |
+| --- | --- | --- |
+| Your chin is pushed towards your chest | The pillow is too high for you | Try a lower pillow, or remove some filling if the pillow is adjustable |
+| Your head tips back and your chin points up | The pillow is too flat | Add support under the neck, for example by moulding the filling as Cambridge’s leaflet suggests |
+| Your head tilts to one side | The head is not kept in the middle | Use one pillow, as Cambridge advises, and shape it so the head stays central |
+| A gap under your neck that nothing fills | The curve of the neck is not supported | Mould the filling into the dip, or add a rolled towel as extra neck support |
+| The pillow is flat by the morning | The filling has worn | Press it in the evening: if it stays crushed, the filling has worn and reshaping will not last |
+| You wake on your side with a stiff neck | The height that suits your back may be too low for your side | Read the [side sleeper pillow guide](/blog/best-pillow-for-side-sleepers) and consider an adjustable pillow |
+
+### Checklist before you keep or replace a pillow
+
+- Lie on your back for a minute and check that your chin is neither pushed down nor pointing up.
+- Ask someone to look from the side, or take a photo, to see whether your head looks level with your body.
+- Check that the neck is supported where it dips.
+- Press the pillow: if it stays crushed, the filling has worn.
+- If you use two pillows and your head is pushed forward, try one.
+- Note whether you end the night on your side, because that changes the height you need.
+- If neck pain is severe, or comes with altered vision, headaches, or weakness in the arms or hands, contact NHS 111, as Gloucestershire’s leaflet says.
+
 ## Stomach sleeping
 
 Gloucestershire Hospitals says to try not to sleep face down, because it puts added strain on certain neck muscles. If you sleep on your front, turning onto your back or side is the position those leaflets prefer.
@@ -282,6 +360,10 @@ If neck pain is severe, or you have altered vision, headaches, or weakness in th
       {
         q: 'Can I use the same pillow if I move between my back and side?',
         a: 'Possibly, but the height that suits your back may be too low for your side. An adjustable pillow lets you change the filling. The side sleeper pillow guide on this site explains the side position.',
+      },
+      {
+        q: 'How can I tell if my pillow is worn out?',
+        a: 'Press the middle of the pillow. If it stays crushed, the filling has worn and it will not keep your head level. This is a simple check, not a test this site ran.',
       },
     ],
   },
