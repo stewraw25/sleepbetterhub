@@ -61,6 +61,7 @@ export default function Home() {
                   src="/images/hero-bedroom.jpg" 
                   alt="A calm bedroom" 
                   fill
+                  priority
                   className="rounded-3xl object-cover shadow-2xl" 
                   sizes="40vw"
                   quality={70}
