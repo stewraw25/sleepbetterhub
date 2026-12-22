@@ -135,6 +135,9 @@ export const buyerNotes: Record<string, BuyerNotes> = {
       'Sizing is the main buying decision. The shop button opens the small 3-pack on Amazon UK, which was £19.99 and in stock on 30 November 2026. If small feels wrong, Rhinomed also sells a starter pack with more than one size, so check which pack the listing shows before you pay.',
       'Mute is reusable for months, according to the listing notes on this site, so it needs regular cleaning: rinse it after each use and do not share it. Rhinomed says its trials measured about 38% more nasal airflow. That figure is the manufacturer’s, not a measurement we made.',
       'Compared with [Breathe Right Clear](/reviews/breathe-right-clear) at £8.98 for 20 single-use strips, Mute costs more up front but is not thrown away each morning. Which is cheaper over time depends on how often you use either, and this site has not tested how long a Mute lasts in practice.',
+      'Fit is worth thinking about before size. Because the stents sit inside the nostrils, anyone with a sore nose, recent nasal surgery, frequent nosebleeds or a known structural blockage should ask a GP or pharmacist first. If you find the feel of something inside the nose uncomfortable, an external strip such as Breathe Right Clear avoids that, although it puts adhesive on the skin instead.',
+      'Cleaning is part of owning a reusable dilator. The care steps on this page say to rinse it after each use and not to share it, so plan to keep it somewhere clean and dry between nights rather than loose in a bag. If you travel, a small case keeps it separate from other toiletries. Check the listing or packaging for any stated replacement interval, because this site has not tested how long a Mute lasts in use.',
+      'Mute is sometimes considered by people who snore because the nose feels narrow, and by people who want nasal support without a strip on the face. The NHS snoring page lists nasal strips or dilators among everyday options where the nose is the narrow point, and this site’s [comparison of mouth tape and nasal strips](/blog/mouth-tape-vs-nasal-strips-for-snoring) sets out the two as listings. A dilator does not diagnose or treat sleep apnoea: loud snoring with gasping, breathing pauses or daytime sleepiness needs a GP assessment.',
     ],
     checksHeading: 'Before you order Mute',
     checks: [
@@ -142,6 +145,24 @@ export const buyerNotes: Record<string, BuyerNotes> = {
       'Insert gently into each nostril until secure but comfortable.',
       'Rinse after each use and keep it for one person only.',
       'If you have nasal pain, frequent nosebleeds, or a structural blockage, ask a GP or pharmacist before using an internal dilator.',
+      'Confirm the current price and seller on the Amazon UK listing, and check the returns line before ordering.',
+    ],
+  },
+  zzztape: {
+    heading: 'ZzzTape: ordering a brand-direct strip from the UK',
+    paragraphs: [
+      'ZzzTape is the only mouth-tape listing on this site with no Amazon UK page found, so the buying checks are mostly about the order itself. The button goes to zzztape.com with no affiliate code, and this site has no dated checkout price in pounds on file. Before paying, note the price shown at checkout, the delivery charge to a UK address, any import charges the checkout adds, and the delivery estimate.',
+      'The design is the second check. This page uses a shared placeholder photo that may show a different brand, so rely on the pictures and description on ZzzTape’s own site. Confirm the strip width, whether the strip is a solid seal or has a vent, how many strips are in a pack, and whether the adhesive is described as acrylic or silicone-based. Those details decide whether it suits you better than an open-centre frame such as [MyoTape](/reviews/mytape) or a vented strip.',
+      'Returns are harder to judge for a brand-direct order than for an Amazon UK listing, because the returns address and who pays return postage may be outside the UK. Read the returns and refund terms on zzztape.com before ordering, and keep the order confirmation. If you would rather have UK-dispatched stock and Amazon UK returns, the [mouth tape hub](/mouth-tape) lists the strips sold on Amazon UK with dated prices.',
+      'Also check whether the terms treat opened strips differently from unopened ones. None of this changes the safety basics: do not seal your lips if your nose is blocked, do not use tape if you cannot remove it yourself, and speak to a GP about heavy snoring, gasping or breathing pauses. The [mouth taping benefits and risks](/blog/mouth-taping-benefits-risks) guide explains how to weigh claims before buying any strip.',
+    ],
+    checksHeading: 'Before you order ZzzTape',
+    checks: [
+      'Note the checkout price, UK delivery charge, any import charges and the delivery estimate on zzztape.com.',
+      'Confirm the strip width, cut (solid or vented), pack count and adhesive type from the brand’s own pictures and description.',
+      'Read the returns terms, including where returns go and who pays return postage.',
+      'Compare with UK-dispatched strips on the mouth tape hub if local returns matter to you.',
+      'Patch-test the adhesive on daytime skin first, and do not use any strip if your nose is blocked.',
     ],
   },
   'silentnight-adjustable-pillow': {

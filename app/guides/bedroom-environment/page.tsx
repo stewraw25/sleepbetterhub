@@ -58,6 +58,7 @@ const groups = [
     links: [
       { href: '/categories', label: 'All sleep product categories' },
       { href: '/categories/mattresses', label: 'Mattresses, toppers, protectors, pillows and duvets' },
+      { href: '/categories/sleep-masks', label: 'Sleep masks: shapes, materials and care' },
     ],
   },
 ];
