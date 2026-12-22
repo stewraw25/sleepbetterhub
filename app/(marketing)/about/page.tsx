@@ -38,6 +38,7 @@ export default function AboutPage() {
           <Link href="/how-we-research">how we research</Link> page. The rules for corrections, and
           what we will not claim, are in the <Link href="/editorial-policy">editorial policy</Link>.
         </p>
+        <p>Product notes are grouped by topic on the <Link href="/categories">categories page</Link>, which explains what each section covers.</p>
         <p>In short, a listing note is written like this:</p>
         <ul>
           <li>We open the shop page, usually an Amazon UK product page or a brand site, and write down the date.</li>

@@ -34,6 +34,35 @@ export default function SleepMasksCategory() {
         <EvaluationNote className="mt-3 max-w-prose" />
       </div>
 
+      <section className="mb-8 max-w-prose space-y-3 text-sm">
+        <h2 className="text-2xl font-semibold tracking-tight">How the three mask listings differ</h2>
+        <p>
+          The listings on this page describe three different shapes and price points, and they do not all describe themselves consistently. These notes repeat what each Amazon UK page said on 30 November 2026. They are research, not a wear test.
+        </p>
+        <ul className="list-disc pl-5 space-y-2">
+          <li>
+            <Link href="/reviews/manta-pro-sleep-mask" className="text-primary underline underline-offset-2">Manta Pro</Link> (£55.20) is titled for side sleepers. Manta says its C-shaped cups sit flat against the temple so nothing sits between your head and the pillow. The material field says polyester, and the care field says machine wash.
+          </li>
+          <li>
+            <Link href="/reviews/myhalos-3d-sleep-mask" className="text-primary underline underline-offset-2">MyHalos 3D</Link> (£9.99) was number 1 in Amazon UK Sleep Masks that day. Its bullets describe 3D cups and no pressure on the eyes, but the short title says cotton while the material field says memory foam. Care is hand wash only, and the bullets mention a 1-year warranty.
+          </li>
+          <li>
+            <Link href="/reviews/umisleep-side-sleeper-mask" className="text-primary underline underline-offset-2">Umisleep</Link> (£5.12) has a title written for side sleepers and a curved shape the first bullet says avoids pressure on the face. The materials line lists both memory foam and a nylon-spandex blend, and the closure is hook and loop.
+          </li>
+        </ul>
+        <h2 className="text-2xl font-semibold tracking-tight pt-2">Checks before you buy a sleep mask</h2>
+        <ul className="list-disc pl-5 space-y-2">
+          <li>Darken the room first. NHS Every Mind Matters lists an eye mask only after curtains are closed, the phone is silent and clocks are out of view.</li>
+          <li>If you sleep on your side, lie on your side with the mask on and notice whether a cup presses the temple or light leaks in beside the nose.</li>
+          <li>Read the material field as well as the title, especially if you react to certain fabrics.</li>
+          <li>Check the care line, because hand-wash-only and machine-wash masks need different routines.</li>
+          <li>Do not use a mask if you cannot take it off yourself, and do not put an adult mask on a baby.</li>
+        </ul>
+        <p>
+          Related problems have their own guides: <Link href="/blog/sleep-masks-and-migraines" className="text-primary underline underline-offset-2">sleep masks and migraines</Link>, <Link href="/blog/sleep-masks-for-lash-extensions" className="text-primary underline underline-offset-2">lash extensions</Link>, <Link href="/blog/weighted-sleep-mask" className="text-primary underline underline-offset-2">weighted masks</Link>, and <Link href="/blog/cooling-sleep-mask" className="text-primary underline underline-offset-2">cooling masks</Link>. If you are shopping for a child, read the age and supervision lines on each listing first.
+        </p>
+      </section>
+
       <h2 className="text-2xl font-semibold tracking-tight mb-3">Listing notes at a glance</h2>
       <ListingNotesTable id="sleep-masks" className="mt-0 mb-8" />
       <p className="mb-6 text-sm text-muted-foreground max-w-prose">

@@ -37,6 +37,8 @@ export default function SupplementsCategory() {
       </div>
       <p className="mt-4 text-sm">
         <Link href="/blog/sleep-supplements-stack-2026" className="text-primary underline underline-offset-2">Notes on magnesium, L-theanine, and apigenin as they are sold</Link>
+        {" · "}
+        <Link href="/reviews/magnesium-glycinate-sleep" className="text-primary underline underline-offset-2">EVO magnesium glycinate listing notes</Link>
       </p>
       <div className="prose text-sm text-muted-foreground mt-8 max-w-prose">
         <p>A sensible order to read about first: light, temperature, alcohol, and nasal breathing. A capsule is not a treatment, and this site has not tested these products.</p>

@@ -12,6 +12,7 @@ import { SafetyAlert } from '@/components/SafetyAlert';
 import { SupplementCaution } from '@/components/SupplementCaution';
 import { getProductBySlug, allProducts, categoryLabels } from '@/lib/products';
 import { reviewPriceNote, reviewAudience } from '@/lib/review-notes';
+import { buyerNotes } from '@/lib/buyer-notes';
 import { getInternalAffiliateLink, productShopLabel, SPONSORED_REL } from '@/lib/affiliates';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
@@ -19,6 +20,26 @@ import { UsReaderNote, US_READER_NOTE_SLUGS } from '@/components/UsReaderNote';
 import { EvaluationNote } from '@/components/EvaluationNote';
 import { JsonLd } from '@/components/JsonLd';
 import { faqJsonLd } from '@/lib/schema';
+
+/** Renders [label](/path) links inside buyer-note paragraphs. */
+function renderNoteInline(text: string): React.ReactNode[] {
+  const parts: React.ReactNode[] = [];
+  const re = /\[([^\]]+)\]\((\/[^)\s]*)\)/g;
+  let last = 0;
+  let m: RegExpExecArray | null;
+  let i = 0;
+  while ((m = re.exec(text)) !== null) {
+    if (m.index > last) parts.push(text.slice(last, m.index));
+    parts.push(
+      <Link key={'bn-' + i++} href={m[2]} className="text-primary underline underline-offset-2">
+        {m[1]}
+      </Link>,
+    );
+    last = m.index + m[0].length;
+  }
+  if (last < text.length) parts.push(text.slice(last));
+  return parts;
+}
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -195,6 +216,28 @@ export default async function ProductReviewPage({ params }: Props) {
                 <p>
                   This cover only works with an Eight Sleep Pod. For an ordinary pillow, read <Link href="/blog/best-pillow-for-side-sleepers" className="text-primary underline underline-offset-2">best pillow for side sleepers</Link>.
                 </p>
+              )}
+
+              {buyerNotes[product.slug] && (
+                <section className="my-8">
+                  <h2>{buyerNotes[product.slug].heading}</h2>
+                  {buyerNotes[product.slug].paragraphs.map((para) => (
+                    <p key={para}>{renderNoteInline(para)}</p>
+                  ))}
+                  {buyerNotes[product.slug].checks && (
+                    <>
+                      <h3>{buyerNotes[product.slug].checksHeading ?? 'Before you buy'}</h3>
+                      <ul>
+                        {buyerNotes[product.slug].checks!.map((c) => (
+                          <li key={c}>{c}</li>
+                        ))}
+                      </ul>
+                    </>
+                  )}
+                  <p className="text-sm text-muted-foreground">
+                    These notes restate the listing details recorded on this page and general UK buying checks. They are research, not a wear test.
+                  </p>
+                </section>
               )}
 
               {product.directAnswers && product.directAnswers.length > 0 && product.directAnswers.map((item) => (

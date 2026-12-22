@@ -25,7 +25,7 @@ export default function NasalCategory() {
         <p className="text-muted-foreground mt-2 max-w-prose">Drug-free ways to improve nasal airflow. Useful when you cannot breathe comfortably through your nose yet, and a complement to mouth tape rather than a substitute for it.</p>
         <p className="mt-3 text-sm max-w-prose">
           <Link href="/blog/mouth-tape-vs-nasal-strips-for-snoring" className="text-primary underline underline-offset-2">Mouth tape vs nasal strips for snoring</Link>
-          {' '}explains which one to buy first.
+          {' '}explains which one to buy first. If adhesive strips irritate your skin, the <Link href="/reviews/nasal-dilator-pro" className="text-primary underline underline-offset-2">Mute nasal dilator notes</Link> cover the reusable internal option and its sizes.
         </p>
         <EvaluationNote className="mt-3 max-w-prose" />
       </div>

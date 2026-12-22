@@ -91,6 +91,19 @@ Those figures are different: 6 hours on two NHS pages, “up to 7 hours” for h
 
 The sleep problems page says alcohol can make you feel sleepy at first, but it can lead to poor sleep later in the night. The tiredness page says that although a couple of glasses of wine in the evening can help you fall asleep, you sleep less deeply after drinking alcohol, and the next day you’ll be tired, even if you sleep a full 8 hours. Neither page is a reason to use a drink as a sleep aid. This site does not recommend alcohol to fall asleep.
 
+## Where caffeine hides, and how to test your own cut-off
+
+Because the NHS pages do not agree on one cut-off, the useful step is to work out what you actually drink and when. The NHS tiredness page lists coffee, tea, fizzy drinks, energy drinks, and some painkillers and herbal remedies as sources of caffeine. Check labels on cola, energy drinks, pre-workout products and cold remedies if you take them in the evening.
+
+A simple two-week check, which is a self-observation and not a medical test:
+
+1. Write down every caffeinated drink or tablet and the time you had it.
+2. Note roughly when you fell asleep and whether you woke in the night.
+3. For the second week, move your last caffeine earlier in the day, inside the range the NHS pages describe, and keep the same notes.
+4. Compare the two weeks. If nothing changes, caffeine may not be your main issue, and the [sleep hygiene checklist](/blog/sleep-hygiene-2026) covers the other basics.
+
+Cutting down gradually is the approach The Sleep Charity recommends, as reported on the NHS tiredness page, because stopping suddenly can lead to insomnia and headaches. Decaf tea or coffee, or the warm milky drink or herbal tea suggested on Every Mind Matters, can replace an evening cup without changing the routine itself. If you take medicines that contain caffeine, ask a pharmacist before changing how you use them.
+
 ## What this is not
 
 This is not a treatment for insomnia, and it is not a caffeine “detox” plan. If sleep problems last, or you are worried about medicines that contain caffeine, speak to a GP or a pharmacist. Ordinary starting points already on this site are [how much sleep do I need](/blog/how-much-sleep-do-i-need), [a simple UK bedtime routine](/blog/bedtime-routine-uk), and the [sleep hygiene checklist](/blog/sleep-hygiene-2026). Alcohol has its own attributed note: [alcohol and sleep](/blog/alcohol-and-sleep).
