@@ -3,7 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { getPublishedPosts, getPostBySlug } from '@/lib/blog';
 import { Newsletter } from '@/components/Newsletter';
-import { BlogBody } from '@/components/BlogBody';
+import { BlogBody, renderInline } from '@/components/BlogBody';
 import { JsonLd } from '@/components/JsonLd';
 import { pageMeta } from '@/lib/seo';
 import { articleJsonLd, faqJsonLd } from '@/lib/schema';
@@ -105,7 +105,7 @@ export default async function BlogPost({ params }: Props) {
             {post.faqs.map((faq) => (
               <div key={faq.q}>
                 <h3 className="font-semibold">{faq.q}</h3>
-                <p className="mt-1 text-muted-foreground">{faq.a}</p>
+                <p className="mt-1 text-muted-foreground">{renderInline(faq.a)}</p>
               </div>
             ))}
           </div>

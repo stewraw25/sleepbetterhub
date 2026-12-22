@@ -70,14 +70,21 @@ export function articleJsonLd(post: BlogPost) {
   };
 }
 
+/** FAQ answers are stored as markdown-ish text; structured data should carry the plain wording only. */
+function plainText(text: string) {
+  return text
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/\*\*([^*]+)\*\*/g, '$1');
+}
+
 export function faqJsonLd(faqs: { q: string; a: string }[]) {
   return {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     mainEntity: faqs.map((faq) => ({
       '@type': 'Question',
-      name: faq.q,
-      acceptedAnswer: { '@type': 'Answer', text: faq.a },
+      name: plainText(faq.q),
+      acceptedAnswer: { '@type': 'Answer', text: plainText(faq.a) },
     })),
   };
 }

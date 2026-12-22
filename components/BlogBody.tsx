@@ -5,8 +5,8 @@ import { ListingNotesTable } from '@/components/ListingNotesTable';
 import type { ListingTableId } from '@/lib/listing-tables';
 import { listingTables } from '@/lib/listing-tables';
 
-function renderInline(text: string) {
-  const tokens = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g);
+export function renderInline(text: string) {
+  const tokens = text.split(/(\*\*[\s\S]+?\*\*|\[[^\]]+\]\([^)]+\))/g);
   return tokens.map((token, index) => {
     if (!token) return null;
 
@@ -36,13 +36,88 @@ function renderInline(text: string) {
       );
     }
 
-    const bold = token.match(/^\*\*([^*]+)\*\*$/);
-    if (bold) return <strong key={index}>{bold[1]}</strong>;
+    const bold = token.match(/^\*\*([\s\S]+)\*\*$/);
+    // Re-run inline rendering inside bold so nested links such as **Name and [ZzzTape](/reviews/zzztape)** render.
+    if (bold) return <strong key={index}>{renderInline(bold[1])}</strong>;
     return <span key={index}>{token}</span>;
   });
 }
 
 type ListKind = 'ul' | 'ol';
+
+const TABLE_SEPARATOR = /^\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)+\|?$/;
+
+function isTableRow(line: string) {
+  return line.startsWith('|') && line.length > 1;
+}
+
+/** Splits a markdown table row into cells, ignoring pipes inside [label](url) links. */
+function splitTableRow(line: string) {
+  let row = line.trim();
+  if (row.startsWith('|')) row = row.slice(1);
+  if (row.endsWith('|')) row = row.slice(0, -1);
+  const cells: string[] = [];
+  let current = '';
+  let depth = 0;
+  for (let i = 0; i < row.length; i++) {
+    const ch = row[i];
+    if (ch === '[') depth++;
+    if (ch === ']' && depth > 0) depth--;
+    if (ch === '\\' && row[i + 1] === '|') {
+      current += '|';
+      i++;
+      continue;
+    }
+    if (ch === '|' && depth === 0) {
+      cells.push(current.trim());
+      current = '';
+      continue;
+    }
+    current += ch;
+  }
+  cells.push(current.trim());
+  return cells;
+}
+
+function MarkdownTable({ header, rows }: { header: string[]; rows: string[][] }) {
+  return (
+    <div
+      role="region"
+      aria-label="Table, scroll sideways to see all columns"
+      tabIndex={0}
+      className="not-prose my-6 overflow-x-auto rounded-xl border focus-visible:outline-2 focus-visible:outline-primary"
+    >
+      <table className="w-full min-w-[32rem] border-collapse text-left text-sm leading-relaxed">
+        <thead>
+          <tr className="border-b bg-muted/40">
+            {header.map((cell, i) => (
+              <th key={i} scope="col" className="px-4 py-2.5 align-bottom font-semibold text-foreground">
+                {renderInline(cell)}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((row, r) => (
+            <tr key={r} className="border-b last:border-b-0 align-top even:bg-muted/15">
+              {header.map((_, c) =>
+                c === 0 ? (
+                  <th key={c} scope="row" className="px-4 py-3 text-left align-top font-medium text-foreground">
+                    {renderInline(row[c] ?? '')}
+                  </th>
+                ) : (
+                  <td key={c} className="px-4 py-3 align-top text-muted-foreground">
+                    {renderInline(row[c] ?? '')}
+                  </td>
+                )
+              )}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
 
 export function BlogBody({ content }: { content: string }) {
   const blocks = content.trim().split(/\n\n+/);
@@ -69,40 +144,56 @@ export function BlogBody({ content }: { content: string }) {
           listKind = null;
         };
 
-        lines.forEach((raw) => {
-          const line = raw.trim();
-          if (!line) return;
+        for (let lineIndex = 0; lineIndex < lines.length; lineIndex++) {
+          const line = lines[lineIndex].trim();
+          if (!line) continue;
+
+          // Markdown pipe table: header row, | --- | separator row, then body rows.
+          const nextLine = (lines[lineIndex + 1] ?? '').trim();
+          if (isTableRow(line) && TABLE_SEPARATOR.test(nextLine)) {
+            flushList();
+            const header = splitTableRow(line);
+            const rows: string[][] = [];
+            let j = lineIndex + 2;
+            while (j < lines.length && isTableRow(lines[j].trim())) {
+              rows.push(splitTableRow(lines[j].trim()));
+              j++;
+            }
+            nodes.push(<MarkdownTable key={`mdtable-${nodes.length}`} header={header} rows={rows} />);
+            lineIndex = j - 1;
+            continue;
+          }
 
           if (line.startsWith('### ')) {
             flushList();
             nodes.push(
               <h3 key={`h-${nodes.length}`} className="text-xl font-semibold tracking-tight mt-8 mb-2">
-                {line.slice(4)}
+                {renderInline(line.slice(4))}
               </h3>
             );
-            return;
+            continue;
           }
           if (line.startsWith('## ')) {
             flushList();
             nodes.push(
               <h2 key={`h-${nodes.length}`} className="text-2xl font-semibold tracking-tight mt-10 mb-3">
-                {line.slice(3)}
+                {renderInline(line.slice(3))}
               </h2>
             );
-            return;
+            continue;
           }
           if (line.startsWith('- ')) {
             if (listKind && listKind !== 'ul') flushList();
             listKind = 'ul';
             list.push(line.slice(2));
-            return;
+            continue;
           }
           const numbered = line.match(/^\d+\.\s+(.*)/);
           if (numbered) {
             if (listKind && listKind !== 'ol') flushList();
             listKind = 'ol';
             list.push(numbered[1]);
-            return;
+            continue;
           }
 
           const tableMark = line.match(/^\{\{listing-table:([a-z0-9-]+)\}\}$/);
@@ -112,7 +203,7 @@ export function BlogBody({ content }: { content: string }) {
             if (tableId in listingTables) {
               nodes.push(<ListingNotesTable key={`table-${nodes.length}`} id={tableId as ListingTableId} />);
             }
-            return;
+            continue;
           }
 
           flushList();
@@ -121,7 +212,7 @@ export function BlogBody({ content }: { content: string }) {
               {renderInline(line)}
             </p>
           );
-        });
+        }
 
         flushList();
         return <div key={blockIndex}>{nodes}</div>;
