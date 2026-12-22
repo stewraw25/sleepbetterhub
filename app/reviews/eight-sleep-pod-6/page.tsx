@@ -344,6 +344,9 @@ export default function EightSleepPod6Review() {
               <div>
                 <Link href="/blog/hot-sleepers-temperature-solutions" className="text-sm underline text-primary">More solutions for hot sleepers →</Link>
               </div>
+              <div>
+                <Link href="/reviews/eight-sleep-blanket" className="text-sm underline text-primary">Eight Sleep Blanket: passive top layer or heated? →</Link>
+              </div>
             </div>
           </div>
         </div>

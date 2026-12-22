@@ -34,7 +34,10 @@ If you work nights or rotating shifts, the main sleep may have to happen in the 
 
 If you are so sleepy in the day that you cannot stay awake, or if snoring comes with pauses, choking, or sleepiness that gets in the way of the day, that belongs with a GP, not with a nap plan. For how much sleep most adults need, see [how much sleep do I need](/blog/how-much-sleep-do-i-need). A regular get-up time and a short wind-down are on [a simple UK bedtime routine](/blog/bedtime-routine-uk).
 
-This is not medical advice.`,
+This is not medical advice.
+
+If naps seem to make it harder to fall asleep at night, [how to fall asleep fast naturally](/blog/how-to-fall-asleep-fast-naturally) covers sleep pressure, wake times and the 20-minute reset.
+`,
     category: 'Guides',
     readTime: '6 min',
     date: '2026-11-30',
@@ -89,7 +92,10 @@ A phone face down reduces one light source. It does not replace closed curtains.
 
 For teenagers, screens and a later body clock have their own note: [sleep for teenagers](/blog/teen-sleep).
 
-This is not medical advice. If sleep problems last, speak to a GP.`,
+This is not medical advice. If sleep problems last, speak to a GP.
+
+If you lie awake scrolling and your mind starts racing, [sleep anxiety remedies](/blog/sleep-anxiety-remedies) looks at worry at bedtime separately from screen light.
+`,
     category: 'Guides',
     readTime: '6 min',
     date: '2026-11-30',
@@ -204,6 +210,19 @@ Those hour figures are not the same: 6 hours on two national NHS pages, and 4 ho
 [The Sleep Foundation’s alcohol and sleep page](https://www.sleepfoundation.org/nutrition/alcohol-and-sleep), opened on 30 November 2026 (it said it was updated 23 October 2025), says alcohol may make you feel sleepy initially, but it disrupts normal sleep patterns, leading to lighter, less restorative rest and more frequent awakenings. Its key takeaways also say experts recommend avoiding alcohol within three to four hours of bedtime.
 
 That three to four hours figure is not the same as the national NHS 6-hour wording. This site does not pick a winner. It also does not repeat that Foundation page’s US drinking statistics as if they were measured here.
+
+## Evenings out, night waking and the morning after
+
+The NHS wording on this page describes a pattern rather than a single moment: alcohol can make you feel sleepy at first, and then lead to poorer or less deep sleep later in the night. The practical result named on the NHS tiredness page is that you can be tired the next day even after a full 8 hours in bed. That is why a drink that seems to help you drop off is not the same as a drink that helps you sleep well.
+
+A few situations make that pattern harder to spot:
+
+- **A late meal with drinks.** If the drinks come with dinner late in the evening, the gap before bed is shorter than you might think. Count back from your usual bedtime, and compare that gap with the 6-hour and 4-hour figures quoted above.
+- **Waking in the night.** The UCLH page says the effect of alcohol wears off during the night, making it harder to stay asleep. If you wake at 3am after drinking, that is worth noting rather than blaming the mattress.
+- **Needing the loo.** Alcohol is a drink, so more trips to the bathroom can break up the night as well. This page has not measured that, but it is a simple thing to notice for yourself.
+- **Using alcohol to cope with worry.** If you drink to quiet racing thoughts, the [sleep anxiety remedies](/blog/sleep-anxiety-remedies) guide covers worry-management habits, and a GP can help if it has become a pattern.
+
+If you are cutting down, the Every Mind Matters page points to NHS advice on drinking less. Keep a simple note of evenings with and without alcohol and how you feel the next morning, which tells you more than any general rule.
 
 ## This is not a sleep aid
 

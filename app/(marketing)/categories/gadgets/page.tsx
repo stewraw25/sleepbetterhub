@@ -26,7 +26,7 @@ export default function GadgetsCategory() {
         <p className="mt-3 text-sm max-w-prose">
           Related guides: <Link href="/blog/sleep-headphones-uk" className="text-primary underline underline-offset-2">sleep headphones and sleep buds</Link>,{' '}
           <Link href="/blog/sunrise-alarm-clocks-uk" className="text-primary underline underline-offset-2">sunrise alarm clocks</Link>, and{' '}
-          <Link href="/blog/sleep-trackers-what-they-mean" className="text-primary underline underline-offset-2">what sleep-tracker numbers can mean</Link>.
+          <Link href="/blog/sleep-trackers-what-they-mean" className="text-primary underline underline-offset-2">what sleep-tracker numbers can mean</Link>. For the ring itself, see the <Link href="/reviews/oura-ring-gen3" className="text-primary underline underline-offset-2">Oura Ring Gen3 listing notes</Link>, including the sizing-kit check.
         </p>
         <UsReaderNote />
         <EvaluationNote className="mt-3 max-w-prose" />

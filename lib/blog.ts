@@ -318,7 +318,10 @@ The NHS page is the starting point, not a shop button. Side sleeping, weight, sm
 
 Light and heat are separate. A darker, cooler room can still help both of you settle, but it will not stop snoring. See [blackout curtains](/blog/blackout-curtains-uk) and [bedroom temperature](/blog/best-bedroom-temperature-uk).
 
-If the warning signs above are present, see a GP. This page is not medical advice.`,
+If the warning signs above are present, see a GP. This page is not medical advice.
+
+If the snorer breathes through the mouth and adhesive strips irritate their skin, the [Mute nasal dilator notes](/reviews/nasal-dilator-pro) describe a reusable internal option. Products do not treat suspected sleep apnoea.
+`,
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
@@ -1262,7 +1265,10 @@ Some listings, including Hostage Tape and SomniFix, say they are PAP-friendly or
 4. Keep a way to take it off quickly, and do not use it if you cannot remove it yourself.
 5. Do not combine tape with alcohol, or with a night when you are already congested.
 
-Common mistakes — including taping over a blocked nose, and using a strip that is wider than the design you wanted — are on [mouth taping mistakes](/blog/mouth-taping-mistakes-2026). For a step-by-step way to choose a design, see the [2026 buying guide](/blog/best-mouth-tape-2026). This page is not medical advice.`,
+Common mistakes — including taping over a blocked nose, and using a strip that is wider than the design you wanted — are on [mouth taping mistakes](/blog/mouth-taping-mistakes-2026). For a step-by-step way to choose a design, see the [2026 buying guide](/blog/best-mouth-tape-2026). This page is not medical advice.
+
+The longer look at claimed benefits and the risks is [mouth taping: benefits and risks](/blog/mouth-taping-benefits-risks). If your nose is the problem, the steps that start there are in [how to stop mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night).
+`,
     category: 'Mouth Taping',
     readTime: '8 min',
     date: '2026-11-30',
@@ -1324,7 +1330,7 @@ Times are examples, not prescriptions. Move them to fit the time you actually ha
 2. **Dim the lights in the last hour.** Finish brighter screens earlier if you can. If you still use a phone, lower the brightness and leave it face down, or outside the room, once you are in bed.
 3. **Make the room dark, quiet, and on the cool side.** Close the curtains fully. Cover a clock or a standby light. See [blackout curtains and blinds](/blog/blackout-curtains-uk). If noise remains, see [earplugs](/blog/best-earplugs-uk) or [white noise](/blog/white-noise-machines-uk). If light still gets in, see the [UK sleep mask guide](/blog/best-sleep-mask-uk).
 4. **Match the duvet to the room, not to the season printed on the packet.** [What tog duvet do I need](/blog/what-tog-duvet) uses The Sleep Charity’s 16 to 18°C range and Which?’s tog bands.
-5. **Do the same short wind-down most nights.** A wash, stretching, reading on paper, or another calm activity is enough. This site has not ranked a wind-down, and it does not sell a “sleep stack” as a routine. Notes on supplements, which are not part of this routine, are on the [supplements page](/blog/sleep-supplements-stack-2026) and come with the usual caution: they are not a treatment for insomnia, and you should speak to a GP or pharmacist before you take one.
+5. **Do the same short wind-down most nights.** A wash, stretching, reading on paper, or another calm activity is enough. This site has not ranked a wind-down, and it does not sell a “sleep stack” as a routine. Notes on supplements, which are not part of this routine, are on the [supplements page](/blog/sleep-supplements-stack-2026), with single-product notes such as the [magnesium glycinate listing notes](/reviews/magnesium-glycinate-sleep), and come with the usual caution: they are not a treatment for insomnia, and you should speak to a GP or pharmacist before you take one.
 6. **If you are still awake, get up.** Sit somewhere dim and do something quiet until you feel sleepy, then go back to bed. That is the NHS advice, not a productivity tip.
 7. **Get up at a similar time, including on dark winter mornings.** A [sunrise alarm clock](/blog/sunrise-alarm-clocks-uk) is a wake-up light some people add after the routine is already steady. It is not a SAD treatment.
 
@@ -1540,6 +1546,19 @@ The [Umisleep mask](/reviews/umisleep-side-sleeper-mask) (ASIN B09DXYX7BQ, model
 4. If the listing’s point is cups that sit flat against the temple, that is the Manta Pro page. It was also the expensive one of the three.
 5. Do not use a mask if you cannot take it off yourself. Read the safety line on the listing, and do not buy an adult mask for a child unless the page says it is suitable.
 
+## Buying a sleep mask in the UK: what to check on the listing
+
+A general chooser also has to deal with how UK listings are written. These checks come from the three Amazon UK pages recorded on this site, and they apply to most masks you will see.
+
+- **Search words.** Shops list the same product as a sleep mask, an eye mask, a sleeping mask or an eye cover. Compare the shape and the care line rather than the name in the title.
+- **Material fields.** The MyHalos short title says cotton while its material field says memory foam, and the Umisleep materials line lists two compositions. If you react to a fabric, read the material field and the label, not the title.
+- **Care.** Manta Pro’s care field says machine wash. MyHalos and Umisleep both say hand wash only. A mask worn every night needs washing, so check the [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask) guide before you buy.
+- **Warranty and returns.** The MyHalos bullets mention a 1-year warranty. Keep the order confirmation, and check the seller’s returns terms on the listing before you pay, because a mask that presses on your face may only show that once you lie down.
+- **Price spread.** On 30 November 2026 the three listings ran from £5.12 (Umisleep) to £9.99 (MyHalos) to £55.20 (Manta Pro). Price is not a darkness score. This site has not measured light blocking on any of them.
+- **Safety lines.** Manta and MyHalos say not to use the mask if you cannot remove it yourself, and Manta says it is not suitable for children without supervision.
+
+If you are buying for travel, the packing and hygiene questions are different again: see [sleep masks for travel](/blog/best-sleep-mask-for-travel).
+
 The product notes, and the same three shop buttons, are also on the [sleep masks category page](/categories/sleep-masks). If mornings are dark and you want a gradual light rather than a sudden beep, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). This page is not medical advice.`,
     category: 'Guides',
     readTime: '8 min',
@@ -1671,6 +1690,19 @@ A dark room is also not a cure. The NHS page above is sleep hygiene. If you are 
 5. If £5 is the ceiling, the Umisleep title and first bullet say side sleepers. The materials line does not agree with itself.
 6. Shift work in daylight is the case The Sleep Charity names for an eye mask. Keep using it only if you can take it off, and only after the room is as dark as the curtains allow.
 
+## Straps, nose bridges and pillows: the side-sleeping details
+
+Once you have tried the on-your-side check above, the small design details decide whether a mask stays comfortable when your face is pressed into the pillow.
+
+- **Where the strap sits.** A wide or bulky strap can end up under the side of your head. Manta describes a slim angled strap; Umisleep says its strap adjusts and uses a hook-and-loop closure. Neither is a guarantee, so notice whether the strap makes a ridge against the pillow.
+- **The nose bridge.** Light beside the nose is common on your side because the mask edge is pushed sideways by the pillow. MyHalos lists a flexible nose piece and Umisleep says its mask meets the bridge of the nose. Lie on each side and look for a glow.
+- **Pillow height.** If the pillow is too low, your head tips down and the mask can shift; if it is too high, the mask edge can be pushed up. Sort pillow height first with [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers).
+- **Turning over.** Side sleepers often swap sides in the night, so check the mask on both sides, not just your favourite one.
+- **Eyelashes and eye area.** MyHalos and Umisleep both describe 3D space for eyelashes. If you wear lash extensions, read [sleep masks and lash extensions](/blog/sleep-masks-for-lash-extensions) before choosing a shallow cup.
+- **Weight and size on paper.** The listings give 60 g and 27.38 × 13.16 × 1.88 cm for MyHalos, and 38 g and 22 × 1.2 × 10 cm for Umisleep. Those figures describe size, not comfort on your side.
+
+None of this is a wear test. It is a list of things to check on your own face before and after you buy.
+
 The notes on these three are on the [sleep masks page](/categories/sleep-masks). For a wake-up light on a dark morning, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). This page is not medical advice.`,
     category: 'Guides',
     readTime: '11 min',
@@ -1794,7 +1826,10 @@ The [Lullaby Trust](https://www.lullabytrust.org.uk/baby-safety/baby-product-inf
 4. If you wake cold, or the room falls away overnight, buy the 13.5.
 5. Keep the old duvet until the new one has lasted a week. A lot of “best duvet” disappointment is the wrong tog for that room.
 
-The mattress underneath is a separate purchase. Notes on that, and on these three duvets, are on the [mattresses and bedding page](/categories/mattresses). This page is not medical advice.`,
+The mattress underneath is a separate purchase. Notes on that, and on these three duvets, are on the [mattresses and bedding page](/categories/mattresses). This page is not medical advice.
+
+Under the sheet, a protector is a separate purchase from the duvet. The three Silentnight protectors on this site differ in what their listings say about water: the [waterproof protector](/reviews/silentnight-waterproof-protector), the [Supersoft protector](/reviews/silentnight-supersoft-protector), and the [anti-allergy protector](/reviews/silentnight-anti-allergy-protector).
+`,
     category: 'Guides',
     readTime: '12 min',
     date: '2026-11-14',
@@ -2400,7 +2435,7 @@ The [NHS snoring page](https://www.nhs.uk/symptoms/snoring/) says to see a GP if
 
 ## Products are optional, and later
 
-A [mouth tape](/blog/is-mouth-tape-safe) or a [nasal strip](/blog/mouth-tape-vs-nasal-strips-for-snoring) is not part of a standard hygiene list. Read the safety notes first. A supplement is not a treatment for insomnia; see the [listing notes on magnesium, L-theanine and apigenin](/blog/sleep-supplements-stack-2026), and speak to a GP or pharmacist before you take one, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.
+A [mouth tape](/blog/is-mouth-tape-safe) or a [nasal strip](/blog/mouth-tape-vs-nasal-strips-for-snoring) is not part of a standard hygiene list. Read the safety notes first. A supplement is not a treatment for insomnia; see the [listing notes on magnesium, L-theanine and apigenin](/blog/sleep-supplements-stack-2026) and the [magnesium glycinate listing notes](/reviews/magnesium-glycinate-sleep), and speak to a GP or pharmacist before you take one, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.
 
 A tracker can record a night. It does not tell you what to buy. See [what a sleep tracker is actually telling you](/blog/sleep-trackers-what-they-mean). Attributed notes on [napping](/blog/napping-and-sleep), [screens](/blog/sleep-and-screens), [alcohol](/blog/alcohol-and-sleep) and [exercise](/blog/exercise-and-sleep) sit beside this checklist.
 
@@ -2732,6 +2767,8 @@ A poor hold on your side is also not a reason to add a second strip. That is one
 
 
 If you only remember one thing from this page: side sleeping is a snoring tip on the NHS page, and a pillow problem for a strip of tape. It is not a reason to start tape, and it is not a reason to trust a “for side sleepers” label as a test.
+
+For the claims made about mouth taping and the risks to weigh first, read [mouth taping: benefits and risks](/blog/mouth-taping-benefits-risks). Brand-direct strips sold outside Amazon UK, such as [SayLess](/reviews/sayless), have their own listing notes.
 `, 
     category: 'Mouth Taping',
     readTime: '4 min',
@@ -2892,6 +2929,8 @@ If you have untreated sleep apnoea or another breathing disorder, do not add tap
 
 
 If you sleep on your side, or you have a beard, a listing may mention those things. That is the seller’s label, not a hold test. The [side sleeper](/blog/mouth-tape-side-sleepers) notes explain the pillow problem; they do not name a winner. [How we research](/about#how-we-research) is the short version of that rule for the whole site.
+
+Brand-direct strips such as [ZzzTape](/reviews/zzztape) and [SayLess](/reviews/sayless) are sold from their own sites rather than Amazon UK, so check delivery, returns and the design notes on those pages before ordering.
 `, 
     category: 'Mouth Taping',
     readTime: '4 min',
@@ -3058,6 +3097,8 @@ Start with the room and the tog before you look at a cooling gadget. This page i
 
 
 The NHS insomnia page also says to make sure your mattress, pillows and covers are comfortable. That is ordinary advice, not a reason to buy a cooling system first. If you already have a thick winter duvet on a mild night, changing the tog is the cheaper experiment. The [bedroom environment](/guides/bedroom-environment) hub collects the bedding, blackout, and white-noise guides in one place, because a hot room is often only part of what is waking you.
+
+If you already own an Eight Sleep Pod and are looking at add-ons, the [Eight Sleep Blanket notes](/reviews/eight-sleep-blanket) explain that the blanket is a passive top layer rather than a separately cooled one.
 `, 
     category: 'Sleep Optimization',
     readTime: '4 min',
@@ -3127,7 +3168,7 @@ Lying still and getting more frustrated is the habit that page is trying to inte
 
 ## “A tracker will tell you if you slept well”
 
-A wrist or ring tracker reports the labels its software gives to the night. It is not a sleep-clinic study, and it is not a diagnosis. This site does not say which score to chase. There is a separate page on [what a sleep tracker is actually telling you](/blog/sleep-trackers-what-they-mean). If the numbers are making you more anxious, that is also covered on the [sleep anxiety](/blog/sleep-anxiety-remedies) page.
+A wrist or ring tracker reports the labels its software gives to the night. It is not a sleep-clinic study, and it is not a diagnosis. This site does not say which score to chase. There is a separate page on [what a sleep tracker is actually telling you](/blog/sleep-trackers-what-they-mean). The ring listed on this site has its own [Oura Ring Gen3 listing notes](/reviews/oura-ring-gen3), which explain that the shop button opens the sizing kit rather than a ring. If the numbers are making you more anxious, that is also covered on the [sleep anxiety](/blog/sleep-anxiety-remedies) page.
 
 ## “A supplement or mouth tape will replace a routine”
 
@@ -3216,6 +3257,8 @@ The NHS insomnia page gives average sleep amounts by age group (adults 7 to 9 ho
 If changing your sleeping habits has not helped, you have had trouble sleeping for months, or the days are getting hard to cope with, [see a GP](https://www.nhs.uk/conditions/insomnia/). The same NHS page says you may be offered cognitive behavioural therapy (CBT), and that GPs now rarely prescribe sleeping pills.
 
 Mouth tape, a supplement, or a new gadget is not a habit-change plan, and none of them is a treatment for insomnia. This page is not medical advice.
+
+If the habit that keeps breaking is lying awake with racing thoughts, the [sleep anxiety remedies](/blog/sleep-anxiety-remedies) guide covers worry and the mental side of bedtime. If the question is what to do in the moment when you cannot drop off, see [how to fall asleep fast naturally](/blog/how-to-fall-asleep-fast-naturally).
 `, 
     category: 'Sleep Optimization',
     readTime: '5 min',

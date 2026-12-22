@@ -273,6 +273,150 @@ const AUDIENCE_OVERRIDES: Record<string, { whoItsFor: string[]; whoShouldSkip: s
       'Shoppers looking for an ordinary breathable cotton or gel-feel UK pillowcase.',
     ],
   },
+  'alpine-sleepdeep': {
+    whoItsFor: [
+      'Side sleepers who want to try small, medium and large plugs from one multi-size pack (model 111.21.168) before settling on a fit.',
+      'Buyers who prefer a plug Alpine describes as silicone-free, and who will check the thermoplastic polyurethane material field themselves.',
+    ],
+    whoShouldSkip: [
+      'Anyone who needs a stated age limit on the listing: the Alpine bullets we read did not give one, and adult plugs are not for babies.',
+      'Shoppers who want the noise rating described in one consistent system, since the page uses both SNR and NRR for 27.',
+    ],
+  },
+  'loop-quiet-2': {
+    whoItsFor: [
+      'Side sleepers looking for a low-profile silicone plug that Loop says should not stick out when inserted correctly.',
+      'People who prefer to fine-tune fit with four tip sizes, XS to L, and keep spares in the included carry case.',
+    ],
+    whoShouldSkip: [
+      'Homes with children under 3, because Loop’s safety line warns of small parts and a choking hazard.',
+      'Buyers who need a mouldable plug that sits over the ear opening rather than a tip that goes into it.',
+    ],
+  },
+  'macks-pillow-soft': {
+    whoItsFor: [
+      'Side sleepers who want mouldable silicone putty that covers the ear opening instead of being pushed into the canal.',
+      'Households buying several pairs at once: the title says 6 pairs for £7.95 on 30 November 2026, though the net content field says 12 pair.',
+    ],
+    whoShouldSkip: [
+      'Anyone who wants a plug with a stem or interchangeable tips; putty is pressed over the opening and Mack’s says not to force it in.',
+      'Households with infants, or where children under 15 would use plugs without adult supervision, per the listing warning.',
+      'Buyers who need the pack count stated consistently across the title and details fields.',
+    ],
+  },
+  'myhalos-3d-sleep-mask': {
+    whoItsFor: [
+      'Back sleepers, or anyone trying a 3D cup mask for the first time, who want the Amazon UK Sleep Masks bestseller from 30 November 2026 at £9.99.',
+      'People who want cups that keep fabric off the eyes and eyelashes, plus a travel pouch.',
+    ],
+    whoShouldSkip: [
+      'Side sleepers who already find moulded cups press into the temple against the pillow, since the bullets do not describe flat side-sleep cups.',
+      'Buyers who need certainty about the fabric, because the title says cotton and the material field says memory foam.',
+    ],
+  },
+  'umisleep-side-sleeper-mask': {
+    whoItsFor: [
+      'Side sleepers on a small budget: £5.12 on 30 November 2026, with a title written for side sleepers and a curved shape Umisleep says avoids pressure on the face.',
+      'People who want a hook-and-loop strap they can adjust and a lighter mask (38 g on the listing).',
+    ],
+    whoShouldSkip: [
+      'Anyone with fabric sensitivities who needs one clear composition, because the materials line lists both memory foam and nylon-spandex.',
+      'Shoppers who want machine-washable care; this listing says hand wash only.',
+    ],
+  },
+  'manta-pro-sleep-mask': {
+    whoItsFor: [
+      'Side sleepers willing to pay more (£55.20 on 30 November 2026) for C-shaped cups Manta says sit flat against the temple.',
+      'People who want a polyester mask the care field says is machine washable.',
+    ],
+    whoShouldSkip: [
+      'Anyone who wants to spend around £5 to £10 to find out whether a mask helps at all.',
+      'Children without supervision, per Manta’s safety line.',
+    ],
+  },
+  'breathe-right-clear': {
+    whoItsFor: [
+      'Adults who want a drug-free external strip for night-time congestion or snoring, and whose skin tolerates adhesive.',
+      'People who cannot use mouth tape because their nose is blocked and want to look at nasal airflow first.',
+    ],
+    whoShouldSkip: [
+      'Anyone whose skin reddens or gets sore under plasters or adhesive strips.',
+      'People who need a size other than small/medium, unless the listing offers it.',
+      'Anyone with loud snoring plus gasping or breathing pauses, which belongs with a GP.',
+    ],
+  },
+  'nasal-dilator-pro': {
+    whoItsFor: [
+      'Adults who want nasal support without adhesive on the skin, using soft internal stents.',
+      'People happy to rinse and reuse a dilator rather than throw away a strip each morning.',
+    ],
+    whoShouldSkip: [
+      'Anyone uncomfortable with something sitting inside the nostril.',
+      'Buyers who are not sure small fits, unless they choose Rhinomed’s multi-size starter pack.',
+      'People who would share a device: Mute is for one person only.',
+    ],
+  },
+  'silentnight-adjustable-pillow': {
+    whoItsFor: [
+      'Side sleepers who do not yet know their best pillow height and want to add or remove shredded foam through a zip.',
+      'Couples or spare-room buyers who want two pillows in one box, or one pillow from the single listing.',
+    ],
+    whoShouldSkip: [
+      'Shoppers who want a published loft in centimetres; this listing does not give one.',
+      'Anyone who wants a fixed-shape foam core rather than loose shredded fill.',
+    ],
+  },
+  'silentnight-ultragel-pillow': {
+    whoItsFor: [
+      'Side and back sleepers who want a gel-foam core that Silentnight says keeps its shape, with a 2-year guarantee on the listing.',
+      'People who prefer a fixed-height pillow and already know the height that suits them.',
+    ],
+    whoShouldSkip: [
+      'Anyone who needs to change pillow height, because this core is fixed.',
+      'Buyers who need a clear firmness label: the title says firm while Amazon’s firmness field says Medium.',
+    ],
+  },
+  'slumberdown-memory-foam-pillow': {
+    whoItsFor: [
+      'Back and side sleepers who want a pair of pillows with a memory-foam wrap over hollowfibre, about £13.56 a pillow on 30 November 2026.',
+      'Buyers who want a UK-made pillow with a 2-year guarantee stated in the bullets.',
+    ],
+    whoShouldSkip: [
+      'Anyone who needs machine-washable pillows, because care is wipe clean only.',
+      'Shoppers who need the size confirmed before ordering, until the 38 × 64 cm and 74 × 48 cm conflict is checked in the menu.',
+    ],
+  },
+  'silentnight-45-tog-duvet': {
+    whoItsFor: [
+      'Hot sleepers and warm bedrooms in summer, where Silentnight pitches its 4.5 tog lightweight filling.',
+      'People who already throw off a heavier duvet during the night.',
+    ],
+    whoShouldSkip: [
+      'Anyone who wakes cold in winter; a 10.5 or 13.5 tog is the warmer choice.',
+      'Parents looking for a baby sleep bag, which uses a different tog scale.',
+      'Buyers who need an Allergy UK mark; the listing’s hypoallergenic wording is Silentnight’s own.',
+    ],
+  },
+  'silentnight-105-tog-duvet': {
+    whoItsFor: [
+      'People who want one double duvet for most of the year in a normally heated bedroom, which is how Silentnight describes 10.5 tog.',
+      'Buyers comparing sellers, since this listing changed seller and price between 30 November and 19 December 2026.',
+    ],
+    whoShouldSkip: [
+      'Anyone in a cold room who wakes chilly, where 13.5 tog may suit better.',
+      'Buyers who need one clear guarantee length, because the bullets say 5 years and the details table says two.',
+    ],
+  },
+  'silentnight-135-tog-duvet': {
+    whoItsFor: [
+      'People who feel the cold in winter, or sleep in cooler bedrooms, where Silentnight pitches 13.5 tog.',
+      'Buyers who want a UK-made, machine-washable hollowfibre double duvet.',
+    ],
+    whoShouldSkip: [
+      'Hot sleepers, or anyone whose room stays around 16 to 18°C and who wakes sweaty under heavy bedding.',
+      'Anyone buying bedding for a baby.',
+    ],
+  },
 };
 
 export function reviewAudience(product: Product): { whoItsFor: string[]; whoShouldSkip: string[] } {
