@@ -16,6 +16,7 @@ import { getInternalAffiliateLink, productShopLabel, SPONSORED_REL } from '@/lib
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { UsReaderNote, US_READER_NOTE_SLUGS } from '@/components/UsReaderNote';
+import { EvaluationNote } from '@/components/EvaluationNote';
 import { JsonLd } from '@/components/JsonLd';
 import { faqJsonLd } from '@/lib/schema';
 
@@ -112,6 +113,8 @@ export default async function ProductReviewPage({ params }: Props) {
                 <Badge key={tag} variant="outline">{tag}</Badge>
               ))}
             </div>
+
+            <EvaluationNote className="mt-3 max-w-prose" />
 
             <div className="mt-6 rounded-3xl overflow-hidden border bg-card aspect-[16/9] md:aspect-[16/8.5] relative">
               <Image src={product.image} alt={product.imageAlt || `${product.name} by ${product.brand}`} fill sizes="(max-width: 1024px) 100vw, 800px" className="object-cover" priority />

@@ -8,6 +8,7 @@ import { JsonLd } from '@/components/JsonLd';
 import { pageMeta } from '@/lib/seo';
 import { articleJsonLd, faqJsonLd } from '@/lib/schema';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { EvaluationNote } from '@/components/EvaluationNote';
 import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
 import { hubForPost } from '@/lib/content-hubs';
 
@@ -88,6 +89,7 @@ export default async function BlogPost({ params }: Props) {
       )}
 
       <div className="mb-6"><AffiliateDisclosure /></div>
+      <EvaluationNote className="mb-6" />
       <BlogBody content={post.content} />
 
       <p className="mt-10 text-sm text-muted-foreground">

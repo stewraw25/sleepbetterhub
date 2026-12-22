@@ -10,6 +10,7 @@ import { getProductBySlug } from '@/lib/products';
 import { getInternalAffiliateLink, SPONSORED_REL } from '@/lib/affiliates';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { EvaluationNote } from '@/components/EvaluationNote';
 
 export const metadata = pageMeta({
   title: 'Eight Sleep Pod 6 (UK)',
@@ -48,6 +49,7 @@ export default function EightSleepPod6Review() {
                 <Badge variant="secondary" className="mb-2">{product.brand}</Badge>
                 <h1 className="text-4xl md:text-5xl font-semibold tracking-tighter leading-none">Eight Sleep Pod 6</h1>
                 <p className="text-xl text-muted-foreground mt-2">Listing notes for the UK cover. Not a scored review, and not a test.</p>
+                <EvaluationNote className="mt-3" />
                 <div className="mt-3 text-muted-foreground">Listed from {product.price}. Confirm the current price on Eight Sleep’s site.</div>
               </div>
             </div>
