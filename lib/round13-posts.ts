@@ -46,6 +46,14 @@ This is one way to apply the gradual approach above. It is not a clinical progra
 
 If you use an alarm on a dark winter morning, a [sunrise alarm clock](/blog/sunrise-alarm-clocks-uk) is one option people look at. This site has not tested whether one makes waking easier.
 
+
+| January week | Morning anchor | Evening adjustment | UK winter check |
+| --- | --- | --- | --- |
+| Week 1 | Fix wake time within 30 mins every day | Move screens out of bed 45–60 mins early | Step outside or by a bright window within 30 mins of waking |
+| Week 2 | Hold same wake time on Saturday & Sunday | Cut caffeine 6 hours before bedtime | Check bedroom temp sits near 16–18°C (not overheated by radiators) |
+| Week 3 | Add 15–20 mins daytime walk in daylight | Keep evening wind-down repeatable | Swap over-heavy 13.5 tog duvet if waking sweaty |
+| Week 4 | Review daytime alertness, not tracker scores | Lock in sustainable work-night bedtime | Book a GP check if insomnia persists past a month |
+
 ## Children going back to school
 
 The Sleep Charity says children thrive on routine, and that later nights, screen use, exciting activities and irregular mealtimes over the holidays can shift a child’s body clock. When school restarts, children may struggle to fall asleep earlier, find it very hard to wake up, or appear more emotional, inattentive or irritable.
@@ -141,6 +149,14 @@ This is one way to use Bupa’s gradual approach. It is not a clinical programme
 
 The lighter evenings are the upside of the change. The darker mornings in the first days are the part that affects waking up.
 
+
+| Day (March 2027) | Bedtime shift | Wake-time shift | Practical UK step |
+| --- | --- | --- | --- |
+| Thu 25 March | 15 mins earlier | 15 mins earlier | Get morning daylight promptly |
+| Fri 26 March | 30 mins earlier | 30 mins earlier | Bring evening meal slightly earlier too |
+| Sat 27 March | 45 mins earlier | 45 mins earlier | Avoid a heavy late-night drink; check bedroom blackout |
+| Sun 28 March (BST starts 1am) | Normal BST bedtime | Normal BST wake time | Step outside early to anchor the new clock |
+
 ## Children and the clock change
 
 Children can find the lost hour hard too, because their bedtime on the clock stays the same while their body clock lags. The gradual approach above can be used for children as well, with the same small steps over several days. For children’s rooms, see [kids’ bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights). For teenagers, see [sleep for teenagers](/blog/teen-sleep).
@@ -225,6 +241,13 @@ This is general buying guidance based on the advice above, not a product test.
 - **Changing position.** If you start on your back and end on your side, read the [side sleeper pillow guide](/blog/best-pillow-for-side-sleepers) too, because the height that suits your back may be too low for your side.
 
 The mattress matters as well. If the mattress is too firm or too soft, see [best mattress topper UK](/blog/best-mattress-topper-uk). Washing and protecting the mattress are covered in [best mattress protector UK](/blog/best-mattress-protector-uk).
+
+
+| Mattress feel | Typical back-sleeper loft need | Alignment check | What to watch on UK listings |
+| --- | --- | --- | --- |
+| Firm mattress (minimal sink) | Medium-low to medium loft | Chin stays level — not pushed toward chest | Avoid oversized “extra-firm” side-sleeper pillows |
+| Medium mattress | Low-to-medium loft | Neck keeps its natural gentle curve | Adjustable-fill pillows let you remove handfuls of fibre |
+| Soft / pillow-top mattress (shoulders sink) | Lower loft | Head stays in line with upper spine | Check washability and return terms before breaking hygiene seals |
 
 ## Stomach sleeping
 

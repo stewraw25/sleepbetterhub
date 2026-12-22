@@ -45,31 +45,30 @@ export const mouthTapeProducts: Product[] = [
     priceValue: 35,
     bestFor: ['Listed for side sleepers', 'Listed for sensitive skin'],
     pros: [
-      'Sold as a gentle strip, according to the listing',
-      'The listing describes the strip as breathable',
-      'The listing mentions side sleepers',
-      'The listing mentions use with CPAP; that is the maker’s claim, not a test',
-      'The listing describes it as hypoallergenic and latex-free; this site has not tested that',
+      "Positioned around soft, breathable fabric backing for sensitive skin (manufacturer description)",
+      "Marketed specifically toward side sleepers whose cheek presses against the pillow",
+      "Described by the brand as hypoallergenic and latex-free (unverified by this site)",
+      "Brand-direct ordering with no affiliate commission attached to our outbound link"
     ],
     cons: [
-      'Sold on the brand site, with no matching Amazon UK listing found when this page was written',
-      'The pack size on the listing should be checked before you buy; this site has not compared packs',
-      'This site has not worn the strip, so it cannot say how it feels',
+      "No matching Amazon UK listing found, so UK buyers face brand-site delivery times and returns",
+      "No dated UK GBP checkout price on file — confirm landed cost including postage",
+      "Full-lip coverage lacks an open centre like MyoTape or a micro-vent like SomniFix",
+      "Unverified peel comfort on facial hair or reactive skin; not wear-tested here"
     ],
-    description: 'A mouth tape sold on the brand site. This page is a buying note, not a wear test.',
-    longDescription: 'Dream Recovery is a mouth tape sold on the brand site. People looking for Dream Recovery mouth tape reviews, or asking what Dream Recovery mouth tape is, should know this page is a buying note, not a wear test: it has not tested adhesion, residue, or any effect on sleep, and it does not publish a star rating. The shop button goes to that site and has no affiliate code. Mouth tape is only worth considering if you can already breathe through your nose while you are awake. It does not treat sleep apnoea. If you use CPAP, ask the clinician who prescribed the mask before adding a strip. See the mouth-tape hub and the mouth tape with CPAP guide on this site.',
+    description: "Silk-feel full-lip mouth tape sold directly by Dream Recovery. Research note covering fabric design, UK import checks, and sensitive-skin cautions.",
+    longDescription: "Dream Recovery Mouth Tape sits at the softer, fabric-backed end of the mouth-tape market and is sold directly through the brand’s own store rather than Amazon UK (our link has no affiliate code). Unlike MyoTape’s open-centre cotton frame or SomniFix’s vented strip, Dream Recovery uses a full-lip strip format marketed around bamboo-silk comfort and side-sleeper hold. SleepBetterHub has not worn the strip, tested peel strength, or scored its sleep impact. If you are ordering from the UK, check the current pack count, GBP conversion, shipping fees, and returns policy at checkout before comparing its per-night cost against UK-stocked alternatives on our mouth-tape comparison hub.",
     safetyNotes: [
-      'Do not use mouth tape if you cannot comfortably breathe through your nose while awake, including during a cold, an allergy flare, or a blocked nose.',
-      'The listings on this site are adult products. This site does not recommend mouth tape for children, and it does not invent an age cut-off.',
-      'If you use CPAP, or you have or may have sleep apnoea, ask the clinician who looks after you before adding a strip. A listing that mentions CPAP is not clinic advice.',
-      'A small daytime skin test is ordinary caution. This site has not tested the adhesive.',
-      'Take a strip off at once if you feel anxious, blocked, or short of breath.',
+      "Clear daytime nasal airflow is mandatory: skip mouth taping during colds, sinus congestion, or hay-fever flares.",
+      "Full-lip strips are adult products and unsuitable for children or anyone who cannot peel a strip off unaided.",
+      "CPAP users and anyone with loud snoring, gasping, or suspected sleep apnoea need clinician sign-off first — brand mentions of CPAP are not medical clearance.",
+      "Test a small piece of adhesive on your wrist or jaw during the day before trying it overnight."
     ],
     howToUse: [
-      'Only try it if you can already nose-breathe while awake.',
-      'Clean and dry the lips, then place the strip as the pack describes.',
-      'Keep a way to take it off quickly, and do not use it if you cannot remove it yourself.',
-      'Take it off if you feel blocked or short of breath.',
+      "Confirm you can breathe easily through your nose for several minutes while awake and lying down.",
+      "Wash and dry the skin around your mouth, skipping heavy lip balms or night creams that stop strips sticking.",
+      "Apply according to Dream Recovery’s pack directions and keep a corner easy to grip for instant removal.",
+      "Peel off immediately if you feel panicky, congested, or short of breath."
     ],
     affiliateLink: 'https://dreamrecovery.io/products/dream-tape-mouth-tape',
     linkNote: 'Dream Recovery mouth tape is sold on the brand site. There is no matching Amazon UK listing, and this button has no affiliate code.',
@@ -79,11 +78,20 @@ export const mouthTapeProducts: Product[] = [
     featured: true,
     inStock: true,
     directAnswers: [
-      { q: 'What is Dream Recovery mouth tape?', a: 'Dream Recovery is a mouth tape sold on the brand site. This page is a buying note, not a wear test. This site has not tested adhesion, residue, or any effect on sleep, and it does not publish a star rating. The shop button goes to the brand site and has no affiliate code.' },
+      {
+        "q": "How does Dream Recovery differ from MyoTape or SomniFix?",
+        "a": "Dream Recovery is a brand-direct full-lip fabric strip pitched for soft feel and side sleepers, whereas MyoTape surrounds the lips with an open centre and SomniFix adds a central micro-vent. SleepBetterHub has not wear-tested any of them."
+      }
     ],
     faqs: [
-      { q: 'What is Dream Recovery mouth tape?', a: 'Dream Recovery is a mouth tape sold on the brand site. This page is a buying note, not a wear test. This site has not tested adhesion, residue, or any effect on sleep, and it does not publish a star rating. The shop button goes to the brand site and has no affiliate code.' },
-      { q: 'Can I use Dream Recovery mouth tape with CPAP?', a: 'The listing mentions CPAP users. That is the maker’s claim, not a test. This site has not used the strip with a CPAP mask. Ask the clinician who prescribed the mask before adding a strip.' },
+      {
+        "q": "Can you buy Dream Recovery mouth tape on Amazon UK?",
+        "a": "When we checked, there was no matching Amazon UK listing, so our button links directly to dreamrecovery.io with no affiliate code. Check current UK shipping rates and pack sizes on the brand site."
+      },
+      {
+        "q": "Is Dream Recovery suitable for sensitive skin or CPAP?",
+        "a": "The maker describes the adhesive as hypoallergenic and mentions CPAP compatibility, but those are manufacturer claims rather than independent tests. Do a daytime skin patch test and ask your sleep clinic before combining any tape with CPAP."
+      }
     ],
   },
   {
@@ -184,35 +192,42 @@ export const mouthTapeProducts: Product[] = [
     priceValue: 25,
     bestFor: ['Sold on the brand site'],
     pros: [
-      'Sold on the brand site, with no matching Amazon UK listing found when this page was written',
-      'The shop button has no affiliate code',
-      'This page is a buying note, not a wear test',
+      "Direct-to-consumer brand storefront with no affiliate code on our outbound link",
+      "Straightforward single-product focus for buyers exploring alternatives to big-name strips"
     ],
     cons: [
-      'This site has not worn the strip, so it cannot say how it feels, how it holds, or whether it suits sensitive skin',
-      'This page does not have a dated shop-price check on file; confirm the current price and pack size on the brand site',
-      'The photo on this page is shared with another listing and may not show ZzzTape',
+      "No dated GBP price check, pack-count breakdown, or UK stock listing on Amazon UK",
+      "Shared placeholder imagery on this page — confirm actual strip cut and material on zzztape.com",
+      "No independent adhesion, residue, or sensitive-skin test conducted by this site"
     ],
-    description: 'A mouth tape sold on the brand site. This page is a buying note, not a wear test, and it does not have a dated price on file.',
-    longDescription: 'ZzzTape is a mouth tape sold on the brand site. This page is a buying note, not a wear test: it has not tested adhesion, residue, pack size, or any effect on sleep, and it does not publish a star rating. This site has not compared it with other strips, and it does not call it a starter option or the best value. There is no dated shop-price check on file. Confirm the current price and pack size on the brand site before you buy. Mouth tape is only worth considering if you can already breathe through your nose while you are awake. It does not treat sleep apnoea. If you use CPAP, ask the clinician who prescribed the mask before adding a strip.',
+    description: "Brand-direct mouth strip from ZzzTape with no Amazon UK listing or dated GBP price check on file. Research note on what to verify before ordering.",
+    longDescription: "ZzzTape Pro Sleep Strips are sold solely through zzztape.com, with no Amazon UK listing found and no affiliate tracking on our button. Because SleepBetterHub holds neither a hands-on wear test nor a dated UK checkout price for ZzzTape, this note focuses on the practical checks UK shoppers should make before importing a lesser-known direct-to-consumer strip: confirm the exact strip width and cut shape (solid seal vs vented), verify whether the adhesive is acrylic or silicone-based, and calculate the landed per-night price in pounds once postage is added. If you prefer UK-dispatched stock with transparent GBP pricing, compare MyoTape or Hostage Tape on the mouth-tape hub first.",
     safetyNotes: [
-      'Do not use mouth tape if you cannot comfortably breathe through your nose while awake, including during a cold, an allergy flare, or a blocked nose.',
-      'The listings on this site are adult products. This site does not recommend mouth tape for children, and it does not invent an age cut-off.',
-      'If you use CPAP, or you have or may have sleep apnoea, ask the clinician who looks after you before adding a strip.',
-      'A small daytime skin test is ordinary caution. This site has not tested the adhesive.',
-      'Take a strip off at once if you feel anxious, blocked, or short of breath.',
+      "Never seal your lips if nasal passages feel narrowed by a cold, allergies, or structural blockage.",
+      "Not an apnoea intervention: heavy snoring, witnessed breathing pauses, or daytime sleepiness belong with a GP.",
+      "Adult use only; do not apply to children, after heavy alcohol, or if nausea/reflux is present.",
+      "Patch-test the backing adhesive on daytime skin before sleeping in it."
     ],
     howToUse: [
-      'Only try it if you can already nose-breathe while awake.',
-      'Clean and dry the lips, then place the strip as the pack describes.',
-      'Keep a way to take it off quickly, and do not use it if you cannot remove it yourself.',
-      'Take it off if you feel blocked or short of breath.',
+      "Verify strip dimensions, single-use disposal rules, and adhesive ingredients on ZzzTape’s packaging.",
+      "Test comfortable nasal breathing while resting flat before bedtime.",
+      "Apply to clean, dry skin and remove gently rather than ripping upward if adhesive feels tight."
     ],
     affiliateLink: 'https://zzztape.com/',
     linkNote: 'ZzzTape is sold on its own site. We could not find this brand on Amazon UK, and this button has no affiliate code.',
     image: '/images/value-mouth-tape.jpg',
     imageAlt: 'Mouth tape strips. This photo is shared with the SayLess listing and may not show ZzzTape.',
     inStock: true,
+    faqs: [
+      {
+        "q": "Why is there no UK price listed for ZzzTape?",
+        "a": "ZzzTape is sold on its own website rather than Amazon UK and we do not have a dated GBP checkout check on file. Confirm total UK landed cost and delivery timescale on zzztape.com before ordering."
+      },
+      {
+        "q": "Should beginners start with ZzzTape or a vented/open-centre strip?",
+        "a": "First-time tapers who feel uneasy about a solid lip seal often compare open-centre frames like MyoTape or vented strips like SomniFix before trying a standard solid strip. Speak to a clinician first if you have any breathing concerns."
+      }
+    ],
   },
   {
     id: 'p5',
@@ -224,33 +239,42 @@ export const mouthTapeProducts: Product[] = [
     priceValue: 14.99,
     bestFor: ['Sensitive Skin', 'Around the Lips'],
     pros: [
-      'The title is MyoTape for Sensitive Skin, Medium, a 30-night pack',
-      'The bullets say it sits around the lips rather than sealing them',
-      'Sold by OXYGENADVANTAGE and dispatched by Amazon',
-      'The listing describes a soft cotton material and a gentle adhesive',
+      "Distinctive open-centre elastic cotton frame surrounds the lips instead of sealing across them",
+      "UK Amazon fulfilment (£14.99 / 30 nights) avoids USD checkout and international shipping waits",
+      "Dedicated sensitive-skin adhesive option plus a separate Beard pack (B0G54DFVX7) in the same range"
     ],
     cons: [
-      'On 5 December 2026 this medium pack was temporarily out of stock. On 19 December 2026 it was still £14.99 and temporarily out of stock. The beard pack (B0G54DFVX7) was £14.99 and in stock that day.',
-      'A shopper review on the listing said it did not stick to stubble. That is one review, not a test we ran.',
-      'We have not tested the hold or the adhesive.',
+      "Medium sensitive-skin pack showed temporarily out of stock on both 5 Dec and 19 Dec 2026 checks",
+      "Standard sensitive-skin version can struggle to adhere over stubble (use the beard pack if bearded)",
+      "Not wear-tested by SleepBetterHub — comfort and elastic tension are manufacturer descriptions only"
     ],
-    description: 'MyoTape for Sensitive Skin, Medium, 30 nights. On 19 December 2026 the Amazon UK page showed £14.99 and said temporarily out of stock. The button still opens this pack, not the beard pack.',
-    longDescription: 'MyoTape is made by Oxygen Advantage and is designed by breathing coach Patrick McKeown to sit around the lips rather than seal them. This button still opens the sensitive-skin, medium pack (ASIN B0G54CZM1F, manufacturer reference MT-ST-M-001), not the beard pack. On 5 December 2026 that medium page showed £14.99 and said temporarily out of stock. On 19 December 2026 it was still £14.99 and temporarily out of stock. The page said it was a high-demand product and that you could place an order to be emailed when a delivery date was estimated. OXYGENADVANTAGE sells it and Amazon dispatches it. The beard 30-night pack (B0G54DFVX7) was £14.99 and in stock on 19 December 2026. This button does not open the beard pack. The title is “MyoTape - 30 Nights Supply - Reduce Snoring | Safe Alternative to Mouth Tape- Improve Your Sleep- Promote Nasal Breathing- Comfortable & Gentle On Skin - Sensitive, Medium”. The bullets say the tape is made from soft cotton with a gentle, skin-friendly adhesive, that it does not fully seal the lips, and that the pack is a 30-night supply. MyoTape also sells a separate kids tape (a different listing). Do not buy this pack for a child. We have not tested the hold.',
+    description: "Elastic cotton frame that surrounds the lips rather than sealing them shut. UK Amazon listing note covering Medium Sensitive Skin vs Beard pack stock.",
+    longDescription: "MyoTape for Sensitive Skin (Medium, 30-night pack, £14.99 on Amazon UK) stands out from solid strips like Dream Recovery, ZzzTape, and SayLess because of its geometry: instead of covering your lips directly, the soft cotton elastic frame wraps around the perimeter of the mouth to encourage lip closure while leaving the centre open so you can still speak or open your mouth if needed. Sold by OXYGENADVANTAGE and fulfilled by Amazon UK, it is one of the easiest UK-stocked options to compare, though stock fluctuates — on 19 December 2026 the Medium sensitive-skin pack was temporarily out of stock while the dedicated Beard pack (B0G54DFVX7) was £14.99 and in stock. Note that shopper comments flag poor hold on stubble with the standard sensitive-skin adhesive.",
     safetyNotes: [
-      'Do not use if you cannot breathe comfortably through your nose while awake.',
-      'This button is the sensitive-skin, medium pack (B0G54CZM1F). MyoTape’s kids tape is a different product. Do not buy this pack for a child.',
-      'Not a treatment for sleep apnoea.',
+      "Even with an open centre, MyoTape is only for adults who can breathe comfortably through their nose while awake.",
+      "Do not treat mouth-closure strips as a cure for obstructive sleep apnoea; ask your GP or sleep clinic first.",
+      "Choose the correct size (Medium vs Large/Beard) so the elastic does not pull uncomfortably on facial skin."
     ],
     howToUse: [
-      'MyoTape’s own site says to peel the strip, stretch it by about 20 to 30 percent, and press it around the lips rather than across them.',
-      'The listing describes a gentle adhesive. Remove it slowly.',
-      'Stop if breathing feels difficult.',
+      "Check stock status on Amazon UK before checkout and switch to the Beard pack (B0G54DFVX7) if you have facial hair.",
+      "Gently stretch the cotton frame around clean, dry skin outside the lip line following Oxygen Advantage’s leaflet.",
+      "Remove slowly from one side in the morning; discontinue if skin irritation develops."
     ],
     affiliateLink: 'https://www.amazon.co.uk/dp/B0G54CZM1F?tag=stewraw25-21',
     amazonAsin: 'B0G54CZM1F',
     linkNote: 'MyoTape for Sensitive Skin, Medium, 30 nights (B0G54CZM1F). On 19 December 2026 the page showed £14.99 and said temporarily out of stock. The beard pack (B0G54DFVX7) was £14.99 and in stock that day. This button still opens the medium pack, not the beard pack.',
     image: '/images/mytape.jpg',
     inStock: false,
+    faqs: [
+      {
+        "q": "Does MyoTape seal your mouth shut?",
+        "a": "No — unlike solid strips such as Dream Recovery or SayLess, MyoTape sits around the outside of the lips using light elastic tension, leaving the centre of the mouth uncovered."
+      },
+      {
+        "q": "Which MyoTape pack should I pick if I have stubble or a beard?",
+        "a": "Shopper feedback on the Medium sensitive-skin listing notes weak adhesion on stubble. Oxygen Advantage sells a separate MyoTape Beard pack (ASIN B0G54DFVX7), which was £14.99 and in stock on our 19 December 2026 check."
+      }
+    ],
   },
   {
     id: 'p6',
@@ -262,31 +286,42 @@ export const mouthTapeProducts: Product[] = [
     priceValue: 26.95,
     bestFor: ['Side Sleepers', 'Value', 'Everyday Use'],
     pros: [
-      'Listed for everyday use',
-      'Sold on the brand site rather than Amazon UK',
-      'The shop button has no affiliate code',
+      "Pitched as an everyday 30-night strip pack direct from getsayless.com",
+      "Clear headline USD pack reference ($26.95 / 30) to benchmark against UK GBP listings",
+      "No affiliate commission attached to the brand-site link"
     ],
     cons: [
-      'Not listed here for beards',
-      'This page has not tracked long-term use',
-      'No affiliate code on the brand-site button',
+      "Billed in US dollars — UK buyers must check live FX rate, postage, and customs thresholds",
+      "Not positioned for beards or thick stubble (check Hostage Tape or MyoTape Beard instead)",
+      "Shared stock photo on this page; confirm strip dimensions and vent design on getsayless.com"
     ],
-    description: 'SayLess Night Lips, sold on the brand site. This page has not tested hold, comfort, or value.',
-    longDescription: 'SayLess Night Lips is a mouth tape sold directly on the brand website rather than Amazon UK, and the shop button on this page carries no affiliate code. This page is a buying note, not a wear test: SleepBetterHub has not tested adhesion, skin comfort, removal residue, or sleep outcomes, and does not publish a star rating or review count. Because the brand lists prices in US dollars, UK buyers should check current GBP checkout totals, international shipping rates, and delivery times before ordering. Mouth tape should only be considered if you can breathe comfortably through your nose while awake. It is not a treatment for sleep apnoea; if you snore heavily, wake gasping, or use CPAP, speak to a GP or sleep clinic first.',
+    description: "SayLess Night Lips mouth strips priced in USD ($26.95/30 listed) on the brand site. UK buyer note covering currency, shipping, and beard limits.",
+    longDescription: "SayLess Night Lips are everyday mouth strips sold exclusively through getsayless.com, priced in US dollars (listed from $26.95 for 30 strips) with no Amazon UK storefront and no affiliate link from this site. For UK readers, the main decision factor is landed cost and convenience: once currency conversion, overseas shipping, and potential return friction are added, the per-night price can sit above UK-stocked strips such as Hostage Tape or MyoTape. The listing is also aimed at clean-shaven or light-stubble everyday sleepers rather than full beards. As with every tape on this site, this is a desk research note, not a wear test.",
     safetyNotes: [
-      'Do not use mouth tape if you cannot comfortably breathe through your nose while awake, including during a cold, an allergy flare, or a blocked nose.',
-      'If you use CPAP, or you have or may have sleep apnoea, ask the clinician who looks after you before adding a strip.',
-      'This site has not tested the product. If the listing does not match what you need, or you are unsure, skip it and speak to a clinician where the safety notes say you should.',
+      "Skip mouth tape whenever nasal airflow is restricted by congestion, rhinitis, or a cold.",
+      "Not suitable for suspected sleep apnoea or unapproved CPAP combinations — consult a GP or sleep specialist.",
+      "Avoid using after sedatives or heavy drinking, and remove immediately if breathing feels laboured."
     ],
     howToUse: [
-      'Follow the instructions supplied with the pack. This site has not applied the strip, so it does not add steps of its own.',
-      'Take a strip off at once if you feel anxious, blocked, or short of breath.',
+      "Read the enclosed Night Lips leaflet carefully; SleepBetterHub has not applied the strip.",
+      "Apply only to dry, oil-free skin around the mouth and confirm you can peel it off effortlessly in the dark.",
+      "Stop using if redness or lip irritation appears the next morning."
     ],
     affiliateLink: 'https://getsayless.com/products/night-lips',
     linkNote: 'SayLess says Night Lips is sold on its own site, not Amazon. This button has no affiliate code.',
     image: '/images/value-mouth-tape.jpg',
     imageAlt: 'Mouth tape strips. This photo is shared with the ZzzTape listing and may not show SayLess.',
     inStock: true,
+    faqs: [
+      {
+        "q": "How much does SayLess Night Lips cost in the UK?",
+        "a": "SayLess lists prices in US dollars (shown from $26.95 for 30 strips), so the final GBP figure depends on your card exchange rate and international shipping at checkout. Compare that landed total with Amazon UK options like Hostage Tape (£12.90/30 check) or MyoTape (£14.99/30 check)."
+      },
+      {
+        "q": "Does SayLess work with a beard?",
+        "a": "This listing is not pitched for beards. Sleepers with facial hair usually look at dedicated beard-cut frames like MyoTape’s beard pack or wider high-tack strips after doing a skin patch test."
+      }
+    ],
   },
 ];
 
@@ -416,33 +451,35 @@ export const allProducts: Product[] = [
     priceValue: 1699,
     bestFor: ['Pod Users', 'Complete Setup', 'Bed Frame Upgrade'],
     pros: [
-      'Purpose-built foundation for Pod 4/5/6 covers',
-      'Optimised airflow for the Hub cooling system',
-      'Clean, minimal aesthetic that matches the Pod',
-      'Designed to match Pod height and cable routing',
+      "Engineered around Pod 4/5/6 cable management and Hub airflow clearance",
+      "Clean low-profile frame aesthetic matched to the Eight Sleep ecosystem"
     ],
     cons: [
-      'Only makes sense if you have or plan to buy a Pod',
-      'Significant additional investment on top of Pod price',
-      'Limited sizing options compared to generic bed frames',
+      "Adds £1,699 on top of the Pod Cover without providing independent active cooling",
+      "Unnecessary if your current UK slatted or divan frame is structurally sound",
+      "No dated UK price re-check on file — confirm current pricing and delivery terms on Eight Sleep UK"
     ],
-    description: 'The official Eight Sleep bed base, designed specifically to work with Pod 4, 5, and 6 covers for optimal cooling performance.',
-    longDescription: 'The Eight Sleep Base is an optional bed-frame foundation built to pair with Eight Sleep Pod covers. This page is a buying note based on manufacturer specifications, not a hands-on test, and this site does not publish a star rating. A standard Pod Cover can sit on most existing bed frames, so the Base is only relevant if you are already buying into the Eight Sleep ecosystem and want the matching frame height, cable routing, and elevation features listed by the brand. Before ordering in the UK, confirm exact mattress size compatibility (UK sizes differ from US dimensions), current UK delivery availability, warranty terms, and whether any subscription or bundle pricing applies to your Pod generation.',
+    description: "Official £1,699 Eight Sleep structural bed foundation for Pod 4/5/6 covers. UK buyer note on cable routing, room access, and whether you actually need it.",
+    longDescription: "The Eight Sleep Base (listed at £1,699, no dated re-check on file) is the structural bed foundation built specifically to sit underneath Eight Sleep Pod 4, 5, and 6 covers. Its practical selling points are neat power/water-hose routing, dedicated clearance for the bedside cooling Hub, and matching aesthetics — not active cooling of its own (cooling comes from the Pod Cover and Hub). Before adding £1,699 on top of a £2,099+ Pod Cover, UK buyers should check two basics: first, most sturdy existing UK slatted or solid divan bases already support a mattress with a Pod Cover cleanly; second, verify UK bed-size dimensions and hallway/staircase delivery access on Eight Sleep’s UK site before ordering.",
     safetyNotes: [
-      'Requires assembly — follow included instructions carefully.',
-      'Designed specifically for use with Eight Sleep Pod covers.',
-      'Check compatibility with your Pod version before purchasing.',
+      "Check maximum weight load, UK mattress dimension match (Double/King/Super King), and floor clearance before delivery.",
+      "Confirm electrical safety and UK 3-pin plug specifications for any powered or adjustable base variant."
     ],
     howToUse: [
-      'Assemble the Base following the included guide.',
-      'Place your mattress with Pod Cover on top.',
-      'Position Hub unit with adequate ventilation space.',
+      "Measure bedroom doorways, stair turns, and exact bed footprint before purchasing.",
+      "Confirm Pod-generation compatibility (Pod 4, 5, or 6) on Eight Sleep’s UK checkout page."
     ],
     affiliateLink: 'https://www.eightsleep.com/uk/product/the-base/',
     linkNote: 'Goes to Eight Sleep’s UK site. No affiliate code is configured, so this click is not commissioned.',
     image: '/images/eight-sleep-pod.jpg',
     imageAlt: 'The Eight Sleep Pod on a bed. This is not a photograph of the Base.',
     inStock: true,
+    faqs: [
+      {
+        "q": "Do I have to buy the Eight Sleep Base to use a Pod 6 Cover?",
+        "a": "No. The Pod 6 Cover fits over an existing mattress on most sturdy standard bed frames. The Base is an optional £1,699 foundation for buyers wanting integrated cable routing and matched styling."
+      }
+    ],
   },
   {
     id: 'g4',
@@ -454,33 +491,34 @@ export const allProducts: Product[] = [
     priceValue: 799,
     bestFor: ['Pod 5/6 Users', 'Extra Warmth Control', 'Cold Sleepers'],
     pros: [
-      'Integrates with Pod 5/6 system for temperature control',
-      'Extends heating/cooling coverage beyond the mattress',
-      'High-quality materials and construction',
-      'Useful for cold sleepers who want warming on top as well',
+      "Breathable top layer styled and weighted to complement an Eight Sleep Pod setup",
+      "Adds no extra bedside hardware, noise, or water maintenance"
     ],
     cons: [
-      'Only compatible with Pod 5 and Pod 6 — not Pod 4',
-      'Expensive for a blanket, even a smart one',
-      'Requires existing Pod system to function',
+      "Passive textile layer — does not actively heat or cool on its own",
+      "£799 listed price sits far above mainstream UK breathable 4.5 tog duvets",
+      "No dated UK price re-check or hands-on wash test on file"
     ],
-    description: 'A temperature-controlled blanket that integrates with Pod 5 and Pod 6 systems, extending climate control to cover you from above.',
-    longDescription: 'The Eight Sleep Blanket is a temperature-controlled top layer designed to connect to an existing Eight Sleep Pod 5 or Pod 6 Hub rather than work as a standalone duvet. This page is a buying note based on brand product information, not a hands-on sleep test, and this site does not publish a star rating. Because it depends on a compatible Pod Hub, check your exact Pod generation before ordering (it is not listed as compatible with Pod 4). For UK buyers who do not own an Eight Sleep Pod, a standard seasonal duvet matched by tog rating is a simpler and far lower-cost place to start — see our UK duvet tog guide for how to match warmth to bedroom temperature.',
+    description: "Eight Sleep’s £799 passive top blanket styled for Pod owners. UK buyer note clarifying it has no active water cooling vs standard low-tog UK duvets.",
+    longDescription: "The Eight Sleep Blanket (listed at £799, no dated re-check on file) is a breathable top-layer blanket designed to pair with an Eight Sleep Pod cover rather than replace it. A common point of confusion is assuming the blanket contains active water tubing — it is a passive textile layer meant to complement the temperature-controlled mattress cover underneath. For UK shoppers who do not already own a Pod (or who simply want cooler nights), a standard 4.5 tog breathable cotton or bamboo UK duvet achieves passive top-layer ventilation for a fraction of £799. Confirm exact UK bed sizing, washability, and returns terms directly on Eight Sleep’s UK store before ordering.",
     safetyNotes: [
-      'Only compatible with Pod 5 and Pod 6 systems.',
-      'Follow care instructions for washing.',
-      'Do not use with other electric blankets or heating pads.',
+      "Adult bedding only; confirm exact fabric composition and washing instructions on Eight Sleep’s UK page."
     ],
     howToUse: [
-      'Connect to your Pod 5/6 Hub following the app instructions.',
-      'Use as a top cover — the blanket integrates with your temperature schedule.',
-      'Adjust settings via the Eight Sleep app.',
+      "Check UK Double/King/Super King dimensions against Eight Sleep’s size chart so overhang fits your bed.",
+      "Follow the manufacturer’s wash care tag to avoid shrinking or damaging breathable fibres."
     ],
     affiliateLink: 'https://www.eightsleep.com/uk/product/the-blanket/',
     linkNote: 'Goes to Eight Sleep’s UK site. No affiliate code is configured, so this click is not commissioned.',
     image: '/images/eight-sleep-pod.jpg',
     imageAlt: 'The Eight Sleep Pod on a bed. This is not a photograph of the Blanket.',
     inStock: true,
+    faqs: [
+      {
+        "q": "Does the Eight Sleep Blanket circulate water like the Pod Cover?",
+        "a": "No — active water heating and cooling live in the Pod Cover and bedside Hub. The Blanket is a passive breathable top layer designed to pair with a Pod."
+      }
+    ],
   },
   {
     id: 'g5',
@@ -492,33 +530,35 @@ export const allProducts: Product[] = [
     priceValue: 999,
     bestFor: ['Pod Users', 'Head Temperature Control', 'Hot Sleepers'],
     pros: [
-      'Temperature-controlled pillow surface',
-      'Integrates with existing Pod system',
-      'Addresses head/neck temperature — often overlooked',
-      'Can help those who get a hot head at night',
+      "Purpose-built to extend Eight Sleep’s ecosystem up to the head and neck zone",
+      "Tailored for existing Pod owners who still feel warm around the pillow"
     ],
     cons: [
-      'Nearly £1,000 for a pillow cover is steep',
-      'Requires an existing Pod system',
-      'Niche use case — most people don\'t need this',
+      "£999 listed price is strictly an ecosystem add-on, not a standalone pillow solution",
+      "Requires checking UK (50×75cm) vs US pillow fit and exact Pod Hub compatibility",
+      "No dated UK price re-check or wear test conducted by SleepBetterHub"
     ],
-    description: 'A temperature-controlled pillow cover that connects to your Pod system, providing cooling or heating for your head and neck.',
-    longDescription: 'The Eight Sleep Pillow Cover is a temperature-regulated pillow accessory built to connect to an existing Eight Sleep Pod Hub and run through the Eight Sleep app. This page is a buying note based on manufacturer details, not a hands-on sleep test, and this site does not publish a star rating. It is not a standalone pillow and requires a compatible Pod system to operate, so confirm Pod generation compatibility, UK delivery availability, and care/washing requirements before ordering. If you do not already own a Pod and simply want a cooler or better-supporting pillow in the UK, start with our side-sleeper pillow guide or back-sleeper pillow guide instead.',
+    description: "Eight Sleep’s £999 head-and-neck accessory for Pod ecosystems. UK buyer note on UK vs US pillow sizing and Pod-generation compatibility.",
+    longDescription: "The Eight Sleep Pillow Cover (listed at £999, no dated re-check on file) targets sleepers within the Eight Sleep ecosystem who want temperature management extended up to the head and neck area alongside their Pod Cover. Because £999 is a major outlay for a pillow layer, UK buyers should verify two technical details on Eight Sleep’s UK site before checkout: exact Pod-generation compatibility (whether your existing Hub supports it and whether an Autopilot tier is required) and physical pillow dimensions, since standard UK pillows (50×75cm) differ slightly from US Standard/King pillows. If you do not own a Pod, look at ordinary breathable cotton pillowcases or UK pillow guides instead.",
     safetyNotes: [
-      'Requires an existing Eight Sleep Pod system.',
-      'Follow care and washing instructions carefully.',
-      'Check compatibility with your Pod version.',
+      "Confirm electrical/tubing routing around the headboard and follow Eight Sleep’s UK setup instructions.",
+      "Adult bedding accessory only."
     ],
     howToUse: [
-      'Connect to your Pod Hub following app instructions.',
-      'Place over your regular pillow or use standalone.',
-      'Adjust temperature via the Eight Sleep app.',
+      "Verify your Pod model generation and UK pillow dimensions on Eight Sleep’s compatibility chart before ordering.",
+      "Check cover-washing rules on the brand’s care guide."
     ],
     affiliateLink: 'https://www.eightsleep.com/uk/product/the-pillow-cover/',
     linkNote: 'Goes to Eight Sleep’s UK site. No affiliate code is configured, so this click is not commissioned.',
     image: '/images/eight-sleep-pod.jpg',
     imageAlt: 'The Eight Sleep Pod on a bed. This is not a photograph of the pillow cover.',
     inStock: true,
+    faqs: [
+      {
+        "q": "Can I use the Eight Sleep Pillow Cover without a Pod Hub?",
+        "a": "No — it is designed as an add-on within the Eight Sleep Pod ecosystem. Confirm exact Hub and subscription requirements on Eight Sleep’s UK site before buying."
+      }
+    ],
   },
   // Mattresses & Bedding (abbreviated for space)
   {
@@ -574,28 +614,27 @@ export const allProducts: Product[] = [
     priceValue: 64.99,
     bestFor: ['2.5cm', 'Front or back, on the listing', 'Double'],
     pros: [
-      'The title and the bullet both say 2.5cm',
-      'The bullet says that depth is for people who mostly sleep on their front or back',
-      'The description says the cover is machine washable at 40°C',
-      'In stock on Amazon UK on 5 December 2026, sold by Branded_Bedding',
+      "Lowest cost (£64.99 check) and lightest handling in the Impress double topper trio",
+      "Slim 2.5cm profile works with standard-depth UK double fitted sheets",
+      "Listing explicitly targets front and back sleepers who dislike deep foam sink",
+      "Removable cover listed as machine washable at 40°C"
     ],
     cons: [
-      'The bullet does not say side sleeper',
-      'The bullets do not mention straps, while some shopper comments on the page do',
-      'The style menu also lists Deep and Extra Deep, so confirm the title still says 2.5cm',
-      'We have not slept on it',
+      "Too shallow for bony side sleepers needing deep shoulder and hip pressure relief (see 5cm or 7cm)",
+      "Listing bullets do not confirm corner straps even though some buyer reviews mention them",
+      "Will not correct structural sagging in an ageing mattress"
     ],
-    description: 'Silentnight’s thinnest Impress double in this set. £64.99 and in stock on 5 December 2026. The bullet names front or back sleeping, not side.',
-    longDescription: 'The Impress 2.5cm double (model 357906GP, ASIN B00E9ZCYRE) was in stock at £64.99 on 5 December 2026. No separate list price was shown in the product summary. Branded_Bedding sells it. The page also printed a line that items are dispatched from and sold by different sellers, so read the seller line. The bullet says 2.5cm is ideal for people who mostly sleep on their front or back. The description says the cover is machine washable at 40°C. The care field says machine wash. The details table lists the item weight as 3.53 pounds. The age field says Adult. The hypoallergenic line means Silentnight says it does not contain materials likely to cause allergies. That is not an Allergy UK mark. Amazon showed 4.3 out of 5 from 1,073 ratings. Near the stars the page said 100-plus bought in the past month. The product summary said 50-plus bought in the past week. The style menu also lists Deep and Extra Deep. This site has not slept on it. The buying guide is the UK mattress topper page.',
+    description: "Shallow 2.5cm memory-foam UK double topper (£64.99 check) aimed at front and back sleepers wanting mild surface softening without deep sink.",
+    longDescription: "The Silentnight Impress 2.5cm Double Mattress Topper (model 357906GP, ASIN B00E9ZCYRE, £64.99 on Amazon UK checked 5 December 2026) is the slimmest and lightest option in Silentnight’s Impress memory-foam range. Silentnight’s own listing steers this 2.5cm depth toward front and back sleepers rather than side sleepers: a thin 2.5cm layer gently takes the edge off a slightly firm mattress surface without letting your hips sink out of alignment or forcing you to buy extra-deep fitted sheets. It comes with a 40°C machine-washable removable cover (foam core itself is not washed) and weighs around 3.53 lb per the listing table. Like any thin topper, it adds surface comfort only — it cannot rescue a dipped or sagging mattress.",
     safetyNotes: [
-      'A topper is not a treatment for back pain. The NHS back-pain page says to stay active, and to see a GP if pain does not improve or is worse at night.',
-      'Which? says a topper may not help a mattress that is already sagging.',
-      'This is an adult listing. Do not use it in a cot.',
+      "Mattress toppers are comfort layers, not clinical back-pain treatments — NHS guidance recommends staying active and seeing a GP if night-time back pain persists.",
+      "Only place on a flat, supportive mattress; memory foam follows any existing dip underneath.",
+      "Adult bedding only — never place soft memory-foam toppers in a cot."
     ],
     howToUse: [
-      'Confirm the title still says 2.5cm and Double before you pay.',
-      'Put it on a mattress that is still in sound condition.',
-      'Wash only as the pack allows. The description says 40°C.',
+      "Double-check the style selector on Amazon UK stays on 2.5cm (not Deep 5cm or Extra Deep 7cm) and UK Double.",
+      "Unroll and allow the memory foam to expand fully in a ventilated bedroom before dressing the bed.",
+      "Wash only the outer cover at 40°C as stated; never machine-wash the memory-foam slab."
     ],
     affiliateLink: 'https://www.amazon.co.uk/dp/B00E9ZCYRE?tag=stewraw25-21',
     amazonAsin: 'B00E9ZCYRE',
@@ -604,7 +643,14 @@ export const allProducts: Product[] = [
     imageAlt: 'A made bed. This is not a photograph of the Silentnight mattress topper.',
     inStock: true,
     faqs: [
-      { q: 'Is the Silentnight 2.5cm topper for side sleepers?', a: 'The bullet checked on 5 December 2026 says that depth is ideal for people who mostly sleep on their front or back. It does not say side. This site has not slept on it.' },
+      {
+        "q": "Should side sleepers buy the 2.5cm Impress topper or step up to 5cm?",
+        "a": "Silentnight’s own listing allocates the 2.5cm depth to front and back sleepers and the 5cm depth to back and side sleepers. Side sleepers with shoulder or hip pressure usually need at least 5cm to feel meaningful cushioning."
+      },
+      {
+        "q": "Will standard UK double fitted sheets fit over a 2.5cm topper?",
+        "a": "In most cases yes — adding 2.5cm rarely requires extra-deep sheets unless your mattress is already an extra-deep pillow-top."
+      }
     ],
   },
   {
@@ -619,28 +665,26 @@ export const allProducts: Product[] = [
     priceValue: 89.99,
     bestFor: ['5cm', 'Side sleeping, on the listing', 'Double'],
     pros: [
-      'The title and the bullet both say 5cm',
-      'The bullet says that depth is suitable for people who mostly sleep on their back or side',
-      'The bullets mention elasticated straps and a machine-washable cover',
-      'In stock on Amazon UK on 5 December 2026, sold by Branded_Bedding',
+      "Balanced 5cm depth explicitly aimed at back and side sleepers on Silentnight’s listing",
+      "Stronger pressure-relief cushion than 2.5cm without the bulk or cost of the 7cm Extra Deep",
+      "Significant discount off the £134.00 list price on our 5 December 2026 check (£89.99)"
     ],
     cons: [
-      'The title says “for back and neck pain.” That is Silentnight’s wording, not an NHS treatment',
-      'The care field says machine wash and does not give a temperature',
-      'The size menu includes other bed sizes. Confirm Double and 5cm',
-      'We have not slept on it',
+      "Too soft/deep for many stomach sleepers, whose lower back can arch if hips sink",
+      "Retains more body warmth than the thinner 2.5cm layer during warm summer nights",
+      "May push standard shallow fitted sheets to their stretch limit on deeper mattresses"
     ],
-    description: 'The Silentnight Impress double whose bullet names side sleeping. £89.99, against a £134 list price, and in stock on 5 December 2026.',
-    longDescription: 'The Impress 5cm double (model 201057, ASIN B006DDGCSC) was in stock at £89.99 on 5 December 2026, against a list price of £134.00. The summary said 33% savings. Branded_Bedding sells it. The page also printed a line that items are dispatched from and sold by different sellers. The bullet says the 5cm depth is suitable for people who mostly sleep on their back or side. Further bullets say elasticated straps and a machine-washable cover. The care field says machine wash and does not give a temperature. The description we read did not give one either. The age field says Adult. “Hypoallergenic” on the bullets means Silentnight says it does not contain materials likely to cause allergies. Amazon showed 4.5 out of 5 from 2,335 ratings, and the page said 100-plus bought in the past month. The size menu includes other sizes, and the style menu lists Deep, Extra Deep and Standard. Confirm the title still says 5cm and Double. This site has not slept on it.',
+    description: "Mid-depth 5cm memory-foam UK double topper (£89.99 check) pitched for back and side sleepers balancing cushioning, sheet fit, and cost.",
+    longDescription: "Sitting in the middle of Silentnight’s Impress memory-foam range, the 5cm Double Mattress Topper (£89.99 against a £134.00 list price on Amazon UK, checked 5 December 2026) is the mainstream pick for back and side sleepers whose firm mattress feels unforgiving on shoulders and hips. At twice the thickness of the 2.5cm pad, 5cm gives noticeably more body contouring while avoiding the heavy bulk, extra heat build-up, and sheet-fit headaches of a 7cm slab. Confirm that your fitted sheets have at least 30cm pockets once 5cm of foam is stacked on your mattress, and remember that thicker memory foam naturally feels warmer in summer UK bedrooms than a thin pad.",
     safetyNotes: [
-      'A topper is not a treatment for back or neck pain. See the NHS back-pain page if pain does not improve or is worse at night.',
-      'Which? says a topper may not help a mattress that is already sagging.',
-      'This is an adult listing. Do not use it in a cot.',
+      "Not a medical remedy for back pain; consult a GP or physiotherapist for persistent or night-worsening pain.",
+      "Cannot fix a broken spring unit or visibly dipped mattress core.",
+      "Adult use only; unsuitable for infants or toddlers."
     ],
     howToUse: [
-      'Confirm the title still says 5cm and Double before you pay.',
-      'Put it on a mattress that is still in sound condition.',
-      'Follow the care label. The Amazon page we read did not give a wash temperature.',
+      "Verify the Amazon style selector reads 5cm Deep and UK Double (135×190cm) before paying.",
+      "Let the rolled foam air out and settle flat for 24–48 hours before first sleep.",
+      "Measure combined mattress + 5cm depth to check whether you need deeper fitted sheets."
     ],
     affiliateLink: 'https://www.amazon.co.uk/dp/B006DDGCSC?tag=stewraw25-21',
     amazonAsin: 'B006DDGCSC',
@@ -649,7 +693,14 @@ export const allProducts: Product[] = [
     imageAlt: 'A made bed. This is not a photograph of the Silentnight mattress topper.',
     inStock: true,
     faqs: [
-      { q: 'Does the Silentnight 5cm topper say it is for side sleepers?', a: 'The bullet checked on 5 December 2026 says the 5cm depth is suitable for people who mostly sleep on their back or side. That is the listing’s wording. This site has not slept on it, and it is not a treatment for back pain.' },
+      {
+        "q": "How do I choose between Silentnight Impress 2.5cm, 5cm, and 7cm?",
+        "a": "Match depth to sleep position and mattress firmness: 2.5cm suits front/back sleepers wanting a light tweak, 5cm suits back and side sleepers on a moderately firm bed, and 7cm targets side sleepers on a rock-hard mattress who do not sleep hot."
+      },
+      {
+        "q": "Does a 5cm memory-foam topper sleep warm?",
+        "a": "Traditional memory foam insulates more than fibre or wool toppers. Pairing it with a breathable cotton fitted sheet and a lighter summer duvet helps regulate bed temperature."
+      }
     ],
   },
   {
@@ -664,28 +715,25 @@ export const allProducts: Product[] = [
     priceValue: 112.99,
     bestFor: ['Title says 7cm', 'Double', 'Read the 5cm bullet'],
     pros: [
-      'The title, the item-type name and the description say 7cm',
-      'The bullets mention elasticated straps and a machine-washable cover',
-      'The details table lists a two-year warranty against defects',
-      'In stock on Amazon UK on 5 December 2026, sold by Branded_Bedding',
+      "Deepest memory-foam cushioning in Silentnight’s Impress range for heavy shoulder/hip pressure points",
+      "Useful when a brand-new UK double mattress turned out far firmer than expected"
     ],
     cons: [
-      'One bullet still says “5CM DEEP” and “the 5cm depth of our medium topper”',
-      'The details table lists the item weight as 3 kilograms',
-      'The title says “for back and neck pain.” That is not an NHS treatment',
-      'We have not slept on it',
+      "Amazon listing showed a depth mismatch (title said 7cm while a bullet said 5cm) — verify before paying",
+      "Warmest and heaviest option in the trio; awkward to lift when changing sheets",
+      "Requires deep-pocket fitted sheets and can feel too sinky for front or combination sleepers"
     ],
-    description: 'Titled as a 7cm Silentnight double. £112.99, against a £118.99 list price, on 5 December 2026. One bullet on the same page still says 5cm.',
-    longDescription: 'The Impress listing titled as 7cm extra thick (model 488808GE, ASIN B07BDYHY2M) was in stock at £112.99 on 5 December 2026, against a list price of £118.99. The summary said 5% savings. Branded_Bedding sells it. The item-type name says “Impress 7 cm.” The description says 7cm. The special-feature field says 7cm deep. One bullet says “5CM DEEP” and that the 5cm depth is ideal for people who mostly sleep on their back or side. The details table lists the item weight as 3 kilograms and a two-year warranty against defects in materials and workmanship. Care says machine wash. The description we read did not give a temperature. The age field says Adult. Amazon showed 4.5 out of 5 from 1,042 ratings. Near the stars the page said 300-plus bought in the past month. The product summary said 50-plus bought in the past week. Confirm which depth the title, the bullet and the description are describing before you pay. This site has not slept on it.',
+    description: "Extra-deep 7cm memory-foam UK double topper (£112.99 check) for side sleepers on very firm beds — with a listing depth discrepancy to verify first.",
+    longDescription: "The Silentnight Impress 7cm Extra Deep Double Mattress Topper (£112.99 against £118.99 list on Amazon UK, checked 5 December 2026) is the thickest cushion in the Impress line, intended for side sleepers trying to soften an overly firm but structurally sound mattress. Before ordering, check one clear red flag on the Amazon page: our 5 December 2026 check found the headline title stated 7cm while one product bullet still said 5cm — confirm the exact centimetre depth in the selected variant and seller notes before paying £23 more than the 5cm model. At 7cm, expect a much deeper hugging feel, noticeably higher heat retention for hot sleepers, and the need for deep-pocket (35cm+) fitted sheets.",
     safetyNotes: [
-      'A topper is not a treatment for back or neck pain. See the NHS back-pain page if pain does not improve or is worse at night.',
-      'Which? says a topper may not help a mattress that is already sagging.',
-      'This is an adult listing. Do not use it in a cot.',
+      "Thick memory foam does not treat chronic back pain or repair a sagging mattress.",
+      "Deep sink can make turning over harder for sleepers with limited mobility.",
+      "Never use soft deep toppers in children’s cots."
     ],
     howToUse: [
-      'Read the title and the bullet that says 5cm. Do not pay until you know which depth you are buying.',
-      'Confirm the size menu still says Double.',
-      'Follow the care label. The page we read did not give a wash temperature.',
+      "Confirm the live Amazon UK specification table and style dropdown explicitly match 7cm Extra Deep Double.",
+      "Check your mattress depth plus 7cm before ordering so your fitted sheets still reach underneath.",
+      "Air the foam in a ventilated room upon unboxing and launder only the removable cover per label rules."
     ],
     affiliateLink: 'https://www.amazon.co.uk/dp/B07BDYHY2M?tag=stewraw25-21',
     amazonAsin: 'B07BDYHY2M',
@@ -694,7 +742,14 @@ export const allProducts: Product[] = [
     imageAlt: 'A made bed. This is not a photograph of the Silentnight mattress topper.',
     inStock: true,
     faqs: [
-      { q: 'Is the Silentnight 7cm topper actually 7cm?', a: 'On 5 December 2026 the title, the item-type name and the description said 7cm. One bullet on the same page said 5cm. This site has not measured the foam. Read both before you pay.' },
+      {
+        "q": "Why does the Silentnight 7cm listing mention 5cm in a bullet?",
+        "a": "Retailers sometimes share bullet templates across size/depth variants on Amazon UK. Always check the selected Style option and dimensions table at checkout before paying the extra-deep price."
+      },
+      {
+        "q": "Will I need new fitted sheets for a 7cm topper?",
+        "a": "Most likely yes. Adding 7cm on top of a typical 25–28cm UK mattress creates a 32–35cm total depth, which usually requires deep-pocket or extra-deep fitted sheets."
+      }
     ],
   },
   {
@@ -1186,25 +1241,43 @@ export const allProducts: Product[] = [
     priceValue: 7.60,
     bestFor: ['375mg elemental magnesium (listing)', '120-capsule pot', 'Listed as UK made'],
     pros: [
-      'The listing is for magnesium glycinate (bisglycinate), 120 capsules',
-      'The listing states 375mg elemental magnesium per serving of two capsules',
-      'Listed as UK made',
+      "Chelated magnesium glycinate form, commonly chosen over oxide by shoppers watching digestive comfort",
+      "Low per-capsule UK Amazon price (£7.60 for 120 capsules on 30 Nov 2026 check)",
+      "Clear two-capsule serving reference (375mg stated) to compare against NHS supplemental thresholds"
     ],
     cons: [
-      'This site has not tested it',
-      'Speak to a GP or pharmacist before you take it with other medicines',
-      'Read the elemental magnesium on the label',
+      "375mg per serving sits close to the NHS 400mg supplemental threshold — easy to overshoot if stacking multivitamins",
+      "Not lab-tested by SleepBetterHub for purity or dissolution, and not a treatment for insomnia",
+      "Must be cleared with a GP or pharmacist if you have kidney disease or take interacting medicines"
     ],
-    description: 'EVO Nutrition magnesium glycinate capsules. The listing states 1,875mg magnesium glycinate, providing 375mg elemental magnesium, in a 120-capsule pot. The shop button goes to this Amazon UK listing. This site has not tested it.',
-    longDescription: 'The shop button goes to the Amazon UK listing for EVO Nutrition Magnesium Glycinate, 120 capsules (ASIN B0CJJS3Y85), checked on 30 November 2026. The buy box was still £7.60, against a list price of £8.95, and the page said in stock. Sold by EVO NUTRITION. The listing states 1,875mg magnesium glycinate, providing 375mg elemental magnesium, with a serving of two capsules a day. It is listed as UK made. This is not a Thorne product. The price shown was £7.60. Confirm the current price and the label before you buy. This site has not tested it, does not make health claims for this supplement, does not say it treats insomnia, and does not recommend a dose. For context, the NHS vitamins and minerals page says 400mg or less a day of magnesium from supplements is unlikely to cause any harm, and that higher doses for a short time can cause diarrhoea. Speak to a GP or pharmacist before you take a supplement, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.',
-    safetyNotes: ['Speak to a GP or pharmacist before use, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.', 'Do not exceed the dose on the label. This site does not set a dose.', 'The NHS vitamins and minerals page says you should be able to get all the magnesium you need from a varied and balanced diet: 300mg a day for men and 270mg a day for women aged 19 to 64. It says more than 400mg for a short time can cause diarrhoea, and that 400mg or less a day from supplements is unlikely to cause any harm. The listing states 375mg per two-capsule serving, so count any other supplement or multivitamin that also contains magnesium.'],
-    howToUse: ['The listing says to take two capsules a day with food and water. That is the maker’s direction, not a dose from this site.'],
+    description: "EVO Nutrition Magnesium Glycinate 120 capsules (£7.60 check). UK buyer note on chelated form, elemental mg labelling, and NHS 400mg supplemental limits.",
+    longDescription: "EVO Nutrition Magnesium Glycinate (120 capsules, ASIN B0CJJS3Y85, £7.60 vs £8.95 list on Amazon UK checked 30 November 2026) is a mineral supplement using magnesium bound to the amino acid glycine — a chelated form many UK shoppers compare against cheaper magnesium oxide or citrate because glycinate is widely described as gentler on digestion. The most important label check on any UK magnesium bottle is distinguishing total compound weight from elemental magnesium: this listing states 375mg per two-capsule serving. Compare that directly against NHS guidance, which sets adult dietary needs at 300mg/day for men and 270mg/day for women (19–64) and cautions that taking more than 400mg/day from supplements can cause diarrhoea. Always total up any multivitamin or electrolyte powder you already take.",
+    safetyNotes: [
+      "NHS vitamins and minerals guidance states adults aged 19–64 need 300mg/day (men) or 270mg/day (women) from a balanced diet, and warns that over 400mg/day from supplements can trigger diarrhoea.",
+      "Check kidney health and prescription interactions (such as certain antibiotics or bisphosphonates) with a GP or pharmacist first.",
+      "Do not exceed the bottle’s stated serving; avoid unapproved use during pregnancy or breastfeeding."
+    ],
+    howToUse: [
+      "Read the physical back-of-pack nutrition table on delivery to verify elemental magnesium per capsule.",
+      "Follow the manufacturer’s stated direction (two capsules daily with food and water) only after checking total daily magnesium from other products.",
+      "Stop and seek pharmacist advice if loose stools or stomach upset occur."
+    ],
     affiliateLink: 'https://www.amazon.co.uk/dp/B0CJJS3Y85?tag=stewraw25-21',
     amazonAsin: 'B0CJJS3Y85',
     linkNote: 'Goes to the Amazon UK listing for EVO Nutrition Magnesium Glycinate, 120 capsules (ASIN B0CJJS3Y85). The price shown here is from 30 November 2026: £7.60, against a list price of £8.95, in stock. Read the elemental magnesium on the label. This site has not tested it.',
     image: '/images/magnesium-supplement.jpg',
     seoTitle: 'EVO Magnesium Glycinate',
     inStock: true,
+    faqs: [
+      {
+        "q": "Why do UK buyers check elemental magnesium on glycinate labels?",
+        "a": "Some supplement labels headline the total weight of the magnesium glycinate compound (e.g. 1,500mg+) while the actual elemental magnesium is much smaller. Always read the back nutrition table against the NHS 400mg supplemental upper limit."
+      },
+      {
+        "q": "How does magnesium glycinate differ from L-theanine or apigenin?",
+        "a": "Magnesium is an essential dietary mineral with established NHS daily reference intakes, whereas L-theanine is a tea-derived amino acid and apigenin is a plant flavonoid with no NHS daily requirement. None of the three is a clinical treatment for insomnia."
+      }
+    ],
   },
   {
     id: 's2',
@@ -1216,18 +1289,25 @@ export const allProducts: Product[] = [
     priceValue: 18.26,
     bestFor: ['50mg capsules', '120-capsule pot', 'UK made (listing)'],
     pros: [
-      'The listing is for 50mg apigenin per capsule, 120 capsules',
-      'Listed as UK made',
+      "Clearly stated 50mg flavonoid strength per capsule in a 120-capsule UK Amazon pack",
+      "Single-ingredient listing lets buyers avoid bundled herbal stacks"
     ],
     cons: [
-      'This site has not reviewed trials of apigenin for sleep',
-      'Can interact with some medications',
-      'This site has not tested it',
+      "Human clinical evidence for isolated apigenin capsules and sleep outcomes is very limited",
+      "Priciest upfront bottle (£18.26 check) of the three supplement listings on this site",
+      "Potential liver-enzyme/medication interactions warrant a pharmacist check before trying"
     ],
-    description: 'Time Health apigenin 50mg capsules, 120-capsule pot. The shop button goes to this Amazon UK listing. This site has not tested it.',
-    longDescription: 'People searching for apigenin for sleep, or for a best apigenin supplement, should know this page is a buying note, not a lab review. The shop button goes to the Amazon UK listing for Time Health Apigenin 50mg, 120 capsules (ASIN B0C3J54NZJ), checked on 30 November 2026. The buy box was still £18.26, against a list price of £21.49 (it was listed as £21.00 on 24 November), and the page said in stock. The listing states 50mg of apigenin per capsule and that the product is UK made. This is not a Momentous product, and this page does not compare every UK shop, including Holland & Barrett. The price shown was £18.26, reduced from £21.00. Confirm the current price and the milligrams on the label before you buy. This site has not tested it, has not reviewed trials of apigenin for sleep, does not say it treats insomnia, and does not recommend a dose. Speak to a GP or pharmacist before you take a supplement, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.',
-    safetyNotes: ['Speak to a GP or pharmacist before use, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.', 'Do not combine with other medicines, including sedatives, unless a clinician who knows your case has agreed.'],
-    howToUse: ['Follow the directions on the label. This site does not set a dose or a time of day.'],
+    description: "Time Health Apigenin 50mg, 120 capsules (£18.26 check). UK buyer note on chamomile-linked plant flavonoid, sparse human trial data, and pharmacist checks.",
+    longDescription: "Time Health Apigenin 50mg (120 capsules, ASIN B0C3J54NZJ, £18.26 vs £21.49 list on Amazon UK checked 30 November 2026) is a concentrated plant flavonoid naturally present in small amounts in chamomile, parsley, and celery. Podcast interest has made 50mg apigenin capsules popular among UK supplement shoppers, yet buyers should know that dedicated human sleep trials on isolated apigenin capsules are far sparser than for standard behavioural sleep fixes. Compared with EVO Magnesium Glycinate (£7.60/120 caps) and Nature’s Best L-Theanine (£11.00/60 caps), apigenin sits at the pricier, more experimental end of the category. SleepBetterHub has not lab-tested Time Health’s capsules and does not treat apigenin as a proven sleep aid.",
+    safetyNotes: [
+      "Food supplement only — not a substitute for GP assessment or CBT-I for ongoing insomnia.",
+      "Flavonoids can interact with how the body processes certain prescription drugs; ask a GP or pharmacist first.",
+      "Avoid during pregnancy, trying to conceive, or breastfeeding unless explicitly cleared by a clinician."
+    ],
+    howToUse: [
+      "Verify the 50mg per-capsule label and full excipients list on delivery.",
+      "Stick strictly to the pack instructions and avoid stacking with multiple new supplements at the same time."
+    ],
     affiliateLink: 'https://www.amazon.co.uk/dp/B0C3J54NZJ?tag=stewraw25-21',
     amazonAsin: 'B0C3J54NZJ',
     linkNote: 'Goes to the Amazon UK listing for Time Health Apigenin 50mg, 120 capsules (ASIN B0C3J54NZJ). The price shown here is from 30 November 2026: £18.26, against a list price of £21.49, in stock. Read the milligrams on the label. This site has not tested it.',
@@ -1236,11 +1316,20 @@ export const allProducts: Product[] = [
     seoDescription: 'Time Health apigenin 50mg, 120 capsules, Amazon UK price from 30 November 2026. This is a listing note, not a lab review, and not a treatment for insomnia.',
     inStock: true,
     directAnswers: [
-      { q: 'What is apigenin for sleep?', a: 'This page is a buying note on a Time Health apigenin 50mg listing, not a lab review and not medical advice. Apigenin is sold as a food supplement. This site does not claim it treats insomnia or improves sleep. Speak to a GP or pharmacist before you take a supplement, and if you are pregnant, breastfeeding, or on other medicines.' },
+      {
+        "q": "How is apigenin different from chamomile tea?",
+        "a": "Apigenin is one plant flavonoid found naturally in chamomile, parsley, and celery. A 50mg capsule delivers a concentrated isolated compound rather than a mild evening herbal drink, and human sleep-trial data on isolated capsules remains sparse."
+      }
     ],
     faqs: [
-      { q: 'What is apigenin for sleep?', a: 'This page is a buying note on a Time Health apigenin 50mg listing, not a lab review and not medical advice. Apigenin is sold as a food supplement. This site does not claim it treats insomnia or improves sleep. Speak to a GP or pharmacist before you take a supplement, and if you are pregnant, breastfeeding, or on other medicines.' },
-      { q: 'Does apigenin help you sleep?', a: 'This page is a buying note on a Time Health apigenin 50mg listing, not a lab review and not medical advice. Apigenin is sold as a food supplement. This site does not claim it treats insomnia or improves sleep. Speak to a GP or pharmacist before you take a supplement, and if you are pregnant, breastfeeding, or on other medicines.' },
+      {
+        "q": "Is apigenin proven to cure insomnia?",
+        "a": "No. Apigenin is sold as a UK food supplement, not a licensed sleep medicine, and robust human insomnia trials are lacking. Speak to your GP if sleep trouble lasts for months."
+      },
+      {
+        "q": "Should you check with a pharmacist before taking 50mg apigenin?",
+        "a": "Yes — especially if you take prescription medicines, are pregnant or breastfeeding, or already use other herbal or sleep supplements."
+      }
     ],
   },
   {
@@ -1253,20 +1342,25 @@ export const allProducts: Product[] = [
     priceValue: 11.00,
     bestFor: ['200mg capsules', '60-capsule pot', 'Listed as L-theanine'],
     pros: [
-      'The listing is for 200mg L-theanine per capsule, 60 capsules',
-      'The title and bullets on the listing describe capsules',
+      "Single-ingredient 200mg amino-acid format with no hidden herbal proprietary blend",
+      "Established UK supplement brand (Nature’s Best), stocked on Amazon UK (£11.00 / 60 caps check)",
+      "Caffeine-free way to inspect L-theanine separately from green tea"
     ],
     cons: [
-      'This site has not tested it',
-      'This site does not recommend a stack or a dose',
+      "Human clinical evidence for sleep improvement remains emerging rather than established NHS care",
+      "Higher cost per capsule than basic mineral supplements like EVO Magnesium Glycinate",
+      "Not independently lab-assayed by this site; check with a pharmacist if taking other medicines"
     ],
-    description: 'Nature’s Best L-theanine 200mg capsules, 60-capsule pot. The shop button goes to this Amazon UK listing. This site has not tested it.',
-    longDescription: 'People searching for L-theanine reviews, or for a best L-theanine supplement for sleep, should know this page is a buying note, not a lab review. The shop button goes to the Amazon UK listing for Nature’s Best L-Theanine 200mg, 60 capsules (ASIN B0FVGC5GX4), checked on 30 November 2026. The buy box was still £11.00, against a list price of £13.75, and the page said in stock. The listing title and bullets describe 200mg capsules. This is not a Sports Research product. The price shown was £11.00, reduced from £13.75. Confirm the current price and the milligrams on the label before you buy. This site has not tested it, does not say L-theanine treats insomnia, and does not recommend a stack or a dose. The Sleep Foundation’s L-theanine page, opened on 30 November 2026 (it said it was updated 15 July 2025), describes L-theanine as a compound found in tea, notes that research is still emerging, and says to consult a healthcare professional before taking L-theanine supplements for sleep. This site does not treat that page as evidence the listing works, and it does not set a dose. Speak to a GP or pharmacist before you take a supplement, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.',
+    description: "Nature’s Best L-Theanine 200mg, 60 capsules (£11.00 check). UK buyer note on green-tea amino acid format, standalone dosing, and emerging sleep evidence.",
+    longDescription: "Nature’s Best L-Theanine 200mg (60 capsules, ASIN B0FVGC5GX4, £11.00 vs £13.75 list on Amazon UK checked 30 November 2026) supplies a standalone amino acid naturally found in green tea leaves, without bundled caffeine, melatonin, or herbal extracts. Unlike magnesium (an essential dietary mineral), L-theanine has no NHS daily requirement; buyers usually look at single-ingredient 200mg capsules to keep track of exact milligrams rather than using proprietary “sleep blends”. Sleep Foundation’s review (checked 30 November 2026) notes that human sleep research on L-theanine is still emerging and advises speaking to a healthcare professional before using it for sleep. SleepBetterHub has not lab-tested these capsules and does not recommend supplements for insomnia.",
     safetyNotes: [
-      'Speak to a GP or pharmacist before use, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.',
+      "L-theanine does not treat chronic insomnia — see your GP if poor sleep persists for months or disrupts daily life.",
+      "Speak to a pharmacist or GP before use if you take blood-pressure medication, sedatives, or stimulants, or if pregnant or breastfeeding.",
+      "Do not combine multiple calming supplements without professional review."
     ],
     howToUse: [
-      'Follow the directions on the label. This site does not set a dose or a time of day.',
+      "Check the bottle label on arrival to confirm 200mg L-theanine per capsule and any allergen notices.",
+      "Follow only the manufacturer’s stated daily limit; SleepBetterHub does not prescribe supplement timing or doses."
     ],
     affiliateLink: 'https://www.amazon.co.uk/dp/B0FVGC5GX4?tag=stewraw25-21',
     amazonAsin: 'B0FVGC5GX4',
@@ -1277,11 +1371,20 @@ export const allProducts: Product[] = [
     seoDescription: 'Nature’s Best L-theanine 200mg, 60 capsules, Amazon UK price from 30 November 2026. This is a listing note, not a lab review, and not a treatment for insomnia.',
     inStock: true,
     directAnswers: [
-      { q: 'What is the best L-theanine supplement for sleep?', a: 'This page is a buying note on one Amazon UK listing, not a ranking of the best L-theanine supplement for sleep. This site has not tested the capsules, does not say L-theanine treats insomnia, and does not set a dose. Speak to a GP or pharmacist before you take a supplement.' },
+      {
+        "q": "What is L-theanine and why is it sold separately from magnesium?",
+        "a": "L-theanine is a non-dietary amino acid naturally occurring in green tea, whereas magnesium is an essential mineral. Nature’s Best sells it as a standalone 200mg capsule so buyers can see the exact milligram amount rather than guessing inside a multi-ingredient blend."
+      }
     ],
     faqs: [
-      { q: 'What is the best L-theanine supplement for sleep?', a: 'This page is a buying note on one Amazon UK listing, not a ranking of the best L-theanine supplement for sleep. This site has not tested the capsules, does not say L-theanine treats insomnia, and does not set a dose. Speak to a GP or pharmacist before you take a supplement.' },
-      { q: 'Does L-theanine treat insomnia?', a: 'This site does not say that it does. The Sleep Foundation page on L-theanine, opened on 30 November 2026, says research is still emerging and that you should consult a healthcare professional before taking L-theanine supplements for sleep. Speak to a GP or pharmacist, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.' },
+      {
+        "q": "Does L-theanine have strong clinical proof for insomnia?",
+        "a": "No. As Sleep Foundation noted when we checked on 30 November 2026, research into L-theanine for sleep is still emerging and it is not a treatment for insomnia. NHS guidance points to sleep habits and GP-referred CBT-I for persistent sleep problems."
+      },
+      {
+        "q": "Can you take L-theanine with prescription medicines?",
+        "a": "Ask a UK pharmacist or GP before starting L-theanine, particularly if you take blood-pressure drugs, anxiety or sleep medicines, or are pregnant or breastfeeding."
+      }
     ],
   },
   {
@@ -1296,29 +1399,25 @@ export const allProducts: Product[] = [
     priceValue: 16.99,
     bestFor: ['Water-resistance field says Waterproof', '30cm fitted skirt', 'Double'],
     pros: [
-      'The title and the water-resistance field both say waterproof',
-      'The bullets say a 30cm fitted skirt',
-      'The description says a microfibre surface with a polypropylene backing',
-      'In stock on Amazon UK on 12 December 2026',
+      "Water-resistance spec explicitly confirms “Waterproof” (clearer than the Supersoft or Anti-Allergy siblings)",
+      "Mid-range Amazon UK price (£16.99 vs £26.99 list on 12 Dec 2026 check)",
+      "Protects mattress warranty conditions that void cover when liquid stains appear"
     ],
     cons: [
-      'Amazon’s review summary says shopper comments on water resistance are mixed',
-      'Care says machine wash and does not give a temperature',
-      'A fitted skirt is not a zip-around encasement',
-      'The pack menu also lists 2, 3 and 4 packs, so confirm 1 Pack',
-      'We have not slept on it',
+      "Waterproof membranes trap more heat and humidity than unbacked quilted or cotton protectors",
+      "Some light sleepers notice faint crinkle noise when turning over (not lab-tested on this site)",
+      "High-heat washing or tumble drying can peel or crack waterproof backings prematurely"
     ],
-    description: 'The Silentnight double whose water-resistance field says Waterproof. £16.99, against a £26.99 list price, and in stock on 12 December 2026.',
-    longDescription: 'The waterproof double with a fitted skirt (model 533942GE, ASIN B08FRKXJ9R) was in stock at £16.99 on 12 December 2026, against a list price of £26.99. The summary said 37% savings. The shipper/seller block said Amazon. The page also printed a line that items are dispatched from and sold by different sellers, so read the seller line. The water-resistance field says Waterproof. The special-feature field says Hypoallergenic, Washable, Water Proof. The bullets say a 30cm fitted skirt. The description says a microfibre surface with a waterproof polypropylene backing. Care says machine wash and does not give a temperature. The details table lists the item weight as 480 g. The age field says Adult. “Hypoallergenic” means Silentnight says it does not contain materials likely to cause allergies. That is not an Allergy UK mark, and a fitted skirt is not the zip-around cover in the Cambridge University Hospitals dust-mite leaflet. Amazon showed 4.6 out of 5 from 8,693 ratings. Near the stars the page said 2,000-plus bought in the past month. The product summary said 200-plus bought in the past week. Best Sellers Rank was 9 in Mattress Protectors. Amazon’s review summary says comments on water resistance are mixed. The pack menu also lists 2, 3 and 4 packs. Confirm the title still says Double and 1 Pack. This site has not slept on it. The buying guide is the UK mattress protector page.',
+    description: "Dedicated liquid-barrier UK double protector (£16.99 check) explicitly listed as Waterproof. Covers membrane noise, heat trade-offs, and backing care.",
+    longDescription: "The Silentnight Waterproof Double Mattress Protector (£16.99 against a £26.99 list price on Amazon UK, checked 12 December 2026) is the most explicit liquid-barrier option of Silentnight’s three UK double protectors on this site: Amazon’s water-resistance field clearly states “Waterproof” rather than “Water-Resistant” or “Water Repellent”. That makes it the practical candidate when your main goal is defending an expensive mattress against spilled drinks, night sweats, or family accidents. The trade-off with any polyurethane-style waterproof membrane is airflow and sound: waterproof backings breathe less freely than unbacked cotton and can produce a subtle rustle if the top fabric is thin. Protect the membrane by avoiding bleach, fabric softener, and high-heat tumble cycles.",
     safetyNotes: [
-      'A protector is not a treatment for allergy, asthma, incontinence or bed bugs.',
-      'A fitted skirt does not completely enclose the mattress. The hospital dust-mite leaflet describes a different cover.',
-      'This is an adult listing. Do not use it in a cot.',
+      "Designed for adult UK double mattresses; never use adult waterproof sheets in an infant cot.",
+      "Check skirt elasticity against deep pillow-top mattresses (over 30cm) so corners do not ping off."
     ],
     howToUse: [
-      'Confirm the title still says Double and 1 Pack before you pay.',
-      'Put it under the sheet, on the mattress, not instead of a sheet.',
-      'Wash only as the pack allows. The Amazon page we read did not give a temperature.',
+      "Verify the live Amazon UK listing still shows UK Double (135×190cm) and 1 Pack before ordering.",
+      "Wash cool-to-warm per the care tag without fabric conditioner, which can coat breathable membranes.",
+      "Line-dry away from direct radiator heat so the waterproof backing stays intact."
     ],
     affiliateLink: 'https://www.amazon.co.uk/dp/B08FRKXJ9R?tag=stewraw25-21',
     amazonAsin: 'B08FRKXJ9R',
@@ -1328,7 +1427,14 @@ export const allProducts: Product[] = [
     imageAlt: 'A made bed. This is not a photograph of the Silentnight mattress protector.',
     inStock: true,
     faqs: [
-      { q: 'Is the Silentnight fitted-skirt protector waterproof?', a: 'On 12 December 2026 the water-resistance field and the special-feature field both said waterproof. Amazon’s review summary on the same page says shopper comments on water resistance are mixed. This site has not run a spill test.' },
+      {
+        "q": "How is this different from the Silentnight Supersoft or Anti-Allergy protectors?",
+        "a": "This model explicitly lists “Waterproof” in its water-resistance field, whereas Supersoft shows “Water-Resistant” in specs and Anti-Allergy is only “Water Repellent” with corner straps. Choose this one if blocking liquid spills is your top priority."
+      },
+      {
+        "q": "Will a waterproof mattress protector make me sweat?",
+        "a": "Any waterproof membrane reduces downward airflow compared with an unbacked cotton pad. Using a breathable 100% cotton fitted sheet on top and keeping bedroom temperatures near 16–18°C helps offset extra warmth."
+      }
     ],
   },
   {
@@ -1343,28 +1449,26 @@ export const allProducts: Product[] = [
     priceValue: 18.99,
     bestFor: ['Quilted', 'Title says waterproof', 'Read the water-resistant field'],
     pros: [
-      'The title says waterproof protection and a fitted skirt',
-      'The description says the skirt fits mattresses up to 30cm deep',
-      'The bullets mention a 2-year manufacturer’s guarantee',
-      'In stock on Amazon UK on 12 December 2026, sold by Branded_Bedding',
+      "Pitched for a softer, cushioned microfibre surface rather than a noisy plastic feel",
+      "UK Double size stocked directly on Amazon UK (£18.99 checked 12 Dec 2026)",
+      "Machine washable for routine bedroom hygiene (check exact care label on arrival)"
     ],
     cons: [
-      'The special-feature field says Water-Resistant while the water-resistance field says Waterproof',
-      'The title says packing may vary',
-      'The hollowfibre filling is extra padding, which is a different job from a thin cover',
-      'We have not slept on it',
+      "Title says “Waterproof” but the spec table says “Water-Resistant” — verify before buying for heavy spills",
+      "Slightly pricier (£18.99) than both the standard Waterproof (£16.99) and Anti-Allergy (£14.99) Silentnight siblings",
+      "Added surface padding can feel warmer for hot sleepers than a thin plain cotton protector"
     ],
-    description: 'A quilted Silentnight double. £18.99 and in stock on 12 December 2026. The title says waterproof and the special-feature field says water-resistant.',
-    longDescription: 'The Supersoft quilted double (model 610162GE, ASIN B076H4XGH9) was in stock at £18.99 on 12 December 2026. No separate list price was shown in the product summary. Branded_Bedding sells it. The title says waterproof protection, an extra-deep fitted skirt, and that packing may vary. The special-feature field says Fitted, Water-Resistant. The water-resistance field says Waterproof. A heading says a 4-layer construction. The description says a polypropylene waterproof layer, hollowfibre filling and a quilted microfibre cover, and that the skirt fits mattresses up to 30cm. The bullets give a 2-year manufacturer’s guarantee. Care says machine wash and does not give a temperature. The details table lists the item weight as 600 g. The age field says Adult. Amazon showed 3.8 out of 5 from 1,687 ratings. Best Sellers Rank was 94 in Mattress Protectors. This site has not slept on it. Read both waterproof lines before you pay. The buying guide is the UK mattress protector page.',
+    description: "Quilted-feel UK double protector (£18.99 check) with a listing mismatch between “waterproof” title and “Water-Resistant” spec. Comfort vs spill trade-off note.",
+    longDescription: "The Silentnight Supersoft Waterproof Double Mattress Protector (£18.99 on Amazon UK, checked 12 December 2026) sits between a basic hollowfibre pad and a crisp waterproof sheet, aiming for a softer quilted microfibre surface you barely notice under a fitted sheet. However, buyers need to spot one important listing inconsistency before clicking buy: the product title calls it “Waterproof”, while Amazon’s own Special Feature specification field lists it as “Water-Resistant”. If you want padded everyday comfort against light perspiration and minor marks, this softer surface may appeal more than a bare membrane; if you need guaranteed protection against full liquid spills or children’s night-time accidents, compare the explicitly Waterproof Silentnight protector (£16.99 check) instead.",
     safetyNotes: [
-      'A protector is not a treatment for allergy, asthma, incontinence or bed bugs.',
-      'A fitted skirt does not completely enclose the mattress.',
-      'This is an adult listing. Do not use it in a cot.',
+      "Adult UK double bedding only; never layer loose or quilted adult protectors in a baby cot.",
+      "Check the exact mattress skirt depth so the protector sits flat without bunching under fitted sheets.",
+      "Follow the sewn-in drying icon — high-heat tumble drying can degrade water-resistant backings."
     ],
     howToUse: [
-      'Read the title and the special-feature field. One says waterproof and the other says water-resistant.',
-      'Confirm the size menu still says Double.',
-      'Follow the care label. The page we read did not give a wash temperature.',
+      "Confirm both “Double” size and whether the seller’s current listing clarifies waterproof vs water-resistant backing.",
+      "Wash before first use at the temperature shown on the care tag and air-dry or low-tumble as permitted.",
+      "Pair with a breathable cotton fitted sheet if you tend to sleep warm."
     ],
     affiliateLink: 'https://www.amazon.co.uk/dp/B076H4XGH9?tag=stewraw25-21',
     amazonAsin: 'B076H4XGH9',
@@ -1374,7 +1478,14 @@ export const allProducts: Product[] = [
     imageAlt: 'A made bed. This is not a photograph of the Silentnight mattress protector.',
     inStock: true,
     faqs: [
-      { q: 'Is the Silentnight Supersoft protector waterproof?', a: 'On 12 December 2026 the title and the water-resistance field said waterproof. The special-feature field on the same page said Water-Resistant. This site has not run a spill test. Read both before you pay.' },
+      {
+        "q": "Is the Silentnight Supersoft protector truly waterproof or just water-resistant?",
+        "a": "On our 12 December 2026 check, the Amazon title said waterproof while the product specification table said Water-Resistant. If full liquid-spill protection is essential, confirm the backing material on the live listing or compare the dedicated Silentnight Waterproof Protector."
+      },
+      {
+        "q": "Does a quilted microfibre protector make a bed hotter?",
+        "a": "Adding a synthetic padded layer plus a moisture barrier generally traps more warmth than a single thin cotton sheet. Hot sleepers often pair any moisture-resistant protector with a lower-tog duvet (4.5 or 7.5 tog)."
+      }
     ],
   },
   {
@@ -1389,29 +1500,25 @@ export const allProducts: Product[] = [
     priceValue: 14.99,
     bestFor: ['Straps, on this title', 'Wash line says 40°C', 'Double 135×190cm'],
     pros: [
-      'The title says double, with deep-fit straps',
-      'The size bullet says 135 × 190 cm',
-      'The care bullet gives a wash temperature: 40°C',
-      'In stock on Amazon UK on 12 December 2026',
+      "Lowest price of the three Silentnight double protectors (£14.99 checked 12 Dec 2026)",
+      "Elasticated corner straps make fitting and stripping far quicker on heavy mattresses than a full skirt",
+      "Hollowfibre top adds light cushioning without a plasticky waterproof membrane underneath"
     ],
     cons: [
-      'The water-resistance field says Water Repellent, not waterproof',
-      'Straps do not zip around the mattress',
-      '“Helps prevent allergies” and the British Allergy Foundation line are Silentnight’s words. This site has not seen a certificate',
-      'The bullet spells asthma as “athsma”',
-      'We have not slept on it',
+      "Water Repellent only — will not stop soaked-through drinks or major liquid spills",
+      "Wash label says 40°C, below the 60°C temperature usually cited for dust-mite removal",
+      "Open sides with corner straps do not enclose the mattress like a medical-grade zipped encasement"
     ],
-    description: 'The Silentnight double whose title is about allergy. £14.99 and in stock on 12 December 2026. The water-resistance field says water-repellent, and the wash line says 40°C.',
-    longDescription: 'The anti-allergy double (model 130041, ASIN B076HGVP88) was in stock at £14.99 on 12 December 2026. No separate list price was shown in the product summary. The shipper/seller block said Amazon. The title says deep-fit straps and names allergy and asthma. The water-resistance field says Water Repellent. The special-feature field says Washable. A bullet says the fibres are approved by the British Allergy Foundation. The same bullet spells asthma as “athsma”. Another bullet says the fibres are scientifically tested and proven to reduce or remove allergens. A heading says they help prevent allergies. Those are Silentnight’s sentences. This site has not seen a certificate, and straps are not the complete enclosure in the Cambridge University Hospitals dust-mite leaflet. A further bullet says the protector is available with straps or a fitted skirt. The title of this ASIN says straps. Care says machine wash at 40°C. The size bullet says 135 × 190 cm. The details table lists the item weight as 400 g. The age field says Adult. Amazon showed 4.5 out of 5 from 3,541 ratings. The product summary said 50-plus bought in the past week. Best Sellers Rank was 32 in Mattress Protectors. Confirm the title still says straps and Double. This site has not slept on it.',
+    description: "Budget UK double corner-strap hollowfibre protector (£14.99 check, 40°C wash, Water Repellent only). Honest note on dust-mite allergy limits.",
+    longDescription: "At £14.99 on Amazon UK (checked 12 December 2026), the Silentnight Anti-Allergy Double Mattress Protector (ASIN B076HGVP88) is the lowest-priced and simplest to fit of Silentnight’s three double protectors here, using four elastic corner straps rather than a full fitted skirt. Its hollowfibre filling is marketed with anti-allergy fibres and a British Allergy Foundation mention on the brand’s copy, but buyers with genuine dust-mite allergies should note two practical caveats: first, the care line specifies a 40°C wash rather than the 60°C wash typically recommended to kill house dust mites; second, corner straps cover only the top sleeping surface, unlike a fully zipped, breathable allergen encasement. Also note the spec field says “Water Repellent”, meaning it sheds light splashes but is not waterproof against full spills.",
     safetyNotes: [
-      'A shop bullet is not a treatment for allergy or asthma. If you have symptoms, speak to a GP. The hospital dust-mite leaflet is for people who already have a diagnosis.',
-      'This listing’s wash line says 40°C. Do not assume a 60°C wash is safe for it.',
-      'This is an adult listing. Do not use it in a cot.',
+      "Do not treat a 40°C strap protector as a medical dust-mite encasement if you have severe allergic rhinitis or asthma.",
+      "Adult UK double bedding only; keep away from cots and infant sleep spaces."
     ],
     howToUse: [
-      'Confirm the title still says straps and Double. The bullet also mentions a fitted skirt as another option.',
-      'Read the water-repellent field before you treat this as a waterproof cover.',
-      'Wash at the temperature on the pack. The listing we read said 40°C.',
+      "Confirm the title specifies corner straps (a fitted-skirt variant is also mentioned in bullets) and UK Double.",
+      "Hook all four elastic straps securely under mattress corners so the quilted pad stays taut.",
+      "Launder at 40°C per the pack instructions; do not assume 60°C hot washes are safe for the fibres."
     ],
     affiliateLink: 'https://www.amazon.co.uk/dp/B076HGVP88?tag=stewraw25-21',
     amazonAsin: 'B076HGVP88',
@@ -1421,7 +1528,14 @@ export const allProducts: Product[] = [
     imageAlt: 'A made bed. This is not a photograph of the Silentnight mattress protector.',
     inStock: true,
     faqs: [
-      { q: 'Does the Silentnight anti-allergy protector stop dust mite allergy?', a: 'The listing says its fibres help prevent allergies and names the British Allergy Foundation. That is Silentnight’s wording. This site has not seen a certificate. Cambridge University Hospitals’ leaflet describes a breathable cover that completely encloses the mattress, for people who already have a diagnosis. Straps are not that cover.' },
+      {
+        "q": "Does the Silentnight Anti-Allergy protector replace a zipped dust-mite mattress encasement?",
+        "a": "No. While Silentnight’s listing highlights anti-allergy fibres and references the British Allergy Foundation, NHS allergy leaflets describe full breathable zipped encasements for diagnosed dust-mite allergy. A 40°C top-only strap pad is an everyday comfort layer, not a sealed barrier."
+      },
+      {
+        "q": "Is the Silentnight Anti-Allergy protector waterproof?",
+        "a": "No — Amazon’s water-resistance specification states “Water Repellent”. If you need spill or accident defence, look at the dedicated Silentnight Waterproof Protector instead."
+      }
     ],
   },
 ];

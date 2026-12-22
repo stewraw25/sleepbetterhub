@@ -10,8 +10,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '', priority: 1, changeFrequency: 'weekly' as const },
     { path: '/mouth-tape', priority: 0.95, changeFrequency: 'weekly' as const },
     { path: '/blog', priority: 0.8, changeFrequency: 'weekly' as const },
-    { path: '/quiz', priority: 0.6, changeFrequency: 'monthly' as const },
-    { path: '/find', priority: 0.7, changeFrequency: 'monthly' as const },
     { path: '/about', priority: 0.4, changeFrequency: 'yearly' as const },
     { path: '/how-we-research', priority: 0.4, changeFrequency: 'yearly' as const },
     { path: '/editorial-policy', priority: 0.4, changeFrequency: 'yearly' as const },
