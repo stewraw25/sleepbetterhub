@@ -11,7 +11,7 @@ export const round11Posts: BlogPost[] = [
 
 The picture at the top is a made bed. It is not a photograph of any topper on this page.
 
-**Affiliate disclosure.** The shop links go to Amazon UK with our Associates tag. Prices were read off those listings on 5 December 2026 and will change. We have not slept on these toppers. The star counts below are Amazon’s, not scores we gave them.
+**Affiliate disclosure.** The shop links go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 5 December 2026 and will change. We have not slept on these toppers. The star counts below are Amazon’s, not scores we gave them.
 
 If you are reading this in the United States, the choosing notes still apply, but the shop buttons and prices are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over.
 
@@ -51,7 +51,7 @@ A topper will not set the height of your neck. Do the pillow check as well.
 
 ## Three Silentnight doubles, checked 5 December 2026
 
-Same brand, three depths, size Double, so the depth is the thing that is supposed to change. Shop buttons go through this site’s /go/ links and use the Associates tag stewraw25-21. Each page’s buy-box seller was Branded_Bedding, and each page also printed a line that items are dispatched from and sold by different sellers. Read the seller line before you pay.
+Same brand, three depths, size Double, so the depth is the thing that is supposed to change. Shop buttons go through this site’s /go/ links and still carry the legacy Associates tag stewraw25-21 (closed 30 November 2026). Each page’s buy-box seller was Branded_Bedding, and each page also printed a line that items are dispatched from and sold by different sellers. Read the seller line before you pay.
 
 Amazon showed the same best-sellers line on all three pages that day: number 15 in Mattress Toppers, and 4,452 in Home & Kitchen. The “bought in the past month” figures were not the same, so that shared rank is what the pages printed, not three separate proofs.
 

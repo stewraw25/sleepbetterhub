@@ -96,7 +96,7 @@ export default async function ProductReviewPage({ params }: Props) {
                 <Badge variant="secondary" className="mb-2">{product.brand}</Badge>
                 <h1 className="text-4xl md:text-5xl font-semibold tracking-tighter leading-none">{product.name}</h1>
                 <div className="mt-3 flex items-center gap-3 text-muted-foreground">
-                  <div>Listing notes, not a scored review</div>
+                  <div>Listing notes, not a scored review (<Link href="/how-we-research" className="underline underline-offset-2 hover:text-foreground">how we research</Link>)</div>
                   <div>• {product.price}</div>
                 </div>
               </div>

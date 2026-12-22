@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     google: 'LhNrljsSDjqdaucdIGN0zJhNs_XapWpJ9kfsa8NIQ7Q',
   },
   title: {
-    default: 'SleepBetterHub | Mouth Tape & Sleep Reviews',
+    default: 'SleepBetterHub | UK Sleep Guides & Product Notes',
     template: '%s | SleepBetterHub',
   },
   description: 'UK guides on mouth tape, nasal strips, pillows, duvet tog, sleep masks, and earplugs. Prices come from the listings. This site has not tested the products.',
@@ -32,19 +32,19 @@ export const metadata: Metadata = {
     apple: '/apple-touch-icon.png',
   },
   openGraph: {
-    title: 'SleepBetterHub | Mouth Tape & Sleep Reviews',
+    title: 'SleepBetterHub | UK Sleep Guides & Product Notes',
     description: 'UK guides on mouth tape, nasal strips, pillows, duvet tog, sleep masks, and earplugs. Prices come from the listings. This site has not tested the products.',
     siteName: SITE_NAME,
     type: 'website',
     locale: 'en_GB',
     url: siteUrl,
-    images: [{ url: '/og?title=' + encodeURIComponent('SleepBetterHub | Mouth Tape & Sleep Reviews') + '&path=/', width: 1200, height: 630, alt: 'SleepBetterHub' }],
+    images: [{ url: '/og?title=' + encodeURIComponent('SleepBetterHub | UK Sleep Guides & Product Notes') + '&path=/', width: 1200, height: 630, alt: 'SleepBetterHub' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'SleepBetterHub | Mouth Tape & Sleep Reviews',
+    title: 'SleepBetterHub | UK Sleep Guides & Product Notes',
     description: 'UK guides on mouth tape, nasal strips, pillows, duvet tog, sleep masks, and earplugs. This site has not tested the products.',
-    images: ['/og?title=' + encodeURIComponent('SleepBetterHub | Mouth Tape & Sleep Reviews') + '&path=/'],
+    images: ['/og?title=' + encodeURIComponent('SleepBetterHub | UK Sleep Guides & Product Notes') + '&path=/'],
   },
 };
 

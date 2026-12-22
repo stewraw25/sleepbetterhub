@@ -30,12 +30,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/guides/bedroom-environment', priority: 0.8, changeFrequency: 'weekly' as const },
   ].map(({ path, priority, changeFrequency }) => ({
     url: `${baseUrl}${path}`,
+    lastModified: new Date('2026-12-22'),
     changeFrequency,
     priority,
   }));
 
   const productPages: MetadataRoute.Sitemap = allProducts.map((product) => ({
     url: `${baseUrl}/reviews/${product.slug}`,
+    lastModified: new Date('2026-12-22'),
     changeFrequency: 'monthly',
     priority: 0.8,
   }));

@@ -273,7 +273,7 @@ export const mouthTapeProducts: Product[] = [
       'No affiliate code on the brand-site button',
     ],
     description: 'SayLess Night Lips, sold on the brand site. This page has not tested hold, comfort, or value.',
-    longDescription: 'SayLess says Night Lips is sold on its own site, not Amazon. This button has no affiliate code. This page has not tested it and does not have a review count for it.',
+    longDescription: 'SayLess Night Lips is a mouth tape sold directly on the brand website rather than Amazon UK, and the shop button on this page carries no affiliate code. This page is a buying note, not a wear test: SleepBetterHub has not tested adhesion, skin comfort, removal residue, or sleep outcomes, and does not publish a star rating or review count. Because the brand lists prices in US dollars, UK buyers should check current GBP checkout totals, international shipping rates, and delivery times before ordering. Mouth tape should only be considered if you can breathe comfortably through your nose while awake. It is not a treatment for sleep apnoea; if you snore heavily, wake gasping, or use CPAP, speak to a GP or sleep clinic first.',
     safetyNotes: [
       'Standard mouth taping safety applies.',
       'Good middle-ground option.',
@@ -305,7 +305,7 @@ export const allProducts: Product[] = [
     pros: ['Drug-free strip worn on the outside of the nose', 'Easy to apply and remove', 'Widely available'],
     cons: ['Single-use only', 'Can leave slight mark on nose if worn long'],
     description: 'An external nasal strip. The linked Amazon UK pack is Clear, small/medium. This site has not tested it.',
-    longDescription: 'Breathe Right nasal strips gently lift and open nasal passages to improve airflow. Excellent complement or alternative for those who cannot mouth tape due to congestion.',
+    longDescription: 'Breathe Right Clear Nasal Strips are single-use adhesive spring bands worn across the outside of the nose to gently lift the nasal wings. This page is a buying note based on the product listing, not a wear test, and this site does not publish a star rating. External strips are often considered by people who want drug-free mechanical nasal support for night-time congestion or snoring, or as an alternative when mouth taping is not appropriate because the nose is blocked. Before buying, check the strip size (the linked Amazon UK pack is small/medium, two packs of 10) and skin type, as clear strips use a different adhesive feel from tan fabric versions. Stop using them if the bridge of the nose becomes red or sore, and speak to a GP if persistent congestion or loud snoring with gasping is disrupting your sleep.',
     safetyNotes: ['For external use only.', 'Discontinue if skin irritation occurs.'],
     howToUse: ['Clean nose. Peel and apply across bridge of nose. Press to activate spring action.'],
     affiliateLink: 'https://www.amazon.co.uk/dp/B0CPY7QDWV?tag=stewraw25-21',
@@ -419,7 +419,7 @@ export const allProducts: Product[] = [
       'Purpose-built foundation for Pod 4/5/6 covers',
       'Optimised airflow for the Hub cooling system',
       'Clean, minimal aesthetic that matches the Pod',
-      'Solid construction — no squeaks or movement',
+      'Designed to match Pod height and cable routing',
     ],
     cons: [
       'Only makes sense if you have or plan to buy a Pod',
@@ -427,7 +427,7 @@ export const allProducts: Product[] = [
       'Limited sizing options compared to generic bed frames',
     ],
     description: 'The official Eight Sleep bed base, designed specifically to work with Pod 4, 5, and 6 covers for optimal cooling performance.',
-    longDescription: 'The Eight Sleep Base is engineered as a companion to the Pod system. While the Pod Cover works on most mattresses, the Base ensures optimal airflow underneath for the cooling system to perform at its best. It\'s a premium bed frame with a clean, modern look that matches the Eight Sleep aesthetic. Only worth considering if you\'re committed to the Eight Sleep ecosystem.',
+    longDescription: 'The Eight Sleep Base is an optional bed-frame foundation built to pair with Eight Sleep Pod covers. This page is a buying note based on manufacturer specifications, not a hands-on test, and this site does not publish a star rating. A standard Pod Cover can sit on most existing bed frames, so the Base is only relevant if you are already buying into the Eight Sleep ecosystem and want the matching frame height, cable routing, and elevation features listed by the brand. Before ordering in the UK, confirm exact mattress size compatibility (UK sizes differ from US dimensions), current UK delivery availability, warranty terms, and whether any subscription or bundle pricing applies to your Pod generation.',
     safetyNotes: [
       'Requires assembly — follow included instructions carefully.',
       'Designed specifically for use with Eight Sleep Pod covers.',
@@ -465,7 +465,7 @@ export const allProducts: Product[] = [
       'Requires existing Pod system to function',
     ],
     description: 'A temperature-controlled blanket that integrates with Pod 5 and Pod 6 systems, extending climate control to cover you from above.',
-    longDescription: 'The Eight Sleep Blanket connects to your existing Pod 5 or Pod 6 system, allowing temperature regulation from above as well as below. This is particularly useful for cold sleepers who want additional warming, or for those who find the Pod Cover alone doesn\'t quite cover their upper body. It\'s a luxury add-on rather than a necessity — most users find the Pod Cover sufficient.',
+    longDescription: 'The Eight Sleep Blanket is a temperature-controlled top layer designed to connect to an existing Eight Sleep Pod 5 or Pod 6 Hub rather than work as a standalone duvet. This page is a buying note based on brand product information, not a hands-on sleep test, and this site does not publish a star rating. Because it depends on a compatible Pod Hub, check your exact Pod generation before ordering (it is not listed as compatible with Pod 4). For UK buyers who do not own an Eight Sleep Pod, a standard seasonal duvet matched by tog rating is a simpler and far lower-cost place to start — see our UK duvet tog guide for how to match warmth to bedroom temperature.',
     safetyNotes: [
       'Only compatible with Pod 5 and Pod 6 systems.',
       'Follow care instructions for washing.',
@@ -503,7 +503,7 @@ export const allProducts: Product[] = [
       'Niche use case — most people don\'t need this',
     ],
     description: 'A temperature-controlled pillow cover that connects to your Pod system, providing cooling or heating for your head and neck.',
-    longDescription: 'The Eight Sleep Pillow Cover extends temperature control to your pillow, addressing a common issue for hot sleepers: even with a cool bed, a warm pillow can disrupt sleep. It connects to your existing Pod system and is controlled through the app. This is a premium accessory for those who find the Pod Cover alone doesn\'t solve their head/neck temperature issues. It is not a normal pillow. If you do not own a Pod, start with the side-sleeper pillow guide instead.',
+    longDescription: 'The Eight Sleep Pillow Cover is a temperature-regulated pillow accessory built to connect to an existing Eight Sleep Pod Hub and run through the Eight Sleep app. This page is a buying note based on manufacturer details, not a hands-on sleep test, and this site does not publish a star rating. It is not a standalone pillow and requires a compatible Pod system to operate, so confirm Pod generation compatibility, UK delivery availability, and care/washing requirements before ordering. If you do not already own a Pod and simply want a cooler or better-supporting pillow in the UK, start with our side-sleeper pillow guide or back-sleeper pillow guide instead.',
     safetyNotes: [
       'Requires an existing Eight Sleep Pod system.',
       'Follow care and washing instructions carefully.',

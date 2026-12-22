@@ -224,7 +224,7 @@ export default function QuizClient() {
         </div>
 
         <p className="text-center text-xs text-muted-foreground mt-8 max-w-lg mx-auto">
-          Affiliate disclosure: Amazon buttons use our Associates tag. Brand-site buttons are labelled as affiliate links only when a code is configured. These suggestions are not medical advice. Read the safety notes on each product page before you buy.
+          Affiliate disclosure: Amazon buttons may still carry our legacy Associates tag (that account was closed on 30 November 2026, so clicks may not currently earn a commission). Brand-site buttons are labelled as affiliate links only when a code is configured. These suggestions are not medical advice. Read the safety notes on each product page before you buy.
         </p>
       </div>
     );

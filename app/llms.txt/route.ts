@@ -22,7 +22,7 @@ export function GET() {
   lines.push('');
   lines.push(
     '> UK guides to sleep products: mouth tape, nasal strips, sleep masks, earplugs, pillows, duvets, sleep trackers and sleep supplements. ' +
-      'Pages explain how to choose and link to shops, labelled as affiliate links. The site has not run its own product tests and does not publish star ratings. ' +
+      'Pages explain how to choose and link to shops with clear disclosures (the legacy Amazon UK Associates account was closed on 30 November 2026, so Amazon clicks may not currently earn a commission). The site has not run its own product tests and does not publish star ratings. ' +
       'Nothing here is medical advice. For snoring with pauses in breathing, choking or daytime sleepiness, the pages point readers to the NHS and a GP.',
   );
   lines.push('');
