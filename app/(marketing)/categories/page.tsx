@@ -4,6 +4,8 @@ import { getProductsByCategory, categoryLabels } from '@/lib/products';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { EvaluationNote } from '@/components/EvaluationNote';
+import { JsonLd } from '@/components/JsonLd';
+import { faqJsonLd } from '@/lib/schema';
 
 export const metadata: Metadata = pageMeta({
   title: 'Sleep Product Categories',
@@ -94,6 +96,25 @@ const problemRouting = [
   },
 ];
 
+const categoryFaqs = [
+  {
+    q: 'Which sleep product category should I start with?',
+    a: 'Start with the thing that actually disturbs your night, such as light, noise, temperature, a firm mattress or a blocked nose, rather than with a product bundle. The table on this page matches common problems to a first check. For insomnia that has lasted for months, loud snoring with breathing pauses, or daytime exhaustion, speak to a GP before buying anything.',
+  },
+  {
+    q: 'Does SleepBetterHub test the products in these categories?',
+    a: 'No. The listing notes check what the manufacturer or retailer states, such as sizes, materials, washing limits, subscriptions and safety cautions, and prices are dated readings from the shop. This is research, not a wear test, and this site does not publish star ratings.',
+  },
+  {
+    q: 'Are the prices on these category pages current?',
+    a: 'They are dated readings. Each product note says when its price was checked, or says plainly that no dated check is on file. Shop prices change often, so confirm the current price on the listing before you buy.',
+  },
+  {
+    q: 'Do the category notes apply if I live in the United States?',
+    a: 'The choosing advice usually carries over, but the shop buttons and prices are Amazon UK or UK brand sites, in pounds. US bed sizes, duvet names and supplement labels can differ. The sleep guides for US readers page explains what carries over and what does not.',
+  },
+];
+
 export default function CategoriesIndex() {
   return (
     <div className="container py-12">
@@ -164,6 +185,118 @@ export default function CategoriesIndex() {
             </tbody>
           </table>
         </div>
+      </section>
+
+      <section className="mt-12 max-w-4xl">
+        <h2 className="text-2xl font-semibold tracking-tight mb-2">What each category page checks</h2>
+        <p className="text-sm text-muted-foreground max-w-prose mb-5">
+          Each category page is a set of listing notes, not a league table. The notes look for the details that most often catch buyers out in that product type, and they say when a listing contradicts itself.
+          Use this table to see what to look for before you open a shop page.
+        </p>
+        <div className="overflow-x-auto rounded-2xl border bg-card">
+          <table className="w-full text-left text-sm">
+            <thead className="border-b bg-muted/40 text-xs uppercase tracking-wider text-muted-foreground">
+              <tr>
+                <th className="py-3 px-4 font-semibold">Category</th>
+                <th className="py-3 px-4 font-semibold">Details the notes check</th>
+                <th className="py-3 px-4 font-semibold">Cost or commitment to check</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y">
+              <tr>
+                <td className="py-3 px-4 font-medium"><Link href="/categories/earplugs" className="text-primary underline underline-offset-2">Earplugs</Link></td>
+                <td className="py-3 px-4 text-muted-foreground">Sizes or tip sizes in the pack, the material field as well as the title, and the stated noise rating and which rating system it uses.</td>
+                <td className="py-3 px-4 text-muted-foreground">Reusable or disposable, and how long the listing says a pair lasts.</td>
+              </tr>
+              <tr>
+                <td className="py-3 px-4 font-medium"><Link href="/categories/sleep-masks" className="text-primary underline underline-offset-2">Sleep masks</Link></td>
+                <td className="py-3 px-4 text-muted-foreground">Cup shape and strap bulk for side sleepers, the material field, and whether care is hand wash or machine wash.</td>
+                <td className="py-3 px-4 text-muted-foreground">Warranty lines where the listing gives one, and the returns terms on the shop page.</td>
+              </tr>
+              <tr>
+                <td className="py-3 px-4 font-medium"><Link href="/categories/nasal" className="text-primary underline underline-offset-2">Nasal strips and dilators</Link></td>
+                <td className="py-3 px-4 text-muted-foreground">Whether the product sits on the outside of the nose or inside the nostrils, sizes supplied, and skin or fit cautions.</td>
+                <td className="py-3 px-4 text-muted-foreground">Pack count, because strips are usually single use. See <Link href="/blog/mouth-tape-vs-nasal-strips-for-snoring" className="text-primary underline underline-offset-2">mouth tape vs nasal strips</Link>.</td>
+              </tr>
+              <tr>
+                <td className="py-3 px-4 font-medium"><Link href="/categories/gadgets" className="text-primary underline underline-offset-2">Sleep tech and gadgets</Link></td>
+                <td className="py-3 px-4 text-muted-foreground">Whether a shop button opens the product itself or an accessory such as a sizing kit, and what the maker says the device measures.</td>
+                <td className="py-3 px-4 text-muted-foreground">Upfront price plus any monthly membership, and what still works if you stop paying it.</td>
+              </tr>
+              <tr>
+                <td className="py-3 px-4 font-medium"><Link href="/categories/mattresses" className="text-primary underline underline-offset-2">Mattresses and bedding</Link></td>
+                <td className="py-3 px-4 text-muted-foreground">UK bed size, topper depth, the water-resistance wording on protectors, pillow fill, and duvet tog.</td>
+                <td className="py-3 px-4 text-muted-foreground">Extras such as deeper fitted sheets for a thick topper, and the care label for washing.</td>
+              </tr>
+              <tr>
+                <td className="py-3 px-4 font-medium"><Link href="/categories/supplements" className="text-primary underline underline-offset-2">Supplements</Link></td>
+                <td className="py-3 px-4 text-muted-foreground">The amount per capsule or serving, elemental figures on mineral labels, and capsule count.</td>
+                <td className="py-3 px-4 text-muted-foreground">Cost per capsule, and a pharmacist check before use. Supplements are not a treatment for insomnia.</td>
+              </tr>
+              <tr>
+                <td className="py-3 px-4 font-medium"><Link href="/categories/bedding" className="text-primary underline underline-offset-2">Eight Sleep accessories</Link></td>
+                <td className="py-3 px-4 text-muted-foreground">Whether an add-on needs a Pod, and whether it heats or cools actively or is a passive layer.</td>
+                <td className="py-3 px-4 text-muted-foreground">The cost of the core Pod system before any add-on, and compatibility with your Pod generation.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section className="mt-12 max-w-3xl">
+        <h2 className="text-2xl font-semibold tracking-tight mb-2">Guides for problems that are not about a product</h2>
+        <p className="text-sm text-muted-foreground leading-relaxed">
+          Some sleep problems are better handled by changing a routine than by buying something. If your mind races when you get into bed, read the{' '}
+          <Link href="/blog/sleep-anxiety-remedies" className="text-primary underline underline-offset-2">sleep anxiety guide</Link>, which covers worry at bedtime, clock-watching and tracker anxiety, and says when to speak to a GP.
+          If the difficulty is dropping off, <Link href="/blog/how-to-fall-asleep-fast-naturally" className="text-primary underline underline-offset-2">how to fall asleep faster naturally</Link> covers wake times, light, temperature and what to do if you are still awake after about 20 minutes.
+          The <Link href="/blog/sleep-hygiene-2026" className="text-primary underline underline-offset-2">sleep hygiene checklist</Link> and the <Link href="/blog/bedtime-routine-uk" className="text-primary underline underline-offset-2">UK bedtime routine</Link> bring those habits together.
+        </p>
+        <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+          For timing problems, see <Link href="/blog/january-sleep-routine-uk" className="text-primary underline underline-offset-2">getting your sleep back on track in January</Link> and{' '}
+          <Link href="/blog/clocks-go-forward-sleep-2027" className="text-primary underline underline-offset-2">clocks go forward 2027</Link>.
+          If you are in the United States, <Link href="/blog/sleep-guides-for-us-readers" className="text-primary underline underline-offset-2">sleep guides for US readers</Link> explains which UK advice carries over. The shop buttons on this site go to Amazon UK or UK brand sites, and prices are in pounds.
+        </p>
+      </section>
+
+      <section className="mt-12 max-w-3xl">
+        <h2 className="text-2xl font-semibold tracking-tight mb-2">Listing notes that are easy to miss</h2>
+        <p className="text-sm text-muted-foreground leading-relaxed">
+          A few product notes answer a narrow question and are worth reading before you order:
+        </p>
+        <ul className="mt-3 list-disc pl-5 space-y-2 text-sm text-muted-foreground">
+          <li>
+            <Link href="/reviews/oura-ring-gen3" className="text-primary underline underline-offset-2">Oura Ring Gen3 sizing kit</Link>: the shop button opens the sizing kit, not a ring, and the notes explain the membership cost.
+          </li>
+          <li>
+            <Link href="/reviews/eight-sleep-blanket" className="text-primary underline underline-offset-2">Eight Sleep Blanket</Link>: a passive top layer designed to pair with a Pod, not a separately cooled blanket.
+          </li>
+          <li>
+            <Link href="/reviews/magnesium-glycinate-sleep" className="text-primary underline underline-offset-2">EVO Nutrition Magnesium Glycinate</Link>: why the elemental magnesium figure matters more than the compound weight in the title.
+          </li>
+          <li>
+            Mattress protectors differ in their water-resistance wording:{' '}
+            <Link href="/reviews/silentnight-waterproof-protector" className="text-primary underline underline-offset-2">Waterproof</Link>,{' '}
+            <Link href="/reviews/silentnight-supersoft-protector" className="text-primary underline underline-offset-2">Supersoft</Link> and{' '}
+            <Link href="/reviews/silentnight-anti-allergy-protector" className="text-primary underline underline-offset-2">Anti-Allergy</Link> notes.
+          </li>
+          <li>
+            Mouth tape listings each have their own notes, including <Link href="/reviews/zzztape" className="text-primary underline underline-offset-2">ZZZTape</Link>,{' '}
+            <Link href="/reviews/sayless" className="text-primary underline underline-offset-2">SayLess</Link> and <Link href="/reviews/mytape" className="text-primary underline underline-offset-2">MyoTape</Link>. Read <Link href="/blog/is-mouth-tape-safe" className="text-primary underline underline-offset-2">is mouth tape safe</Link> first.
+          </li>
+        </ul>
+      </section>
+
+      <section className="mt-12 max-w-3xl">
+        <h2 className="text-2xl font-semibold tracking-tight mb-4">Questions about these categories</h2>
+        <div className="space-y-5">
+          {categoryFaqs.map((faq) => (
+            <div key={faq.q}>
+              <h3 className="font-semibold">{faq.q}</h3>
+              <p className="mt-1 text-sm text-muted-foreground leading-relaxed">{faq.a}</p>
+            </div>
+          ))}
+        </div>
+        <JsonLd data={faqJsonLd(categoryFaqs)} />
       </section>
 
       <section className="mt-10 rounded-2xl border bg-muted/30 p-6 max-w-3xl">

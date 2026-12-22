@@ -49,6 +49,15 @@ const groups = [
       { href: '/blog/kids-blackout-and-night-lights', label: 'Children’s bedrooms, blackout and night lights' },
       { href: '/blog/sleeping-with-a-partner-who-snores', label: 'Sleeping next to someone who snores' },
       { href: '/blog/sleep-myths-debunked-2026', label: 'Sleep myths checked against NHS advice' },
+      { href: '/blog/how-to-fall-asleep-fast-naturally', label: 'How to fall asleep faster naturally' },
+      { href: '/blog/sleep-anxiety-remedies', label: 'Sleep anxiety: worry and racing thoughts at bedtime' },
+    ],
+  },
+  {
+    heading: 'Product notes by category',
+    links: [
+      { href: '/categories', label: 'All sleep product categories' },
+      { href: '/categories/mattresses', label: 'Mattresses, toppers, protectors, pillows and duvets' },
     ],
   },
 ];
