@@ -2591,6 +2591,23 @@ If wearable numbers are making you dread bedtime, try taking the tracker off for
 - **Supplements stacked from podcasts:** magnesium, L-theanine, and apigenin are food supplements, not anxiety treatments. Speak to a GP or pharmacist before trying any supplement, especially if you take antidepressants or other medicines.
 - **Forcing yourself to stay in bed panicking:** staying under the duvet fighting anxious thoughts teaches your brain to associate the mattress with stress.
 
+## Sleep anxiety before a big day, and worry that arrives at 3am
+
+Two patterns come up often, and they need slightly different handling. The first is the night before something important, such as an exam, an interview, a flight or a hospital appointment. The worry has a clear subject, so writing down what you still need to do, and what you have already prepared, gives the thought somewhere to go. The second is waking in the night and finding the same worry waiting. Checking the time tends to turn one worry into two, because you start calculating how tired you will be. Turning the clock away helps with that second step.
+
+Neither pattern is a sign that something is wrong with you, and this page does not diagnose either one. If worry is there most days, not only at night, that is worth raising with a GP even if your sleep seems fine.
+
+## A simple worry note you can try in the evening
+
+NHS Every Mind Matters suggests writing worries down. One practical way to do that is a short note earlier in the evening, not in bed:
+
+1. Write the worry in one sentence.
+2. Write the next small step you could take about it, or write “nothing I can do tonight” if there is not one.
+3. Write when you will come back to it, such as tomorrow morning.
+4. Close the notebook and leave it outside the bedroom if you can.
+
+This site has not tested this routine, and it is not a treatment. It is a way of putting the NHS suggestion into a repeatable habit. If writing things down makes you dwell on them more, talking to someone you trust may suit you better.
+
 ## UK clinical pathways: GP, NHS Talking Therapies, and CBT-I
 
 If night-time anxiety is disrupting your days, has persisted for months, or sits alongside low mood or panic, book an appointment with your **GP**. In England, adults can also self-refer to **NHS Talking Therapies** for anxiety and stress without waiting for a GP referral.
@@ -2621,6 +2638,14 @@ For persistent insomnia tied to anxious thoughts, the first-line evidence-based 
       {
         q: 'When should I see a GP about sleep anxiety?',
         a: 'If you are anxious in bed most nights, you are exhausted in the day, or low mood is part of the picture, speak to a GP. This page is not medical advice.',
+      },
+      {
+        q: 'Why do I wake up at 3am worrying?',
+        a: 'This site cannot say why it happens to you. Waking in the night and finding a worry waiting is a common complaint, and checking the clock can add a second worry about how tired you will be. If it happens most nights and affects your days, speak to a GP.',
+      },
+      {
+        q: 'Can I get help for sleep anxiety without seeing a GP first?',
+        a: 'In England, adults can self-refer to NHS Talking Therapies for anxiety and stress. For persistent insomnia, CBT-I is the first-line treatment the NHS describes. Elsewhere in the UK, ask your GP or local NHS service what is available.',
       },
     ],
   },
@@ -2671,7 +2696,7 @@ The [NHS insomnia page](https://www.nhs.uk/conditions/insomnia/) says pharmacies
 
 ## The listing notes on this site
 
-The notes are [Magnesium Glycinate](/reviews/magnesium-glycinate-sleep), [L-Theanine 200mg](/reviews/l-theanine-200mg), and [Apigenin 50mg](/reviews/apigenin-50mg). Each shop button goes to a specific Amazon UK listing. The dates and prices on those pages are from the day the listing was opened. They are buying notes, not a review, and this site does not publish a star rating.
+The notes are [Magnesium Glycinate](/reviews/magnesium-glycinate-sleep), [L-Theanine 200mg](/reviews/l-theanine-200mg), and [Apigenin 50mg](/reviews/apigenin-50mg). Each shop button goes to a specific Amazon UK listing. The dates and prices on those pages are from the day the listing was opened. They are buying notes, not a review, and this site does not publish a star rating. The [categories page](/categories) shows where supplement notes sit alongside the other product types.
 
 If a page on this site ever sounds as if a supplement will treat insomnia, that is a wording error, not a claim we intend to make.
 
@@ -3096,7 +3121,7 @@ A glass of water by the bed is a comfort choice. It is not a protocol, and this 
 Start with the room and the tog before you look at a cooling gadget. This page is not medical advice.
 
 
-The NHS insomnia page also says to make sure your mattress, pillows and covers are comfortable. That is ordinary advice, not a reason to buy a cooling system first. If you already have a thick winter duvet on a mild night, changing the tog is the cheaper experiment. The [bedroom environment](/guides/bedroom-environment) hub collects the bedding, blackout, and white-noise guides in one place, because a hot room is often only part of what is waking you.
+The NHS insomnia page also says to make sure your mattress, pillows and covers are comfortable. That is ordinary advice, not a reason to buy a cooling system first. If you already have a thick winter duvet on a mild night, changing the tog is the cheaper experiment. The [bedroom environment](/guides/bedroom-environment) hub collects the bedding, blackout, and white-noise guides in one place, because a hot room is often only part of what is waking you. The [mattresses and bedding category](/categories/mattresses) lists the duvet, topper, protector and pillow notes side by side.
 
 If you already own an Eight Sleep Pod and are looking at add-ons, the [Eight Sleep Blanket notes](/reviews/eight-sleep-blanket) explain that the blanket is a passive top layer rather than a separately cooled one.
 `, 

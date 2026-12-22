@@ -272,4 +272,60 @@ export const buyerNotes: Record<string, BuyerNotes> = {
       'The product photo on this page is shared with the magnesium page and is not a confirmed photo of this product; read the listing itself.',
     ],
   },
+
+  // Wave 6 (22 Dec 2026): unindexed product notes with thin depth.
+  'eight-sleep-blanket': {
+    heading: 'Eight Sleep Blanket: what the passive top layer is, and what to check before ordering',
+    paragraphs: [
+      'Start with the word “passive”. On this site’s notes, the Blanket is a breathable textile that lies on top of the bed. The water circuit that heats and cools sits in the Pod Cover, with the Hub beside the bed. Buying the Blanket on its own therefore does not give you a temperature-controlled bed, and it does not turn an ordinary mattress into a Pod. If you do not own a Pod and the goal is simply a cooler bed in summer, the [hot sleepers guide](/blog/hot-sleepers-temperature-solutions) starts with the room and the duvet tog instead.',
+      'The listed price is £799, and this site has no dated re-check of that figure on file. That is roughly the price of several years of ordinary UK duvets. For comparison, the Silentnight [4.5 tog Summer Breeze double](/reviews/silentnight-45-tog-duvet) was £20.99 on 30 November 2026, and its bullets call the filling lightweight and breathable for summer. A low-tog duvet is a passive layer too, so the Blanket has to justify its price on fit with the Pod setup, not on cooling it produces itself.',
+      'Sizing is the practical check. The “How to Use” steps on this page say to compare UK Double, King and Super King dimensions with Eight Sleep’s size chart so the overhang suits your bed. UK and US bed names do not always describe the same width, so a US review of the Blanket is not a reliable guide to which UK size you need. Check the chart on Eight Sleep’s UK page for the size you select.',
+      'Care and returns are also best confirmed at the source. The safety note on this page says to confirm the exact fabric composition and washing instructions on Eight Sleep’s UK page, and the cons list records that no hands-on wash test is on file here. Before paying, read the care label details, the returns window and the delivery terms shown at checkout on the brand’s UK store, and keep the order confirmation.',
+      'If you are weighing up the other add-ons at the same time, the [Eight Sleep accessory guide](/guides/eight-sleep-f1) sets out the Cover, Base, Blanket and Pillow Cover side by side, and says which of them depend on the Pod. The [Eight Sleep Base notes](/reviews/eight-sleep-base) cover the bed base, and the [Pillow Cover notes](/reviews/eight-sleep-pillow-cover) cover the head-and-neck layer.',
+    ],
+    checksHeading: 'Before you order the Eight Sleep Blanket',
+    checks: [
+      'Confirm you already have, or are buying, the Pod Cover the Blanket is designed to pair with.',
+      'Match the UK bed size you select to Eight Sleep’s UK size chart, not to a US review.',
+      'Read the fabric composition, care label and returns terms on Eight Sleep’s UK page.',
+      'Compare the £799 listed price with a low-tog breathable duvet if you do not own a Pod.',
+      'Remember this is adult bedding. Do not use adult tog or bedding advice for a baby.',
+    ],
+  },
+  'oura-ring-gen3': {
+    heading: 'Oura Ring Gen3 sizing kit: what arrives, sizing, membership and tracker limits',
+    paragraphs: [
+      'The first thing to know is what the button sells. It opens the Gen3 sizing kit (ASIN B0CSRF8JG7), which was £4.23 and in stock on Amazon UK on 19 December 2026, against a £10.00 list price. The style name on that page said “Old kit”. The kit is a way to find a size before ordering a ring. It is not a ring, it does not track sleep, and the £4.23 figure is not a ring price.',
+      'The older ring URL on this page (ASIN B0CSRFCBJH) opened Heritage silver size 6 on 30 November 2026, at a £191.74 total. By 12 December 2026 the same URL opened Heritage silver size 9, the page’s own ASIN was B0CSRLTZGL, and it said currently unavailable. That is why this page no longer quotes the size-6 total as a price you can pay. If you want a ring, check Oura’s own store or the live Amazon listing for the size and finish you want, rather than assuming an old link still works.',
+      'Sizing is where people go wrong. The kit title says it measures sizes 6 to 13 for Heritage and Horizon rings, and that Oura sizes are unique to Oura. A high-street ring size, or a size from another brand’s smart ring, is therefore not a safe substitute. Oura’s ring page tells you to size first, and this page repeats that advice.',
+      'Cost does not stop at the ring. This page records that membership on the ring listing is £5.99 a month after a free first month, so budget for that recurring cost when you compare trackers. Check on Oura’s current pages what the app shows without a membership before you commit, because terms can change.',
+      'A ring is also a measurement tool, not a diagnosis. The [sleep trackers guide](/blog/sleep-trackers-what-they-mean) explains what consumer trackers estimate and what they cannot tell you. If checking a score each morning is making bedtime more stressful, the [sleep anxiety page](/blog/sleep-anxiety-remedies) covers that pattern, sometimes called orthosomnia. The safety notes on this page say it is not a medical device.',
+    ],
+    checksHeading: 'Before you order an Oura ring or sizing kit',
+    checks: [
+      'Check the listing title: the button on this page sells the sizing kit, not a ring.',
+      'Size with the kit before choosing a ring size. Oura sizes are not high-street ring sizes.',
+      'Add the £5.99 monthly membership after the free first month to the total cost.',
+      'Do not rely on the old size-6 price. That URL later opened an unavailable size 9.',
+      'Treat tracker readings as estimates, not as a medical result.',
+    ],
+  },
+  'magnesium-glycinate-sleep': {
+    heading: 'EVO Nutrition Magnesium Glycinate: reading the label, elemental amounts and UK pharmacy checks',
+    paragraphs: [
+      'The number in the product name is the one most likely to mislead. The listing is titled with 1875mg, but that is the weight of the magnesium glycinate compound. This page records 375mg as the stated amount per two-capsule serving, and that is the figure to compare with NHS guidance. If a different bottle headlines a large compound weight, turn it over and look for the elemental magnesium line in the nutrition table.',
+      'Put 375mg next to the NHS figures. The NHS vitamins and minerals page says adults aged 19 to 64 need 300mg a day (men) or 270mg a day (women), and that you should be able to get all the magnesium you need from a varied diet. It also says taking more than 400mg for a short time can cause diarrhoea. A 375mg serving is close to that 400mg line, so a multivitamin, an electrolyte drink or a fortified food that also contains magnesium can push the daily total over it. Add them up before you start.',
+      'Kidney health matters here. People whose kidneys do not work well may not clear extra magnesium normally, which is one reason the “who should skip it” notes on this page say to speak to a GP or pharmacist first if you have a kidney condition. The same applies if you take prescription medicines, because magnesium can affect how some medicines are absorbed. A pharmacist can check the timing for you.',
+      'On price, the Amazon UK buy box was £7.60 for 120 capsules on 30 November 2026, against a list price of £8.95. At two capsules a day, 120 capsules is 60 days of the stated serving. That is a cost calculation only, not a suggested course. Check the capsule count and the serving on the pack you receive, because listings can change.',
+      'Finally, keep the purpose clear. The [supplements overview](/blog/sleep-supplements-stack-2026) explains that this site does not treat magnesium, L-theanine or apigenin as a treatment for insomnia, and it does not recommend taking them together. The NHS points people with ongoing sleep problems towards sleep habits and, where needed, a GP. If you are in the United States, the label rules and daily reference amounts differ from the UK ones used here.',
+    ],
+    checksHeading: 'Before you buy magnesium glycinate',
+    checks: [
+      'Find the elemental magnesium per serving on the back label, not the compound weight in the title.',
+      'Add up magnesium from any multivitamin or other supplement you already take.',
+      'Ask a GP or pharmacist first if you have kidney problems or take prescription medicines.',
+      'Stop and ask a pharmacist if loose stools or stomach upset occur.',
+      'Do not use a supplement as a treatment for insomnia. Speak to a GP if sleep problems last.',
+    ],
+  },
 };
