@@ -12,6 +12,68 @@ export const metadata: Metadata = pageMeta({
   path: '/blog',
 });
 
+type StartRow = { problem: string; start: { label: string; href: string }; also?: { label: string; href: string } };
+
+/** “Where to start” shortcuts. Links only; no new claims, prices or tests. */
+const startRows: StartRow[] = [
+  {
+    problem: 'Light in the bedroom, or early summer mornings',
+    start: { label: 'How to choose a sleep mask in the UK', href: '/blog/best-sleep-mask-uk' },
+    also: { label: 'Blackout curtains and blinds', href: '/blog/blackout-curtains-uk' },
+  },
+  {
+    problem: 'Noise, or a partner who snores',
+    start: { label: 'How to choose earplugs for sleep', href: '/blog/best-earplugs-uk' },
+    also: { label: 'Sleeping next to someone who snores', href: '/blog/sleeping-with-a-partner-who-snores' },
+  },
+  {
+    problem: 'Waking with a dry mouth or breathing through your mouth',
+    start: { label: 'Mouth breathing at night: what to check first', href: '/blog/how-to-stop-mouth-breathing-at-night' },
+    also: { label: 'Is mouth tape safe?', href: '/blog/is-mouth-tape-safe' },
+  },
+  {
+    problem: 'A stiff neck, depending on how you sleep',
+    start: { label: 'Best pillow for side sleepers', href: '/blog/best-pillow-for-side-sleepers' },
+    also: { label: 'Best pillow for back sleepers', href: '/blog/best-pillow-for-back-sleepers' },
+  },
+  {
+    problem: 'A mattress that feels too firm or too soft',
+    start: { label: 'Best mattress topper UK', href: '/blog/best-mattress-topper-uk' },
+    also: { label: 'Mattresses category', href: '/categories/mattresses' },
+  },
+  {
+    problem: 'Keeping spills, sweat and dust off the mattress',
+    start: { label: 'Best mattress protector UK', href: '/blog/best-mattress-protector-uk' },
+  },
+  {
+    problem: 'Waking up too hot',
+    start: { label: 'Hot sleepers: what usually helps', href: '/blog/hot-sleepers-temperature-solutions' },
+    also: { label: 'What tog duvet do I need?', href: '/blog/what-tog-duvet' },
+  },
+  {
+    problem: 'Getting back into a routine after Christmas',
+    start: { label: 'January sleep routine UK', href: '/blog/january-sleep-routine-uk' },
+    also: { label: 'A simple UK bedtime routine', href: '/blog/bedtime-routine-uk' },
+  },
+  {
+    problem: 'The spring clock change',
+    start: { label: 'Clocks go forward 2027: sleep tips', href: '/blog/clocks-go-forward-sleep-2027' },
+  },
+  {
+    problem: 'Lying awake and struggling to drop off',
+    start: { label: 'How to fall asleep faster without pills', href: '/blog/how-to-fall-asleep-fast-naturally' },
+    also: { label: 'Sleep anxiety routines', href: '/blog/sleep-anxiety-remedies' },
+  },
+];
+
+function GuideLink({ link }: { link: { label: string; href: string } }) {
+  return (
+    <Link href={link.href} className="font-medium text-primary underline underline-offset-2">
+      {link.label}
+    </Link>
+  );
+}
+
 export default function BlogIndex() {
   const publishedPosts = getPublishedPosts();
   const hubs = listedHubs()
@@ -28,6 +90,40 @@ export default function BlogIndex() {
         <h1 className="text-4xl font-semibold tracking-tighter">UK sleep guides</h1>
         <p className="mt-2 text-muted-foreground">Guides on earplugs, sleep masks, mouth tape, snoring, side-sleeper pillows, and duvet tog, grouped by topic. Prices are from the listings. This site does not lab-test products.</p>
       </div>
+
+      <section className="mt-10" aria-labelledby="where-to-start">
+        <h2 id="where-to-start" className="text-2xl font-semibold tracking-tight">Where to start</h2>
+        <p className="mt-2 max-w-2xl text-muted-foreground">
+          Find the problem closest to yours and open the guide that covers it. The topic sections below list every guide.
+          For how these guides are put together, see{' '}
+          <GuideLink link={{ label: 'how we research', href: '/how-we-research' }} />.
+        </p>
+        <div
+          role="region"
+          aria-label="Table, scroll sideways to see all columns"
+          tabIndex={0}
+          className="mt-6 overflow-x-auto rounded-xl border focus-visible:outline-2 focus-visible:outline-primary"
+        >
+          <table className="w-full min-w-[32rem] border-collapse text-left text-sm leading-relaxed">
+            <thead>
+              <tr className="border-b bg-muted/40">
+                <th scope="col" className="px-4 py-2.5 align-bottom font-semibold text-foreground">If your problem is…</th>
+                <th scope="col" className="px-4 py-2.5 align-bottom font-semibold text-foreground">Start with</th>
+                <th scope="col" className="px-4 py-2.5 align-bottom font-semibold text-foreground">Also useful</th>
+              </tr>
+            </thead>
+            <tbody>
+              {startRows.map((row) => (
+                <tr key={row.problem} className="border-b last:border-b-0 align-top even:bg-muted/15">
+                  <th scope="row" className="px-4 py-3 text-left align-top font-medium text-foreground">{row.problem}</th>
+                  <td className="px-4 py-3 align-top text-muted-foreground"><GuideLink link={row.start} /></td>
+                  <td className="px-4 py-3 align-top text-muted-foreground">{row.also ? <GuideLink link={row.also} /> : <span aria-hidden="true">—</span>}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
 
       {hubs.map(({ hub, posts }) => (
         <section key={hub.id} className="mt-12">
