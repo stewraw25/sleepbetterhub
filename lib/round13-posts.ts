@@ -329,7 +329,7 @@ This table turns the checks above into a short decision list. It uses the leafle
 
 ## Stomach sleeping
 
-Gloucestershire Hospitals says to try not to sleep face down, because it puts added strain on certain neck muscles. If you sleep on your front, turning onto your back or side is the position those leaflets prefer.
+Gloucestershire Hospitals says to try not to sleep face down, because it puts added strain on certain neck muscles. If you sleep on your front, turning onto your back or side is the position those leaflets prefer. If you sleep on your stomach anyway, see [best pillow for stomach sleepers](/blog/best-pillow-for-stomach-sleepers).
 
 ## When to get advice
 
