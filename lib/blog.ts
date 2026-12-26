@@ -614,10 +614,10 @@ The [quiz](/quiz) still points to a product type, not to a US shop. This page is
   {
     slug: 'contoured-sleep-mask',
     title: 'Contoured Sleep Masks: How to Choose a 3D or Cupped Mask',
-    excerpt: 'A contoured or 3D sleep mask uses cups so the fabric does not sit on the eyelids. How that shape differs from a flat mask, when it helps a side sleeper, and how it relates to three UK listings last checked on 30 November 2026. This site has not worn them.',
+    excerpt: 'A contoured or 3D sleep mask uses cups so the fabric does not sit on the eyelids. How that shape differs from a flat mask, when it helps a side sleeper, and how it relates to three UK listings last checked on 26 December 2026. This site has not worn them.',
     content: `This page is about contoured (3D) sleep masks only. The general UK chooser is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). It is not a silk, cooling, travel, or side-sleeper guide.
 
-**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices quoted from those pages were read on 30 November 2026 and will change. This site has not worn these masks.
+**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that still carry our Amazon UK Associates tag stewraw25-21. The Associates account is recorded as closed on 30 November 2026, so clicks may not currently earn a commission. Prices quoted from those pages were read on 26 December 2026 and will change. This site has not worn these masks.
 
 The picture at the top is a dim bedroom. It is not a photograph of a contoured sleep mask.
 
@@ -644,11 +644,11 @@ Listings use a few repeated design words. They are descriptions, not scores.
 
 ## What the listings already on this site actually say
 
-These are the makers’ claims, and price facts from 30 November 2026, not a ranking.
+These are the makers’ claims, and price facts from 26 December 2026, not a ranking.
 
-- [Manta Pro](/reviews/manta-pro-sleep-mask) describes C-shaped cups that sit flat against the temple, and a slim angled strap, for side sleeping. The Amazon UK buy box that day was £55.20, and the mask was in stock.
-- [MyHalos](/reviews/myhalos-3d-sleep-mask) describes 3D cups and says the mask is side-sleeper friendly. The buy box that day was £9.99, against a £13.99 list price.
-- [Umisleep](/reviews/umisleep-side-sleeper-mask) describes 3D cups and says the mask is for side sleepers. The buy box that day was £5.12, against a £7.99 list price.
+- [Manta Pro](/reviews/manta-pro-sleep-mask) describes C-shaped cups that sit flat against the temple, and a slim angled strap, for side sleeping. The Amazon UK buy box that day was £69.00, and the mask was in stock.
+- [MyHalos](/reviews/myhalos-3d-sleep-mask) describes 3D cups and says the mask is side-sleeper friendly. The buy box that day was £13.99, against an RRP of £17.49.
+- [Umisleep](/reviews/umisleep-side-sleeper-mask) describes 3D cups and says the mask is for side sleepers. The buy box that day was £5.39, against a list price of £7.99.
 
 We have not worn them. Confirm the buy box before you pay.
 
@@ -663,11 +663,12 @@ Silk, cooling fabrics, extra weight, and packing size are separate choices. See 
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-26',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a contoured sleep mask.',
     seoTitle: 'Contoured Sleep Masks: How to Choose',
-    seoDescription: 'How to choose a contoured or 3D sleep mask in the UK: what the cups are for, how they feel on your side, and three Amazon listings last checked on 30 November 2026. Not a wear test.',
+    seoDescription: 'How to choose a contoured or 3D sleep mask in the UK: what the cups are for, how they feel on your side, and three Amazon listings last checked on 26 December 2026. Not a wear test.',
     tags: ['sleep masks', 'contoured', '3D', 'eye mask', 'side sleepers'],
     faqs: [
       {
@@ -884,7 +885,7 @@ The NHS also publishes separate advice on [jet lag](https://www.nhs.uk/condition
 
 ## About the listings already on this site
 
-Manta Pro, MyHalos, and Umisleep, last checked on Amazon UK on 30 November 2026, are written about on this site as home masks, with prices of £55.20, £9.99, and £5.12 that day. This page does not re-label them as travel masks. A cheaper, slimmer mask may pack more easily than the Manta, but that is a packing guess, not a wear test. Confirm the current buy box if you follow those links.
+Manta Pro, MyHalos, and Umisleep, last checked on Amazon UK on 26 December 2026, are written about on this site as home masks, with prices of £69.00, £13.99, and £5.39 that day. This page does not re-label them as travel masks. A cheaper, slimmer mask may pack more easily than the Manta, but that is a packing guess, not a wear test. Confirm the current buy box if you follow those links.
 
 For hotel heat, see [cooling sleep masks](/blog/cooling-sleep-mask) and [hot sleepers](/blog/hot-sleepers-temperature-solutions). For a wider travel routine, see [sleep habits that stick](/blog/building-sleep-habits-that-stick). This page is not medical advice.`,
     category: 'Guides',
@@ -1074,15 +1075,19 @@ This page is not medical advice. If noise is not the main problem, and you are s
   },
   {
     slug: 'white-noise-machines-uk',
-    title: 'White Noise Machines: When a Steady Sound Helps, and When It Does Not',
-    excerpt: 'NHS Every Mind Matters and The Sleep Charity both mention a steady background sound. How a white noise machine differs from an app or a fan, how loud is too loud, and what this site has not tested.',
-    content: `This page now includes three Amazon UK shop links, added after those product pages were opened on 30 November 2026. The links still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices will change. This site has not tested a machine.
+    title: 'Best Cheap White Noise Machine UK',
+    excerpt: 'Best cheap white noise machine UK buyers can compare: three Amazon UK listings checked on 26 December 2026, plus NHS and Sleep Charity notes on when a steady sound helps. This site has not tested a machine.',
+    content: `This is the UK guide for a white noise machine, including the search for a cheap one. Three Amazon UK listings were rechecked on 26 December 2026. The shop links carry our Amazon UK Associates tag stewraw25-21. The Associates account is recorded as closed on 30 November 2026, so clicks may not currently earn a commission. Prices will change. This site has not tested a machine.
 
 The picture at the top is a dim bedroom. It is not a photograph of a white noise machine.
 
 A white noise machine is a small speaker that plays a steady sound — often a hiss, rainfall, a fan, or a heartbeat-like tone — so sudden noises stand out less. An app on a phone, a household fan, or a radiator already in the room can make a similar kind of sound. This site has not measured which of those helps people sleep, and it does not rank a brand.
 
 A steady sound is not a treatment for insomnia, tinnitus, or a baby’s sleep. If you are awake for hours, or a baby is not feeding or settling as you expect, speak to a GP or, for a baby, to a health visitor. Do not put a speaker in a cot, and do not place a machine where a child can pull it down.
+
+## What is the best cheap white noise machine in the UK?
+
+There is not one best cheap white noise machine. On 26 December 2026 the lowest of the three buy boxes on this page was the Color Noise machine at £19.53, against an RRP of £26.99. The Hotmoon Cocoon 2 replacement listing was £29.99, and the Zello machine was £29.98. Those are price facts from that day, not a sound test. Confirm the buy box before you pay.
 
 ## What the published advice actually says
 
@@ -1091,11 +1096,11 @@ This is not a sound test we ran.
 - [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may sleep more easily in a room that is quiet, dark and cool. If noise is the problem, earplugs are the first item on that list. The same list also names background sound: rainfall, gentle music, or white noise.
 - [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) says most people need a quiet bedroom, and that loud, sudden, or repetitive noise interrupts sleep. They also say some people sleep better with a steady sound, such as white noise, than with silence. Their practical order still starts with the building: double glazing, and rugs or carpet, before you add a gadget.
 
-So a machine is an option after you have thought about the room, not a replacement for a quieter building. If the leftover noise is what wakes you, [earplugs](/blog/best-earplugs-uk) are the other option on the same NHS list. If you sleep on your side, see [earplugs for side sleepers](/blog/best-earplugs-for-side-sleepers).
+So a machine is an option after you have thought about the room, not a replacement for a quieter building. If the leftover noise is what wakes you, [earplugs](/blog/best-earplugs-uk) are the other option on the same NHS list. If you sleep on your side, see [earplugs for side sleepers](/blog/best-earplugs-for-side-sleepers). If a snorer is the noise, see [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores).
 
 ## Machine, app, or fan
 
-- **A dedicated machine.** Usually sits on a bedside table, often with a physical volume knob and a few built-in sounds. It does not need you to leave a phone in the room. This site has not tested any model. Three current UK listings, with prices read on 30 November 2026, are in the section below.
+- **A dedicated machine.** Usually sits on a bedside table, often with a physical volume knob and a few built-in sounds. It does not need you to leave a phone in the room. This site has not tested any model. Three current UK listings, with prices read on 26 December 2026, are in the section below.
 - **A phone app.** Convenient, and easy to over-use. A bright screen at night works against the same NHS advice that says to keep the phone quiet and face down. If you use an app, set the sound first, then turn the screen off, and keep the phone out of easy reach if you can.
 - **A fan or existing household sound.** Some people already have a steady sound in the room. That can be enough. A fan also moves air, which is a temperature choice, not proof that “white noise” is what helped.
 
@@ -1105,32 +1110,39 @@ None of these treats the person who snores. If the snoring comes with pauses, ch
 
 This site has not taken a decibel reading in a bedroom. A cautious rule, which is not a lab limit from this page, is that the sound should be only as loud as you need to soften sudden noises, and not so loud that you have to raise your voice next to the machine. Keep it at some distance from the ear, not under a pillow, and not in a cot. If you already have tinnitus, or you find the hiss irritating, stop and speak to a clinician rather than turning it up.
 
-## Listings checked on 30 November 2026
+## Listings checked on 26 December 2026
 
-The shop links go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices will change. Confirm the buy box before you pay. This site has not tested these machines, and it does not repeat baby-sleep or “award” claims from a title as our own.
+The shop links go to Amazon UK with tag stewraw25-21. Confirm the buy box before you pay. This site has not tested these machines, and it does not repeat baby-sleep or “award” claims from a title as our own.
 
 {{listing-table:white-noise}}
 
-- [Hotmoon Cocoon 2 white noise machine](https://www.amazon.co.uk/dp/B0CJCBHNCJ?tag=stewraw25-21). The title says 40 sounds, dual-speaker, mains power. The power field says corded electric. Buy box £24.22, against a £29.99 list price. Sold by DragonSmar-EU. In stock.
-- [Color Noise sound machine](https://www.amazon.co.uk/dp/B093P2D8SS?tag=stewraw25-21). The title says 25 soothing sounds and a 10-colour night light. The power field says corded electric. Buy box £18.55, against a £24.99 list price. Sold by Color Noise. In stock.
-- [Zello sound machine](https://www.amazon.co.uk/dp/B098XX32MB?tag=stewraw25-21). The listing describes 30 sounds, a 7-colour night light, and a rechargeable, battery-powered unit. The Amazon title includes the words “Award Winning”; that is the seller’s wording, not a prize this site has checked. Buy box £29.98. Sold by Zello Sleep. In stock.
+The Hotmoon Cocoon 2 listing this page used on 30 November 2026 (ASIN B0CJCBHNCJ) was currently unavailable on 26 December 2026. Amazon said a newer version was available. The shop button now opens that newer Cocoon 2 listing, ASIN B0G2XBCTQT.
 
-Do not put a speaker in a cot, and do not place a machine where a child can pull it down. There is a longer note on [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights). If the noise is a person snoring, see [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores).
+- [Hotmoon Cocoon 2 white noise machine](https://www.amazon.co.uk/dp/B0G2XBCTQT?tag=stewraw25-21). The title says 40 sounds, dual-speaker, and plug in. Buy box £29.99. In stock.
+- [Color Noise sound machine](https://www.amazon.co.uk/dp/B093P2D8SS?tag=stewraw25-21). The title says 25 soothing sounds and a 10-colour night light. Buy box £19.53, against an RRP of £26.99. In stock. This was the cheapest of the three that day.
+- [Zello sound machine](https://www.amazon.co.uk/dp/B098XX32MB?tag=stewraw25-21). The listing describes 30 sounds, a 7-colour night light, and a rechargeable unit. The Amazon title includes the words “Award Winning”; that is the seller’s wording, not a prize this site has checked. Buy box £29.98. In stock.
 
-For leftover light, see [blackout curtains and blinds](/blog/blackout-curtains-uk) and the [UK sleep mask guide](/blog/best-sleep-mask-uk). For a gradual wake-up light on a dark morning, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). For a wider routine, see the [sleep hygiene checklist](/blog/sleep-hygiene-2026). This page is not medical advice.`,
+Do not put a speaker in a cot, and do not place a machine where a child can pull it down. There is a longer note on [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights). If you want sound at the ear instead of in the room, see [sleep headphones](/blog/sleep-headphones-uk).
+
+For leftover light, see [blackout curtains and blinds](/blog/blackout-curtains-uk) and the [best sleep mask UK guide](/blog/best-sleep-mask-uk). For a gradual wake-up light on a dark morning, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). For a wider routine, see the [sleep hygiene checklist](/blog/sleep-hygiene-2026). This page is not medical advice.`,
     category: 'Guides',
-    readTime: '7 min',
+    readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-26',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a white noise machine.',
-    seoTitle: 'White Noise Machines: A UK Guide',
-    seoDescription: 'When a white noise machine, an app, or a fan might help, according to NHS and Sleep Charity advice, and how loud is too loud. This site has not tested a machine.',
+    seoTitle: 'Best Cheap White Noise Machine UK',
+    seoDescription: 'Best cheap white noise machine UK: Color Noise was £19.53 on 26 Dec 2026, with Hotmoon and Zello also compared. This site has not tested a machine.',
     tags: ['white noise', 'earplugs', 'sleep environment', 'noise'],
     faqs: [
       {
+        q: 'What is the best cheap white noise machine in the UK?',
+        a: 'There is not one winner on this page. On 26 December 2026 the lowest of the three Amazon UK buy boxes was the Color Noise machine at £19.53. Hotmoon Cocoon 2 was £29.99 on the replacement listing, and Zello was £29.98. This site has not tested a machine. Confirm the buy box before you pay.',
+      },
+      {
         q: 'Do white noise machines help you sleep?',
-        a: 'They can make sudden noises less noticeable, and both NHS Every Mind Matters and The Sleep Charity mention a steady background sound as an option. This site has not tested a machine and does not say white noise treats insomnia. Three Amazon UK listings were opened on 30 November 2026, with buy-box prices of £24.22, £18.55 and £29.98 that day. This page does not name a winner.',
+        a: 'They can make sudden noises less noticeable, and both NHS Every Mind Matters and The Sleep Charity mention a steady background sound as an option. This site has not tested a machine and does not say white noise treats insomnia. This page does not name a winner.',
       },
       {
         q: 'Is a white noise app as good as a machine?',
@@ -1477,35 +1489,43 @@ The notes on these three are on the [earplugs page](/categories/earplugs). This 
   },
   {
     slug: 'best-sleep-mask-uk',
-    title: 'How to Choose a Sleep Mask in the UK',
-    excerpt: 'A general UK guide to sleep masks: when an eye mask is worth having, how shapes differ, and three Amazon listings last checked on 30 November 2026. This site has not worn them.',
-    content: `This is the general UK chooser for sleep masks: start with the room, then the shape. Separate pages cover [side sleepers](/blog/best-sleep-mask-for-side-sleepers), [contoured masks](/blog/contoured-sleep-mask), [silk](/blog/silk-sleep-mask), [travel](/blog/best-sleep-mask-for-travel) and [cooling masks](/blog/cooling-sleep-mask).
+    title: 'Best Sleep Mask UK',
+    excerpt: 'Best sleep mask UK buyers can compare: three Amazon UK eye masks checked on 26 December 2026, with a decision table, honest pros and cons, and the room checks that come first. This site has not worn them.',
+    content: `This is the UK chooser for a sleep mask, also sold as an eye mask for sleeping. Start with the room, then the shape, then the price. Separate pages cover [side sleepers](/blog/best-sleep-mask-for-side-sleepers), [contoured masks](/blog/contoured-sleep-mask), [silk](/blog/silk-sleep-mask), [travel](/blog/best-sleep-mask-for-travel), [cooling masks](/blog/cooling-sleep-mask) and [sleep masks and migraines](/blog/sleep-masks-and-migraines).
 
-**Affiliate disclosure.** The three mask links go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 30 November 2026 and will change. Confirm the buy box before you pay. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
+**Affiliate disclosure.** The three mask links go to Amazon UK with our Amazon UK Associates tag stewraw25-21. The Associates account is recorded as closed on 30 November 2026, so clicks may not currently earn a commission. Prices were read off those listings on 26 December 2026 and will change. Confirm the buy box before you pay. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
 
 If you are reading this in the United States, the choosing advice still applies, but shop buttons and prices on this site are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over, including Fahrenheit figures.
 
-If you want a sleep mask in the UK — the same product is often sold as an eye mask for sleeping — start with the room and the way you lie, not with a silk claim. A mask is what you add when curtains, a blind, and a covered clock still leave the room too bright. It is not a treatment for insomnia, snoring, or a stiff neck.
-
-## What is the best sleep mask?
-
-There is not one best sleep mask. Start with the room, then the way you lie. A flat mask can press the eye on the pillow, and a deep cup can press the temple. Darken the room first, then choose a shape. This site has not worn the listings on this page, and it does not rank a winner.
+If you want the best sleep mask in the UK, start with curtains, a covered clock, and the way you lie. A mask is what you add when the room is still too bright. It is not a treatment for insomnia, snoring, migraine, or a stiff neck.
 
 ## What is the best sleep mask in the UK?
 
-There is not one best sleep mask in the UK. NHS Every Mind Matters lists an eye mask only after curtains are closed, the phone is silent, and clocks are out of view. Then pick a shape. A flat mask can press the eye on the pillow; a deep cup can press the temple. This site has not worn them.
+There is not one best sleep mask in the UK. NHS Every Mind Matters lists an eye mask only after curtains are closed, the phone is silent, and clocks are out of view. Then pick a shape. A flat mask can press the eye on the pillow. A deep cup can press the temple. This site has not worn the listings on this page, and it does not rank a winner.
 
-## What is the best eye mask for sleeping?
+Shops use “sleep mask”, “eye mask”, “sleeping mask”, and sometimes “eye cover” for the same kind of product. [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) uses “eye mask”. Compare the shape and the care line, not the name in the title.
 
-There is not one best eye mask for sleeping. Shops use “sleep mask”, “eye mask”, “sleeping mask”, and sometimes “eye cover” for the same kind of product. Start with the room, then the shape. [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) lists an eye mask only after curtains, a silent phone, and clocks out of view. This site has not worn the listings and does not rank a winner.
+Side sleepers have a separate, longer page: [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers). Use that if a cup digs into the temple, or light leaks in beside the nose when one eye is on the pillow. If light sensitivity is part of a migraine, read [sleep masks and migraines](/blog/sleep-masks-and-migraines) as well. That page is not a treatment guide. If the room is still bright, [blackout curtains and blinds](/blog/blackout-curtains-uk) come first.
 
-Side sleepers have a separate, longer page: [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers). Use that if the question is a cup digging into the temple, or light leaking in beside the nose when one eye is on the pillow. This page is the general chooser. For one type at a time, see [contoured sleep masks](/blog/contoured-sleep-mask), [silk sleep masks](/blog/silk-sleep-mask), [weighted sleep masks](/blog/weighted-sleep-mask), [sleep masks for travel](/blog/best-sleep-mask-for-travel), and [cooling sleep masks](/blog/cooling-sleep-mask). There is also a separate page on [sleep masks and migraines](/blog/sleep-masks-and-migraines); it is not a treatment guide. If the room is still bright, [blackout curtains and blinds](/blog/blackout-curtains-uk) come first.
+## UK buyer comparison, checked 26 December 2026
+
+These three Amazon UK listings were in stock on 26 December 2026. The table is a decision aid from the listing text and that day’s buy box. It is not a ranking, and it is not a wear test.
+
+{{listing-table:sleep-masks}}
+
+| If this is the job | Start with | Why, from the listing | Buy box on 26 December 2026 |
+| --- | --- | --- | --- |
+| Find out whether any mask helps, at the lowest price | [Umisleep](/reviews/umisleep-side-sleeper-mask) | Title and first bullet are written for side sleepers. Materials line lists two fabrics. Hand wash only. | £5.39, list £7.99 |
+| Keep fabric off the eyelids, at a mid price | [MyHalos 3D](/reviews/myhalos-3d-sleep-mask) | 3D cups and a flexible nose piece. Short title says cotton; material field says memory foam. Hand wash only. | £13.99, RRP £17.49 |
+| A cup the maker says sits flat against the temple | [Manta Pro](/reviews/manta-pro-sleep-mask) | C-shaped cups and a slim angled strap. Care field says machine wash. The expensive one of the three. | £69.00 |
+
+Shop the same three masks here: [Manta Pro](/go/manta-pro-sleep-mask), [MyHalos 3D](/go/myhalos-3d-sleep-mask), [Umisleep](/go/umisleep-side-sleeper-mask). Confirm the buy box, the seller, and the colour menu before you pay.
 
 ## What the published advice actually says
 
 This is not a light test we ran.
 
-- [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may sleep more easily in a room that is quiet, dark and cool. The list starts with [earplugs](/blog/best-earplugs-for-side-sleepers) if noise is the problem, the phone on silent, curtains fully closed, clocks out of view, and the phone face down. An eye mask is the next line: wear one if light is still a problem.
+- [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may sleep more easily in a room that is quiet, dark and cool. The list starts with [earplugs](/blog/best-earplugs-uk) if noise is the problem, the phone on silent, curtains fully closed, clocks out of view, and the phone face down. An eye mask is the next line: wear one if light is still a problem. If you sleep on your side, the plug shape is on [best earplugs for side sleepers](/blog/best-earplugs-for-side-sleepers).
 - [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) says light and dark tell the body when to wake and when to sleep. Even while you are asleep, light can be detected through the eyelids, so the room needs to be dark to stay asleep. They say you ideally should not be able to see the other side of the bedroom. Curtains that are well lined, and a blackout blind, come first. An eye mask is the extra step, and they name shift workers who are trying to sleep in daylight. A TV standby light or an alarm-clock glow is enough to matter, so cover those or turn them off.
 
 Neither page ranks a brand. If the problem is snoring with pauses, choking, or sleepiness that gets in the way of the day, that belongs with a GP, not a strap.
@@ -1515,77 +1535,93 @@ Neither page ranks a brand. If the problem is snoring with pauses, choking, or s
 Listings use a few repeated design words. They are descriptions, not scores.
 
 - **A flat mask** sits close to the eyelids. It can work if you sleep on your back and do not mind pressure on the eyes. On your side, that same flat panel is pressed into the eye that is on the pillow.
-- **A 3D or contoured cup** leaves a space over the eye, which the listing usually describes as room for eyelashes or “no pressure on the eyes”. A deeper cup can still press the temple when you lie on your side.
+- **A 3D or contoured cup** leaves a space over the eye, which the listing usually describes as room for eyelashes or “no pressure on the eyes”. A deeper cup can still press the temple when you lie on your side. See [contoured sleep masks](/blog/contoured-sleep-mask).
 - **A side-sleeper design** is written for that temple problem. The [Manta Pro](/reviews/manta-pro-sleep-mask) listing describes C-shaped cups that sit flat against the temple so nothing sits between your head and the pillow. That is Manta’s claim. This site has not worn it.
 
-A mask will also make your face a little warmer. If you already throw the covers off, the [what tog duvet](/blog/what-tog-duvet) guide is the other half of that. A stiff neck is a pillow-height problem: [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers).
+A mask will also make your face a little warmer. If you already throw the covers off, the [what tog duvet](/blog/what-tog-duvet) guide is the other half of that. A stiff neck is a pillow-height problem: [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers). Silk is a fabric choice, not a darkness score: [silk sleep mask](/blog/silk-sleep-mask).
 
-## Three Amazon UK listings, last checked 30 November 2026
-
-{{listing-table:sleep-masks}}
-
-The same three masks appear in the side-sleeper guide. They are used here because those ASINs were in stock on that date, with a published price. This is not a ranking, and it is not a wear test. Shop buttons go through this site's /go/ links and still carry the legacy Associates tag stewraw25-21 (closed 30 November 2026).
+## Honest pros and cons from the 26 December 2026 listings
 
 ### Manta Pro
 
-The [Manta Pro](/reviews/manta-pro-sleep-mask) (ASIN B0C36K8SJJ, model PRO) is titled as a sleep mask for side sleepers. On 30 November 2026 the buy box was £55.20 and the page said in stock. MantaSleep sells it and Amazon dispatches it. The bullets say a slim angled strap and C-shaped eye cups. The description says those cups sit flat against the temple. The material field says polyester. Care says machine wash. The age field says Adult. Amazon showed 4.1 out of 5 from 1,801 ratings; those ratings are Amazon’s. The safety line says not to use it if you have difficulty breathing or removing the mask yourself, and that it is not suitable for children without supervision. [Shop the Manta Pro](/go/manta-pro-sleep-mask).
+The [Manta Pro](/reviews/manta-pro-sleep-mask) (ASIN B0C36K8SJJ, model PRO) is titled as a sleep mask for side sleepers. On 26 December 2026 the buy box was £69.00 and the page said in stock. On 30 November 2026 the same listing had been £55.20. The bullets say a slim angled strap and C-shaped eye cups. The description says those cups sit flat against the temple. The material field says polyester. Care says machine wash. The age field says Adult. Amazon showed 4.1 out of 5 from 1,897 ratings, and the page said 600-plus bought in the past month. Those ratings are Amazon’s. The safety line says not to use it if you have difficulty breathing or removing the mask yourself, and that it is not suitable for children without supervision. [Shop the Manta Pro](/go/manta-pro-sleep-mask).
+
+**Pros, from the listing.** Written for side sleeping. Cups the maker says sit flat against the temple. Machine wash on the care field.
+
+**Cons.** £69.00 on 26 December 2026, well above the other two. This site has not checked whether the cups stay flat on your face. Not for a child without supervision.
+
+Buy this if a normal cup leaves a lump under your temple and you will pay for that claim. Skip it if you only want to find out whether any mask helps.
 
 ### MyHalos 3D
 
-The [MyHalos 3D mask](/reviews/myhalos-3d-sleep-mask) (ASIN B0F7HJ428M, model HM-SL3P-MASK) opened on grey. On 30 November 2026 the buy box was £9.99, in stock, against a list price of £13.99. First Option Products sells it and Amazon dispatches it. The short title says cotton. The material field says memory foam. The bullets describe 3D cups, a flexible nose piece, and no pressure on the eyes. “Side sleeper” appears in the longer title, not in those bullets. Care is hand wash only. The safety line says keep it away from fire, and not to use it if you cannot remove it yourself. Amazon showed 4.6 out of 5 from 27,193 ratings; those ratings are Amazon’s. [Shop the MyHalos 3D mask](/go/myhalos-3d-sleep-mask).
+The [MyHalos 3D mask](/reviews/myhalos-3d-sleep-mask) (ASIN B0F7HJ428M, model HM-SL3P-MASK) opened on grey. On 26 December 2026 the buy box was £13.99, in stock, against an RRP of £17.49. On 30 November 2026 it had been £9.99. The short title says cotton. The material field says memory foam. The bullets describe 3D cups, a flexible nose piece, and no pressure on the eyes. “Side sleeper” appears in the longer title, not in those bullets. Care is hand wash only. The safety line says keep it away from fire, and not to use it if you cannot remove it yourself. Amazon showed 4.6 out of 5 from 28,311 ratings, and the page said 700-plus bought in the past month. Those ratings are Amazon’s. [Shop the MyHalos 3D mask](/go/myhalos-3d-sleep-mask).
+
+**Pros, from the listing.** 3D cups. A mid price. A large Amazon rating count, which is Amazon’s figure, not ours.
+
+**Cons.** The title and the material field disagree. The bullets do not describe a flat side-sleep strap. Hand wash only.
+
+Buy this if you want the cups off your eyelids and you will return it if the cup hurts your temple. Do not buy it because of the rating count.
 
 ### Umisleep
 
-The [Umisleep mask](/reviews/umisleep-side-sleeper-mask) (ASIN B09DXYX7BQ, model YZ01) is titled “Sleep Mask for Side Sleepers”, colour black. On 30 November 2026 the buy box was £5.12, in stock, against a list price of £7.99. PRDE sells it and Amazon dispatches it. The first bullet says a curved structure, designed for side sleepers, to avoid pressure on the face. Later bullets mention a nose seal and 3D space for eyelashes. The material field lists two compositions on the same line. Care is hand wash only. The safety line is about checking the material if you react to fabrics. Amazon showed 4.5 out of 5 from 3,481 ratings; those ratings are Amazon’s. [Shop the Umisleep mask](/go/umisleep-side-sleeper-mask).
+The [Umisleep mask](/reviews/umisleep-side-sleeper-mask) (ASIN B09DXYX7BQ, model YZ01) is titled “Sleep Mask for Side Sleepers”, colour black. On 26 December 2026 the buy box was £5.39, in stock, against a list price of £7.99. On 30 November 2026 it had been £5.12. The first bullet says a curved structure, designed for side sleepers, to avoid pressure on the face. Later bullets mention a nose seal and 3D space for eyelashes. The material field lists two compositions on the same line. Care is hand wash only. The safety line is about checking the material if you react to fabrics. Amazon showed 4.5 out of 5 from 3,500 ratings, and the page said 1,000-plus bought in the past month. Those ratings are Amazon’s. [Shop the Umisleep mask](/go/umisleep-side-sleeper-mask).
+
+**Pros, from the listing.** Lowest of the three buy boxes that day. Title and first bullet written for side sleepers.
+
+**Cons.** The materials line does not agree with itself. Hand wash only. A low price is not a darkness score.
+
+Buy this if you want to find out whether any contoured mask helps, without spending £14 or £69. Skip it if you need the listing to say one material and mean it.
 
 ## A simple way to choose
 
 1. Make the room as dark as you reasonably can first: curtains, a blind, phones face down, clock glow covered. The NHS and Sleep Charity lists above start there.
 2. If you sleep on your side, or you already know a flat mask presses your eye, read the [side-sleeper guide](/blog/best-sleep-mask-for-side-sleepers) and try the on-your-side check described there before you pay.
-3. If you sleep on your back and want a low price while you find out whether a mask helps at all, the Umisleep or MyHalos listings were the cheaper two on 30 November 2026. That is a price fact from that day, not a quality score.
-4. If the listing’s point is cups that sit flat against the temple, that is the Manta Pro page. It was also the expensive one of the three.
-5. Do not use a mask if you cannot take it off yourself. Read the safety line on the listing, and do not buy an adult mask for a child unless the page says it is suitable.
+3. If you sleep on your back and want a low price while you find out whether a mask helps at all, Umisleep was £5.39 on 26 December 2026. That is a price fact from that day, not a quality score.
+4. If you want 3D cups off the eyelids, MyHalos was £13.99 that day. Read the cotton and foam lines before you trust the title.
+5. If the listing’s point is cups that sit flat against the temple, that is the Manta Pro page. It was £69.00 that day.
+6. Do not use a mask if you cannot take it off yourself. Read the safety line on the listing, and do not buy an adult mask for a child unless the page says it is suitable.
 
 ## Buying a sleep mask in the UK: what to check on the listing
-
-A general chooser also has to deal with how UK listings are written. These checks come from the three Amazon UK pages recorded on this site, and they apply to most masks you will see.
 
 - **Search words.** Shops list the same product as a sleep mask, an eye mask, a sleeping mask or an eye cover. Compare the shape and the care line rather than the name in the title.
 - **Material fields.** The MyHalos short title says cotton while its material field says memory foam, and the Umisleep materials line lists two compositions. If you react to a fabric, read the material field and the label, not the title.
 - **Care.** Manta Pro’s care field says machine wash. MyHalos and Umisleep both say hand wash only. A mask worn every night needs washing, so check the [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask) guide before you buy.
-- **Warranty and returns.** The MyHalos bullets mention a 1-year warranty. Keep the order confirmation, and check the seller’s returns terms on the listing before you pay, because a mask that presses on your face may only show that once you lie down.
-- **Price spread.** On 30 November 2026 the three listings ran from £5.12 (Umisleep) to £9.99 (MyHalos) to £55.20 (Manta Pro). Price is not a darkness score. This site has not measured light blocking on any of them.
+- **Price spread.** On 26 December 2026 the three listings ran from £5.39 (Umisleep) to £13.99 (MyHalos) to £69.00 (Manta Pro). Price is not a darkness score. This site has not measured light blocking on any of them.
 - **Safety lines.** Manta and MyHalos say not to use the mask if you cannot remove it yourself, and Manta says it is not suitable for children without supervision.
 
-If you are buying for travel, the packing and hygiene questions are different again: see [sleep masks for travel](/blog/best-sleep-mask-for-travel).
+If you are buying for travel, the packing and hygiene questions are different again: see [sleep masks for travel](/blog/best-sleep-mask-for-travel). If leftover noise is the other problem, see [white noise machines](/blog/white-noise-machines-uk) and [earplugs](/blog/best-earplugs-uk).
 
 The product notes, and the same three shop buttons, are also on the [sleep masks category page](/categories/sleep-masks). If mornings are dark and you want a gradual light rather than a sudden beep, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). This page is not medical advice.`,
     category: 'Guides',
-    readTime: '8 min',
+    readTime: '10 min',
     date: '2026-11-24',
-    updated: '2026-11-30',
+    updated: '2026-12-26',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask.',
-    seoTitle: 'Best Sleep Masks UK: Blackout & Comfort',
-    seoDescription: 'Best sleep masks for UK buyers: how to pick a blackout, comfortable mask for side sleepers, with three Amazon UK eye mask picks compared. Not a wear test.',
+    seoTitle: 'Best Sleep Mask UK: 3 Picks Compared',
+    seoDescription: 'Compare three Amazon UK sleep masks for blackout and side sleeping. Prices checked 26 Dec 2026. Darken the room first. Not a wear test.',
     tags: ['sleep masks', 'eye mask', 'blackout', 'side sleepers', 'UK buying guide'],
     faqs: [
       {
-        q: 'What is the best sleep mask?',
-        a: 'There is not one best sleep mask. Start with the room, then the way you lie. A flat mask can press the eye on the pillow, and a deep cup can press the temple. Darken the room first, then choose a shape. This site has not worn the listings on this page, and it does not rank a winner.',
+        q: 'What is the best sleep mask in the UK?',
+        a: 'There is not one best sleep mask in the UK. NHS Every Mind Matters lists an eye mask only after curtains are closed, the phone is silent, and clocks are out of view. Then pick a shape. On 26 December 2026 three Amazon UK listings were in stock: Umisleep at £5.39, MyHalos 3D at £13.99, and Manta Pro at £69.00. This site has not worn them and does not rank a winner.',
       },
       {
-        q: 'What is the best sleep mask in the UK?',
-        a: 'There is not one best sleep mask in the UK. NHS Every Mind Matters lists an eye mask only after curtains are closed, the phone is silent, and clocks are out of view. Then pick a shape. A flat mask can press the eye on the pillow; a deep cup can press the temple. This site has not worn them.',
+        q: 'What is the best sleep mask?',
+        a: 'There is not one best sleep mask. Start with the room, then the way you lie. A flat mask can press the eye on the pillow, and a deep cup can press the temple. Darken the room first, then choose a shape. This site has not worn the listings on this page.',
       },
       {
         q: 'Is a sleep mask the same as an eye mask for sleeping?',
-        a: 'Yes. Shops use both names for a cover worn over the eyes at night. “Sleep mask” and “sleeping mask” are the usual product names. “Eye mask” is the phrase NHS Every Mind Matters and The Sleep Charity use. “Eye cover” is another search phrase for the same product. This page is about that product, not a face-cream mask.',
+        a: 'Yes. Shops use both names for a cover worn over the eyes at night. “Sleep mask” and “sleeping mask” are the usual product names. “Eye mask” is the phrase NHS Every Mind Matters and The Sleep Charity use. This page is about that product, not a face-cream mask.',
       },
       {
         q: 'What is the best eye mask for sleeping?',
-        a: 'There is not one best eye mask for sleeping. Start with the room, then the shape. NHS Every Mind Matters lists an eye mask only after curtains, a silent phone, and clocks out of view. This site has not worn the listings and does not rank a winner.',
+        a: 'There is not one best eye mask for sleeping. Start with the room, then the shape. NHS Every Mind Matters lists an eye mask only after curtains, a silent phone, and clocks out of view. On 26 December 2026 the three UK listings on this page ran from £5.39 to £69.00. This site has not worn them.',
+      },
+      {
+        q: 'Which sleep mask should a side sleeper buy?',
+        a: 'Lie on your side for a minute before you pay. If a cup digs into the temple, read the side-sleeper guide. Manta Pro is the listing that claims cups sit flat against the temple; it was £69.00 on 26 December 2026. Umisleep’s title is written for side sleepers and was £5.39 that day. This site has not worn either mask.',
       },
       {
         q: 'Will a sleep mask or eye mask help me sleep?',
@@ -1599,23 +1635,19 @@ The product notes, and the same three shop buttons, are also on the [sleep masks
         q: 'Are these sleep masks safe for children?',
         a: 'Do not use these listings for a child. Manta says its mask is not suitable for children without supervision, and both Manta and MyHalos say not to use a mask if the person cannot remove it themselves. Baby sleep is a different subject.',
       },
-    
       {
-        q: 'Is a sleep mask good for wrinkles?',
-        a: 'This site does not make that claim. Some silk listings do. Those are the makers’ wording, not a test we ran, and a mask is not a skin treatment. Shape still comes first. The silk sleep mask page on this site is about fabric, not wrinkles.',
+        q: 'Can a sleep mask help a migraine?',
+        a: 'This site does not make that claim. Light sensitivity can be part of a migraine, and a dark room is a comfort step some people use. See the sleep masks and migraines page, and speak to a GP or pharmacist about treatment. A mask is not a migraine medicine.',
       },
-      {
-        q: 'Do I need a 2026 sleep mask?',
-        a: 'No. This guide is about the room and the shape, not a model year. A mask from a previous year is still chosen the same way: darken the room first, then pick a shape that is comfortable when you lie in your usual position.',
-      },],
+    ],
   },
   {
     slug: 'best-sleep-mask-for-side-sleepers',
     title: 'Best Sleep Mask for Side Sleepers',
-    excerpt: 'On your side, one eye is against the pillow. NHS and The Sleep Charity say when an eye mask is worth having. Three Amazon UK masks were in stock on 30 November 2026.',
+    excerpt: 'On your side, one eye is against the pillow. NHS and The Sleep Charity say when an eye mask is worth having. Three Amazon UK masks were in stock on 26 December 2026.',
     content: `This page is about sleep masks when one side of your face is on the pillow. The general UK chooser, which starts with the room, is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk).
 
-**Affiliate disclosure.** The three mask links go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
+**Affiliate disclosure.** The three mask links go to Amazon UK with our Amazon UK Associates tag stewraw25-21. The Associates account is recorded as closed on 30 November 2026, so clicks may not currently earn a commission. Prices were read off those listings on 26 December 2026 and will change. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
 
 If you are reading this in the United States, the choosing advice still applies, but shop buttons and prices on this site are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over, including Fahrenheit figures.
 
@@ -1653,13 +1685,13 @@ Same job, three shapes. The notes are the listing’s own words.
 
 ### If the mask itself is what hurts: Manta Pro
 
-The [Manta Pro](/reviews/manta-pro-sleep-mask) (ASIN B0C36K8SJJ, model PRO) is titled as a sleep mask for side sleepers. On 30 November 2026 the buy box was £55.20 and the page said in stock. MantaSleep sells it and Amazon dispatches it. The bullets say a slim angled strap and C-shaped eye cups. The description says those cups sit flat against the temple, so there is nothing between your head and the pillow. That is the reason to pay this much, if it is true on your face. We have not checked it. The material field says polyester. Care says machine wash. The age field says Adult. The colour field says “Blackone”. Amazon showed 4.1 out of 5 from 1,801 ratings, and it was number 70 in Sleep Masks. The safety line says not to use it if you have difficulty breathing or removing the mask yourself, and that it is not suitable for children without supervision. [Shop the Manta Pro](/go/manta-pro-sleep-mask).
+The [Manta Pro](/reviews/manta-pro-sleep-mask) (ASIN B0C36K8SJJ, model PRO) is titled as a sleep mask for side sleepers. On 26 December 2026 the buy box was £69.00 and the page said in stock. On 30 November 2026 it had been £55.20. The bullets say a slim angled strap and C-shaped eye cups. The description says those cups sit flat against the temple, so there is nothing between your head and the pillow. That is the reason to pay this much, if it is true on your face. We have not checked it. The material field says polyester. Care says machine wash. The age field says Adult. The colour field says “Blackone”. Amazon showed 4.1 out of 5 from 1,897 ratings, and the page said 600-plus bought in the past month. The safety line says not to use it if you have difficulty breathing or removing the mask yourself, and that it is not suitable for children without supervision. [Shop the Manta Pro](/go/manta-pro-sleep-mask).
 
 Buy this if a normal cup leaves a lump under your temple. Do not buy it for a child, and do not buy it if you cannot get a mask off on your own.
 
 ### If you want cups off the eyes, at the price people are actually paying: MyHalos
 
-The [MyHalos 3D mask](/reviews/myhalos-3d-sleep-mask) (ASIN B0F7HJ428M, model HM-SL3P-MASK) opened on grey. On 30 November 2026 the buy box was £9.99, in stock, against a list price of £13.99. The page said 200+ bought in the past month. It was number 1 in Sleep Masks. Amazon showed 4.6 out of 5 from 27,193 ratings. First Option Products sells it and Amazon dispatches it.
+The [MyHalos 3D mask](/reviews/myhalos-3d-sleep-mask) (ASIN B0F7HJ428M, model HM-SL3P-MASK) opened on grey. On 26 December 2026 the buy box was £13.99, in stock, against an RRP of £17.49. On 30 November 2026 it had been £9.99. The page said 700-plus bought in the past month. Amazon showed 4.6 out of 5 from 28,311 ratings. Confirm the seller on the listing.
 
 Read the title twice. The short title says cotton. The material field says memory foam. The longer title says soft cotton and “side sleeper friendly”. The five bullets talk about blackout, a flexible nose piece, no pressure on the eyes, memory foam, a pouch, and a 1-year warranty. They do not describe a strap that sits flat on a pillow. “Side sleeper” is in the longer title, not in the instructions. Dimensions on the page: 27.38 × 13.16 × 1.88 cm, 60 g. Care is hand wash only. The safety line says hand wash only, keep it away from fire, and do not use it if you cannot breathe or take the mask off yourself. The age field says Adult. [Shop the MyHalos mask](/go/myhalos-3d-sleep-mask).
 
@@ -1667,7 +1699,7 @@ Buy this if you want the cups off your eyelids and you will return it if the cup
 
 ### If the budget is about £5: Umisleep
 
-The [Umisleep mask](/reviews/umisleep-side-sleeper-mask) (ASIN B09DXYX7BQ, model YZ01) is titled for side sleepers, and the colour on the page was black. On 30 November 2026 the buy box was £5.12, in stock, against a list price of £7.99. The page showed Amazon’s Choice and said 100+ bought in the past week. It was number 16 in Sleep Masks. Amazon showed 4.5 out of 5 from 3,481 ratings. PRDE sells it and Amazon dispatches it.
+The [Umisleep mask](/reviews/umisleep-side-sleeper-mask) (ASIN B09DXYX7BQ, model YZ01) is titled for side sleepers, and the colour on the page was black. On 26 December 2026 the buy box was £5.39, in stock, against a list price of £7.99. On 30 November 2026 it had been £5.12. The page said 1,000-plus bought in the past month. Amazon showed 4.5 out of 5 from 3,500 ratings. Confirm the seller on the listing.
 
 The first bullet says a curved structure, designed for side sleepers, to avoid pressure on the face. Later bullets say it meets the nose, the strap adjusts, and a 3D socket leaves room for eyelashes. The material field says “100% Memory Foam, 83% Nylon and 17% Spandex”. That is two fabrics on one line. Care is hand wash only. The age field says Women, Men. The only safety line is to check the material if you react to fabrics. Dimensions: 22 × 1.2 × 10 cm, 38 g. [Shop the Umisleep mask](/go/umisleep-side-sleeper-mask).
 
@@ -1685,9 +1717,9 @@ A dark room is also not a cure. The NHS page above is sleep hygiene. If you are 
 
 1. Close the curtains and cover standby lights. Both sources above start there.
 2. If the room is still bright, try a mask on your side for a minute before you pay.
-3. If a cup digs into the temple, look at the Manta, which is the one that claims the cups sit flat. It was £55.20.
-4. If you mainly want the fabric off your eyelids, the MyHalos was the number 1 sleep mask that day, at £9.99. Read the cotton and foam lines before you trust the title.
-5. If £5 is the ceiling, the Umisleep title and first bullet say side sleepers. The materials line does not agree with itself.
+3. If a cup digs into the temple, look at the Manta, which is the one that claims the cups sit flat. It was £69.00 on 26 December 2026.
+4. If you mainly want the fabric off your eyelids, the MyHalos was £13.99 that day. Read the cotton and foam lines before you trust the title.
+5. If about £5 is the ceiling, the Umisleep title and first bullet say side sleepers. It was £5.39 that day. The materials line does not agree with itself.
 6. Shift work in daylight is the case The Sleep Charity names for an eye mask. Keep using it only if you can take it off, and only after the room is as dark as the curtains allow.
 
 ## Straps, nose bridges and pillows: the side-sleeping details
@@ -1707,12 +1739,12 @@ The notes on these three are on the [sleep masks page](/categories/sleep-masks).
     category: 'Guides',
     readTime: '11 min',
     date: '2026-11-21',
-    updated: '2026-11-30',
+    updated: '2026-12-26',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom with a made bed. Not a photo of a sleep mask.',
     seoTitle: 'Best Sleep Mask for Side Sleepers (UK)',
-    seoDescription: 'How to choose a sleep mask or eye mask for side sleeping in the UK, using NHS and Sleep Charity advice, with three Amazon prices from 30 November 2026.',
+    seoDescription: 'How to choose a sleep mask or eye mask for side sleeping in the UK, using NHS and Sleep Charity advice, with three Amazon prices from 26 December 2026.',
     tags: ['sleep mask', 'side sleepers', 'eye mask', 'blackout', 'buying guide'],
     faqs: [
       {
