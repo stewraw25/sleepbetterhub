@@ -95,7 +95,7 @@ export function Footer() {
           <div className="flex items-start gap-2 text-xs leading-relaxed">
             <Image src="/images/logo.jpg" alt="SleepBetterHub logo" width={16} height={16} className="mt-0.5 h-4 w-4 rounded-full object-cover opacity-60" />
             <span>
-              Some product links are labelled as affiliate links. Amazon links may still use our Associates tag; the account used for that tag was closed on 30 November 2026, so those clicks may not currently earn a commission. You should not pay more because you clicked. See the <Link href="/about#affiliate-disclosure" className="underline hover:text-foreground">affiliate disclosure</Link> and <Link href="/how-we-research" className="underline hover:text-foreground">how we research</Link>.
+              Some product links are labelled as affiliate links. Amazon links go straight to Amazon UK with no affiliate tag; the account used before was closed on 30 November 2026, so those clicks do not earn a commission. You should not pay more because you clicked. See the <Link href="/about#affiliate-disclosure" className="underline hover:text-foreground">affiliate disclosure</Link> and <Link href="/how-we-research" className="underline hover:text-foreground">how we research</Link>.
             </span>
           </div>
           <div className="hidden md:block">Made for better sleepers, everywhere.</div>

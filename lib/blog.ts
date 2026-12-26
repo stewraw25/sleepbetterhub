@@ -69,7 +69,7 @@ export const blogPosts: BlogPost[] = [
 
 The picture at the top is a dim bedroom. It is not a photograph of a sleep mask being washed.
 
-**Affiliate disclosure.** Three Amazon UK silk-mask links below still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). The care fields and prices were read on those product pages on 30 November 2026 and will change. Confirm the care line on the listing, and on the pack, before you wash.
+**Affiliate disclosure.** Three Amazon UK silk-mask links below go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). The care fields and prices were read on those product pages on 30 November 2026 and will change. Confirm the care line on the listing, and on the pack, before you wash.
 
 ## Why the label comes first
 
@@ -83,9 +83,9 @@ For how to choose a mask in the first place, start with [how to choose a sleep m
 
 These are the care fields on the pages that were opened that day, not a wash test, and not a ranking.
 
-- [Aosun silk sleep mask, black](https://www.amazon.co.uk/dp/B0C7GPGR19?tag=stewraw25-21). The care field says hand wash only. The title says 22-momme 100% pure mulberry silk; the material field lists cotton and silk. Buy box £9.02, against a £12.99 list price. Sold by CAITLIN LOUISE LIMITED. In stock.
-- [OLESILK sleep mask, navy](https://www.amazon.co.uk/dp/B07QKSCMGS?tag=stewraw25-21). The care field says hand wash only. The title says 100% natural mulberry silk. A bullet says “natural 19mm premium silk on both sides”; that is the listing’s wording. Buy box £12.74, against a £14.99 list price. Sold by MZT EU. In stock.
-- [Slip silk contour sleep mask, Lovely Lashes](https://www.amazon.co.uk/dp/B09CLHKX26?tag=stewraw25-21). The care field says machine wash. The title says 100% pure mulberry 22 momme; the material field lists cotton, polyurethane, and silk. Buy box £51.00, against a £62.05 list price. Sold by Discovered Brands. In stock.
+- [Aosun silk sleep mask, black](https://www.amazon.co.uk/dp/B0C7GPGR19). The care field says hand wash only. The title says 22-momme 100% pure mulberry silk; the material field lists cotton and silk. Buy box £9.02, against a £12.99 list price. Sold by CAITLIN LOUISE LIMITED. In stock.
+- [OLESILK sleep mask, navy](https://www.amazon.co.uk/dp/B07QKSCMGS). The care field says hand wash only. The title says 100% natural mulberry silk. A bullet says “natural 19mm premium silk on both sides”; that is the listing’s wording. Buy box £12.74, against a £14.99 list price. Sold by MZT EU. In stock.
+- [Slip silk contour sleep mask, Lovely Lashes](https://www.amazon.co.uk/dp/B09CLHKX26). The care field says machine wash. The title says 100% pure mulberry 22 momme; the material field lists cotton, polyurethane, and silk. Buy box £51.00, against a £62.05 list price. Sold by Discovered Brands. In stock.
 
 The pack that arrives can still differ from the listing. If they disagree, follow the pack, or ask the seller before you wash a dearer mask.
 
@@ -210,7 +210,7 @@ If sleep problems last, or you snore with pauses, choking, or daytime sleepiness
 
 The picture at the top is a dim bedroom. It is not a photograph of a shift.
 
-This page has no shop buttons at the top. Links further down go to other guides on this site. Some of those pages have Amazon UK buttons that still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission).
+This page has no shop buttons at the top. Links further down go to other guides on this site. Some of those pages have Amazon UK buttons that go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission).
 
 ## What the published advice actually says
 
@@ -291,7 +291,7 @@ If sleep problems last, or you snore with pauses, choking, or daytime sleepiness
 
 The picture at the top is a dim bedroom. It is not a photograph of a couple, and it is not a product shot.
 
-This page has no shop buttons at the top. Links further down go to other guides on this site. Some of those pages have Amazon UK buttons that still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission).
+This page has no shop buttons at the top. Links further down go to other guides on this site. Some of those pages have Amazon UK buttons that go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission).
 
 ## What the published advice actually says
 
@@ -359,7 +359,7 @@ If the snorer breathes through the mouth and adhesive strips irritate their skin
 
 The picture at the top is a dim bedroom. It is not a photograph of a child’s room, and it is not a product shot.
 
-**Affiliate disclosure.** A few Amazon UK links later on this page still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Those prices were read on 30 November 2026 and will change. This is not a shop-first page, and this site has not tested a night light or a curtain in a nursery.
+**Affiliate disclosure.** A few Amazon UK links later on this page go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). Those prices were read on 30 November 2026 and will change. This is not a shop-first page, and this site has not tested a night light or a curtain in a nursery.
 
 ## What the published advice actually says
 
@@ -376,9 +376,9 @@ The job is the same as on the adult [blackout curtains and blinds](/blog/blackou
 
 These three Amazon UK curtain listings were opened on 30 November 2026. They are room products, not “children’s” ranges, and this site has not installed them.
 
-- [PONY DANCE grey blackout curtains](https://www.amazon.co.uk/dp/B01CNV25VU?tag=stewraw25-21), two eyelet panels, each 117 cm wide by 137 cm drop (46 × 54 inch). Buy box £9.23, against a £12.98 list price. Sold by RYB HOME EU. In stock.
-- [Deconovo black thermal blackout curtains](https://www.amazon.co.uk/dp/B00VWMGLVM?tag=stewraw25-21), two panels, each 117 cm wide by 138 cm drop (46 × 54 inch). Buy box £9.24, against a £12.97 list price. Sold by Deconovo-Home. In stock.
-- [PONY DANCE white double-layer eyelet curtains](https://www.amazon.co.uk/dp/B07QGF8P8Q?tag=stewraw25-21), two panels, each 52 inches wide by 54 inches drop. Buy box £23.52, against a £30.95 list price. Sold by RYB HOME EU. In stock. The listing describes a full blackout lining; that is the maker’s claim.
+- [PONY DANCE grey blackout curtains](https://www.amazon.co.uk/dp/B01CNV25VU), two eyelet panels, each 117 cm wide by 137 cm drop (46 × 54 inch). Buy box £9.23, against a £12.98 list price. Sold by RYB HOME EU. In stock.
+- [Deconovo black thermal blackout curtains](https://www.amazon.co.uk/dp/B00VWMGLVM), two panels, each 117 cm wide by 138 cm drop (46 × 54 inch). Buy box £9.24, against a £12.97 list price. Sold by Deconovo-Home. In stock.
+- [PONY DANCE white double-layer eyelet curtains](https://www.amazon.co.uk/dp/B07QGF8P8Q), two panels, each 52 inches wide by 54 inches drop. Buy box £23.52, against a £30.95 list price. Sold by RYB HOME EU. In stock. The listing describes a full blackout lining; that is the maker’s claim.
 
 Confirm the size and the fittings on the day you buy. A short pair that fitted an adult bedroom window may not cover a different child’s window.
 
@@ -386,7 +386,7 @@ Confirm the size and the fittings on the day you buy. A short pair that fitted a
 
 A low night light in the room can be enough for a child who does not want full dark. Some sound machines are also sold with a coloured light. That does not make them a nursery product you should put in a cot.
 
-Two of the machines checked on 30 November 2026 include a light in the title or the bullets: [Color Noise](https://www.amazon.co.uk/dp/B093P2D8SS?tag=stewraw25-21) (£18.55, sold by Color Noise, in stock) and [Zello](https://www.amazon.co.uk/dp/B098XX32MB?tag=stewraw25-21) (£29.98, sold by Zello Sleep, in stock). This site has not tested those lights, and it does not repeat baby-sleep claims from listings. Keep any machine at a distance, out of reach, with the cable tucked away. See [white noise machines](/blog/white-noise-machines-uk) for the adult choosing notes.
+Two of the machines checked on 30 November 2026 include a light in the title or the bullets: [Color Noise](https://www.amazon.co.uk/dp/B093P2D8SS) (£18.55, sold by Color Noise, in stock) and [Zello](https://www.amazon.co.uk/dp/B098XX32MB) (£29.98, sold by Zello Sleep, in stock). This site has not tested those lights, and it does not repeat baby-sleep claims from listings. Keep any machine at a distance, out of reach, with the cable tucked away. See [white noise machines](/blog/white-noise-machines-uk) for the adult choosing notes.
 
 Do not use an adult [sleep mask](/blog/best-sleep-mask-uk), [earplugs](/blog/best-earplugs-uk), or mouth tape on a baby or young child unless a clinician who knows the case has said otherwise.
 
@@ -427,7 +427,7 @@ If you are unsure about a baby’s sleep, use NHS Start for Life or speak to a h
 
 The picture at the top is a dim bedroom. It is not a photograph of lashes or a mask.
 
-**Affiliate disclosure.** The shop link below goes to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). The price was read on 30 November 2026 and will change. Confirm the buy box before you pay.
+**Affiliate disclosure.** The shop link below goes to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). The price was read on 30 November 2026 and will change. Confirm the buy box before you pay.
 
 This is not beauty advice. Follow the lash technician’s aftercare for water, steam, and products around the eyes. A mask does not replace that advice.
 
@@ -439,7 +439,7 @@ Silk is a fabric choice, not a shape. A silk cover on a flat mask can still pres
 
 ## One contour listing checked on 30 November 2026
 
-[Slip’s silk contour sleep mask, sold under the name Lovely Lashes](https://www.amazon.co.uk/dp/B09CLHKX26?tag=stewraw25-21), was opened as an Amazon UK product page that day. “Lovely Lashes” is the product name on that page, not a result this site has checked.
+[Slip’s silk contour sleep mask, sold under the name Lovely Lashes](https://www.amazon.co.uk/dp/B09CLHKX26), was opened as an Amazon UK product page that day. “Lovely Lashes” is the product name on that page, not a result this site has checked.
 
 The title says 100% pure mulberry 22 momme Slipsilk, with a contour shape. The material field lists cotton, polyurethane, and silk. The care field says machine wash. The age field says adult. Buy box £51.00, against a £62.05 list price. Sold by Discovered Brands. In stock.
 
@@ -490,7 +490,7 @@ This page is not medical advice, and it is not a lash-extension aftercare guide.
 
 The picture at the top is a dim bedroom. It is not a product shot, and it is not a photograph of someone with a headache.
 
-This page has no shop buttons. Links go to other guides on this site. Some of those pages have Amazon UK buttons that still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission).
+This page has no shop buttons. Links go to other guides on this site. Some of those pages have Amazon UK buttons that go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission).
 
 For symptoms, and for when to get help, start with the [NHS page on migraine](https://www.nhs.uk/conditions/migraine/). This site does not repeat the medicines on that page. Do not delay seeing a GP for a sudden, severe, or unusual headache, or for symptoms you have not had before.
 
@@ -559,7 +559,7 @@ This page is not medical advice.`,
 
 The picture at the top is a dim bedroom. It is not a US or UK product shot.
 
-This page has no new shop buttons. Existing Amazon UK links on other pages still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Those buttons may not be the right checkout if you are buying in the United States, and this session has not opened Amazon.com pages.
+This page has no new shop buttons. Existing Amazon UK links on other pages go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). Those buttons may not be the right checkout if you are buying in the United States, and this session has not opened Amazon.com pages.
 
 ## What carries over
 
@@ -599,7 +599,7 @@ The [quiz](/quiz) still points to a product type, not to a US shop. This page is
       },
       {
         q: 'Do you have US prices or Amazon.com links?',
-        a: 'Not on this page, and this session has not opened Amazon.com listings. Existing buttons go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission).',
+        a: 'Not on this page, and this session has not opened Amazon.com listings. Existing buttons go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission).',
       },
       {
         q: 'What is 16 to 18°C in Fahrenheit?',
@@ -618,7 +618,7 @@ The [quiz](/quiz) still points to a product type, not to a US shop. This page is
     excerpt: 'A contoured or 3D sleep mask uses cups so the fabric does not sit on the eyelids. How that shape differs from a flat mask, when it helps a side sleeper, and how it relates to three UK listings last checked on 30 November 2026. This site has not worn them.',
     content: `This page is about contoured (3D) sleep masks only. The general UK chooser is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). It is not a silk, cooling, travel, or side-sleeper guide.
 
-**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices quoted from those pages were read on 30 November 2026 and will change. This site has not worn these masks.
+**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices quoted from those pages were read on 30 November 2026 and will change. This site has not worn these masks.
 
 The picture at the top is a dim bedroom. It is not a photograph of a contoured sleep mask.
 
@@ -699,7 +699,7 @@ Silk, cooling fabrics, extra weight, and packing size are separate choices. See 
     excerpt: 'A silk sleep mask is a fabric choice, not a different kind of mask. How silk compares with other materials, why shape still comes first, and what this site has not tested. Not a wear test.',
     content: `This page is about silk sleep masks only. The general UK chooser is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). It is not a contoured, cooling, travel, or side-sleeper guide.
 
-**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). This site has not worn a silk sleep mask for this article. The three Amazon UK prices below were read on 30 November 2026 and will change.
+**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). This site has not worn a silk sleep mask for this article. The three Amazon UK prices below were read on 30 November 2026 and will change.
 
 The picture at the top is a dim bedroom. It is not a photograph of a silk sleep mask.
 
@@ -724,15 +724,15 @@ Read the material field, not only the title.
 - **Satin or silk-like.** These are often polyester with a smooth face. They can feel similar on the skin. They are not the same fibre.
 - **Cotton, polyester, foam, or a mix.** These are the materials already named on the three Amazon UK masks linked from this site’s other mask guides. On 30 November 2026, Manta’s material field said polyester. MyHalos used cotton in a short title and memory foam in the material field. Umisleep’s material field listed two fabrics. Those notes are on the [UK sleep mask guide](/blog/best-sleep-mask-uk). None of those three listings was chosen here as a silk mask.
 
-**Affiliate disclosure for the three listings below.** The shop links go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those product pages on 30 November 2026 and will change. Confirm the buy box before you pay. This site has not worn these masks.
+**Affiliate disclosure for the three listings below.** The shop links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those product pages on 30 November 2026 and will change. Confirm the buy box before you pay. This site has not worn these masks.
 
 {{listing-table:silk-masks}}
 
 These were in stock on that day. The titles and the material fields do not always match, so both are quoted.
 
-- [Aosun silk sleep mask, black](https://www.amazon.co.uk/dp/B0C7GPGR19?tag=stewraw25-21). The title says 22-momme 100% pure mulberry silk. The material field lists cotton and silk, and a bullet mentions padding inside. The care field says hand wash only. The age field says adult. Buy box £9.02, against a £12.99 list price. Sold by CAITLIN LOUISE LIMITED. In stock.
-- [OLESILK sleep mask, navy](https://www.amazon.co.uk/dp/B07QKSCMGS?tag=stewraw25-21). The title says 100% natural mulberry silk. The material field says silk. A bullet says “natural 19mm premium silk on both sides”; that is the listing’s wording. The care field says hand wash only. The age field says adult. Buy box £12.74, against a £14.99 list price. Sold by MZT EU. In stock.
-- [Slip silk contour sleep mask, Lovely Lashes](https://www.amazon.co.uk/dp/B09CLHKX26?tag=stewraw25-21). The title says 100% pure mulberry 22 momme, with a contour shape. The material field lists cotton, polyurethane, and silk. The care field says machine wash. The age field says adult. Buy box £51.00, against a £62.05 list price. Sold by Discovered Brands. In stock. The contour shape is the reason this one also appears on the [lash extensions](/blog/sleep-masks-for-lash-extensions) page, not a lash test.
+- [Aosun silk sleep mask, black](https://www.amazon.co.uk/dp/B0C7GPGR19). The title says 22-momme 100% pure mulberry silk. The material field lists cotton and silk, and a bullet mentions padding inside. The care field says hand wash only. The age field says adult. Buy box £9.02, against a £12.99 list price. Sold by CAITLIN LOUISE LIMITED. In stock.
+- [OLESILK sleep mask, navy](https://www.amazon.co.uk/dp/B07QKSCMGS). The title says 100% natural mulberry silk. The material field says silk. A bullet says “natural 19mm premium silk on both sides”; that is the listing’s wording. The care field says hand wash only. The age field says adult. Buy box £12.74, against a £14.99 list price. Sold by MZT EU. In stock.
+- [Slip silk contour sleep mask, Lovely Lashes](https://www.amazon.co.uk/dp/B09CLHKX26). The title says 100% pure mulberry 22 momme, with a contour shape. The material field lists cotton, polyurethane, and silk. The care field says machine wash. The age field says adult. Buy box £51.00, against a £62.05 list price. Sold by Discovered Brands. In stock. The contour shape is the reason this one also appears on the [lash extensions](/blog/sleep-masks-for-lash-extensions) page, not a lash test.
 
 If you buy one, still confirm the fibre, the shape, the care label in the pack, the return window, and the buy box on the day you pay. For washing, see [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask).
 
@@ -783,7 +783,7 @@ For packing a mask, see [sleep masks for travel](/blog/best-sleep-mask-for-trave
     excerpt: 'A weighted sleep mask has extra weight in the fabric or the cups. What that design is sold as, what it is not, and the safety notes that matter before you try one. This site has not worn one.',
     content: `This page is about weighted sleep masks as a product type only. The general UK chooser is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). It has no shop buttons of its own.
 
-If you later follow a link to a guide that has Amazon UK buttons, those buttons still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission).
+If you later follow a link to a guide that has Amazon UK buttons, those buttons go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission).
 
 The picture at the top is a dim bedroom. It is not a photograph of a weighted sleep mask.
 
@@ -858,7 +858,7 @@ This page is not medical advice.`,
     excerpt: 'A travel sleep mask is a compact eye mask for cabin or hotel light. What to look for, how side sleeping still matters, and why a mask is not a treatment for jet lag. This site has not worn one on a trip.',
     content: `This page is about sleep masks for travel and leftover cabin or hotel light. The general UK chooser is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). A mask is not a treatment for [jet lag](/blog/jet-lag-uk).
 
-**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices quoted from those pages were read on 30 November 2026 and will change. This site has not worn these masks, and it has not tested one on a plane.
+**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices quoted from those pages were read on 30 November 2026 and will change. This site has not worn these masks, and it has not tested one on a plane.
 
 The picture at the top is a dim bedroom. It is not a photograph of a travel sleep mask, a cabin, or a hotel room.
 
@@ -926,7 +926,7 @@ For hotel heat, see [cooling sleep masks](/blog/cooling-sleep-mask) and [hot sle
     excerpt: 'Cooling sleep masks are sold with gel, pearl, or “cool fabric” claims. What those claims are, why the room and the duvet usually matter more, and what this site has not tested.',
     content: `This page is about cooling sleep masks only. The general UK chooser is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). It is not a silk or weighted-mask guide, and it does not quote a cooling-mask price.
 
-**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). This site has not worn a cooling sleep mask for this article, and it does not quote a cooling-mask price here.
+**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). This site has not worn a cooling sleep mask for this article, and it does not quote a cooling-mask price here.
 
 The picture at the top is a dim bedroom. It is not a photograph of a cooling sleep mask.
 
@@ -998,7 +998,7 @@ For shift work in a warm, bright room, a mask may still help with the light. Hea
     excerpt: 'A general UK guide to sleep earplugs: foam, reusable, and putty shapes, what NHS and The Sleep Charity say, and when a side-sleeper design matters. Three Amazon listings were last checked on 30 November 2026. This site has not worn them.',
     content: `This is the general UK chooser for sleep earplugs. If one ear is on the pillow, use [earplugs for side sleepers](/blog/best-earplugs-for-side-sleepers), which has the dated listing notes.
 
-**Affiliate disclosure.** This page links to other guides on this site. The side-sleeper earplug guide has Amazon UK buttons that still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices quoted from that page were read on 30 November 2026 and will change. This site has not worn these plugs.
+**Affiliate disclosure.** This page links to other guides on this site. The side-sleeper earplug guide has Amazon UK buttons that go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices quoted from that page were read on 30 November 2026 and will change. This site has not worn these plugs.
 
 The picture at the top is a dim bedroom. It is not a photograph of these earplugs.
 
@@ -1077,7 +1077,7 @@ This page is not medical advice. If noise is not the main problem, and you are s
     slug: 'white-noise-machines-uk',
     title: 'White Noise Machines: When a Steady Sound Helps, and When It Does Not',
     excerpt: 'NHS Every Mind Matters and The Sleep Charity both mention a steady background sound. How a white noise machine differs from an app or a fan, how loud is too loud, and what this site has not tested.',
-    content: `This page now includes three Amazon UK shop links, added after those product pages were opened on 30 November 2026. The links still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices will change. This site has not tested a machine.
+    content: `This page now includes three Amazon UK shop links, added after those product pages were opened on 30 November 2026. The links go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices will change. This site has not tested a machine.
 
 The picture at the top is a dim bedroom. It is not a photograph of a white noise machine.
 
@@ -1108,13 +1108,13 @@ This site has not taken a decibel reading in a bedroom. A cautious rule, which i
 
 ## Listings checked on 30 November 2026
 
-The shop links go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices will change. Confirm the buy box before you pay. This site has not tested these machines, and it does not repeat baby-sleep or “award” claims from a title as our own.
+The shop links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices will change. Confirm the buy box before you pay. This site has not tested these machines, and it does not repeat baby-sleep or “award” claims from a title as our own.
 
 {{listing-table:white-noise}}
 
-- [Hotmoon Cocoon 2 white noise machine](https://www.amazon.co.uk/dp/B0CJCBHNCJ?tag=stewraw25-21). The title says 40 sounds, dual-speaker, mains power. The power field says corded electric. Buy box £24.22, against a £29.99 list price. Sold by DragonSmar-EU. In stock.
-- [Color Noise sound machine](https://www.amazon.co.uk/dp/B093P2D8SS?tag=stewraw25-21). The title says 25 soothing sounds and a 10-colour night light. The power field says corded electric. Buy box £18.55, against a £24.99 list price. Sold by Color Noise. In stock.
-- [Zello sound machine](https://www.amazon.co.uk/dp/B098XX32MB?tag=stewraw25-21). The listing describes 30 sounds, a 7-colour night light, and a rechargeable, battery-powered unit. The Amazon title includes the words “Award Winning”; that is the seller’s wording, not a prize this site has checked. Buy box £29.98. Sold by Zello Sleep. In stock.
+- [Hotmoon Cocoon 2 white noise machine](https://www.amazon.co.uk/dp/B0CJCBHNCJ). The title says 40 sounds, dual-speaker, mains power. The power field says corded electric. Buy box £24.22, against a £29.99 list price. Sold by DragonSmar-EU. In stock.
+- [Color Noise sound machine](https://www.amazon.co.uk/dp/B093P2D8SS). The title says 25 soothing sounds and a 10-colour night light. The power field says corded electric. Buy box £18.55, against a £24.99 list price. Sold by Color Noise. In stock.
+- [Zello sound machine](https://www.amazon.co.uk/dp/B098XX32MB). The listing describes 30 sounds, a 7-colour night light, and a rechargeable, battery-powered unit. The Amazon title includes the words “Award Winning”; that is the seller’s wording, not a prize this site has checked. Buy box £29.98. Sold by Zello Sleep. In stock.
 
 Do not put a speaker in a cot, and do not place a machine where a child can pull it down. There is a longer note on [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights). If the noise is a person snoring, see [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores).
 
@@ -1155,7 +1155,7 @@ For leftover light, see [blackout curtains and blinds](/blog/blackout-curtains-u
     slug: 'blackout-curtains-uk',
     title: 'Blackout Curtains and Blinds: How to Darken a UK Bedroom',
     excerpt: 'The Sleep Charity says lined curtains and a blackout blind come before an eye mask, because light can be detected through the eyelids. How to darken a UK bedroom, and when a sleep mask is still the extra step.',
-    content: `This page now includes three Amazon UK shop links, added after those product pages were opened on 30 November 2026. The links still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices will change. This site has not installed these curtains.
+    content: `This page now includes three Amazon UK shop links, added after those product pages were opened on 30 November 2026. The links go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices will change. This site has not installed these curtains.
 
 The picture at the top is a dim bedroom. It is not a photograph of a particular curtain or blind.
 
@@ -1174,13 +1174,13 @@ A darker room is not a treatment for insomnia. If you are still awake for hours,
 5. **Film, shutters, or a travel blind.** These are options when you cannot change the rail, including in some rentals or hotel rooms. For a hotel, a [travel sleep mask](/blog/best-sleep-mask-for-travel) is often the extra step you can actually pack.
 6. **An eye mask.** Use one if light is still a problem after the window is dealt with. Start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). Side sleepers should also read the [side-sleeper mask guide](/blog/best-sleep-mask-for-side-sleepers). The [sleep masks category page](/categories/sleep-masks) compares the three mask listings by shape, material and care.
 
-**Affiliate disclosure for the three listings below.** The shop links go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those product pages on 30 November 2026 and will change. Confirm the size, the fittings, and the buy box before you pay. This site has not installed these curtains.
+**Affiliate disclosure for the three listings below.** The shop links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those product pages on 30 November 2026 and will change. Confirm the size, the fittings, and the buy box before you pay. This site has not installed these curtains.
 
 {{listing-table:blackout}}
 
-- [PONY DANCE grey blackout curtains](https://www.amazon.co.uk/dp/B01CNV25VU?tag=stewraw25-21), two eyelet panels, each 117 cm wide by 137 cm drop (46 × 54 inch). Buy box £9.23, against a £12.98 list price. Sold by RYB HOME EU. In stock.
-- [Deconovo black thermal blackout curtains](https://www.amazon.co.uk/dp/B00VWMGLVM?tag=stewraw25-21), two panels, each 117 cm wide by 138 cm drop (46 × 54 inch). The page describes the opacity as blackout. Buy box £9.24, against a £12.97 list price. Sold by Deconovo-Home. In stock.
-- [PONY DANCE white double-layer eyelet curtains](https://www.amazon.co.uk/dp/B07QGF8P8Q?tag=stewraw25-21), two panels, each 52 inches wide by 54 inches drop. Buy box £23.52, against a £30.95 list price. Sold by RYB HOME EU. In stock. The listing describes a full blackout lining; that is the maker’s claim, not a light test this site ran.
+- [PONY DANCE grey blackout curtains](https://www.amazon.co.uk/dp/B01CNV25VU), two eyelet panels, each 117 cm wide by 137 cm drop (46 × 54 inch). Buy box £9.23, against a £12.98 list price. Sold by RYB HOME EU. In stock.
+- [Deconovo black thermal blackout curtains](https://www.amazon.co.uk/dp/B00VWMGLVM), two panels, each 117 cm wide by 138 cm drop (46 × 54 inch). The page describes the opacity as blackout. Buy box £9.24, against a £12.97 list price. Sold by Deconovo-Home. In stock.
+- [PONY DANCE white double-layer eyelet curtains](https://www.amazon.co.uk/dp/B07QGF8P8Q), two panels, each 52 inches wide by 54 inches drop. Buy box £23.52, against a £30.95 list price. Sold by RYB HOME EU. In stock. The listing describes a full blackout lining; that is the maker’s claim, not a light test this site ran.
 
 Confirm measurements, including the recess and the overlap, before you buy. A short curtain that leaves a band of glass uncovered will not do what the pack promises.
 
@@ -1227,7 +1227,7 @@ For noise that remains after the room is dark, see [earplugs](/blog/best-earplug
     slug: 'is-mouth-tape-safe',
     title: 'Is Mouth Tape Safe? Who Should Avoid It, and What to Check First',
     excerpt: 'A cautious look at mouth-tape safety: who should not use it, what NHS advice actually lists for an open mouth, and why tape is not a treatment for sleep apnoea. This site has not tested the products.',
-    content: `**Affiliate disclosure.** This page links to the mouth-tape hub and buying guides on this site. Some of those pages have shop buttons. Amazon UK buttons still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Brand-site buttons are only commissioned when that site has given us a code. This site has not tested the products.
+    content: `**Affiliate disclosure.** This page links to the mouth-tape hub and buying guides on this site. Some of those pages have shop buttons. Amazon UK buttons go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). Brand-site buttons are only commissioned when that site has given us a code. This site has not tested the products.
 
 The picture at the top is a dim bedroom. It is not a photograph of a mouth-tape product.
 
@@ -1308,7 +1308,7 @@ The longer look at claimed benefits and the risks is [mouth taping: benefits and
     excerpt: 'A practical bedtime routine based on NHS Every Mind Matters and Sleep Charity advice: a regular time, a darker cooler room, and a wind-down. A routine is not a treatment for insomnia, and this site has not tested one.',
     content: `This page is a short, repeatable bedtime routine. It is not the longer [sleep hygiene checklist](/blog/sleep-hygiene-2027), and it is not a promise that you will fall asleep in a set number of minutes — that question is on [how to fall asleep](/blog/how-to-fall-asleep-fast-naturally).
 
-This page has no shop buttons at the top. Links further down go to other guides on this site. Some of those pages have Amazon UK buttons that still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission).
+This page has no shop buttons at the top. Links further down go to other guides on this site. Some of those pages have Amazon UK buttons that go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission).
 
 The picture at the top is a dim bedroom. It is not a photograph of a particular routine, and it is not evidence that this routine was tested.
 
@@ -1380,7 +1380,7 @@ This page is not medical advice.`,
     excerpt: 'On your side, the pillow presses the ear. NHS and The Sleep Charity say when earplugs are worth trying. Three Amazon UK plugs were in stock on 30 November 2026.',
     content: `This page is about sleep earplugs when one ear is on the pillow. The general chooser, including smoke-alarm and children’s notes, is [how to choose earplugs](/blog/best-earplugs-uk).
 
-**Affiliate disclosure.** The three earplug links go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not worn these plugs. The star counts below are Amazon’s, not scores we gave them.
+**Affiliate disclosure.** The three earplug links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not worn these plugs. The star counts below are Amazon’s, not scores we gave them.
 
 The picture at the top is a dim bedroom. It is not a photograph of these earplugs.
 
@@ -1411,7 +1411,7 @@ A plug will not hold your neck up, and it will not darken the room. Do the pillo
 
 ## Three Amazon UK listings, checked 30 November 2026
 
-Same job, three shapes. Shop buttons go through this site’s /go/ links and still carry the legacy Associates tag stewraw25-21 (closed 30 November 2026).
+Same job, three shapes. Shop buttons go through this site’s /go/ links and go straight to Amazon UK with no affiliate tag (the Associates account was closed on 30 November 2026).
 
 ### If you want a reusable plug that claims it will not stick out: Loop Quiet 2
 
@@ -1482,7 +1482,7 @@ The notes on these three are on the [earplugs page](/categories/earplugs). This 
     excerpt: 'A general UK guide to sleep masks: when an eye mask is worth having, how shapes differ, and three Amazon listings last checked on 30 November 2026. This site has not worn them.',
     content: `This is the general UK chooser for sleep masks: start with the room, then the shape. Separate pages cover [side sleepers](/blog/best-sleep-mask-for-side-sleepers), [contoured masks](/blog/contoured-sleep-mask), [silk](/blog/silk-sleep-mask), [travel](/blog/best-sleep-mask-for-travel) and [cooling masks](/blog/cooling-sleep-mask).
 
-**Affiliate disclosure.** The three mask links go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 30 November 2026 and will change. Confirm the buy box before you pay. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
+**Affiliate disclosure.** The three mask links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. Confirm the buy box before you pay. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
 
 If you are reading this in the United States, the choosing advice still applies, but shop buttons and prices on this site are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over, including Fahrenheit figures.
 
@@ -1525,7 +1525,7 @@ A mask will also make your face a little warmer. If you already throw the covers
 
 {{listing-table:sleep-masks}}
 
-The same three masks appear in the side-sleeper guide. They are used here because those ASINs were in stock on that date, with a published price. This is not a ranking, and it is not a wear test. Shop buttons go through this site's /go/ links and still carry the legacy Associates tag stewraw25-21 (closed 30 November 2026).
+The same three masks appear in the side-sleeper guide. They are used here because those ASINs were in stock on that date, with a published price. This is not a ranking, and it is not a wear test. Shop buttons go through this site's /go/ links and go straight to Amazon UK with no affiliate tag (the Associates account was closed on 30 November 2026).
 
 ### Manta Pro
 
@@ -1616,7 +1616,7 @@ The product notes, and the same three shop buttons, are also on the [sleep masks
     excerpt: 'On your side, one eye is against the pillow. NHS and The Sleep Charity say when an eye mask is worth having. Three Amazon UK masks were in stock on 30 November 2026.',
     content: `This page is about sleep masks when one side of your face is on the pillow. The general UK chooser, which starts with the room, is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk).
 
-**Affiliate disclosure.** The three mask links go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
+**Affiliate disclosure.** The three mask links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
 
 If you are reading this in the United States, the choosing advice still applies, but shop buttons and prices on this site are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over, including Fahrenheit figures.
 
@@ -1757,7 +1757,7 @@ The notes on these three are on the [sleep masks page](/categories/sleep-masks).
     excerpt: 'For a UK winter, match the tog to the bedroom after the heating goes off. Which? and The Sleep Charity set the ranges. Three Silentnight doubles were last checked on Amazon UK on 30 November 2026.',
     content: `This page is about which tog to buy for the room you actually sleep in. Notes for people who wake hot, including the room and the bedding together, are on [hot sleepers](/blog/hot-sleepers-temperature-solutions).
 
-**Affiliate disclosure.** The three duvet links go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not slept under these duvets. The star counts below are Amazon’s, not scores we gave them.
+**Affiliate disclosure.** The three duvet links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not slept under these duvets. The star counts below are Amazon’s, not scores we gave them.
 
 Late November into winter is when this question usually comes up in the UK: the heating goes off overnight, and a duvet that felt fine in September no longer does. Start with the room after the heating goes off, and with whether you wake hot or cold, not with the season printed on the packet.
 
@@ -1876,7 +1876,7 @@ Under the sheet, a protector is a separate purchase from the duvet. The three Si
     slug: 'best-pillow-for-side-sleepers',
     title: 'Best Pillow for Side Sleepers: A UK Buying Guide',
     excerpt: 'Side sleepers need enough height to keep the head level with the spine. Here is how to check that tonight, and three Amazon UK pillows rechecked on 30 November 2026. The adjustable pillow is now the 2-pack, which was in stock.',
-    content: `**Affiliate disclosure.** The pillow links below go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not slept on these pillows. This site does not publish star ratings for them.
+    content: `**Affiliate disclosure.** The pillow links below go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not slept on these pillows. This site does not publish star ratings for them.
 
 If you are looking for the best pillow for side sleepers, start with height, not the brand. On your side, your shoulder holds your head away from the mattress. The pillow has to fill that gap so your nose stays roughly in line with the centre of your chest. Too thick, and the neck bends upward. Too thin, and the head drops toward the bed.
 
@@ -2021,7 +2021,7 @@ This page is not medical advice.`,
     slug: 'mouth-tape-vs-nasal-strips-for-snoring',
     title: 'Mouth Tape vs Nasal Strips for Snoring: Which Should You Buy?',
     excerpt: 'If your mouth falls open at night, the NHS lists a chin strap or a vestibular shield, not mouth tape. Nasal strips are for a blocked or narrow nose. Here is how those options compare, including the cautions from Which? and a 2025 review of mouth tape.',
-    content: `**Affiliate disclosure.** Some links below go to Amazon with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Brand-site links are marked on the product page when they are not commissioned. Prices were checked in November 2026 and will move. This page is not medical advice.
+    content: `**Affiliate disclosure.** Some links below go to Amazon with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Brand-site links are marked on the product page when they are not commissioned. Prices were checked in November 2026 and will move. This page is not medical advice.
 
 If your mouth falls open while you sleep, the [NHS snoring page](https://www.nhs.uk/symptoms/snoring/) lists a chin strap to hold your mouth closed, or a vestibular shield, which is a device you wear in your mouth to encourage you to breathe through your nose. If the problem is a blocked or narrow airway in the nose, it lists nasal strips or dilators, or a decongestant or nasal spray. Mouth tape is not on that table. A longer note on [nasal breathing](/blog/nasal-breathing-global-benefits) sits on this site; it is not a treatment plan.
 
@@ -2149,7 +2149,7 @@ This page is not medical advice.`,
     excerpt: 'There is no lab panel behind this page. Choose by the shape of the strip, whether you have a beard, and which UK listing is actually in stock.',
     content: `This page compares listed mouth-tape options. It is not the safety guide — start with [is mouth tape safe](/blog/is-mouth-tape-safe) — and it is not the CPAP note, which is [mouth tape with CPAP](/blog/mouth-tape-with-cpap).
 
-**Affiliate disclosure.** Some links go to Amazon with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Brand-site links are marked on the product page when they are not commissioned.
+**Affiliate disclosure.** Some links go to Amazon with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Brand-site links are marked on the product page when they are not commissioned.
 
 This is the buying guide: how the designs differ, and which UK listings were in stock. The comparison table, plus longer notes on types, beards, CPAP, snoring, and how to apply a strip, are on the [mouth tape hub](/mouth-tape).
 

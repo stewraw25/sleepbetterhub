@@ -11,7 +11,7 @@ export const round13Posts: BlogPost[] = [
 
 The picture at the top is a dim bedroom. It is not a photograph of a January morning.
 
-**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). This page has no shop buttons of its own.
+**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). This page has no shop buttons of its own.
 
 If you are reading this in the United States, the routine advice still applies, but the UK sources below are written for UK readers. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over.
 
@@ -142,7 +142,7 @@ The picture of a healthy routine is repeated across the site; [how to build slee
 
 The picture at the top is a dim bedroom. It is not a photograph of a clock.
 
-**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). This page has no shop buttons of its own.
+**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). This page has no shop buttons of its own.
 
 ## When the clocks go forward in 2027
 
@@ -263,7 +263,7 @@ Bupa says that if you are struggling with your sleep and it is affecting your me
 
 The picture at the top is a made bed. It is not a photograph of a pillow being tested.
 
-**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). This page has no shop buttons of its own and quotes no prices.
+**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). This page has no shop buttons of its own and quotes no prices.
 
 If you sleep on your side, the longer guide is [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers), because on your side the pillow has to fill the gap left by your shoulder.
 

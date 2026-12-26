@@ -11,7 +11,7 @@ export const round12Posts: BlogPost[] = [
 
 The picture at the top is a made bed. It is not a photograph of any protector on this page.
 
-**Affiliate disclosure.** The shop links go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 12 December 2026 and will change. We have not slept on these protectors. The star counts below are Amazon’s, not scores we gave them.
+**Affiliate disclosure.** The shop links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 12 December 2026 and will change. We have not slept on these protectors. The star counts below are Amazon’s, not scores we gave them.
 
 If you are reading this in the United States, the choosing notes still apply, but the shop buttons and prices are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over.
 
@@ -53,7 +53,7 @@ None of the three titles says bed bug, and none is a zip-around encasement. Whic
 
 ## Three Silentnight doubles, checked 12 December 2026
 
-Same brand, size Double, so the thing that is supposed to change is the cover: a waterproof fitted skirt, a quilted skirt whose fields disagree, and an anti-allergy pad with straps. Shop buttons go through this site’s /go/ links and still carry the legacy Associates tag stewraw25-21 (closed 30 November 2026).
+Same brand, size Double, so the thing that is supposed to change is the cover: a waterproof fitted skirt, a quilted skirt whose fields disagree, and an anti-allergy pad with straps. Shop buttons go through this site’s /go/ links and go straight to Amazon UK with no affiliate tag (the Associates account was closed on 30 November 2026).
 
 The age field on each page says Adult. “Hypoallergenic” on the waterproof and quilted pages means Silentnight says the protector does not contain materials likely to cause allergies. That is not an Allergy UK mark, and it is not the hospital leaflet’s tested barrier cover.
 
