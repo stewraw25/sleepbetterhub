@@ -9,7 +9,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { EvaluationNote } from '@/components/EvaluationNote';
 
 export const metadata: Metadata = pageMeta({
-  title: 'Sleep Supplements',
+  title: 'Best Sleep Supplements UK 2027',
   description: 'Magnesium glycinate, L-theanine, and apigenin notes, with links to specific Amazon UK listings checked on 30 November 2026.',
   path: '/categories/supplements',
 });

@@ -72,7 +72,7 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
             <h1 className="mt-6 text-4xl md:text-5xl font-semibold tracking-tighter">Best mouth tape in the UK: types, CPAP, beards, and safety</h1>
             <p className="mt-3 text-lg text-muted-foreground">
               There is not one best mouth tape for sleeping. The useful choice is the shape — a strip over the lips, a strip around them, or a vented strip — plus whether the listing is tagged for a beard or a CPAP mask, and whether you can already breathe through your nose while you are awake. This hub compares those types and the safety notes that apply before anyone tries a tape. It does not rank a winner, and this site has not tested the products. For a step-by-step way to choose a design, read the{' '}
-              <Link href="/blog/best-mouth-tape-2026" className="text-primary underline underline-offset-2">2026 buying guide</Link>.
+              <Link href="/blog/best-mouth-tape-2027" className="text-primary underline underline-offset-2">2027 buying guide</Link>.
             </p>
             <EvaluationNote className="mt-4" />
           </div>
@@ -162,8 +162,8 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
           </p>
           <p className="mt-3 text-muted-foreground">
             The comparison table and filters are below. The{' '}
-            <Link href="/blog/best-mouth-tape-2026" className="text-primary underline underline-offset-2">buying guide</Link>
-            {' '}walks through the same designs in a shorter choose-by-situation order, including which UK listings were in stock in November 2026.
+            <Link href="/blog/best-mouth-tape-2027" className="text-primary underline underline-offset-2">buying guide</Link>
+            {' '}walks through the same designs in a shorter choose-by-situation order.
           </p>
         </section>
       </div>

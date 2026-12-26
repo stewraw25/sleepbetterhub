@@ -10,8 +10,8 @@ import { JsonLd } from '@/components/JsonLd';
 import { faqJsonLd } from '@/lib/schema';
 
 export const metadata: Metadata = pageMeta({
-  title: 'Sleep Masks',
-  description: 'UK sleep masks checked on Amazon UK, with a general chooser and a side-sleeper guide, plus what NHS and The Sleep Charity actually say.',
+  title: 'Best Sleep Masks UK 2027',
+  description: 'UK sleep mask buying guide for 2027: contoured, silk, and side-sleeper masks compared from Amazon UK listings. Research-based notes, not a wear test.',
   path: '/categories/sleep-masks',
 });
 

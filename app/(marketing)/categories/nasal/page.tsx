@@ -8,7 +8,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { EvaluationNote } from '@/components/EvaluationNote';
 
 export const metadata: Metadata = pageMeta({
-  title: 'Nasal Strips and Dilators',
+  title: 'Best Nasal Strips UK 2027',
   description: 'Breathe Right strips and the Mute nasal dilator, for people whose snoring or dry mouth starts with a blocked nose.',
   path: '/categories/nasal',
 });
