@@ -57,8 +57,8 @@ export default function Home() {
 
   const sleepMaskPicks = allProducts.filter(p => p.category === 'sleep-masks').slice(0, 3).map((p, i) => ({
     product: p,
-    badge: i === 0 ? 'Top Pick' : i === 1 ? 'Most Comfortable' : 'Best Value',
-    badgeIcon: i === 0 ? pickIcons.topPick : i === 1 ? pickIcons.mostComfortable : pickIcons.bestValue,
+    badge: i === 0 ? 'Top Pick' : i === 1 ? 'Side Sleeper Design' : 'Best Value',
+    badgeIcon: i === 0 ? pickIcons.topPick : i === 1 ? pickIcons.listedForComfort : pickIcons.bestValue,
     highlight: p.bestFor.slice(0, 2).join(' • '),
   }));
 
@@ -330,8 +330,8 @@ export default function Home() {
             <div className="uppercase tracking-[2px] text-xs font-medium text-primary mb-2">OUR APPROACH</div>
             <h2 className="text-3xl md:text-4xl font-semibold tracking-tight">How these pages are written</h2>
             <p className="text-muted-foreground mt-3 max-w-2xl mx-auto">
-              This site publishes buying notes based on what manufacturers and retailers say. 
-              It does not publish star ratings, review counts, or test scores.
+              We research product specs, manufacturer claims, and public owner feedback. 
+              We do not test products, and we do not publish star ratings, review counts, or test scores.
             </p>
           </div>
 

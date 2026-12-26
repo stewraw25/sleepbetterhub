@@ -91,7 +91,7 @@ export function QuickPicksTable({ picks, title = "Our Top Picks for 2027", subti
 export const pickIcons = {
   topPick: <Award className="h-3 w-3" />,
   bestValue: <Sparkles className="h-3 w-3" />,
-  mostComfortable: <Heart className="h-3 w-3" />,
+  listedForComfort: <Heart className="h-3 w-3" />,
   bestFor: <Zap className="h-3 w-3" />,
   safest: <Shield className="h-3 w-3" />,
 };
