@@ -77,7 +77,7 @@ This guide sits with the [mouth-tape hub](/mouth-tape). Related: [is mouth tape 
     title: 'Sleep Headphones and Sleep Buds: A UK Guide',
     excerpt:
       'How sleep headbands, mask headphones and sleep buds differ, and three Amazon UK listings rechecked on 30 November 2026. This site has not worn them, and they are not a treatment for insomnia or tinnitus.',
-    content: `**Affiliate disclosure.** The product links below go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not worn these headphones. This site does not publish star ratings for them.
+    content: `**Affiliate disclosure.** The product links below go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not worn these headphones. This site does not publish star ratings for them.
 
 The picture at the top is a dim bedroom. It is not a photograph of sleep headphones.
 
@@ -97,9 +97,9 @@ A bright phone screen at the ear works against the same NHS advice that says to 
 
 These are Amazon UK product pages. The notes are what the page itself said. They are not a wear test.
 
-- [MUSICOZY sleep headphones headband](https://www.amazon.co.uk/dp/B0CLGTSMCF?tag=stewraw25-21). A fabric headband. Buy box £18.51, against a £21.99 list price. Sold by LANZHUO. In stock.
-- [LC-dolida sleep mask headphones](https://www.amazon.co.uk/dp/B07T6FNLQV?tag=stewraw25-21). A 3D sleep mask with speakers. The title says Bluetooth 5.4 and up to 15 hours of play. Buy box £17.77, against a £25.99 list price. Sold by SZHEYE-UK. In stock.
-- [Soundcore Sleep A20 by Anker](https://www.amazon.co.uk/dp/B0CRGR2TS5?tag=stewraw25-21). In-ear sleep buds. The title says a small design for side sleepers, 80 hours of playtime, Bluetooth 5.3, and a personal alarm. Those are the maker’s claims. Buy box £72.00, against a £119.99 list price. Sold by AnkerDirect UK. In stock.
+- [MUSICOZY sleep headphones headband](https://www.amazon.co.uk/dp/B0CLGTSMCF). A fabric headband. Buy box £18.51, against a £21.99 list price. Sold by LANZHUO. In stock.
+- [LC-dolida sleep mask headphones](https://www.amazon.co.uk/dp/B07T6FNLQV). A 3D sleep mask with speakers. The title says Bluetooth 5.4 and up to 15 hours of play. Buy box £17.77, against a £25.99 list price. Sold by SZHEYE-UK. In stock.
+- [Soundcore Sleep A20 by Anker](https://www.amazon.co.uk/dp/B0CRGR2TS5). In-ear sleep buds. The title says a small design for side sleepers, 80 hours of playtime, Bluetooth 5.3, and a personal alarm. Those are the maker’s claims. Buy box £72.00, against a £119.99 list price. Sold by AnkerDirect UK. In stock.
 
 Confirm the buy box, the seller, and the fit before you pay. This site has not compared battery life or comfort on a side-sleeper pillow.
 
@@ -140,7 +140,7 @@ This guide sits with the [sleep gadgets](/categories/gadgets) notes. Related: [w
 
 The picture at the top is a dim bedroom. It is not a photograph of a sunrise alarm.
 
-**Affiliate disclosure.** The shop links go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 19 December 2026 and will change. We have not used these clocks. This site does not publish star ratings for them.
+**Affiliate disclosure.** The shop links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 19 December 2026 and will change. We have not used these clocks. This site does not publish star ratings for them.
 
 If you are reading this in the United States, the choosing notes still apply, but the shop buttons and prices are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over.
 
@@ -190,7 +190,7 @@ These are “best for” notes from the listing text, not a test this site ran.
 
 ### If you want the cheaper Lumie already on this site: Lumie Sunrise Alarm
 
-The [Lumie Sunrise Alarm](https://www.amazon.co.uk/dp/B07GB2MMK5?tag=stewraw25-21) is titled as a sunrise wake-up alarm with a sunset sleep feature, sounds and mood lighting, in white. On 19 December 2026 the buy box was £29.99, against a £49.99 list price, and the page said in stock. The bullets say a smooth sunrise starts 30 minutes before the alarm time, that you can add a beep or one of 5 natural sounds, that snooze allows an extra 5 minutes, and that there is a 30-minute dimming sunset. The display can be high, low or off at night. The bullets also say 10 light levels for use as a dimmable bedside light, and a 3-year warranty from Lumie. Amazon showed 4.2 out of 5 from 3,467 ratings, and the page said 20K+ bought in the past month. Those figures are Amazon’s.
+The [Lumie Sunrise Alarm](https://www.amazon.co.uk/dp/B07GB2MMK5) is titled as a sunrise wake-up alarm with a sunset sleep feature, sounds and mood lighting, in white. On 19 December 2026 the buy box was £29.99, against a £49.99 list price, and the page said in stock. The bullets say a smooth sunrise starts 30 minutes before the alarm time, that you can add a beep or one of 5 natural sounds, that snooze allows an extra 5 minutes, and that there is a 30-minute dimming sunset. The display can be high, low or off at night. The bullets also say 10 light levels for use as a dimmable bedside light, and a 3-year warranty from Lumie. Amazon showed 4.2 out of 5 from 3,467 ratings, and the page said 20K+ bought in the past month. Those figures are Amazon’s.
 
 **Pros, from the listing.** A named UK brand, a 30-minute sunrise, a sunset dim, a display that can be turned off, and the lowest of the three buy boxes that day.
 
@@ -200,7 +200,7 @@ Buy this if you want the cheaper Lumie wake-up light and a 30-minute sunrise is 
 
 ### If you want dual alarms and a sleep-sound timer: Famgoods sunrise alarm clock
 
-The [Famgoods sunrise alarm clock](https://www.amazon.co.uk/dp/B0HDS2QFQX?tag=stewraw25-21) is titled as a wake-up light with white noise. On 19 December 2026 the buy box was £35.99 and the page said in stock, sold by BLR GROUP LTD. On 30 November 2026 the same listing had been £26.34, against a £30.99 list price. The title now mentions weekday/weekend dual alarms, 30 nature sounds, snooze, a 10–480 minute sleep timer, 18 mood lights, and Bluetooth. The bullets say the sunrise can start 10–60 minutes before the alarm, that there are two alarms with Daily, Weekdays and Weekends options, and that the clock needs a power outlet and does not support battery operation. One bullet says Bluetooth can play music or bedtime stories from a phone. Amazon showed 4.9 out of 5 from 36 ratings, and the page said 1K+ bought in the past month.
+The [Famgoods sunrise alarm clock](https://www.amazon.co.uk/dp/B0HDS2QFQX) is titled as a wake-up light with white noise. On 19 December 2026 the buy box was £35.99 and the page said in stock, sold by BLR GROUP LTD. On 30 November 2026 the same listing had been £26.34, against a £30.99 list price. The title now mentions weekday/weekend dual alarms, 30 nature sounds, snooze, a 10–480 minute sleep timer, 18 mood lights, and Bluetooth. The bullets say the sunrise can start 10–60 minutes before the alarm, that there are two alarms with Daily, Weekdays and Weekends options, and that the clock needs a power outlet and does not support battery operation. One bullet says Bluetooth can play music or bedtime stories from a phone. Amazon showed 4.9 out of 5 from 36 ratings, and the page said 1K+ bought in the past month.
 
 **Pros, from the listing.** Dual alarms, a named weekday/weekend split, a sleep-sound timer, and a sunrise window the bullets put at 10–60 minutes.
 
@@ -210,7 +210,7 @@ Buy this if the listing’s dual alarm and sleep timer are the features you came
 
 ### If you want a choice of sunrise length: Lumie Bodyclock Glow 150
 
-The [Lumie Bodyclock Glow 150](https://www.amazon.co.uk/dp/B07HWGS78Y?tag=stewraw25-21) is titled as a wake-up light alarm clock with 10 sounds and a sleep sunset, in white. On 19 December 2026 the buy box was £84.79, against a £119.00 list price, and the page said in stock. The bullets say you can choose a 20, 30 or 45-minute sunrise and the final light intensity, add a wake sound, and use tap-control snooze. They also say you can choose a 20, 30 or 45-minute sunset, with fade-to-off or fade-to nightlight, a light-sensitive auto-dimming display, and 10 sleep/wake sounds including white noise. Amazon showed 4.4 out of 5 from 1,328 ratings, and the page said 5K+ bought in the past month.
+The [Lumie Bodyclock Glow 150](https://www.amazon.co.uk/dp/B07HWGS78Y) is titled as a wake-up light alarm clock with 10 sounds and a sleep sunset, in white. On 19 December 2026 the buy box was £84.79, against a £119.00 list price, and the page said in stock. The bullets say you can choose a 20, 30 or 45-minute sunrise and the final light intensity, add a wake sound, and use tap-control snooze. They also say you can choose a 20, 30 or 45-minute sunset, with fade-to-off or fade-to nightlight, a light-sensitive auto-dimming display, and 10 sleep/wake sounds including white noise. Amazon showed 4.4 out of 5 from 1,328 ratings, and the page said 5K+ bought in the past month.
 
 **Pros, from the listing.** A choice of sunrise and sunset length, an auto-dimming display, and a named white-noise sound among the 10.
 
@@ -268,7 +268,7 @@ This guide sits with the [sleep gadgets](/categories/gadgets) notes. It is not m
     title: 'Weighted Blankets: A UK Guide',
     excerpt:
       'What a weighted blanket is, the safety notes on a published NHS children’s page, and two Silentnight adult listings rechecked on Amazon UK on 30 November 2026. This site has not tested them, and they are not a treatment.',
-    content: `**Affiliate disclosure.** The product links below go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not slept under these blankets. This site does not publish star ratings for them, and it does not repeat treatment claims that appear in some listing titles.
+    content: `**Affiliate disclosure.** The product links below go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not slept under these blankets. This site does not publish star ratings for them, and it does not repeat treatment claims that appear in some listing titles.
 
 The picture at the top is a dim bedroom. It is not a photograph of a weighted blanket.
 
@@ -292,8 +292,8 @@ Do not put a weighted blanket on a baby. For a baby’s sleep space, use [NHS St
 
 These are Amazon UK product pages for Silentnight adult blankets. The notes are what the page itself said. One other Silentnight “Restore Cooling” listing (B0CWHHLZM5) was also opened that day; the buy box was sold by Amazon Resale, so this guide does not use it as a new-item price.
 
-- [Silentnight Wellbeing Collection weighted blanket, 6.8 kg, natural plush](https://www.amazon.co.uk/dp/B0HDTVHD4M?tag=stewraw25-21). An adult 6.8 kg blanket. Buy box £50.99, against a £59.99 list price. Sold by Branded_Bedding. In stock.
-- [Silentnight Wellbeing Collection weighted blanket, supersoft grey, 9 kg](https://www.amazon.co.uk/dp/B08LZPVCDS?tag=stewraw25-21). An adult 9 kg blanket. Buy box £41.33, against a £56.99 list price. Sold by Branded_Bedding. In stock.
+- [Silentnight Wellbeing Collection weighted blanket, 6.8 kg, natural plush](https://www.amazon.co.uk/dp/B0HDTVHD4M). An adult 6.8 kg blanket. Buy box £50.99, against a £59.99 list price. Sold by Branded_Bedding. In stock.
+- [Silentnight Wellbeing Collection weighted blanket, supersoft grey, 9 kg](https://www.amazon.co.uk/dp/B08LZPVCDS). An adult 9 kg blanket. Buy box £41.33, against a £56.99 list price. Sold by Branded_Bedding. In stock.
 
 Confirm the weight, the size, and the maker’s instructions against the person who will use it, before you pay. The 10% figure above is the usual manufacturer instruction reported on the RHCG page, not a measurement from this site. A 9 kg blanket will be too heavy for some adults. This site has not weighed the listings or felt the fabric.
 
@@ -330,7 +330,7 @@ This guide sits with the [bedroom environment](/guides/bedroom-environment) note
     title: 'Hot Water Bottle vs Electric Blanket: UK Running Costs',
     excerpt:
       'Running costs worked from Ofgem’s 1 October to 31 December 2026 electricity cap and, for a full kettle, Energy Saving Trust’s 0.2 kWh figure. Safety notes are from Electrical Safety First. This site has not metered a kettle or a blanket.',
-    content: `**Affiliate disclosure.** The product links below go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not used these products as a heat test.
+    content: `**Affiliate disclosure.** The product links below go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not used these products as a heat test.
 
 The picture at the top is a dim bedroom. It is not a photograph of a hot water bottle or an electric blanket.
 
@@ -348,8 +348,8 @@ Cost in pence = (watts ÷ 1,000) × hours × 26.32. That assumes the blanket dra
 
 Two Amazon UK single underblankets with a wattage in the title were in stock on 30 November 2026:
 
-- [Status single electric underblanket, 40W](https://www.amazon.co.uk/dp/B00EO2VR5C?tag=stewraw25-21), three heat settings. Buy box £14.99, against a £15.49 list price. In stock. At 40W and 26.32p/kWh, one hour is about 1.1p, 30 minutes is about 0.5p, and eight hours at that wattage is about 8.4p.
-- [Russell Hobbs single fitted underblanket, 60W](https://www.amazon.co.uk/dp/B07V8N3JQH?tag=stewraw25-21), three heat settings, 70 × 150 cm. Buy box £24.11, against a £25.99 list price. In stock. At 60W and 26.32p/kWh, one hour is about 1.6p, 30 minutes is about 0.8p, and eight hours at that wattage is about 12.6p.
+- [Status single electric underblanket, 40W](https://www.amazon.co.uk/dp/B00EO2VR5C), three heat settings. Buy box £14.99, against a £15.49 list price. In stock. At 40W and 26.32p/kWh, one hour is about 1.1p, 30 minutes is about 0.5p, and eight hours at that wattage is about 8.4p.
+- [Russell Hobbs single fitted underblanket, 60W](https://www.amazon.co.uk/dp/B07V8N3JQH), three heat settings, 70 × 150 cm. Buy box £24.11, against a £25.99 list price. In stock. At 60W and 26.32p/kWh, one hour is about 1.6p, 30 minutes is about 0.8p, and eight hours at that wattage is about 12.6p.
 
 ## A kettle fill, using Energy Saving Trust’s kWh figure
 
@@ -369,8 +369,8 @@ For a hot water bottle, follow the instructions in the pack. One 2-litre listing
 
 Two 2-litre bottles were in stock on Amazon UK on 30 November 2026:
 
-- [Vagabond 2L buttermilk ribbed hot water bottle](https://www.amazon.co.uk/dp/B01N3ACYWP?tag=stewraw25-21). The bullets say it is manufactured to exceed BS 1970:2012 and has a two-year manufacturer’s guarantee. Buy box £7.68. In stock.
-- [Revitale luxury 2L hot water bottle with soft plush cover, slate grey](https://www.amazon.co.uk/dp/B078RQHZPB?tag=stewraw25-21). Buy box £9.95, against a £11.99 list price. Sold by General Healthcare. In stock.
+- [Vagabond 2L buttermilk ribbed hot water bottle](https://www.amazon.co.uk/dp/B01N3ACYWP). The bullets say it is manufactured to exceed BS 1970:2012 and has a two-year manufacturer’s guarantee. Buy box £7.68. In stock.
+- [Revitale luxury 2L hot water bottle with soft plush cover, slate grey](https://www.amazon.co.uk/dp/B078RQHZPB). Buy box £9.95, against a £11.99 list price. Sold by General Healthcare. In stock.
 
 Confirm the buy box before you pay. If the room is simply the wrong temperature all night, see [bedroom temperature](/blog/best-bedroom-temperature-uk) and [what tog duvet do I need](/blog/what-tog-duvet), rather than leaving an electric blanket on for hours as a substitute for a suitable duvet.
 

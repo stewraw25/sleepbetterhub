@@ -101,7 +101,7 @@ export default function AboutPage() {
 
         <h2>Our standards</h2>
         <ul>
-          <li>Shop links are labelled. Amazon buttons use the Associates tag already in the project. Some brand sites have no code, and the button says so.</li>
+          <li>Shop links are labelled. Amazon buttons go straight to Amazon UK with no affiliate tag. Some brand sites have no code, and the button says so.</li>
           <li>A price on a page is a price we read on that listing, with the date. It will move.</li>
           <li>We do not publish star ratings or customer review counts as if they were ours. Older numbers have been taken off the pages and out of the structured data.</li>
           <li>Every mouth tape page includes safety notes. Nothing here is medical advice.</li>
@@ -110,9 +110,9 @@ export default function AboutPage() {
 
         <h2 id="affiliate-disclosure">Affiliate disclosure</h2>
         <p>
-          Some shop links on this site still use an Amazon UK Associates tag (stewraw25-21), or a
-          brand’s own code where one was provided. The Amazon UK Associates account used for those
-          tagged links was closed on 30 November 2026, so those clicks may not currently earn a
+          Shop links on this site go straight to Amazon UK with no affiliate tag, or use a
+          brand’s own code where one was provided. The Amazon UK Associates account this site used
+          before was closed on 30 November 2026, so clicks do not earn a
           commission. This page does not claim that they do. You should not pay more because you
           clicked. Some buttons go to a brand site with no code, and the page says so.
         </p>

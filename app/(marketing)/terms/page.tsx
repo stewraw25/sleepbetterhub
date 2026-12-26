@@ -33,7 +33,7 @@ export default function TermsPage() {
 
         <h2>Affiliate links</h2>
         <p>
-          Some shop buttons still carry the legacy Amazon UK Associates tag <code>stewraw25-21</code>. That Amazon UK Associates account was closed on 30 November 2026, so those clicks may not currently earn a commission. This site does not claim that they do, and you should not pay more because you clicked through. Some buttons go to a brand site with no affiliate code, and the page says so. A purchase is a contract with Amazon or that brand, not with this site.
+          Shop buttons go straight to Amazon UK with no affiliate tag. The Amazon UK Associates account this site used before was closed on 30 November 2026, so clicks do not earn a commission. You should not pay more because you clicked through. Some buttons go to a brand site with no affiliate code, and the page says so. A purchase is a contract with Amazon or that brand, not with this site.
         </p>
 
         <h2>What the pages do not claim</h2>

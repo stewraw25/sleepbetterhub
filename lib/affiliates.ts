@@ -19,7 +19,11 @@
 import { getProductBySlug } from './products';
 
 /** UK Associates tag already used across the site. Do not invent a second tag. */
-export const AMAZON_TAG = process.env.NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG || 'stewraw25-21';
+// The Amazon UK Associates account stewraw25-21 was closed on 30 November 2026.
+// While no new tag is configured, Amazon links go straight to Amazon UK with no tag.
+const CLOSED_AMAZON_TAG = 'stewraw25-21';
+const CONFIGURED_AMAZON_TAG = process.env.NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG || '';
+export const AMAZON_TAG = CONFIGURED_AMAZON_TAG === CLOSED_AMAZON_TAG ? '' : CONFIGURED_AMAZON_TAG;
 
 /**
  * The -21 tag is an Amazon.co.uk Associates tag. It does not credit clicks on amazon.com.
@@ -72,7 +76,12 @@ export function withAmazonTag(url: string): string {
     parsed.protocol = 'https:';
     parsed.hostname = AMAZON_DOMAIN;
   }
-  if (parsed.searchParams.get('tag') !== AMAZON_TAG) {
+  if (!AMAZON_TAG) {
+    // No active Associates tag: drop the closed tag so the link is a plain Amazon UK link.
+    parsed.searchParams.delete('tag');
+    if (parsed.searchParams.get('linkCode') === 'ogi') parsed.searchParams.delete('linkCode');
+    if ([...parsed.searchParams.keys()].length === 1 && parsed.searchParams.get('th') === '1') parsed.searchParams.delete('th');
+  } else if (parsed.searchParams.get('tag') !== AMAZON_TAG) {
     parsed.searchParams.set('tag', AMAZON_TAG);
   }
   return parsed.toString();
