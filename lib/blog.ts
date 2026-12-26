@@ -4,6 +4,7 @@ import { round10Posts } from './round10-posts';
 import { round11Posts } from './round11-posts';
 import { round12Posts } from './round12-posts';
 import { round13Posts } from './round13-posts';
+import { dec23Posts } from './dec23-posts';
 
 export type BlogPost = {
   slug: string;
@@ -2796,7 +2797,7 @@ For persistent insomnia tied to anxious thoughts, the first-line evidence-based 
       },
       {
         q: 'Why do I wake up at 3am worrying?',
-        a: 'This site cannot say why it happens to you. Waking in the night and finding a worry waiting is a common complaint, and checking the clock can add a second worry about how tired you will be. If it happens most nights and affects your days, speak to a GP.',
+        a: 'This site cannot say why it happens to you. Waking in the night and finding a worry waiting is a common complaint, and checking the clock can add a second worry about how tired you will be. If it happens most nights and affects your days, speak to a GP. See also [waking up at 3am](/blog/waking-up-at-3am).',
       },
       {
         q: 'Can I get help for sleep anxiety without seeing a GP first?',
@@ -3269,7 +3270,7 @@ Alcohol is listed on the NHS insomnia page among common causes of insomnia, and 
 
 ## If night sweats are new or you are unwell
 
-Hormonal changes, including around the menopause, can make nights feel hotter. So can some illnesses and some medicines. This site does not diagnose those. If night sweats are new, severe, or you are unwell, speak to a GP. A product is not a diagnosis.
+Hormonal changes, including around the menopause, can make nights feel hotter. So can some illnesses and some medicines. This site does not diagnose those. If night sweats are new, severe, or you are unwell, speak to a GP. A product is not a diagnosis. For more on this, see [menopause and sleep](/blog/menopause-and-sleep).
 
 A glass of water by the bed is a comfort choice. It is not a protocol, and this page does not tell you how much to drink.
 
@@ -3474,4 +3475,5 @@ If the habit that keeps breaking is lying awake with racing thoughts, the [sleep
   ...round11Posts,
   ...round12Posts,
   ...round13Posts,
+  ...dec23Posts,
 ];
