@@ -13,8 +13,8 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { EvaluationNote } from '@/components/EvaluationNote';
 
 export const metadata = pageMeta({
-  title: 'Eight Sleep Pod 6 (UK)',
-  description: 'What Eight Sleep’s UK site said about the Pod 6 Cover on 30 November 2026, including the sale price, membership, and that this site has not tested it.',
+  title: 'Eight Sleep Pod 6 UK Review 2027',
+  description: 'Eight Sleep Pod 6 Cover UK review for 2027: temperature-controlled mattress cover, pricing, membership, and what this site has not tested.',
   path: '/reviews/eight-sleep-pod-6',
 });
 

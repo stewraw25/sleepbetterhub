@@ -38,6 +38,38 @@ const nextConfig: NextConfig = {
         destination: '/reviews/eight-sleep-pod-6',
         statusCode: 301,
       },
+      // Product model updates
+      {
+        source: '/products/oura-ring-gen3',
+        destination: '/products/oura-ring-4',
+        statusCode: 301,
+      },
+      // 2027 refresh redirects from 2026 slugs
+      {
+        source: '/blog/best-mouth-tape-2026',
+        destination: '/blog/best-mouth-tape-2027',
+        statusCode: 301,
+      },
+      {
+        source: '/blog/sleep-hygiene-2026',
+        destination: '/blog/sleep-hygiene-2027',
+        statusCode: 301,
+      },
+      {
+        source: '/blog/sleep-supplements-stack-2026',
+        destination: '/blog/sleep-supplements-stack-2027',
+        statusCode: 301,
+      },
+      {
+        source: '/blog/mouth-taping-mistakes-2026',
+        destination: '/blog/mouth-taping-mistakes-2027',
+        statusCode: 301,
+      },
+      {
+        source: '/blog/sleep-myths-debunked-2026',
+        destination: '/blog/sleep-myths-debunked-2027',
+        statusCode: 301,
+      },
     ];
   },
 };

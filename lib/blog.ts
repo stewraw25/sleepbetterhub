@@ -226,7 +226,7 @@ This is not a work-roster plan, and it is not medical advice. It does not treat 
 4. **Noise.** Daytime is often louder than night. See [earplugs](/blog/best-earplugs-uk) and [white noise machines](/blog/white-noise-machines-uk).
 5. **Temperature.** A room that is fine at midnight can be warm at ten in the morning. The Sleep Charity advises about [16 to 18°C](/blog/best-bedroom-temperature-uk) for a typical adult bedroom.
 
-Caffeine late in a night shift can make it harder to sleep afterwards. That is the same everyday caution already used on the [sleep hygiene](/blog/sleep-hygiene-2026) and [bedtime routine](/blog/bedtime-routine-uk) pages, not a medical protocol.
+Caffeine late in a night shift can make it harder to sleep afterwards. That is the same everyday caution already used on the [sleep hygiene](/blog/sleep-hygiene-2027) and [bedtime routine](/blog/bedtime-routine-uk) pages, not a medical protocol.
 
 ## What the HSE suggests for shift workers
 
@@ -515,7 +515,7 @@ Choose it the same way you would for any leftover light, not as a “migraine ma
 
 This site does not recommend a mask as a migraine product, and it does not name a winner for that use. Do not use a mask if you cannot take it off yourself.
 
-A cooler, quieter room can also be part of settling in a dark space. See [bedroom temperature in the UK](/blog/best-bedroom-temperature-uk) and the [sleep hygiene](/blog/sleep-hygiene-2026) checklist. Those pages are not migraine treatment either.
+A cooler, quieter room can also be part of settling in a dark space. See [bedroom temperature in the UK](/blog/best-bedroom-temperature-uk) and the [sleep hygiene](/blog/sleep-hygiene-2027) checklist. Those pages are not migraine treatment either.
 
 This page is not medical advice.`,
     category: 'Guides',
@@ -816,7 +816,7 @@ A weighted blanket is a different product, with its own safety rules. See the [w
 1. Darken the room first. A [blackout](/blog/blackout-curtains-uk) change may be enough, without anything on your face.
 2. If you want a mask, start with shape, not weight, especially if you sleep on your side.
 3. If you still want a weighted mask, read the grams, the safety line, and the returns, and stop if it feels too heavy, or if your eyes hurt.
-4. If you are already anxious in bed, or awake for hours, a heavier mask is not the plan. The [sleep hygiene checklist](/blog/sleep-hygiene-2026) and [sleep anxiety](/blog/sleep-anxiety-remedies) pages point to routines and, where it is relevant, to a GP.
+4. If you are already anxious in bed, or awake for hours, a heavier mask is not the plan. The [sleep hygiene checklist](/blog/sleep-hygiene-2027) and [sleep anxiety](/blog/sleep-anxiety-remedies) pages point to routines and, where it is relevant, to a GP.
 
 This page is not medical advice.`,
     category: 'Guides',
@@ -1039,7 +1039,7 @@ They are discussed in detail, with the 30 November 2026 prices, on the [side-sle
 - Earplugs reduce sound. They do not make you ignore a smoke alarm you cannot hear. If you live alone, think about how you would still be woken by an alarm.
 - Do not buy an adult pair for a child unless the listing says it is suitable, and do not use sleep plugs on a baby.
 
-This page is not medical advice. If noise is not the main problem, and you are still awake for hours, start with the [sleep hygiene checklist](/blog/sleep-hygiene-2026) and, if needed, a GP.`,
+This page is not medical advice. If noise is not the main problem, and you are still awake for hours, start with the [sleep hygiene checklist](/blog/sleep-hygiene-2027) and, if needed, a GP.`,
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
@@ -1117,7 +1117,7 @@ The shop links go to Amazon UK with our legacy Amazon UK Associates tag (closed 
 
 Do not put a speaker in a cot, and do not place a machine where a child can pull it down. There is a longer note on [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights). If the noise is a person snoring, see [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores).
 
-For leftover light, see [blackout curtains and blinds](/blog/blackout-curtains-uk) and the [UK sleep mask guide](/blog/best-sleep-mask-uk). For a gradual wake-up light on a dark morning, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). For a wider routine, see the [sleep hygiene checklist](/blog/sleep-hygiene-2026). This page is not medical advice.`,
+For leftover light, see [blackout curtains and blinds](/blog/blackout-curtains-uk) and the [UK sleep mask guide](/blog/best-sleep-mask-uk). For a gradual wake-up light on a dark morning, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). For a wider routine, see the [sleep hygiene checklist](/blog/sleep-hygiene-2027). This page is not medical advice.`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
@@ -1265,7 +1265,7 @@ Some listings, including Hostage Tape and SomniFix, say they are PAP-friendly or
 4. Keep a way to take it off quickly, and do not use it if you cannot remove it yourself.
 5. Do not combine tape with alcohol, or with a night when you are already congested.
 
-Common mistakes — including taping over a blocked nose, and using a strip that is wider than the design you wanted — are on [mouth taping mistakes](/blog/mouth-taping-mistakes-2026). For a step-by-step way to choose a design, see the [2026 buying guide](/blog/best-mouth-tape-2026). This page is not medical advice.
+Common mistakes — including taping over a blocked nose, and using a strip that is wider than the design you wanted — are on [mouth taping mistakes](/blog/mouth-taping-mistakes-2027). For a step-by-step way to choose a design, see the [2027 buying guide](/blog/best-mouth-tape-2027). This page is not medical advice.
 
 The longer look at claimed benefits and the risks is [mouth taping: benefits and risks](/blog/mouth-taping-benefits-risks). If your nose is the problem, the steps that start there are in [how to stop mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night).
 `,
@@ -1305,15 +1305,15 @@ The longer look at claimed benefits and the risks is [mouth taping: benefits and
     slug: 'bedtime-routine-uk',
     title: 'A Simple UK Bedtime Routine, Without a Product Stack',
     excerpt: 'A practical bedtime routine based on NHS Every Mind Matters and Sleep Charity advice: a regular time, a darker cooler room, and a wind-down. A routine is not a treatment for insomnia, and this site has not tested one.',
-    content: `This page is a short, repeatable bedtime routine. It is not the longer [sleep hygiene checklist](/blog/sleep-hygiene-2026), and it is not a promise that you will fall asleep in a set number of minutes — that question is on [how to fall asleep](/blog/how-to-fall-asleep-fast-naturally).
+    content: `This page is a short, repeatable bedtime routine. It is not the longer [sleep hygiene checklist](/blog/sleep-hygiene-2027), and it is not a promise that you will fall asleep in a set number of minutes — that question is on [how to fall asleep](/blog/how-to-fall-asleep-fast-naturally).
 
 This page has no shop buttons at the top. Links further down go to other guides on this site. Some of those pages have Amazon UK buttons that still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission).
 
 The picture at the top is a dim bedroom. It is not a photograph of a particular routine, and it is not evidence that this routine was tested.
 
-A bedtime routine is a regular sequence you follow before sleep: a similar time, a darker and cooler room, and a wind-down that does not start with the bright phone in bed. It is not a treatment for insomnia, anxiety, or depression. If you have been awake for hours most nights, or you are exhausted in the day, the NHS insomnia pages and a GP are the next step. A separate page on [sleep myths](/blog/sleep-myths-debunked-2026) looks at claims this site will not make. A new mask, a new supplement, or a stricter routine is not a substitute for that.
+A bedtime routine is a regular sequence you follow before sleep: a similar time, a darker and cooler room, and a wind-down that does not start with the bright phone in bed. It is not a treatment for insomnia, anxiety, or depression. If you have been awake for hours most nights, or you are exhausted in the day, the NHS insomnia pages and a GP are the next step. A separate page on [sleep myths](/blog/sleep-myths-debunked-2027) looks at claims this site will not make. A new mask, a new supplement, or a stricter routine is not a substitute for that.
 
-This page sits beside the longer [sleep hygiene checklist](/blog/sleep-hygiene-2026), [how to fall asleep faster](/blog/how-to-fall-asleep-fast-naturally), and [sleep habits that stick](/blog/building-sleep-habits-that-stick). It is the short version you can actually run tonight.
+This page sits beside the longer [sleep hygiene checklist](/blog/sleep-hygiene-2027), [how to fall asleep faster](/blog/how-to-fall-asleep-fast-naturally), and [sleep habits that stick](/blog/building-sleep-habits-that-stick). It is the short version you can actually run tonight.
 
 ## What the published advice actually says
 
@@ -1330,7 +1330,7 @@ Times are examples, not prescriptions. Move them to fit the time you actually ha
 2. **Dim the lights in the last hour.** Finish brighter screens earlier if you can. If you still use a phone, lower the brightness and leave it face down, or outside the room, once you are in bed.
 3. **Make the room dark, quiet, and on the cool side.** Close the curtains fully. Cover a clock or a standby light. See [blackout curtains and blinds](/blog/blackout-curtains-uk). If noise remains, see [earplugs](/blog/best-earplugs-uk) or [white noise](/blog/white-noise-machines-uk). If light still gets in, see the [UK sleep mask guide](/blog/best-sleep-mask-uk).
 4. **Match the duvet to the room, not to the season printed on the packet.** [What tog duvet do I need](/blog/what-tog-duvet) uses The Sleep Charity’s 16 to 18°C range and Which?’s tog bands.
-5. **Do the same short wind-down most nights.** A wash, stretching, reading on paper, or another calm activity is enough. This site has not ranked a wind-down, and it does not sell a “sleep stack” as a routine. Notes on supplements, which are not part of this routine, are on the [supplements page](/blog/sleep-supplements-stack-2026), with single-product notes such as the [magnesium glycinate listing notes](/reviews/magnesium-glycinate-sleep), and come with the usual caution: they are not a treatment for insomnia, and you should speak to a GP or pharmacist before you take one.
+5. **Do the same short wind-down most nights.** A wash, stretching, reading on paper, or another calm activity is enough. This site has not ranked a wind-down, and it does not sell a “sleep stack” as a routine. Notes on supplements, which are not part of this routine, are on the [supplements page](/blog/sleep-supplements-stack-2027), with single-product notes such as the [magnesium glycinate listing notes](/reviews/magnesium-glycinate-sleep), and come with the usual caution: they are not a treatment for insomnia, and you should speak to a GP or pharmacist before you take one.
 6. **If you are still awake, get up.** Sit somewhere dim and do something quiet until you feel sleepy, then go back to bed. That is the NHS advice, not a productivity tip.
 7. **Get up at a similar time, including on dark winter mornings.** A [sunrise alarm clock](/blog/sunrise-alarm-clocks-uk) is a wake-up light some people add after the routine is already steady. It is not a SAD treatment.
 
@@ -1406,7 +1406,7 @@ Listings use a few repeated design words. They are descriptions, not scores.
 - **A low-profile reusable plug** is meant to sit in the canal without a long stem. Loop’s bullet says that, inserted correctly, Quiet 2 should not stick out, and that it is for side-sleepers. Alpine’s title and first bullet say the oval SleepDeep plugs are designed for side sleepers.
 - **Mouldable putty** is pressed over the opening. Mack’s warning says “cover only” and “do not force plug into ear canal.” Nothing is supposed to sit inside the canal for the pillow to drive deeper.
 
-A plug will not hold your neck up, and it will not darken the room. Do the pillow check and the curtain check as well. The longer habit list is the [sleep hygiene checklist](/blog/sleep-hygiene-2026).
+A plug will not hold your neck up, and it will not darken the room. Do the pillow check and the curtain check as well. The longer habit list is the [sleep hygiene checklist](/blog/sleep-hygiene-2027).
 
 ## Three Amazon UK listings, checked 30 November 2026
 
@@ -1679,7 +1679,7 @@ A silk cover is a fabric question. It does not stop a flat mask pressing the eye
 
 Manta and MyHalos both say not to use the mask if you cannot remove it yourself. Manta adds that it is not for children without supervision. Umisleep’s age field says women and men. Do not put an adult mask on a baby, and do not use one for a child who cannot pull it off.
 
-A dark room is also not a cure. The NHS page above is sleep hygiene. If you are awake for hours, anxious in bed, or exhausted in the day, the eye mask is the small step after the curtains. It is not the whole plan. The [sleep hygiene checklist](/blog/sleep-hygiene-2026) is the longer list.
+A dark room is also not a cure. The NHS page above is sleep hygiene. If you are awake for hours, anxious in bed, or exhausted in the day, the eye mask is the small step after the curtains. It is not the whole plan. The [sleep hygiene checklist](/blog/sleep-hygiene-2027) is the longer list.
 
 ## A sensible order
 
@@ -2143,7 +2143,7 @@ This page is not medical advice.`,
     ],
   },
   {
-    slug: 'best-mouth-tape-2026',
+    slug: 'best-mouth-tape-2027',
     title: 'How to Choose Mouth Tape for Beards, Skin, and Hold',
     excerpt: 'There is no lab panel behind this page. Choose by the shape of the strip, whether you have a beard, and which UK listing is actually in stock.',
     content: `This page compares listed mouth-tape options. It is not the safety guide — start with [is mouth tape safe](/blog/is-mouth-tape-safe) — and it is not the CPAP note, which is [mouth tape with CPAP](/blog/mouth-tape-with-cpap).
@@ -2174,7 +2174,7 @@ Mouth tape is only worth buying if you can already breathe through your nose whi
 3. You want to be able to open your mouth, or you want a gentler adhesive: MyoTape’s around-the-lips shape is the closer match. The Amazon button is the sensitive-skin, medium pack, which was in stock on 30 November 2026. Kids packs are a different product; do not buy this one for a child.
 4. You want a vent and will buy from the brand: SomniFix, knowing that click is not commissioned.
 
-The longer breathing plan is [how to stop mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night). If the problem is falling asleep rather than an open mouth, start with [how to fall asleep fast](/blog/how-to-fall-asleep-fast-naturally) and the [sleep hygiene checklist](/blog/sleep-hygiene-2026). This page is not medical advice.` ,
+The longer breathing plan is [how to stop mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night). If the problem is falling asleep rather than an open mouth, start with [how to fall asleep fast](/blog/how-to-fall-asleep-fast-naturally) and the [sleep hygiene checklist](/blog/sleep-hygiene-2027). This page is not medical advice.` ,
     category: 'Mouth Taping',
     readTime: '7 min',
     date: '2026-01-12',
@@ -2245,7 +2245,7 @@ This site has not measured how often those problems happen.
 
 ## How to read a listing
 
-A listing that says “beard-friendly,” “for sensitive skin,” or “for side sleepers” is describing the product the seller is advertising. It is not a wear test by this site, and it is not a clinical claim we have checked. The [mouth tape hub](/mouth-tape) collects those listing notes with dated prices, and the [mouth tape buying guide](/blog/best-mouth-tape-2026) explains the shapes (solid strip, vented strip, strip around the lips) without ranking a winner. The [side sleeper](/blog/mouth-tape-side-sleepers) and [mistakes](/blog/mouth-taping-mistakes-2026) pages explain why a design might be listed that way, not whether it worked for a panel.
+A listing that says “beard-friendly,” “for sensitive skin,” or “for side sleepers” is describing the product the seller is advertising. It is not a wear test by this site, and it is not a clinical claim we have checked. The [mouth tape hub](/mouth-tape) collects those listing notes with dated prices, and the [mouth tape buying guide](/blog/best-mouth-tape-2027) explains the shapes (solid strip, vented strip, strip around the lips) without ranking a winner. The [side sleeper](/blog/mouth-tape-side-sleepers) and [mistakes](/blog/mouth-taping-mistakes-2027) pages explain why a design might be listed that way, not whether it worked for a panel.
 
 If you want help starting with the nose rather than with tape, use [mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night). That page is not a 30-day plan.
 
@@ -2282,13 +2282,13 @@ Mouth tape claims usually arrive as a confident sentence on a listing, an advert
 
 - Read [is mouth tape safe](/blog/is-mouth-tape-safe) and check that none of the groups who should avoid tape applies to you.
 - Confirm you can breathe comfortably through your nose while awake, including on the day you plan to try it.
-- Decide which shape you are comfortable with: a solid strip, a vented strip, or an open-centre frame such as [MyoTape](/reviews/mytape). The [mouth tape buying guide](/blog/best-mouth-tape-2026) explains the shapes.
+- Decide which shape you are comfortable with: a solid strip, a vented strip, or an open-centre frame such as [MyoTape](/reviews/mytape). The [mouth tape buying guide](/blog/best-mouth-tape-2027) explains the shapes.
 - Check where the strip is sold. Some brands, such as [ZzzTape](/reviews/zzztape) and [SayLess](/reviews/sayless), sell from their own sites rather than Amazon UK, so check delivery, returns and the landed price in pounds.
 - Read the adhesive and material notes if your skin reacts to plasters, and plan a daytime patch test as the safety notes suggest.
 - If you use CPAP, ask your sleep clinic or provider first; see [mouth tape with CPAP](/blog/mouth-tape-with-cpap).
 - Have a plan for taking the strip off quickly, and stop if you feel anxious, blocked or short of breath.
 
-Common errors, such as taping over a blocked nose or choosing a strip for a beard without checking the listing, are covered on [mouth taping mistakes](/blog/mouth-taping-mistakes-2026).
+Common errors, such as taping over a blocked nose or choosing a strip for a beard without checking the listing, are covered on [mouth taping mistakes](/blog/mouth-taping-mistakes-2027).
 ` ,
     category: 'Science & Safety',
     readTime: '4 min',
@@ -2346,7 +2346,7 @@ A dry or heated room can make a nose feel more blocked. [NHS Every Mind Matters]
 
 ## If you are still considering tape
 
-Mouth tape is only worth considering if you can already breathe through your nose while you are awake. It does not treat sleep apnoea, insomnia, or a blocked nose. Start with [is mouth tape safe](/blog/is-mouth-tape-safe). The claims people repeat, and the risks, are on [mouth taping: benefits and risks](/blog/mouth-taping-benefits-risks). Common setup problems are on [mouth taping mistakes](/blog/mouth-taping-mistakes-2026). If you sleep on your side, the [side sleeper tape notes](/blog/mouth-tape-side-sleepers) explain why a listing might mention that position. None of those pages is a wear test.
+Mouth tape is only worth considering if you can already breathe through your nose while you are awake. It does not treat sleep apnoea, insomnia, or a blocked nose. Start with [is mouth tape safe](/blog/is-mouth-tape-safe). The claims people repeat, and the risks, are on [mouth taping: benefits and risks](/blog/mouth-taping-benefits-risks). Common setup problems are on [mouth taping mistakes](/blog/mouth-taping-mistakes-2027). If you sleep on your side, the [side sleeper tape notes](/blog/mouth-tape-side-sleepers) explain why a listing might mention that position. None of those pages is a wear test.
 
 If you and a clinician have agreed to try a strip, follow the pack, start with part of a night, and take it off if you feel anxious, blocked, or short of breath. This site has not measured how long it takes to get used to tape, and it does not say you will wake with your mouth closed after a set number of weeks.
 
@@ -2447,7 +2447,7 @@ This page and the listings on this site are for adults. Children are not small a
     ],
   },
   {
-    slug: 'sleep-hygiene-2026',
+    slug: 'sleep-hygiene-2027',
     title: 'A Sleep Hygiene Checklist',
     excerpt: 'Habits that often appear in sleep-hygiene lists. This site has not ranked them, and it has not measured an improvement.',
     content: `This is a checklist of sleep habits, not a ranking, and not a treatment for insomnia. For a short routine you can repeat tonight, see [a simple UK bedtime routine](/blog/bedtime-routine-uk). It is also not a market report: this site has not measured the size of the sleep-product industry.
@@ -2529,7 +2529,7 @@ The [NHS snoring page](https://www.nhs.uk/symptoms/snoring/) says to see a GP if
 
 ## Products are optional, and later
 
-A [mouth tape](/blog/is-mouth-tape-safe) or a [nasal strip](/blog/mouth-tape-vs-nasal-strips-for-snoring) is not part of a standard hygiene list. Read the safety notes first. A supplement is not a treatment for insomnia; see the [listing notes on magnesium, L-theanine and apigenin](/blog/sleep-supplements-stack-2026) and the [magnesium glycinate listing notes](/reviews/magnesium-glycinate-sleep), and speak to a GP or pharmacist before you take one, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.
+A [mouth tape](/blog/is-mouth-tape-safe) or a [nasal strip](/blog/mouth-tape-vs-nasal-strips-for-snoring) is not part of a standard hygiene list. Read the safety notes first. A supplement is not a treatment for insomnia; see the [listing notes on magnesium, L-theanine and apigenin](/blog/sleep-supplements-stack-2027) and the [magnesium glycinate listing notes](/reviews/magnesium-glycinate-sleep), and speak to a GP or pharmacist before you take one, including if you are pregnant, trying to conceive, breastfeeding, or already take medicine.
 
 A tracker can record a night. It does not tell you what to buy. See [what a sleep tracker is actually telling you](/blog/sleep-trackers-what-they-mean). Attributed notes on [napping](/blog/napping-and-sleep), [screens](/blog/sleep-and-screens), [alcohol](/blog/alcohol-and-sleep) and [exercise](/blog/exercise-and-sleep) sit beside this checklist.
 
@@ -2805,7 +2805,7 @@ For persistent insomnia tied to anxious thoughts, the first-line evidence-based 
     ],
   },
   {
-    slug: 'sleep-supplements-stack-2026',
+    slug: 'sleep-supplements-stack-2027',
     title: 'Magnesium, L-Theanine and Apigenin: Listing Notes, Not a Stack',
     excerpt: 'What people repeat about magnesium glycinate, L-theanine, and apigenin, with dated UK listing notes. This site has not tested the combination, does not make health claims for them, and does not set a dose.',
     content: `People often mention magnesium glycinate, L-theanine, and apigenin together. This page is not a test of that combination, it is not a recommended stack, and it is not a dose you should follow without your own clinician. It also does not say that any of these supplements treats insomnia, anxiety, or any other condition.
@@ -2822,7 +2822,7 @@ If you are considering one of these products, treat it as a single listing, not 
 
 The [NHS insomnia page](https://www.nhs.uk/conditions/insomnia/), last reviewed on 19 March 2024, says to see a GP if changing your sleeping habits has not helped, you have had trouble sleeping for months, or insomnia is affecting your daily life. It also says GPs now rarely prescribe sleeping pills. A supplement bought online is not a substitute for that advice, and it is not a sleeping pill this site is recommending.
 
-[NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) starts with a regular routine, a calmer hour before bed, and a quieter, darker, cooler room. Start there, or with the [sleep hygiene](/blog/sleep-hygiene-2026) and [bedtime routine](/blog/bedtime-routine-uk) guides on this site, rather than with a shopping list.
+[NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) starts with a regular routine, a calmer hour before bed, and a quieter, darker, cooler room. Start there, or with the [sleep hygiene](/blog/sleep-hygiene-2027) and [bedtime routine](/blog/bedtime-routine-uk) guides on this site, rather than with a shopping list.
 
 ## What is often repeated, and what this page will not claim
 
@@ -2938,12 +2938,12 @@ These are the makers’ and sellers’ labels, with dated shop notes. They are n
 - CPAP users should ask the sleep clinic or CPAP provider that looks after the mask before adding tape. See [mouth tape with CPAP](/blog/mouth-tape-with-cpap). A listing tagged for CPAP or for side sleepers is still the maker’s claim.
 - Side sleeping does not make the safety rules milder. Do not use tape if you have untreated sleep apnoea, unless a clinician who knows your case has said otherwise.
 
-Safety notes and the product grid are on the [mouth tape hub](/mouth-tape). The [mouth tape buying guide](/blog/best-mouth-tape-2026) compares the shapes without ranking a winner. If you want help starting with the nose rather than with tape, use [mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night). That page is not a 30-day plan.
+Safety notes and the product grid are on the [mouth tape hub](/mouth-tape). The [mouth tape buying guide](/blog/best-mouth-tape-2027) compares the shapes without ranking a winner. If you want help starting with the nose rather than with tape, use [mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night). That page is not a 30-day plan.
 
 This page is not medical advice.
 
 
-A poor hold on your side is also not a reason to add a second strip. That is one of the [mouth taping mistakes](/blog/mouth-taping-mistakes-2026) this site already flags. Follow the pack, and take the strip off if it peels into a shape that makes it harder to breathe or harder to remove.
+A poor hold on your side is also not a reason to add a second strip. That is one of the [mouth taping mistakes](/blog/mouth-taping-mistakes-2027) this site already flags. Follow the pack, and take the strip off if it peels into a shape that makes it harder to breathe or harder to remove.
 
 
 If you only remember one thing from this page: side sleeping is a snoring tip on the NHS page, and a pillow problem for a strip of tape. It is not a reason to start tape, and it is not a reason to trust a “for side sleepers” label as a test.
@@ -3024,7 +3024,7 @@ This site does not tell you to “fix” a low HRV number with a supplement, or 
 - If you changed several things at once, the app cannot tell you which one mattered.
 - A tracker is not a reason to stay in bed longer to “catch up” after a short night. The NHS insomnia page says not to sleep in after a bad night — stick to your usual hours.
 
-The [sleep hygiene](/blog/sleep-hygiene-2026) guide and the [bedroom environment](/guides/bedroom-environment) hub cover the room and the routine without a score attached.
+The [sleep hygiene](/blog/sleep-hygiene-2027) guide and the [bedroom environment](/guides/bedroom-environment) hub cover the room and the routine without a score attached.
 
 This page is not medical advice. If you feel unwell, or you are exhausted in the day, speak to a GP rather than chasing the number.
 
@@ -3060,7 +3060,7 @@ The NHS insomnia page, last reviewed on 19 March 2024, says you probably do not 
     ],
   },
   {
-    slug: 'mouth-taping-mistakes-2026',
+    slug: 'mouth-taping-mistakes-2027',
     title: '5 Common Mouth Taping Mistakes, and How to Avoid Them',
     excerpt: 'Problems people run into with mouth tape, such as a blocked nose or a strip that is too wide. Not a count of how often people stop.',
     content: `Mouth tape is easy to use badly. These are mistakes that come up often in the listing notes and safety pages on this site, not a count of readers this site has watched, and not a failure-rate study.
@@ -3087,7 +3087,7 @@ The claims people repeat, and the risks, are on [mouth taping: benefits and risk
 
 A poor fit is a reason to stop and read the pack, not a reason to add another strip or to reach for ordinary medical tape. Different designs sit over the lips, around them, or have a vent. This site has not tested which shape holds, and it does not rank a winner.
 
-The [mouth tape hub](/mouth-tape) is the comparison of listings on this site, and the [mouth tape buying guide](/blog/best-mouth-tape-2026) explains the shapes. Those notes are dated buying notes, not a wear test. Take the strip off at once if you feel anxious, blocked, or short of breath, and do not use it if you cannot take it off yourself.
+The [mouth tape hub](/mouth-tape) is the comparison of listings on this site, and the [mouth tape buying guide](/blog/best-mouth-tape-2027) explains the shapes. Those notes are dated buying notes, not a wear test. Take the strip off at once if you feel anxious, blocked, or short of breath, and do not use it if you cannot take it off yourself.
 
 ## 4. Expecting the first night to settle everything
 
@@ -3099,7 +3099,7 @@ If you and a clinician have agreed that a strip is reasonable, follow the pack. 
 
 Tape does not change alcohol, a blocked nose, or an inconsistent schedule. The [NHS insomnia page](https://www.nhs.uk/conditions/insomnia/) lists alcohol, caffeine or nicotine, and a room that is too hot or cold, among common causes of insomnia. [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) also says alcohol can have disruptive effects on sleep.
 
-If you are already drowsy or congested, do not add a strip. The [sleep hygiene](/blog/sleep-hygiene-2026) guide covers schedule, light, and the room. This site has not compared tape on its own with tape plus those habits.
+If you are already drowsy or congested, do not add a strip. The [sleep hygiene](/blog/sleep-hygiene-2027) guide covers schedule, light, and the room. This site has not compared tape on its own with tape plus those habits.
 
 ## A short safety reminder
 
@@ -3309,7 +3309,7 @@ If you already own an Eight Sleep Pod and are looking at add-ons, the [Eight Sle
     ],
   },
   {
-    slug: 'sleep-myths-debunked-2026',
+    slug: 'sleep-myths-debunked-2027',
     title: 'Sleep Myths You Can Safely Ignore',
     excerpt: 'Sleep advice this site treats as oversimplified, including a fixed eight hours and a blanket ban on food before bed. Not a new set of lab results.',
     content: `A lot of sleep advice is shorter than the evidence, or shorter than what the NHS actually says. This page looks at a few of those shortcuts. It is not a new set of lab results, and it is not a reason to ignore a GP.
@@ -3352,7 +3352,7 @@ A wrist or ring tracker reports the labels its software gives to the night. It i
 
 ## “A supplement or mouth tape will replace a routine”
 
-Neither is a treatment for insomnia or anxiety. Start with the room and the schedule, as set out on [sleep hygiene](/blog/sleep-hygiene-2026) and [a simple bedtime routine](/blog/bedtime-routine-uk). If you are considering a strip for another reason, start with [is mouth tape safe](/blog/is-mouth-tape-safe). If you are looking at a supplement, speak to a GP or pharmacist first; the listing notes on this site are not a dose chart.
+Neither is a treatment for insomnia or anxiety. Start with the room and the schedule, as set out on [sleep hygiene](/blog/sleep-hygiene-2027) and [a simple bedtime routine](/blog/bedtime-routine-uk). If you are considering a strip for another reason, start with [is mouth tape safe](/blog/is-mouth-tape-safe). If you are looking at a supplement, speak to a GP or pharmacist first; the listing notes on this site are not a dose chart.
 
 ## When to speak to a GP
 
@@ -3402,7 +3402,7 @@ If you only change one thing, a regular get-up time is the one those pages keep 
 
 Every Mind Matters says a calm bedtime routine can help you prepare for sleep, and to try not to use phones, tablets or computers for an hour before bed because of blue light. The insomnia page says to relax at least one hour before bed, for example with a bath or a book, and not to use devices right before bed.
 
-This site does not claim a 60-minute ritual is a proven protocol. A short, repeatable wind-down is more useful than a complicated one you drop after two nights. There is a UK evening sequence on [a simple bedtime routine](/blog/bedtime-routine-uk) and a wider list on [sleep hygiene](/blog/sleep-hygiene-2026).
+This site does not claim a 60-minute ritual is a proven protocol. A short, repeatable wind-down is more useful than a complicated one you drop after two nights. There is a UK evening sequence on [a simple bedtime routine](/blog/bedtime-routine-uk) and a wider list on [sleep hygiene](/blog/sleep-hygiene-2027).
 
 ## Make the room easier to sleep in
 

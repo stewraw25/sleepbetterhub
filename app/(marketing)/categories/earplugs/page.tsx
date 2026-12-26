@@ -8,7 +8,7 @@ import { EvaluationNote } from '@/components/EvaluationNote';
 import { ListingNotesTable } from '@/components/ListingNotesTable';
 
 export const metadata: Metadata = pageMeta({
-  title: 'Earplugs for Side Sleepers',
+  title: 'Best Earplugs for Sleeping UK 2027',
   description: 'UK earplugs checked on Amazon on 30 November 2026, for people who sleep on their side. NHS and Sleep Charity notes, not a wear test.',
   path: '/categories/earplugs',
 });

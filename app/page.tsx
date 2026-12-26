@@ -1,147 +1,251 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowRight, Award, Users, Shield } from 'lucide-react';
+import { ArrowRight, Award, Users, Shield, CheckCircle, FileText, Search, HelpCircle } from 'lucide-react';
 import { pageMeta } from '@/lib/seo';
 import { SPONSORED_REL } from '@/lib/affiliates';
 
 export const metadata: Metadata = pageMeta({
-  title: 'SleepBetterHub | Mouth Tape & Sleep Reviews',
-  description: 'UK guides on mouth tape, nasal strips, pillows, duvet tog, sleep masks, and earplugs. Prices come from the listings. This site has not tested the products.',
+  title: 'SleepBetterHub | UK Sleep Mask & Mouth Tape Reviews 2027',
+  description: 'Research-based UK guides on sleep masks, mouth tape, nasal strips, pillows, and earplugs for 2027. Prices from live listings. Not a wear test.',
   path: '/',
   absoluteTitle: true,
 });
 import { buttonVariants } from '@/components/ui/button-variants';
 import { cn } from '@/lib/utils';
 import { ProductCard } from '@/components/ProductCard';
+import { QuickPicksTable, pickIcons } from '@/components/QuickPicksTable';
 import { LazyNewsletter } from '@/components/LazyNewsletter';
-import { allProducts } from '@/lib/products';
+import { allProducts, mouthTapeProducts } from '@/lib/products';
 import { getPublishedPosts } from '@/lib/blog';
+import { JsonLd } from '@/components/JsonLd';
+import { faqJsonLd } from '@/lib/schema';
+
+const homepageFaqs = [
+  {
+    q: "What is the best sleep mask for side sleepers in 2027?",
+    a: "Side sleepers need a contoured mask that doesn't press on the eyes when lying on a pillow. Look for masks with deep eye cups or a 3D moulded design. This site's sleep mask category page compares UK listings by shape, material, and stated features—not from a wear test."
+  },
+  {
+    q: "Is mouth tape safe to use while sleeping?",
+    a: "Mouth tape is not for everyone. Do not use it if you cannot breathe through your nose, have sleep apnoea without medical clearance, or are under the influence of alcohol or sedatives. Every mouth-tape page on this site includes safety notes and who should not use it."
+  },
+  {
+    q: "How do I choose between nasal strips and mouth tape?",
+    a: "Nasal strips widen the nostrils from outside; mouth tape keeps the lips closed. If your nose is blocked, strips may help. If you mouth-breathe despite clear nostrils, tape addresses that habit. Neither replaces medical advice for snoring with pauses or daytime sleepiness."
+  },
+  {
+    q: "Does SleepBetterHub actually test the products?",
+    a: "No. This site publishes research-based buying notes, not wear tests. Prices come from the live listing when checked, descriptions restate what the maker says, and safety notes sit on every mouth-tape page. No star ratings or invented test scores are published."
+  },
+  {
+    q: "Are the reviews on this site paid or sponsored?",
+    a: "Shop links may earn a commission, but no brand pays for placement or wording. The legacy Amazon UK Associates account was closed on 30 November 2026, so many Amazon clicks currently earn nothing. Each page discloses how the shop link works."
+  }
+];
 
 export default function Home() {
   const trending = allProducts.filter((p) => p.featured).slice(0, 6);
   const latestPosts = getPublishedPosts().slice(0, 3);
+  
+  const topMouthTapePicks = mouthTapeProducts.slice(0, 3).map((p, i) => ({
+    product: p,
+    badge: i === 0 ? 'Top Pick' : i === 1 ? 'Best Value' : 'Popular',
+    badgeIcon: i === 0 ? pickIcons.topPick : i === 1 ? pickIcons.bestValue : pickIcons.bestFor,
+    highlight: p.bestFor.slice(0, 2).join(' • '),
+  }));
+
+  const sleepMaskPicks = allProducts.filter(p => p.category === 'sleep-masks').slice(0, 3).map((p, i) => ({
+    product: p,
+    badge: i === 0 ? 'Top Pick' : i === 1 ? 'Side Sleeper Design' : 'Best Value',
+    badgeIcon: i === 0 ? pickIcons.topPick : i === 1 ? pickIcons.listedForComfort : pickIcons.bestValue,
+    highlight: p.bestFor.slice(0, 2).join(' • '),
+  }));
 
   return (
     <div className="overflow-hidden">
-      {/* HERO */}
-      <section className="border-b bg-gradient-to-b from-muted/40 to-background">
-        <div className="container pt-16 pb-20 md:pt-20 md:pb-24">
+      {/* HERO — 2027 Redesign */}
+      <section className="relative border-b bg-gradient-to-b from-primary/5 via-background to-background overflow-hidden">
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/10 via-transparent to-transparent pointer-events-none" />
+        
+        <div className="container pt-12 pb-16 md:pt-16 md:pb-20 relative">
           <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <div className="lg:col-span-7">
-              <div className="inline-flex items-center gap-2 rounded-full border bg-background px-3 py-1 text-xs tracking-[1px] text-muted-foreground mb-6">
-                <div className="h-1.5 w-1.5 rounded-full bg-emerald-500" /> UPDATED FOR 2026
+              <div className="inline-flex items-center gap-2 rounded-full border bg-background/80 backdrop-blur px-4 py-1.5 text-xs font-medium tracking-wide text-primary mb-6 shadow-sm">
+                <div className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
+                UPDATED FOR 2027
               </div>
 
-              <h1 className="text-4xl md:text-6xl lg:text-7xl font-semibold tracking-tighter leading-[1.05] mb-6">
-                Mouth tape, nasal strips, and sleep guides<br />for <span className="text-primary">better nights</span>.
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tighter leading-[1.08] mb-6">
+                Sleep better tonight.<br />
+                <span className="text-primary">Research-based UK guides</span> you can trust.
               </h1>
-              <p className="max-w-xl text-xl text-muted-foreground mb-8">
-                Practical UK guides on snoring, mouth breathing, and side-sleeper pillows. Prices are taken from the live listing, and safety notes sit on every mouth-tape page.
+              
+              <p className="max-w-xl text-lg md:text-xl text-muted-foreground mb-8 leading-relaxed">
+                Honest buying notes on sleep masks, mouth tape, nasal strips, pillows, and earplugs. 
+                Prices from live listings. No invented tests or fake ratings.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-3">
-                <Link href="/mouth-tape" prefetch={false} className={cn(buttonVariants({ size: 'lg' }), 'group h-12 px-8 text-base')}>
-                  Explore Mouth Tape Hub <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-0.5 transition" />
+                <Link href="/categories/sleep-masks" prefetch={false} className={cn(buttonVariants({ size: 'lg' }), 'group h-12 px-6 text-base')}>
+                  Sleep Mask Buying Guide <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-0.5 transition" />
                 </Link>
-                <Link href="/quiz" prefetch={false} className={cn(buttonVariants({ size: 'lg', variant: 'outline' }), 'h-12 px-8 text-base')}>
-                  Take the 2-Minute Sleep Quiz
-                </Link>
-                <Link href="/find" prefetch={false} className={cn(buttonVariants({ size: 'lg', variant: 'outline' }), 'h-12 px-8 text-base')}>
-                  Find a guide
+                <Link href="/mouth-tape" prefetch={false} className={cn(buttonVariants({ size: 'lg', variant: 'outline' }), 'h-12 px-6 text-base')}>
+                  Mouth Tape Comparison
                 </Link>
               </div>
-              <p className="mt-3 text-xs text-muted-foreground">Free • No email required • A short quiz that points you to guides already on this site</p>
+              
+              <div className="flex flex-wrap items-center gap-4 mt-6 text-sm text-muted-foreground">
+                <div className="flex items-center gap-1.5">
+                  <CheckCircle className="h-4 w-4 text-emerald-600" />
+                  <span>Not a wear test</span>
+                </div>
+                <div className="flex items-center gap-1.5">
+                  <CheckCircle className="h-4 w-4 text-emerald-600" />
+                  <span>No fake ratings</span>
+                </div>
+                <div className="flex items-center gap-1.5">
+                  <CheckCircle className="h-4 w-4 text-emerald-600" />
+                  <span>Safety notes included</span>
+                </div>
+              </div>
             </div>
 
-            {/* Hero visual - contained, no overlap */}
+            {/* Hero visual */}
             <div className="lg:col-span-5 hidden lg:block">
-              <div className="relative aspect-[5/4] w-full">
-                <Image 
-                  src="/images/hero-bedroom.jpg" 
-                  alt="A calm bedroom" 
-                  fill
-                  priority
-                  className="rounded-3xl object-cover shadow-2xl" 
-                  sizes="40vw"
-                  quality={70}
-                />
-                <div className="absolute inset-0 rounded-3xl bg-gradient-to-t from-black/10 to-transparent" />
+              <div className="relative">
+                <div className="relative aspect-[4/3] w-full rounded-3xl overflow-hidden shadow-2xl ring-1 ring-black/5">
+                  <Image 
+                    src="/images/hero-bedroom.jpg" 
+                    alt="A calm, dark bedroom optimised for sleep" 
+                    fill
+                    priority
+                    className="object-cover" 
+                    sizes="40vw"
+                    quality={80}
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />
+                </div>
+                
+                {/* Floating badge */}
+                <div className="absolute -bottom-4 -left-4 bg-card rounded-2xl border shadow-lg p-4 max-w-[200px]">
+                  <div className="flex items-center gap-2 text-xs text-muted-foreground mb-1">
+                    <FileText className="h-3.5 w-3.5" />
+                    Research-based
+                  </div>
+                  <div className="font-semibold text-sm">Every product page shows how the notes were written</div>
+                </div>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* TRUST BAR — only claims the site can stand behind */}
-      <section className="border-b bg-background py-5">
-        <div className="container flex flex-wrap items-center gap-x-8 gap-y-4 text-sm text-muted-foreground">
-          <div className="flex items-center gap-1.5"><Shield className="h-4 w-4" /> Safety notes on every mouth-tape page</div>
-          <div className="flex items-center gap-1.5"><Award className="h-4 w-4" /> Prices checked against the live listing</div>
-          <div className="flex items-center gap-1.5"><Users className="h-4 w-4" /> Research-based UK guides, not wear tests</div>
+      {/* TRUST BAR */}
+      <section className="border-b bg-muted/30 py-4">
+        <div className="container">
+          <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm text-muted-foreground">
+            <div className="flex items-center gap-2">
+              <Shield className="h-4 w-4 text-primary" />
+              <span>Safety notes on every mouth-tape page</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <Award className="h-4 w-4 text-primary" />
+              <span>Prices checked against live listings</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <Users className="h-4 w-4 text-primary" />
+              <span>Research-based, not wear tests</span>
+            </div>
+          </div>
         </div>
       </section>
 
-      {/* TRENDING PRODUCTS — MOUTH TAPE HEAVY */}
+      {/* AT-A-GLANCE QUICK PICKS — Mouth Tape */}
       <section className="section bg-background">
         <div className="container">
-          <div className="flex items-end justify-between mb-8">
-            <div>
-              <div className="uppercase tracking-[2px] text-xs font-medium text-primary mb-1">TRENDING IN 2026</div>
-              <h2 className="text-3xl md:text-4xl font-semibold tracking-tighter">Featured products</h2>
-            </div>
-            <Link href="/mouth-tape" prefetch={false} className="hidden md:flex items-center gap-1 text-sm font-medium text-primary hover:underline">
-              View full Mouth Tape Hub <ArrowRight className="h-4 w-4" />
-            </Link>
+          <div className="max-w-3xl mb-8">
+            <div className="uppercase tracking-[2px] text-xs font-medium text-primary mb-2">TOP PICKS 2027</div>
+            <h2 className="text-3xl md:text-4xl font-semibold tracking-tighter">Mouth tape comparison</h2>
+            <p className="text-muted-foreground mt-2">
+              Quick comparison of UK mouth tape options. Full safety notes and who should not use them on each page.
+            </p>
           </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5">
-            {trending.map((product) => (
-              <ProductCard key={product.id} product={product} />
-            ))}
-          </div>
-
-          <div className="mt-6 text-center md:hidden">
-            <Link href="/mouth-tape" prefetch={false} className={cn(buttonVariants({ variant: 'outline' }))}>
-              Browse the full comparison →
+          
+          <QuickPicksTable 
+            picks={topMouthTapePicks}
+            title="Best Mouth Tapes for 2027"
+            subtitle="Listing notes based on manufacturer descriptions and UK pricing. Not a wear test."
+          />
+          
+          <div className="mt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <p className="text-sm text-muted-foreground">
+              <strong>Important:</strong> Mouth tape is not suitable for everyone. Read the{' '}
+              <Link href="/blog/is-mouth-tape-safe" className="text-primary underline underline-offset-2">safety guide</Link>
+              {' '}before buying.
+            </p>
+            <Link href="/mouth-tape" prefetch={false} className={cn(buttonVariants({ variant: 'outline', size: 'sm' }))}>
+              View all mouth tapes →
             </Link>
           </div>
         </div>
       </section>
 
-      {/* MOUTH TAPE SPOTLIGHT + CTA */}
-      <section className="section bg-muted/30 border-y">
+      {/* SLEEP MASKS SECTION */}
+      <section className="section bg-muted/20 border-y">
         <div className="container">
-          <div className="grid md:grid-cols-12 gap-8 md:gap-10 items-center">
-            <div className="md:col-span-7">
-              <div className="uppercase tracking-[2px] text-xs text-primary mb-3 font-medium">MOUTH TAPE</div>
-              <h2 className="text-4xl md:text-5xl font-semibold tracking-tighter mb-4 leading-none">
-                Mouth tape for sleep.<br />Beards, sensitive skin, and CPAP.
+          <div className="grid lg:grid-cols-2 gap-10 items-start">
+            <div>
+              <div className="uppercase tracking-[2px] text-xs font-medium text-primary mb-2">SLEEP MASKS</div>
+              <h2 className="text-3xl md:text-4xl font-semibold tracking-tighter mb-4">
+                Block light. Sleep deeper.
               </h2>
-              <p className="max-w-lg text-lg text-muted-foreground mb-6">
-                A comparison of the strips people actually ask about, with safety notes and clear shop-link disclosures.
+              <p className="text-muted-foreground mb-6">
+                Contoured masks, silk masks, and weighted options compared. 
+                Listings checked for UK availability and stated features—this is not a wear test.
               </p>
-              <div className="flex gap-3">
-                <Link href="/mouth-tape" prefetch={false} className={cn(buttonVariants({ size: 'lg' }))}>
-                  Compare Top Mouth Tapes
-                </Link>
-                <Link href="/quiz" prefetch={false} className={cn(buttonVariants({ size: 'lg', variant: 'outline' }))}>
-                  Is it right for you?
-                </Link>
+              
+              <div className="space-y-4 mb-6">
+                <div className="flex items-start gap-3">
+                  <div className="mt-0.5 rounded-full bg-primary/10 p-1.5">
+                    <CheckCircle className="h-4 w-4 text-primary" />
+                  </div>
+                  <div>
+                    <div className="font-medium text-sm">Side sleeper masks</div>
+                    <div className="text-sm text-muted-foreground">Contoured shapes that don&apos;t press when lying sideways</div>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3">
+                  <div className="mt-0.5 rounded-full bg-primary/10 p-1.5">
+                    <CheckCircle className="h-4 w-4 text-primary" />
+                  </div>
+                  <div>
+                    <div className="font-medium text-sm">Silk and fabric options</div>
+                    <div className="text-sm text-muted-foreground">Material notes from the listing, not our own tests</div>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3">
+                  <div className="mt-0.5 rounded-full bg-primary/10 p-1.5">
+                    <CheckCircle className="h-4 w-4 text-primary" />
+                  </div>
+                  <div>
+                    <div className="font-medium text-sm">Care and washing</div>
+                    <div className="text-sm text-muted-foreground">What the labels say about washing each mask</div>
+                  </div>
+                </div>
               </div>
-              <p className="mt-4 text-xs text-muted-foreground">Featured: Dream Recovery, SomniFix, Hostage Tape, MyoTape &amp; more</p>
+              
+              <Link href="/categories/sleep-masks" className={cn(buttonVariants({ size: 'lg' }))}>
+                Sleep Mask Buying Guide →
+              </Link>
             </div>
-
-            <div className="md:col-span-5">
-              <div className="rounded-3xl bg-card border p-2 shadow-sm relative aspect-[3/2]">
-                <Image 
-                  src="/images/value-mouth-tape.jpg" 
-                  alt="Mouth tape strips on a flat surface" 
-                  fill
-                  className="rounded-2xl object-cover" 
-                  sizes="(min-width: 768px) 40vw, 100vw"
-                />
-              </div>
+            
+            <div>
+              <QuickPicksTable 
+                picks={sleepMaskPicks}
+                title="Best Sleep Masks for 2027"
+                subtitle="UK listings compared by shape, material, and care instructions."
+              />
             </div>
           </div>
         </div>
@@ -155,7 +259,7 @@ export default function Home() {
               <div className="rounded-3xl bg-card border p-2 shadow-sm relative aspect-[4/3]">
                 <Image 
                   src="/images/eight-sleep-pod.jpg" 
-                  alt="Eight Sleep Pod 6 temperature-controlled mattress cover — UK review 2026" 
+                  alt="Eight Sleep Pod temperature-controlled mattress cover" 
                   fill
                   className="rounded-2xl object-cover" 
                   sizes="(min-width: 768px) 40vw, 100vw"
@@ -165,16 +269,17 @@ export default function Home() {
 
             <div className="md:col-span-7 order-1 md:order-2">
               <div className="uppercase tracking-[2px] text-xs text-primary mb-3 font-medium">FEATURED REVIEW</div>
-              <h2 className="text-4xl md:text-5xl font-semibold tracking-tighter mb-4 leading-none">
-                Eight Sleep Pod 6<br />UK Review 2026
+              <h2 className="text-3xl md:text-4xl font-semibold tracking-tighter mb-4 leading-tight">
+                Eight Sleep Pod<br />UK Review 2027
               </h2>
-              <p className="max-w-lg text-lg text-muted-foreground mb-4">
-                Eight Sleep’s temperature-controlled cover. The product note repeats a stated range of 12°C to 43°C (about 54°F to 109°F) and dual-zone control. This site has not tested it, and it has not verified athlete or Formula 1 use.
+              <p className="max-w-lg text-muted-foreground mb-4">
+                Eight Sleep&apos;s temperature-controlled cover. The product note repeats a stated range of 12°C to 43°C and dual-zone control. 
+                This site has not tested it, and it has not verified athlete or Formula 1 use.
               </p>
               <p className="text-muted-foreground mb-6">
-                <span className="font-medium text-foreground">Listed from £2,099 (was £2,499 on 24 Nov 2026)</span> • Confirm the current price on Eight Sleep’s site
+                <span className="font-medium text-foreground">Listed from £2,099</span> • Confirm the current price on Eight Sleep&apos;s site
               </p>
-              <div className="flex gap-3">
+              <div className="flex flex-wrap gap-3">
                 <Link href="/reviews/eight-sleep-pod-6" className={cn(buttonVariants({ size: 'lg' }))}>
                   Read Full Review
                 </Link>
@@ -188,89 +293,108 @@ export default function Home() {
               </p>
             </div>
           </div>
+        </div>
+      </section>
 
-          {/* Eight Sleep Accessories - compact row */}
-          <div className="mt-10 pt-8 border-t">
-            <div className="flex items-center justify-between mb-4">
-              <div className="text-sm font-medium">Eight Sleep Accessories</div>
-              <Link href="/categories/bedding" className="text-xs text-primary hover:underline">View all →</Link>
+      {/* FEATURED PRODUCTS GRID */}
+      <section className="section bg-background">
+        <div className="container">
+          <div className="flex items-end justify-between mb-8">
+            <div>
+              <div className="uppercase tracking-[2px] text-xs font-medium text-primary mb-1">TRENDING IN 2027</div>
+              <h2 className="text-3xl md:text-4xl font-semibold tracking-tighter">Featured products</h2>
             </div>
-            <div className="grid grid-cols-3 gap-3">
-              <a href="/go/eight-sleep-base" target="_blank" rel={SPONSORED_REL} className="rounded-lg border bg-card p-3 hover:bg-muted/40 transition text-center">
-                <div className="text-sm font-medium">Base</div>
-                <div className="text-lg font-semibold tracking-tight">£1,699</div>
-                <div className="text-[10px] text-muted-foreground">Pod bed frame</div>
-              </a>
-              <a href="/go/eight-sleep-blanket" target="_blank" rel={SPONSORED_REL} className="rounded-lg border bg-card p-3 hover:bg-muted/40 transition text-center">
-                <div className="text-sm font-medium">Blanket</div>
-                <div className="text-lg font-semibold tracking-tight">£799</div>
-                <div className="text-[10px] text-muted-foreground">Pod 5/6 only</div>
-              </a>
-              <a href="/go/eight-sleep-pillow-cover" target="_blank" rel={SPONSORED_REL} className="rounded-lg border bg-card p-3 hover:bg-muted/40 transition text-center">
-                <div className="text-sm font-medium">Pillow Cover</div>
-                <div className="text-lg font-semibold tracking-tight">£999</div>
-                <div className="text-[10px] text-muted-foreground">Head cooling</div>
-              </a>
-            </div>
-            <p className="text-xs text-muted-foreground mt-2 text-center">Brand-site links with no affiliate code yet. Accessories require a Pod system.</p>
+            <Link href="/categories" prefetch={false} className="hidden md:flex items-center gap-1 text-sm font-medium text-primary hover:underline">
+              View all categories <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {trending.map((product) => (
+              <ProductCard key={product.id} product={product} />
+            ))}
+          </div>
+
+          <div className="mt-6 text-center md:hidden">
+            <Link href="/categories" prefetch={false} className={cn(buttonVariants({ variant: 'outline' }))}>
+              Browse all categories →
+            </Link>
           </div>
         </div>
       </section>
 
-      {/* KEY BENEFITS / STATS */}
-      <section className="section">
+      {/* HOW WE RESEARCH / METHODOLOGY */}
+      <section className="section border-y bg-muted/30">
         <div className="container">
           <div className="text-center mb-10">
-            <h2 className="text-3xl font-semibold tracking-tight">How these pages are written</h2>
-            <p className="text-muted-foreground mt-2">Guides use the product listing and published sources. This site does not publish star ratings or review counts.</p>
+            <div className="uppercase tracking-[2px] text-xs font-medium text-primary mb-2">OUR APPROACH</div>
+            <h2 className="text-3xl md:text-4xl font-semibold tracking-tight">How these pages are written</h2>
+            <p className="text-muted-foreground mt-3 max-w-2xl mx-auto">
+              We research product specs, manufacturer claims, and public owner feedback. 
+              We do not test products, and we do not publish star ratings, review counts, or test scores.
+            </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {[
-              { label: "Safety notes", desc: "Mouth-tape pages say who should not use it" },
-              { label: "Live prices", desc: "A price on the page was read off the listing" },
-              { label: "No fake clinic", desc: "We do not invent doctors or tester panels" },
-              { label: "Affiliate labels", desc: "Shop links labelled; Amazon tag closed 30 Nov 2026" },
+              { 
+                icon: <FileText className="h-5 w-5" />,
+                label: "Listing-based research", 
+                desc: "Notes restate what the product page says, with the date it was checked" 
+              },
+              { 
+                icon: <Shield className="h-5 w-5" />,
+                label: "Safety notes", 
+                desc: "Every mouth-tape page says who should not use it" 
+              },
+              { 
+                icon: <Search className="h-5 w-5" />,
+                label: "Price snapshots", 
+                desc: "A dated reading from the shop page. Prices change after the check." 
+              },
+              { 
+                icon: <Users className="h-5 w-5" />,
+                label: "No fake experts", 
+                desc: "No invented doctors, tester panels, or customer quotes" 
+              },
             ].map((stat, i) => (
-              <div key={i} className="rounded-2xl border bg-card p-6 flex gap-4">
-                <div className="mt-1 shrink-0">
-                  <Image 
-                    src="/images/logo.jpg" 
-                    alt="SleepBetterHub logo" 
-                    width={22} 
-                    height={22} 
-                    className="h-[22px] w-[22px] rounded-full object-cover ring-1 ring-border/50" 
-                  />
+              <div key={i} className="rounded-2xl border bg-card p-6 hover:shadow-md transition-shadow">
+                <div className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-primary/10 text-primary mb-4">
+                  {stat.icon}
                 </div>
-                <div>
-                  <div className="font-semibold">{stat.label}</div>
-                  <div className="text-sm text-muted-foreground mt-0.5">{stat.desc}</div>
-                </div>
+                <div className="font-semibold mb-1">{stat.label}</div>
+                <div className="text-sm text-muted-foreground">{stat.desc}</div>
               </div>
             ))}
+          </div>
+          
+          <div className="mt-8 text-center">
+            <Link href="/how-we-research" className="text-sm text-primary hover:underline inline-flex items-center gap-1">
+              Read the full methodology <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
           </div>
         </div>
       </section>
 
       {/* TAKE THE QUIZ CTA */}
-      <section className="section border-y bg-primary text-primary-foreground">
+      <section className="section bg-primary text-primary-foreground">
         <div className="container text-center">
           <div className="max-w-xl mx-auto">
-            <div className="uppercase text-xs tracking-[3px] mb-3 text-primary-foreground">TWO-MINUTE QUIZ</div>
-            <h2 className="text-4xl font-semibold tracking-tighter mb-4">Is mouth taping right for you?</h2>
-            <p className="text-primary-foreground text-lg mb-8">
-              Answer a few honest questions about your sleep, breathing, and lifestyle. 
-              Get instant personalized product recommendations + actionable next steps.
+            <div className="uppercase text-xs tracking-[3px] mb-3 text-primary-foreground/80">TWO-MINUTE QUIZ</div>
+            <h2 className="text-3xl md:text-4xl font-semibold tracking-tighter mb-4">Not sure where to start?</h2>
+            <p className="text-primary-foreground/90 text-lg mb-8">
+              Answer a few questions about your sleep, breathing, and lifestyle. 
+              Get pointed to guides already on this site—no diagnosis or ranking.
             </p>
             <Link href="/quiz" prefetch={false} className={cn(buttonVariants({ size: 'lg', variant: 'secondary' }), 'px-10 h-12 text-base')}>
               Start the Free Sleep Quiz →
             </Link>
-            <p className="text-xs mt-4 text-primary-foreground">Takes about two minutes. No email.</p>
+            <p className="text-xs mt-4 text-primary-foreground/70">Takes about two minutes. No email required.</p>
           </div>
         </div>
       </section>
 
-      {/* LATEST FROM THE BLOG */}
+      {/* LATEST GUIDES */}
       <section className="section">
         <div className="container">
           <div className="flex items-center justify-between mb-8">
@@ -298,15 +422,40 @@ export default function Home() {
             ))}
           </div>
 
-          {/* Targeted internal links for high-volume global searches */}
           <div className="mt-6 text-sm text-muted-foreground">
-            Popular guides: <Link href="/blog/sunrise-alarm-clocks-uk" className="text-primary hover:underline">best sunrise alarm clock UK</Link> · <Link href="/blog/best-mattress-protector-uk" className="text-primary hover:underline">best mattress protector UK</Link> · <Link href="/blog/best-mattress-topper-uk" className="text-primary hover:underline">best mattress topper UK</Link> · <Link href="/blog/best-earplugs-for-side-sleepers" className="text-primary hover:underline">best earplugs for side sleepers</Link> · <Link href="/blog/best-sleep-mask-for-side-sleepers" className="text-primary hover:underline">best sleep mask for side sleepers</Link> · <Link href="/blog/what-tog-duvet" className="text-primary hover:underline">what tog duvet do I need</Link> · <Link href="/blog/best-pillow-for-side-sleepers" className="text-primary hover:underline">best pillow for side sleepers</Link> · <Link href="/blog/mouth-tape-vs-nasal-strips-for-snoring" className="text-primary hover:underline">mouth tape vs nasal strips for snoring</Link> · <Link href="/blog/mouth-tape-with-cpap" className="text-primary hover:underline">mouth tape with CPAP</Link> · <Link href="/categories" className="text-primary hover:underline">browse all sleep categories</Link> · <Link href="/blog/hot-water-bottle-vs-electric-blanket" className="text-primary hover:underline">hot water bottle vs electric blanket</Link> · <Link href="/mouth-tape" prefetch={false} className="text-primary hover:underline">best mouth tape 2026</Link>
+            Popular guides: <Link href="/blog/best-sleep-mask-uk" className="text-primary hover:underline">best sleep mask UK</Link> · <Link href="/blog/best-sleep-mask-for-side-sleepers" className="text-primary hover:underline">best sleep mask for side sleepers</Link> · <Link href="/blog/best-earplugs-for-side-sleepers" className="text-primary hover:underline">best earplugs for side sleepers</Link> · <Link href="/blog/what-tog-duvet" className="text-primary hover:underline">what tog duvet do I need</Link> · <Link href="/blog/best-pillow-for-side-sleepers" className="text-primary hover:underline">best pillow for side sleepers</Link> · <Link href="/mouth-tape" prefetch={false} className="text-primary hover:underline">best mouth tape 2027</Link>
           </div>
         </div>
       </section>
 
-      {/* NEWSLETTER + ADSENSE SPOT */}
+      {/* FAQ SECTION — AI Search Optimised */}
       <section className="section border-t bg-muted/20">
+        <div className="container">
+          <div className="max-w-3xl mx-auto">
+            <div className="text-center mb-10">
+              <div className="inline-flex items-center gap-2 text-primary mb-2">
+                <HelpCircle className="h-5 w-5" />
+                <span className="text-xs uppercase tracking-widest font-medium">FAQ</span>
+              </div>
+              <h2 className="text-3xl font-semibold tracking-tight">Questions people ask</h2>
+              <p className="text-muted-foreground mt-2">Short answers to common questions about sleep products and this site.</p>
+            </div>
+            
+            <div className="space-y-6">
+              {homepageFaqs.map((faq, i) => (
+                <div key={i} className="rounded-xl border bg-card p-5">
+                  <h3 className="font-semibold mb-2">{faq.q}</h3>
+                  <p className="text-muted-foreground text-sm leading-relaxed">{faq.a}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+        <JsonLd data={faqJsonLd(homepageFaqs)} />
+      </section>
+
+      {/* NEWSLETTER */}
+      <section className="section border-t bg-background">
         <div className="container">
           <LazyNewsletter />
         </div>

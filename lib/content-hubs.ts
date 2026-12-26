@@ -25,7 +25,7 @@ export const hubs: Record<HubId, ContentHub> = {
 
 const postHubs: Record<string, HubId> = {
   'is-mouth-tape-safe': 'mouth-tape',
-  'best-mouth-tape-2026': 'mouth-tape',
+  'best-mouth-tape-2027': 'mouth-tape',
   'mouth-tape-vs-nasal-strips-for-snoring': 'mouth-tape',
   'mouth-taping-benefits-risks': 'mouth-tape',
   'how-to-stop-mouth-breathing-at-night': 'mouth-tape',

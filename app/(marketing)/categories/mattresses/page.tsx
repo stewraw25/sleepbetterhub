@@ -7,7 +7,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { EvaluationNote } from '@/components/EvaluationNote';
 
 export const metadata: Metadata = pageMeta({
-  title: 'Mattresses, Toppers and Duvets',
+  title: 'Best Mattresses UK 2027',
   description: 'UK mattress protector, topper, duvet tog and side-sleeper pillow guides, with Silentnight and TEMPUR prices read from Amazon on dated checks.',
   path: '/categories/mattresses',
 });

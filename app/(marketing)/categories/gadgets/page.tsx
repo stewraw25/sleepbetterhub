@@ -8,7 +8,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { EvaluationNote } from '@/components/EvaluationNote';
 
 export const metadata: Metadata = pageMeta({
-  title: 'Sleep Trackers and Gadgets',
+  title: 'Best Sleep Trackers UK 2027',
   description: 'Sleep gadgets listed on this site, plus UK guides to sleep headphones, sunrise alarms, and what tracker numbers can and cannot tell you.',
   path: '/categories/gadgets',
 });
