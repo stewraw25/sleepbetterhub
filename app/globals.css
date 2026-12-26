@@ -230,3 +230,35 @@ input:focus-visible, textarea:focus-visible {
     margin-inline-end: 3.75rem;
   }
 }
+
+/* Homepage hero background video (preview): poster + video sit behind the hero copy.
+   The overlay is a soft dark navy, stronger on the left where the text sits on desktop. */
+.hero-video-overlay {
+  background: linear-gradient(to bottom, rgb(8 18 30 / 0.74), rgb(8 18 30 / 0.68));
+}
+@media (min-width: 1024px) {
+  .hero-video-overlay {
+    background: linear-gradient(to right, rgb(8 18 30 / 0.80) 0%, rgb(8 18 30 / 0.70) 55%, rgb(8 18 30 / 0.55) 100%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-video-bg video {
+    display: none;
+  }
+}
+
+/* Homepage hero background video (preview): poster + video sit behind the hero copy.
+   The overlay is a soft dark navy, stronger on the left where the text sits on desktop. */
+.hero-video-overlay {
+  background: linear-gradient(to bottom, rgb(8 18 30 / 0.74), rgb(8 18 30 / 0.68));
+}
+@media (min-width: 1024px) {
+  .hero-video-overlay {
+    background: linear-gradient(to right, rgb(8 18 30 / 0.80) 0%, rgb(8 18 30 / 0.70) 55%, rgb(8 18 30 / 0.55) 100%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-video-bg video {
+    display: none;
+  }
+}
