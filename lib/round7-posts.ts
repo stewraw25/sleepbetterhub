@@ -76,8 +76,8 @@ This guide sits with the [mouth-tape hub](/mouth-tape). Related: [is mouth tape 
     slug: 'sleep-headphones-uk',
     title: 'Sleep Headphones and Sleep Buds: A UK Guide',
     excerpt:
-      'How sleep headbands, mask headphones and sleep buds differ, and three Amazon UK listings rechecked on 30 November 2026. This site has not worn them, and they are not a treatment for insomnia or tinnitus.',
-    content: `**Affiliate disclosure.** The product links below go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not worn these headphones. This site does not publish star ratings for them.
+      'How sleep headbands, mask headphones and sleep buds differ, and three Amazon UK listings rechecked on 26 December 2026. This site has not worn them, and they are not a treatment for insomnia or tinnitus.',
+    content: `**Affiliate disclosure.** The product links below go to Amazon UK with our Amazon UK Associates tag stewraw25-21. The Associates account is recorded as closed on 30 November 2026, so clicks may not currently earn a commission. Prices were read off those listings on 26 December 2026 and will change. We have not worn these headphones. This site does not publish star ratings for them.
 
 The picture at the top is a dim bedroom. It is not a photograph of sleep headphones.
 
@@ -93,13 +93,13 @@ They are not a treatment for insomnia, tinnitus, or a partner’s snoring. If no
 
 A bright phone screen at the ear works against the same NHS advice that says to keep phones quiet and out of the way before bed. If you use Bluetooth, set the sound first, then put the phone down.
 
-## Three listings checked on 30 November 2026
+## Three listings checked on 26 December 2026
 
-These are Amazon UK product pages. The notes are what the page itself said. They are not a wear test.
+These are Amazon UK product pages. The notes are what the page itself said. They are not a wear test. The LC-dolida shop button was moved to the in-stock replacement listing on that date.
 
-- [MUSICOZY sleep headphones headband](https://www.amazon.co.uk/dp/B0CLGTSMCF?tag=stewraw25-21). A fabric headband. Buy box £18.51, against a £21.99 list price. Sold by LANZHUO. In stock.
-- [LC-dolida sleep mask headphones](https://www.amazon.co.uk/dp/B07T6FNLQV?tag=stewraw25-21). A 3D sleep mask with speakers. The title says Bluetooth 5.4 and up to 15 hours of play. Buy box £17.77, against a £25.99 list price. Sold by SZHEYE-UK. In stock.
-- [Soundcore Sleep A20 by Anker](https://www.amazon.co.uk/dp/B0CRGR2TS5?tag=stewraw25-21). In-ear sleep buds. The title says a small design for side sleepers, 80 hours of playtime, Bluetooth 5.3, and a personal alarm. Those are the maker’s claims. Buy box £72.00, against a £119.99 list price. Sold by AnkerDirect UK. In stock.
+- [MUSICOZY sleep headphones headband](https://www.amazon.co.uk/dp/B0CLGTSMCF?tag=stewraw25-21). A fabric headband. Buy box £18.49. In stock. Confirm the seller on the listing.
+- [LC-dolida sleep mask headphones](https://www.amazon.co.uk/dp/B0DRYK8RV9?tag=stewraw25-21). A widened sleep mask with speakers. The previous listing, ASIN B07T6FNLQV, was currently unavailable on 26 December 2026 and Amazon pointed to a newer version. This replacement title says Bluetooth 5.4 and 16-plus hours of play. Buy box £27.54, against an RRP of £35.99. In stock. Confirm the seller on the listing.
+- [Soundcore Sleep A20 by Anker](https://www.amazon.co.uk/dp/B0CRGR2TS5?tag=stewraw25-21). In-ear sleep buds. The title says a small design for side sleepers, 80 hours of playtime, Bluetooth 5.3, and a personal alarm. Those are the maker’s claims. Buy box £75.00. In stock. Confirm the seller on the listing.
 
 Confirm the buy box, the seller, and the fit before you pay. This site has not compared battery life or comfort on a side-sleeper pillow.
 
@@ -109,6 +109,7 @@ This guide sits with the [sleep gadgets](/categories/gadgets) notes. Related: [w
     category: 'Guides',
     readTime: '6 min',
     date: '2026-11-30',
+    updated: '2026-12-26',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of sleep headphones.',
@@ -135,12 +136,12 @@ This guide sits with the [sleep gadgets](/categories/gadgets) notes. Related: [w
     slug: 'sunrise-alarm-clocks-uk',
     title: 'Best Sunrise Alarm Clock UK',
     excerpt:
-      'How to choose a sunrise alarm clock, wake-up light or sunrise lamp in the UK, including the searches for a SAD alarm clock. Three Amazon UK listings were in stock on 19 December 2026. This site has not tested them, and they are not a SAD treatment.',
+      'How to choose a sunrise alarm clock, wake-up light or sunrise lamp in the UK, including the searches for a SAD alarm clock. Three Amazon UK listings were in stock on 26 December 2026. This site has not tested them, and they are not a SAD treatment.',
     content: `This is the UK buying guide for a sunrise alarm clock, also sold as a wake-up light, a daylight alarm clock, a dawn simulator, or a sunrise lamp. It is written for dark winter mornings. It is not a ranking, and it is not a treatment for seasonal affective disorder.
 
 The picture at the top is a dim bedroom. It is not a photograph of a sunrise alarm.
 
-**Affiliate disclosure.** The shop links go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 19 December 2026 and will change. We have not used these clocks. This site does not publish star ratings for them.
+**Affiliate disclosure.** The shop links go to Amazon UK with our Amazon UK Associates tag stewraw25-21. The Associates account is recorded as closed on 30 November 2026, so clicks may not currently earn a commission. Prices were read off those listings on 26 December 2026 and will change. We have not used these clocks. This site does not publish star ratings for them.
 
 If you are reading this in the United States, the choosing notes still apply, but the shop buttons and prices are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over.
 
@@ -176,7 +177,7 @@ These are buying checks, not a lab test.
 
 This site has not measured brightness, colour, or sound quality.
 
-## UK comparison, checked 19 December 2026
+## UK comparison, checked 26 December 2026
 
 These are Amazon UK product pages. The notes are what the page itself said. Confirm the buy box, the seller, and the features you actually want before you pay.
 
@@ -188,66 +189,66 @@ The Dekala sunrise alarm clock that this page listed on 30 November 2026 (ASIN B
 
 These are “best for” notes from the listing text, not a test this site ran.
 
-### If you want the cheaper Lumie already on this site: Lumie Sunrise Alarm
+### If you want the Lumie already on this site: Lumie Sunrise Alarm
 
-The [Lumie Sunrise Alarm](https://www.amazon.co.uk/dp/B07GB2MMK5?tag=stewraw25-21) is titled as a sunrise wake-up alarm with a sunset sleep feature, sounds and mood lighting, in white. On 19 December 2026 the buy box was £29.99, against a £49.99 list price, and the page said in stock. The bullets say a smooth sunrise starts 30 minutes before the alarm time, that you can add a beep or one of 5 natural sounds, that snooze allows an extra 5 minutes, and that there is a 30-minute dimming sunset. The display can be high, low or off at night. The bullets also say 10 light levels for use as a dimmable bedside light, and a 3-year warranty from Lumie. Amazon showed 4.2 out of 5 from 3,467 ratings, and the page said 20K+ bought in the past month. Those figures are Amazon’s.
+The [Lumie Sunrise Alarm](https://www.amazon.co.uk/dp/B07GB2MMK5?tag=stewraw25-21) is titled as a sunrise wake-up alarm with a sunset sleep feature, sounds and mood lighting, in white. On 26 December 2026 the buy box was £35.99, against a £49.99 list price, sold by Amazon, and the page said in stock with only 2 left. On 19 December 2026 the same listing had been £29.99. The bullets say a smooth sunrise starts 30 minutes before the alarm time, that you can add a beep or one of 5 natural sounds, that snooze allows an extra 5 minutes, and that there is a 30-minute dimming sunset. The display can be high, low or off at night. The bullets also say 10 light levels for use as a dimmable bedside light, and a 3-year warranty from Lumie. Those feature lines are Lumie’s. This site has not used the clock.
 
-**Pros, from the listing.** A named UK brand, a 30-minute sunrise, a sunset dim, a display that can be turned off, and the lowest of the three buy boxes that day.
+**Pros, from the listing.** A named UK brand, a 30-minute sunrise, a sunset dim, and a display that can be turned off.
 
-**Cons.** The sunrise length on the bullets is 30 minutes, not a 20/30/45 choice. This site has not checked how bright the finished light is. Some shopper comments on the page talk about fiddly buttons; that is not a test we ran.
+**Cons.** The buy box had risen since 19 December, and only 2 were left that day. The sunrise length on the bullets is 30 minutes, not a 20/30/45 choice. This site has not checked how bright the finished light is.
 
-Buy this if you want the cheaper Lumie wake-up light and a 30-minute sunrise is enough. Skip it if you specifically wanted a longer or shorter sunrise on the listing.
+Buy this if you want the Lumie wake-up light and a 30-minute sunrise is enough. Skip it if you specifically wanted a longer or shorter sunrise on the listing.
 
 ### If you want dual alarms and a sleep-sound timer: Famgoods sunrise alarm clock
 
-The [Famgoods sunrise alarm clock](https://www.amazon.co.uk/dp/B0HDS2QFQX?tag=stewraw25-21) is titled as a wake-up light with white noise. On 19 December 2026 the buy box was £35.99 and the page said in stock, sold by BLR GROUP LTD. On 30 November 2026 the same listing had been £26.34, against a £30.99 list price. The title now mentions weekday/weekend dual alarms, 30 nature sounds, snooze, a 10–480 minute sleep timer, 18 mood lights, and Bluetooth. The bullets say the sunrise can start 10–60 minutes before the alarm, that there are two alarms with Daily, Weekdays and Weekends options, and that the clock needs a power outlet and does not support battery operation. One bullet says Bluetooth can play music or bedtime stories from a phone. Amazon showed 4.9 out of 5 from 36 ratings, and the page said 1K+ bought in the past month.
+The [Famgoods sunrise alarm clock](https://www.amazon.co.uk/dp/B0HDS2QFQX?tag=stewraw25-21) is titled as a wake-up light with white noise. On 26 December 2026 the buy box was £34.99 and the page said in stock with only 1 left, sold by BLR GROUP LTD. On 19 December 2026 the same listing had been £35.99. The title mentions weekday/weekend dual alarms, 30 nature sounds, snooze, a 10–480 minute sleep timer, 18 mood lights, and Bluetooth. The bullets say the sunrise can start 10–60 minutes before the alarm, that there are two alarms with Daily, Weekdays and Weekends options, and that the clock needs a power outlet and does not support battery operation. One bullet says Bluetooth can play music or bedtime stories from a phone.
 
-**Pros, from the listing.** Dual alarms, a named weekday/weekend split, a sleep-sound timer, and a sunrise window the bullets put at 10–60 minutes.
+**Pros, from the listing.** Dual alarms, a named weekday/weekend split, a sleep-sound timer, a sunrise window the bullets put at 10–60 minutes, and the lowest of the three buy boxes on 26 December 2026.
 
-**Cons.** The buy box had risen since 30 November. The rating count is small. Bluetooth brings the phone back into the routine. The “gradually improving your sleep cycle” line is the seller’s wording.
+**Cons.** Only 1 was left that day. The rating count on 19 December was small. Bluetooth brings the phone back into the routine. The “gradually improving your sleep cycle” line is the seller’s wording.
 
-Buy this if the listing’s dual alarm and sleep timer are the features you came for. Skip it if you wanted the cheaper Lumie, or if you do not want Bluetooth on the bedside table.
+Buy this if the listing’s dual alarm and sleep timer are the features you came for. Skip it if you wanted a Lumie, or if you do not want Bluetooth on the bedside table.
 
 ### If you want a choice of sunrise length: Lumie Bodyclock Glow 150
 
-The [Lumie Bodyclock Glow 150](https://www.amazon.co.uk/dp/B07HWGS78Y?tag=stewraw25-21) is titled as a wake-up light alarm clock with 10 sounds and a sleep sunset, in white. On 19 December 2026 the buy box was £84.79, against a £119.00 list price, and the page said in stock. The bullets say you can choose a 20, 30 or 45-minute sunrise and the final light intensity, add a wake sound, and use tap-control snooze. They also say you can choose a 20, 30 or 45-minute sunset, with fade-to-off or fade-to nightlight, a light-sensitive auto-dimming display, and 10 sleep/wake sounds including white noise. Amazon showed 4.4 out of 5 from 1,328 ratings, and the page said 5K+ bought in the past month.
+The [Lumie Bodyclock Glow 150](https://www.amazon.co.uk/dp/B07HWGS78Y?tag=stewraw25-21) is titled as a wake-up light alarm clock with 10 sounds and a sleep sunset, in white. On 26 December 2026 the buy box was £118.96 and the page said in stock with only 13 left. On 19 December 2026 the same listing had been £84.79. The bullets say you can choose a 20, 30 or 45-minute sunrise and the final light intensity, add a wake sound, and use tap-control snooze. They also say you can choose a 20, 30 or 45-minute sunset, with fade-to-off or fade-to nightlight, a light-sensitive auto-dimming display, and 10 sleep/wake sounds including white noise.
 
 **Pros, from the listing.** A choice of sunrise and sunset length, an auto-dimming display, and a named white-noise sound among the 10.
 
-**Cons.** It costs more than the Lumie Sunrise Alarm. The listing also says “Proven to help treat sad/winter blues, certified medical device (class I)”. That is Lumie’s claim. It is not an NHS treatment recommendation, and this site has not tested it.
+**Cons.** It costs more than the Lumie Sunrise Alarm, and the buy box had risen sharply since 19 December. The listing also says “Proven to help treat sad/winter blues, certified medical device (class I)”. That is Lumie’s claim. It is not an NHS treatment recommendation, and this site has not tested it.
 
 Buy this if you want the listing that actually offers 20, 30 or 45 minutes. Skip it if the cheaper 30-minute Lumie already covers the job.
 
-A related Lumie, the Bodyclock Spark 100 (ASIN B07CN5P1RJ), was also in stock on 19 December 2026 at £71.00, against a £99.00 list price. Its bullets name a 30-minute sunrise and a 30-minute sunset, and they do not list the Glow 150’s 10 sounds. It is not one of the three shop rows above.
+A related Lumie, the Bodyclock Spark 100 (ASIN B07CN5P1RJ), was in stock on 19 December 2026 at £71.00, against a £99.00 list price. It was not rechecked on 26 December 2026. Its bullets name a 30-minute sunrise and a 30-minute sunset, and they do not list the Glow 150’s 10 sounds. It is not one of the three shop rows above.
 
 ## A simple way to choose
 
 1. If low mood in winter is the reason you are shopping, use the NHS SAD page and speak to a GP. A sunrise alarm is not light therapy.
 2. Darken the room at night first. Curtains, then a mask if light still gets in.
 3. Keep a regular get-up time. The habits guide follows NHS advice on that.
-4. If you want the cheaper Lumie with a 30-minute sunrise, that is the Lumie Sunrise Alarm at £29.99 on 19 December 2026.
-5. If you want dual alarms and a sleep-sound timer, that is the Famgoods listing at £35.99 that day, sold by BLR GROUP LTD. Check the price: it had moved since 30 November.
-6. If you want 20, 30 or 45 minutes on the listing, that is the Bodyclock Glow 150 at £84.79 that day.
+4. If you want the Lumie with a 30-minute sunrise, that is the Lumie Sunrise Alarm at £35.99 on 26 December 2026, sold by Amazon, with only 2 left.
+5. If you want dual alarms and a sleep-sound timer, that is the Famgoods listing at £34.99 that day, sold by BLR GROUP LTD, with only 1 left. It was also the lowest of the three buy boxes.
+6. If you want 20, 30 or 45 minutes on the listing, that is the Bodyclock Glow 150 at £118.96 that day, with only 13 left.
 7. Confirm the buy box, the seller, and whether the display can be dimmed, before you pay.
 
-Some clocks also play a steady sound. That is not a second treatment. Keep volume comfortable, and do not put a speaker in a cot. For leftover noise, see [white noise machines](/blog/white-noise-machines-uk) and [sleep headphones](/blog/sleep-headphones-uk). For the wider bedroom, see the [bedroom environment](/guides/bedroom-environment) hub and [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).
+Some clocks also play a steady sound. That is not a second treatment. Keep volume comfortable, and do not put a speaker in a cot. For leftover noise, see [white noise machines](/blog/white-noise-machines-uk) and [sleep headphones](/blog/sleep-headphones-uk). For leftover light at night, see the [best sleep mask UK guide](/blog/best-sleep-mask-uk) and [blackout curtains](/blog/blackout-curtains-uk). For the wider bedroom, see the [bedroom environment](/guides/bedroom-environment) hub and [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).
 
 This guide sits with the [sleep gadgets](/categories/gadgets) notes. It is not medical advice.`,
     category: 'Guides',
     readTime: '11 min',
     date: '2026-11-30',
-    updated: '2026-12-19',
+    updated: '2026-12-26',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sunrise alarm clock.',
-    seoTitle: 'Best Sunrise Alarm Clocks UK for Winter',
+    seoTitle: 'Best Sunrise Alarm Clock & Lamp UK',
     seoDescription:
-      'Best sunrise alarm clocks for UK winter mornings: compare wake-up lights, SAD alarm clocks and sunrise lamps, with Amazon UK prices checked 19 Dec 2026.',
+      'Best sunrise alarm clock UK: compare Lumie and Famgoods wake-up lights and sunrise lamps, with Amazon UK prices checked 26 Dec 2026. Not a SAD treatment.',
     tags: ['sunrise alarm', 'wake-up light', 'SAD alarm clock', 'sunrise lamp', 'gadgets', 'UK'],
     faqs: [
       {
         q: 'What is the best sunrise alarm clock in the UK?',
-        a: 'There is not one winner on this page. On 19 December 2026 three Amazon UK listings were in stock: the Lumie Sunrise Alarm at £29.99, whose bullets name a 30-minute sunrise; the Famgoods wake-up light at £35.99, sold by BLR GROUP LTD, whose title names dual alarms; and the Lumie Bodyclock Glow 150 at £84.79, whose bullets offer a 20, 30 or 45-minute sunrise. This site has not used them. Confirm the buy box before you pay.',
+        a: 'There is not one winner on this page. On 26 December 2026 three Amazon UK listings were in stock: the Lumie Sunrise Alarm at £35.99, sold by Amazon, whose bullets name a 30-minute sunrise; the Famgoods wake-up light at £34.99, sold by BLR GROUP LTD, whose title names dual alarms; and the Lumie Bodyclock Glow 150 at £118.96, whose bullets offer a 20, 30 or 45-minute sunrise. This site has not used them. Confirm the buy box before you pay.',
       },
       {
         q: 'Is a SAD alarm clock the same as a sunrise alarm?',
