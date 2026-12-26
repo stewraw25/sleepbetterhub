@@ -40,8 +40,8 @@ const nextConfig: NextConfig = {
       },
       // Product model updates
       {
-        source: '/products/oura-ring-gen3',
-        destination: '/products/oura-ring-4',
+        source: '/reviews/oura-ring-gen3',
+        destination: '/reviews/oura-ring-4',
         statusCode: 301,
       },
       // 2027 refresh redirects from 2026 slugs
