@@ -394,7 +394,7 @@ These are ways to apply the advice above, using guides already on this site. Non
 
 ## What about melatonin?
 
-Some people look for melatonin for sleep. The NHS says [melatonin](https://www.nhs.uk/medicines/melatonin/common-questions-about-melatonin/) (page last reviewed 6 November 2026) is a medicine used to treat sleep problems, and that it is only available with a prescription. Speak to a GP or pharmacist before taking anything for sleep. Our [sleep supplements guide](/blog/sleep-supplements-stack-2026) covers the same caution for supplements.
+Some people look for melatonin for sleep. The NHS says [melatonin](https://www.nhs.uk/medicines/melatonin/common-questions-about-melatonin/) (page last reviewed 6 November 2026) is a medicine used to treat sleep problems, and that it is only available with a prescription. Speak to a GP or pharmacist before taking anything for sleep. Our [sleep supplements guide](/blog/sleep-supplements-stack-2027) covers the same caution for supplements.
 
 ## When to contact a GP
 
