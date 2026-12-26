@@ -38,6 +38,12 @@ const nextConfig: NextConfig = {
         destination: '/reviews/eight-sleep-pod-6',
         statusCode: 301,
       },
+      // Product model updates
+      {
+        source: '/products/oura-ring-gen3',
+        destination: '/products/oura-ring-4',
+        statusCode: 301,
+      },
       // 2027 refresh redirects from 2026 slugs
       {
         source: '/blog/best-mouth-tape-2026',
