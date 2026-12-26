@@ -19,6 +19,7 @@ import { LazyNewsletter } from '@/components/LazyNewsletter';
 import { allProducts, mouthTapeProducts } from '@/lib/products';
 import { getPublishedPosts } from '@/lib/blog';
 import { JsonLd } from '@/components/JsonLd';
+import { HeroBackgroundVideo } from '@/components/HeroBackgroundVideo';
 import { faqJsonLd } from '@/lib/schema';
 
 const homepageFaqs = [
@@ -65,23 +66,23 @@ export default function Home() {
   return (
     <div className="overflow-hidden">
       {/* HERO — 2027 Redesign */}
-      <section className="relative border-b bg-gradient-to-b from-primary/5 via-background to-background overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/10 via-transparent to-transparent pointer-events-none" />
+      <section className="hero-video-section relative border-b bg-[#0b1622] overflow-hidden">
+        <HeroBackgroundVideo />
         
         <div className="container pt-12 pb-16 md:pt-16 md:pb-20 relative">
           <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <div className="lg:col-span-7">
-              <div className="inline-flex items-center gap-2 rounded-full border bg-background/80 backdrop-blur px-4 py-1.5 text-xs font-medium tracking-wide text-primary mb-6 shadow-sm">
+              <div className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 backdrop-blur px-4 py-1.5 text-xs font-medium tracking-wide text-teal-100 mb-6 shadow-sm">
                 <div className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
                 UPDATED FOR 2027
               </div>
 
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tighter leading-[1.08] mb-6">
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tighter leading-[1.08] mb-6 text-white">
                 Sleep better tonight.<br />
-                <span className="text-primary">Research-based UK guides</span> you can trust.
+                <span className="text-teal-200">Research-based UK guides</span> you can trust.
               </h1>
               
-              <p className="max-w-xl text-lg md:text-xl text-muted-foreground mb-8 leading-relaxed">
+              <p className="max-w-xl text-lg md:text-xl text-slate-100 mb-8 leading-relaxed">
                 Honest buying notes on sleep masks, mouth tape, nasal strips, pillows, and earplugs. 
                 Prices from live listings. No invented tests or fake ratings.
               </p>
@@ -90,22 +91,22 @@ export default function Home() {
                 <Link href="/categories/sleep-masks" prefetch={false} className={cn(buttonVariants({ size: 'lg' }), 'group h-12 px-6 text-base')}>
                   Sleep Mask Buying Guide <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-0.5 transition" />
                 </Link>
-                <Link href="/mouth-tape" prefetch={false} className={cn(buttonVariants({ size: 'lg', variant: 'outline' }), 'h-12 px-6 text-base')}>
+                <Link href="/mouth-tape" prefetch={false} className={cn(buttonVariants({ size: 'lg', variant: 'outline' }), 'h-12 px-6 text-base border-white/60 bg-white/10 text-white hover:bg-white/20 hover:text-white dark:border-white/60 dark:bg-white/10 dark:hover:bg-white/20')}>
                   Mouth Tape Comparison
                 </Link>
               </div>
               
-              <div className="flex flex-wrap items-center gap-4 mt-6 text-sm text-muted-foreground">
+              <div className="flex flex-wrap items-center gap-4 mt-6 text-sm text-slate-100">
                 <div className="flex items-center gap-1.5">
-                  <CheckCircle className="h-4 w-4 text-emerald-600" />
+                  <CheckCircle className="h-4 w-4 text-emerald-300" />
                   <span>Not a wear test</span>
                 </div>
                 <div className="flex items-center gap-1.5">
-                  <CheckCircle className="h-4 w-4 text-emerald-600" />
+                  <CheckCircle className="h-4 w-4 text-emerald-300" />
                   <span>No fake ratings</span>
                 </div>
                 <div className="flex items-center gap-1.5">
-                  <CheckCircle className="h-4 w-4 text-emerald-600" />
+                  <CheckCircle className="h-4 w-4 text-emerald-300" />
                   <span>Safety notes included</span>
                 </div>
               </div>
@@ -119,7 +120,6 @@ export default function Home() {
                     src="/images/hero-bedroom.jpg" 
                     alt="A calm, dark bedroom optimised for sleep" 
                     fill
-                    priority
                     className="object-cover" 
                     sizes="40vw"
                     quality={80}
