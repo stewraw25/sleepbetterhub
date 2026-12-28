@@ -12,6 +12,7 @@ import { EvaluationNote } from '@/components/EvaluationNote';
 import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
 import { hubForPost } from '@/lib/content-hubs';
 import { isMergedBlogSlug, isNoindexBlogSlug } from '@/lib/consolidation';
+import { SleepMaskClusterNav } from '@/components/SleepMaskClusterNav';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -124,6 +125,8 @@ export default async function BlogPost({ params }: Props) {
           </div>
         </section>
       )}
+
+      {hub.id === 'sleep-masks' ? <SleepMaskClusterNav currentPath={`/blog/${post.slug}`} /> : null}
 
       {related.length > 0 && (
         <section className="mt-12 border-t pt-8">

@@ -5,6 +5,7 @@ import { SleepMaskSelector } from '@/components/SleepMaskSelector';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { faqJsonLd } from '@/lib/schema';
+import { SleepMaskClusterNav } from '@/components/SleepMaskClusterNav';
 
 const faqs = [
   {
@@ -30,7 +31,7 @@ export const metadata: Metadata = pageMeta({
 
 export default function SleepMaskSelectorPage() {
   return (
-    <div className="container max-w-3xl py-12">
+    <div className="container max-w-3xl py-12 pb-24">
       <JsonLd data={faqJsonLd(faqs)} />
       <Breadcrumbs
         items={[
@@ -49,6 +50,7 @@ export default function SleepMaskSelectorPage() {
         .
       </p>
       <SleepMaskSelector />
+      <SleepMaskClusterNav currentPath="/sleep-mask-selector" />
       <section className="mt-12 border-t pt-8">
         <h2 className="text-2xl font-semibold tracking-tight">Questions people ask</h2>
         <div className="mt-4 space-y-5">

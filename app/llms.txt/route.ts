@@ -50,6 +50,8 @@ export function GET() {
   lines.push(`- [Daytime sleep for shift workers](${site}/blog/shift-worker-daytime-sleep): darken the room first, then a mask, noise and temperature`);
   lines.push(`- [Sleep mask selector](${site}/sleep-mask-selector): two questions, then links to existing sleep-mask guides; it does not rank a product`);
   lines.push(`- [How to choose a sleep mask in the UK](${site}/blog/best-sleep-mask-uk): room first, then shape; listing notes, not a wear test`);
+  lines.push(`- [Sleep mask vs blackout curtains](${site}/blog/sleep-mask-vs-blackout-curtains): curtains darken the room first; a mask is the extra step`);
+  lines.push(`- [Sleeping face mask vs sleep mask](${site}/blog/sleeping-face-mask-vs-skincare): a skincare mask is not an eye cover`);
   lines.push(`- [Contact and corrections](${site}/contact): Jobber request form for corrections and enquiries`);
   lines.push(`- [Sleeping next to someone who snores](${site}/blog/sleeping-with-a-partner-who-snores): earplugs and sound for the listener; see a GP for warning signs`);
   lines.push('');

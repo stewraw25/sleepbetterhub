@@ -19,7 +19,7 @@ const startRows: StartRow[] = [
   {
     problem: 'Light in the bedroom, or early summer mornings',
     start: { label: 'Sleep mask selector', href: '/sleep-mask-selector' },
-    also: { label: 'How to choose a sleep mask in the UK', href: '/blog/best-sleep-mask-uk' },
+    also: { label: 'Sleep mask vs blackout curtains', href: '/blog/sleep-mask-vs-blackout-curtains' },
   },
   {
     problem: 'Noise, or a partner who snores',

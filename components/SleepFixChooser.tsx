@@ -22,6 +22,8 @@ const CHOICES: Choice[] = [
       { href: '/blog/best-sleep-mask-for-side-sleepers', label: 'Sleep masks for side sleepers', note: 'If one eye is on the pillow.' },
       { href: '/blog/sleep-masks-for-back-sleepers', label: 'Sleep masks for back sleepers', note: 'Eyelid pressure and light on your back.' },
       { href: '/blog/sleep-mask-light-leaks-nose-bridge', label: 'Light leaks at the nose', note: 'A one-minute seal check.' },
+      { href: '/blog/sleep-mask-vs-blackout-curtains', label: 'Sleep mask vs blackout curtains', note: 'Room first, then a mask.' },
+      { href: '/blog/sleep-mask-strap-pressure', label: 'Sleep mask strap pressure', note: 'If the strap feels too tight.' },
       { href: '/blog/blackout-curtains-uk', label: 'Blackout curtains and blinds', note: 'The room comes before a mask.' },
       { href: '/blog/shift-worker-daytime-sleep', label: 'Daytime sleep for shift workers', note: 'When you need the room dark in daylight.' },
       { href: '/blog/sunrise-alarm-clocks-uk', label: 'Sunrise alarm clocks', note: 'A wake-up light, not a SAD treatment.' },

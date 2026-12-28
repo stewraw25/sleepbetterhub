@@ -4,7 +4,7 @@ import { useId, useMemo, useState } from 'react';
 import Link from 'next/link';
 
 type Position = 'back' | 'side' | 'front' | 'varies';
-type Problem = 'light' | 'pressure' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash';
+type Problem = 'light' | 'pressure' | 'strap' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash' | 'curtains';
 
 const POSITIONS: { id: Position; label: string }[] = [
   { id: 'back', label: 'On my back' },
@@ -16,12 +16,14 @@ const POSITIONS: { id: Position; label: string }[] = [
 const PROBLEMS: { id: Problem; label: string }[] = [
   { id: 'light', label: 'Light still gets in, including at the nose' },
   { id: 'pressure', label: 'The mask presses an eye or a temple' },
+  { id: 'strap', label: 'The strap feels too tight or leaves marks' },
   { id: 'heat', label: 'The mask feels warm on my face' },
   { id: 'lashes', label: 'I wear lash extensions' },
   { id: 'shift', label: 'I sleep in daylight, or summer mornings are bright' },
   { id: 'travel', label: 'I need a mask for travel' },
   { id: 'slip', label: 'The mask slips off or rides up' },
   { id: 'wash', label: 'I need to wash the mask without spoiling it' },
+  { id: 'curtains', label: 'I am deciding between a mask and blackout curtains' },
 ];
 
 type GuideLink = { href: string; label: string; note: string };
@@ -54,11 +56,11 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
     });
   }
 
-  if (position === 'front') {
+  if (position === 'front' || position === 'varies') {
     links.push({
-      href: '/blog/best-sleep-mask-uk',
-      label: 'Shape notes for sleeping on your front',
-      note: 'The UK chooser covers a low-profile mask checked face down.',
+      href: '/blog/sleep-masks-for-stomach-sleepers',
+      label: 'Sleep masks for stomach sleepers',
+      note: 'Bulk against the pillow when you lie face down.',
     });
   }
 
@@ -73,6 +75,11 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
       label: 'Blackout curtains and blinds',
       note: 'The room comes before a mask.',
     });
+    links.push({
+      href: '/blog/sleep-mask-vs-blackout-curtains',
+      label: 'Sleep mask vs blackout curtains',
+      note: 'Which job each one does.',
+    });
   }
 
   if (problem === 'pressure') {
@@ -85,6 +92,24 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
       href: '/blog/sleep-masks-and-glasses',
       label: 'Sleep masks if you wear glasses',
       note: 'Nose and temple pressure after the glasses come off.',
+    });
+    links.push({
+      href: '/blog/sleep-mask-strap-pressure',
+      label: 'Sleep mask strap pressure',
+      note: 'Tightness, marks and comfort. Not a wear test.',
+    });
+  }
+
+  if (problem === 'strap') {
+    links.push({
+      href: '/blog/sleep-mask-strap-pressure',
+      label: 'Sleep mask strap pressure',
+      note: 'How tight is too tight, and what listings say about straps.',
+    });
+    links.push({
+      href: '/blog/sleep-mask-keeps-slipping-off',
+      label: 'Sleep mask keeps slipping off',
+      note: 'If the strap is too loose rather than too tight.',
     });
   }
 
@@ -135,6 +160,19 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
       href: '/blog/sleep-mask-keeps-slipping-off',
       label: 'Sleep mask keeps slipping off',
       note: 'Strap, hair, pillow and worn elastic.',
+    });
+  }
+
+  if (problem === 'curtains') {
+    links.push({
+      href: '/blog/sleep-mask-vs-blackout-curtains',
+      label: 'Sleep mask vs blackout curtains',
+      note: 'Room first, then a mask if light is still a problem.',
+    });
+    links.push({
+      href: '/blog/blackout-curtains-uk',
+      label: 'Blackout curtains and blinds',
+      note: 'How to darken a UK bedroom.',
     });
   }
 

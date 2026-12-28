@@ -43,6 +43,8 @@ export function Footer() {
             <li><Link href="/blog/best-sleep-mask-for-side-sleepers" className="hover:text-foreground">Sleep Mask for Side Sleepers</Link></li>
             <li><Link href="/blog/sleep-masks-for-back-sleepers" className="hover:text-foreground">Sleep Masks for Back Sleepers</Link></li>
             <li><Link href="/blog/sleep-mask-light-leaks-nose-bridge" className="hover:text-foreground">Sleep Mask Light Leaks</Link></li>
+            <li><Link href="/blog/sleep-mask-strap-pressure" className="hover:text-foreground">Sleep Mask Strap Pressure</Link></li>
+            <li><Link href="/blog/sleep-mask-vs-blackout-curtains" className="hover:text-foreground">Sleep Mask vs Blackout Curtains</Link></li>
             <li><Link href="/blog/best-earplugs-for-side-sleepers" className="hover:text-foreground">Earplugs for Side Sleepers</Link></li>
             <li><Link href="/blog/blackout-curtains-uk" className="hover:text-foreground">Blackout Curtains and Blinds</Link></li>
             <li><Link href="/blog/is-mouth-tape-safe" className="hover:text-foreground">Is Mouth Tape Safe?</Link></li>

@@ -7,6 +7,7 @@ import { round13Posts } from './round13-posts';
 import { dec23Posts } from './dec23-posts';
 import { jan27SleepMaskGuides } from './jan27-sleep-mask-guides';
 import { dec28SleepMaskGuides } from './dec28-sleep-mask-guides';
+import { dec28bSleepMaskGuides } from './dec28b-sleep-mask-guides';
 import { isMergedBlogSlug, isNoindexBlogSlug } from './consolidation';
 
 export type BlogPost = {
@@ -81,7 +82,7 @@ Silk, foam, cotton, and gel masks are not the same job in the sink. A rule that 
 
 A damp mask should not go back on your face for the night. Let it dry fully. If the elastic has gone, or the fabric smells musty after a wash, replace it.
 
-For how to choose a mask in the first place, start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). Fabric is a separate choice on the [silk sleep mask](/blog/best-sleep-mask-uk) page.
+For how to choose a mask in the first place, start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). Fabric is a separate choice on the [silk sleep mask](/blog/best-sleep-mask-uk) page. A stretched strap is a comfort problem as well as a wash problem: [sleep mask strap pressure](/blog/sleep-mask-strap-pressure).
 
 ## What three silk listings said on 30 November 2026
 
@@ -882,7 +883,7 @@ The picture at the top is a dim bedroom. It is not a photograph of a travel slee
 
 A sleep mask for travel is the same product as an eye mask for sleeping, sold in a smaller pouch or a slimmer cut so it packs in a bag. The job is the same as at home: to block light that is still getting in. On a plane that light may be the cabin. In a hotel it may be a thin curtain, a bright hallway, or a standby LED. A mask is not a treatment for jet lag, anxiety, or insomnia.
 
-The general chooser is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). If you sleep sitting up, or you end up on your side against a window, the pressure notes on [contoured sleep masks](/blog/best-sleep-mask-uk) and [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers) still apply.
+The general chooser is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). A short [sleep mask selector](/sleep-mask-selector) points to the matching guide. If you sleep sitting up, or you end up on your side against a window, the pressure notes on [contoured sleep masks](/blog/best-sleep-mask-uk) and [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers) still apply. In a hotel you often cannot change the curtains: [sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains).
 
 ## What the published advice actually says
 
@@ -1220,7 +1221,7 @@ A darker room is not a treatment for insomnia. If you are still awake for hours,
 3. **A blackout lining, or a proper blackout curtain.** “Blackout” on a pack should mean the lining is made to stop light, not only that the fabric is dark in colour. A pale curtain can still be a blackout curtain if the lining does the work. Look for the lining description, and for whether the pack mentions a light-blocking rating or only a colour.
 4. **A blackout blind.** The Sleep Charity names a blackout blind alongside lined curtains. A roller or a cassette-style blind can sit closer to the glass than a curtain. You still need to deal with the edges, where streetlight often leaks.
 5. **Film, shutters, or a travel blind.** These are options when you cannot change the rail, including in some rentals or hotel rooms. For a hotel, a [travel sleep mask](/blog/best-sleep-mask-for-travel) is often the extra step you can actually pack.
-6. **An eye mask.** Use one if light is still a problem after the window is dealt with. Start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). Side sleepers should also read the [side-sleeper mask guide](/blog/best-sleep-mask-for-side-sleepers). The [sleep masks category page](/blog/best-sleep-mask-uk) compares the three mask listings by shape, material and care.
+6. **An eye mask.** Use one if light is still a problem after the window is dealt with. Start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). Side sleepers should also read the [side-sleeper mask guide](/blog/best-sleep-mask-for-side-sleepers). The comparison of the two jobs is on [sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains). The [sleep masks category page](/blog/best-sleep-mask-uk) compares the three mask listings by shape, material and care.
 
 **Affiliate disclosure for the three listings below.** The shop links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those product pages on 30 November 2026 and will change. Confirm the size, the fittings, and the buy box before you pay. This site has not installed these curtains.
 
@@ -1621,7 +1622,7 @@ These are the makers’ descriptions, not a wear test.
     slug: 'best-sleep-mask-uk',
     title: 'How to Choose a Sleep Mask in the UK',
     excerpt: 'A general UK guide to sleep masks: when an eye mask is worth having, how shapes differ, and three Amazon listings last checked on 30 November 2026. This site has not worn them.',
-    content: `This is the general UK chooser for sleep masks: start with the room, then the shape. A short [sleep mask selector](/sleep-mask-selector) points to the matching guide. Side sleepers have their own guide, [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers), [back sleepers](/blog/sleep-masks-for-back-sleepers) have a separate page, and [travel](/blog/best-sleep-mask-for-travel) has its own page. Contoured, silk and cooling masks are covered in sections further down this page. If light leaks at the nose, see [sleep mask light leaks](/blog/sleep-mask-light-leaks-nose-bridge). If the mask slips off, see [sleep mask keeps slipping off](/blog/sleep-mask-keeps-slipping-off). If you wear glasses, see [sleep masks and glasses](/blog/sleep-masks-and-glasses).
+    content: `This is the general UK chooser for sleep masks: start with the room, then the shape. A short [sleep mask selector](/sleep-mask-selector) points to the matching guide. Side sleepers have their own guide, [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers), [back sleepers](/blog/sleep-masks-for-back-sleepers) have a separate page, and [travel](/blog/best-sleep-mask-for-travel) has its own page. Contoured, silk and cooling masks are covered in sections further down this page. If light leaks at the nose, see [sleep mask light leaks](/blog/sleep-mask-light-leaks-nose-bridge). If the mask slips off, see [sleep mask keeps slipping off](/blog/sleep-mask-keeps-slipping-off). If you wear glasses, see [sleep masks and glasses](/blog/sleep-masks-and-glasses). If the strap presses, see [sleep mask strap pressure](/blog/sleep-mask-strap-pressure). If you sleep on your front, see [sleep masks for stomach sleepers](/blog/sleep-masks-for-stomach-sleepers). For curtains versus a mask, see [sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains). If you searched for a sleeping face mask, see [sleeping face mask vs sleep mask](/blog/sleeping-face-mask-vs-skincare).
 
 **Affiliate disclosure.** The three mask links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. Confirm the buy box before you pay. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
 
@@ -1817,7 +1818,7 @@ This site has not worn, measured, or light-tested any mask on this page. Until a
 
 If you are reading this in the United States, the choosing advice still applies, but shop buttons and prices on this site are Amazon UK, in pounds. This site has not checked Amazon.com prices.
 
-This page is for side sleepers. The general chooser, including back sleepers, is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). If you are looking for the best sleep mask for side sleepers, start with the eye that is on the pillow, not with a silk claim. A flat mask presses that eye. A deep cup can press the temple instead, and then the mask is the thing keeping you awake. Light also leaks in beside the nose when the mask does not meet the bridge.
+This page is for side sleepers. The general chooser, including back sleepers, is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). A short [sleep mask selector](/sleep-mask-selector) points to the matching guide. If the strap presses, see [sleep mask strap pressure](/blog/sleep-mask-strap-pressure). If light leaks at the nose, see [sleep mask light leaks](/blog/sleep-mask-light-leaks-nose-bridge). If you are looking for the best sleep mask for side sleepers, start with the eye that is on the pillow, not with a silk claim. A flat mask presses that eye. A deep cup can press the temple instead, and then the mask is the thing keeping you awake. Light also leaks in beside the nose when the mask does not meet the bridge.
 
 ## What is the best sleep mask for side sleepers?
 
@@ -3721,4 +3722,5 @@ If the habit that keeps breaking is lying awake with racing thoughts, the [sleep
   ...dec23Posts,
   ...jan27SleepMaskGuides,
   ...dec28SleepMaskGuides,
+  ...dec28bSleepMaskGuides,
 ];
