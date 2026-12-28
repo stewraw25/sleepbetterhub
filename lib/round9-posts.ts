@@ -32,7 +32,7 @@ If snoring comes with pauses, choking, or daytime sleepiness, that belongs with 
 
 ## What this site already covers
 
-A regular time, a darker, quieter, cooler room, and a short wind-down are the starting points already set out on [a simple UK bedtime routine](/blog/bedtime-routine-uk) and the [sleep hygiene checklist](/blog/sleep-hygiene-2026). Caffeine and tea or coffee later in the day have their own note: [caffeine and sleep](/blog/caffeine-and-sleep). None of those pages, and not this one, is a treatment for insomnia. For teenagers, the hour figures are different and not all the same: see [sleep for teenagers](/blog/teen-sleep).
+A regular time, a darker, quieter, cooler room, and a short wind-down are the starting points already set out on [a simple UK bedtime routine](/blog/bedtime-routine-uk) and the [sleep hygiene checklist](/blog/sleep-hygiene-2026). Caffeine and tea or coffee later in the day have their own note: [caffeine and sleep](/blog/caffeine-and-sleep). On a dark winter morning, some people add a [sunrise alarm clock](/blog/sunrise-alarm-clocks-uk) as a wake-up aid, though it is not a treatment for sleep problems. None of those pages, and not this one, is a treatment for insomnia. For teenagers, the hour figures are different and not all the same: see [sleep for teenagers](/blog/teen-sleep).
 
 This is not medical advice. If sleep problems last, speak to a GP.`,
     category: 'Guides',
