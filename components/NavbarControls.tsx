@@ -91,7 +91,7 @@ export function NavbarControls() {
 
       <button
         type="button"
-        className={cn(iconBtn, 'md:hidden')}
+        className={cn(iconBtn, 'h-11 w-11 md:hidden')}
         aria-label={menuOpen ? 'Close menu' : 'Open menu'}
         aria-expanded={menuOpen}
         aria-controls={menuId}

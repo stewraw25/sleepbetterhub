@@ -39,7 +39,10 @@ export function Footer() {
             <li><Link href="/blog/weighted-blankets-uk" className="hover:text-foreground">Weighted Blankets (UK)</Link></li>
             <li><Link href="/blog/hot-water-bottle-vs-electric-blanket" className="hover:text-foreground">Hot Water Bottle vs Electric Blanket</Link></li>
             <li><Link href="/blog/best-sleep-mask-uk" className="hover:text-foreground">Sleep Mask Guide (UK)</Link></li>
+            <li><Link href="/sleep-mask-selector" className="hover:text-foreground">Sleep Mask Selector</Link></li>
             <li><Link href="/blog/best-sleep-mask-for-side-sleepers" className="hover:text-foreground">Sleep Mask for Side Sleepers</Link></li>
+            <li><Link href="/blog/sleep-masks-for-back-sleepers" className="hover:text-foreground">Sleep Masks for Back Sleepers</Link></li>
+            <li><Link href="/blog/sleep-mask-light-leaks-nose-bridge" className="hover:text-foreground">Sleep Mask Light Leaks</Link></li>
             <li><Link href="/blog/best-earplugs-for-side-sleepers" className="hover:text-foreground">Earplugs for Side Sleepers</Link></li>
             <li><Link href="/blog/blackout-curtains-uk" className="hover:text-foreground">Blackout Curtains and Blinds</Link></li>
             <li><Link href="/blog/is-mouth-tape-safe" className="hover:text-foreground">Is Mouth Tape Safe?</Link></li>
@@ -54,6 +57,7 @@ export function Footer() {
             <li><Link href="/blog/sleeping-with-a-partner-who-snores" className="hover:text-foreground">If Your Partner Snores</Link></li>
             <li><Link href="/about" className="hover:text-foreground">About Us</Link></li>
             <li><Link href="/how-we-research" className="hover:text-foreground">How we research</Link></li>
+            <li><Link href="/contact" className="hover:text-foreground">Contact and corrections</Link></li>
           </ul>
         </div>
 
@@ -81,6 +85,7 @@ export function Footer() {
             <li><Link href="/privacy" className="hover:text-foreground">Privacy &amp; Data</Link></li>
             <li><Link href="/cookies" className="hover:text-foreground">Cookies</Link></li>
             <li><Link href="/terms" className="hover:text-foreground">Terms</Link></li>
+            <li><Link href="/contact" className="hover:text-foreground">Jobber request form</Link></li>
             <li><ContactEmail className="hover:text-foreground" /></li>
           </ul>
           <div className="mt-6 text-[10px] text-muted-foreground leading-snug">

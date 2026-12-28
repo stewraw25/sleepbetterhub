@@ -80,7 +80,7 @@ This page does not add new shop rows. For mask listings with prices and notes, s
 - [Best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers) — three masks with side-sleeper notes, including Manta Pro and MyHalos
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk) — the general UK chooser with silk and contoured options
 
-For the general UK chooser, start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk).
+For a short path to the matching guide, use the [sleep mask selector](/sleep-mask-selector). For the general UK chooser, start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk).
 
 ## A sensible order for side sleepers
 

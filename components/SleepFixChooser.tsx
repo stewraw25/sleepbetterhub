@@ -17,8 +17,11 @@ const CHOICES: Choice[] = [
     label: 'Light in the room',
     intro: 'Published UK advice is to darken the room first, then add a mask if light still gets in. These guides stay on that order and do not name a winning mask.',
     links: [
+      { href: '/sleep-mask-selector', label: 'Sleep mask selector', note: 'Two questions, then the matching guides.' },
       { href: '/blog/best-sleep-mask-uk', label: 'How to choose a sleep mask in the UK', note: 'Room first, then shape.' },
       { href: '/blog/best-sleep-mask-for-side-sleepers', label: 'Sleep masks for side sleepers', note: 'If one eye is on the pillow.' },
+      { href: '/blog/sleep-masks-for-back-sleepers', label: 'Sleep masks for back sleepers', note: 'Eyelid pressure and light on your back.' },
+      { href: '/blog/sleep-mask-light-leaks-nose-bridge', label: 'Light leaks at the nose', note: 'A one-minute seal check.' },
       { href: '/blog/blackout-curtains-uk', label: 'Blackout curtains and blinds', note: 'The room comes before a mask.' },
       { href: '/blog/shift-worker-daytime-sleep', label: 'Daytime sleep for shift workers', note: 'When you need the room dark in daylight.' },
       { href: '/blog/sunrise-alarm-clocks-uk', label: 'Sunrise alarm clocks', note: 'A wake-up light, not a SAD treatment.' },

@@ -52,7 +52,7 @@ export default function EditorialPolicyPage() {
 
         <h2>Corrections</h2>
         <p>
-          If something is wrong, email <ContactEmail />. We will correct factual errors, typo’d prices, and
+          If something is wrong, use the <Link href="/contact">Jobber request form</Link> or email <ContactEmail />. We will correct factual errors, typo’d prices, and
           broken or drifted source links. When a guide’s body is meaningfully corrected after publication, the
           page should show an updated date. This policy does not promise a timed reply.
         </p>

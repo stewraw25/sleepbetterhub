@@ -41,3 +41,11 @@ export function getContactEmail(): string {
 export function isRealEmail(value: string): boolean {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
 }
+
+/**
+ * Stewart Rawson’s existing Jobber work-request form, already used on
+ * stewartrawsonelectrical.co.uk and sr-security.co.uk. SleepBetterHub does
+ * not host its own enquiry form; contact and correction requests go here.
+ */
+export const JOBBER_REQUEST_FORM_URL =
+  'https://clienthub.getjobber.com/client_hubs/95b7c38d-bead-4cf4-9866-6d5ef1b0e25e/public/work_request/new';

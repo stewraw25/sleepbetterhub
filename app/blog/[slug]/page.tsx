@@ -99,6 +99,16 @@ export default async function BlogPost({ params }: Props) {
         This guide sits in the{' '}
         <Link href={hub.path} className="text-primary underline underline-offset-2">{hub.name}</Link>
         {' '}section.
+        {hub.id === 'sleep-masks' ? (
+          <>
+            {' '}
+            Use the{' '}
+            <Link href="/sleep-mask-selector" className="text-primary underline underline-offset-2">
+              sleep mask selector
+            </Link>
+            {' '}if you want a short path to the matching guide.
+          </>
+        ) : null}
       </p>
 
       {post.faqs && post.faqs.length > 0 && (

@@ -130,7 +130,7 @@ export default function AboutPage() {
         <p>
           The byline on every guide is the SleepBetterHub editorial team. There is no doctor on staff
           to name. If a page describes a product, it should say whether that detail came from the
-          listing or from a public source. If you want a correction, use the email link below, or read the <Link href="/editorial-policy">editorial policy</Link>.
+          listing or from a public source. If you want a correction, use the <Link href="/contact">Jobber request form</Link> on the contact page, the email link below, or read the <Link href="/editorial-policy">editorial policy</Link>.
         </p>
       </div>
 
@@ -140,7 +140,7 @@ export default function AboutPage() {
       </div>
 
       <div className="mt-12 text-xs text-muted-foreground">
-        Questions? <ContactEmail className="underline" />.
+        Questions or corrections? Use the <Link href="/contact" className="underline">Jobber request form</Link>, or email <ContactEmail className="underline" />.
         Privacy, cookies, and terms: <Link href="/privacy" className="underline">privacy</Link>, <Link href="/cookies" className="underline">cookies</Link>, <Link href="/terms" className="underline">terms</Link>.
       </div>
     </div>

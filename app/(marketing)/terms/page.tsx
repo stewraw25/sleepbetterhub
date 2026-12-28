@@ -46,7 +46,7 @@ export default function TermsPage() {
           External sites, including Amazon, are responsible for their own content, prices, and privacy notices. Pages on this site can be updated or removed. The <Link href="/privacy">privacy</Link> and <Link href="/cookies">cookie</Link> pages describe the email form and the theme setting.
         </p>
         <p>
-          Questions: <ContactEmail className="underline" />.
+          Questions: <Link href="/contact" className="underline">Jobber request form</Link> or <ContactEmail className="underline" />.
         </p>
       </div>
     </div>

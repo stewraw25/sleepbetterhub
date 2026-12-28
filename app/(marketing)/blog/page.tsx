@@ -18,8 +18,8 @@ type StartRow = { problem: string; start: { label: string; href: string }; also?
 const startRows: StartRow[] = [
   {
     problem: 'Light in the bedroom, or early summer mornings',
-    start: { label: 'How to choose a sleep mask in the UK', href: '/blog/best-sleep-mask-uk' },
-    also: { label: 'Blackout curtains and blinds', href: '/blog/blackout-curtains-uk' },
+    start: { label: 'Sleep mask selector', href: '/sleep-mask-selector' },
+    also: { label: 'How to choose a sleep mask in the UK', href: '/blog/best-sleep-mask-uk' },
   },
   {
     problem: 'Noise, or a partner who snores',
