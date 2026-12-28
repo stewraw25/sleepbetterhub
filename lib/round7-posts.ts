@@ -202,7 +202,26 @@ If you are reading this in the United States, the choosing notes still apply, bu
 
 A sunrise alarm is a bedside lamp that brightens slowly before the alarm time. Some models also dim at bedtime, play a sound, or include a radio. The idea the makers describe is a gentler start than a sudden beep in a dark room. This site has not tested whether that helps anyone wake.
 
-If the room is still bright at night, start with [blackout curtains](/blog/blackout-curtains-uk) or a [sleep mask](/blog/best-sleep-mask-uk), not with a new alarm. For a regular get-up time, the [bedtime routine](/blog/bedtime-routine-uk) and [habits](/blog/bedtime-routine-uk) guides follow NHS advice on keeping a similar schedule. Dark mornings after a night shift are a different problem: that is [daytime sleep for shift workers](/blog/shift-worker-daytime-sleep).
+If the room is still bright at night, start with [blackout curtains](/blog/blackout-curtains-uk) or a [sleep mask](/blog/best-sleep-mask-uk), not with a new alarm. For a regular get-up time, the [bedtime routine](/blog/bedtime-routine-uk) and [habits](/blog/bedtime-routine-uk) guides follow NHS advice on keeping a similar schedule. Dark mornings after a night shift are a different problem: that is [daytime sleep for shift workers](/blog/shift-worker-daytime-sleep). For more on how much sleep matters, see [how much sleep do I need](/blog/how-much-sleep-do-i-need).
+
+## Sunrise alarm clock vs sunrise lamp vs SAD light box
+
+Shops use several names for similar or different products. Here is what each one usually means:
+
+- **Sunrise alarm clock / wake-up light / dawn simulator.** A bedside lamp that gradually brightens over 20–60 minutes before the alarm goes off. It is meant to make waking feel less abrupt on a dark morning. The brightness is typically lower than room lighting and much lower than daylight. This page covers these.
+- **Sunrise lamp.** Often another name for a wake-up light, but sometimes used loosely for any lamp that claims to mimic daylight. Check the listing to see whether it has an alarm and a timed sunrise, or whether it is just a lamp.
+- **SAD lamp / light box.** A bright light designed for light therapy, usually rated at 10,000 lux. The [NHS SAD page](https://www.nhs.uk/conditions/seasonal-affective-disorder-sad/) describes these. They are not the same as a wake-up light, and they are used differently — typically for 20–30 minutes in the morning while you sit in front of them, not as an alarm.
+- **Daylight alarm clock.** Marketing wording that could mean either a wake-up light or, less often, a clock with a 10,000-lux panel. Read the specs on the listing.
+
+If you are looking for a light-therapy lamp for SAD, that is a separate product. The NHS says to speak to a GP before trying light therapy. A sunrise alarm is a wake-up aid, not a SAD treatment.
+
+## SAD and winter mornings: what the NHS says
+
+This site does not claim a sunrise alarm treats seasonal affective disorder, depression, or insomnia. If you think you might have SAD, the [NHS SAD page](https://www.nhs.uk/conditions/seasonal-affective-disorder-sad/) is a starting point, and the advice is to see a GP.
+
+The NHS self-care list for SAD includes getting as much natural daylight as you can, regular exercise, staying in contact with people, keeping up usual activities, and going to bed and waking at the same time every day. A shop button is not on that list, and a wake-up light is not a substitute for clinical advice.
+
+Some wake-up light listings carry wording such as "proven to help treat SAD" or "certified medical device." Those are the makers' claims. This page does not repeat them as a finding, and it does not test those claims. If low mood in winter is the reason you are shopping, start with the NHS page and a GP.
 
 ## What is the best sunrise alarm clock in the UK?
 
@@ -316,9 +335,9 @@ In winter, many UK mornings are dark at the time people get up. A sunrise alarm 
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sunrise alarm clock.',
-    seoTitle: 'Best Sunrise Alarm Clocks UK for Winter',
+    seoTitle: 'Best Sunrise Alarm Clock UK 2027',
     seoDescription:
-      'Best sunrise alarm clocks for UK winter mornings: sunrise length, sounds and alarms compared, plus sunrise lamp vs SAD lamp. Prices checked 19 Dec 2026.',
+      'Best sunrise alarm clocks UK 2027: wake-up lights, daylight alarm clocks and SAD alarm alternatives compared. Amazon UK prices checked 19 Dec 2026.',
     tags: ['sunrise alarm', 'wake-up light', 'SAD alarm clock', 'sunrise lamp', 'gadgets', 'UK'],
     faqs: [
       {

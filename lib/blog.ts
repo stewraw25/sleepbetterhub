@@ -5,6 +5,7 @@ import { round11Posts } from './round11-posts';
 import { round12Posts } from './round12-posts';
 import { round13Posts } from './round13-posts';
 import { dec23Posts } from './dec23-posts';
+import { jan27SleepMaskGuides } from './jan27-sleep-mask-guides';
 import { isMergedBlogSlug, isNoindexBlogSlug } from './consolidation';
 
 export type BlogPost = {
@@ -3717,4 +3718,5 @@ If the habit that keeps breaking is lying awake with racing thoughts, the [sleep
   ...round12Posts,
   ...round13Posts,
   ...dec23Posts,
+  ...jan27SleepMaskGuides,
 ];
