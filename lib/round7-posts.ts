@@ -42,7 +42,7 @@ Amazon UK’s SomniFix listing (B076CQ1NR8) was re-opened later on 30 November 2
 
 This page does not promise better sleep, fewer leaks, or a replacement for a prescribed machine.
 
-This guide sits with the [mouth-tape hub](/mouth-tape). Related: [is mouth tape safe](/blog/is-mouth-tape-safe), [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring), and [mouth taping: benefits and risks](/blog/is-mouth-tape-safe).
+This guide sits with the [mouth-tape hub](/mouth-tape). Related: [is mouth tape safe](/blog/is-mouth-tape-safe), [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring), and [mouth taping: benefits and risks](/blog/is-mouth-tape-safe). An eye mask is a different product from a CPAP mask: [sleep masks with CPAP](/blog/sleep-masks-with-cpap).
 ## Questions to ask your sleep clinic or CPAP provider
 
 Only the clinic that looks after your mask can answer these for you. Taking the questions with you is easier than relying on a listing.

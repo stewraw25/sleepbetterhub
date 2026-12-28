@@ -52,6 +52,8 @@ export function GET() {
   lines.push(`- [How to choose a sleep mask in the UK](${site}/blog/best-sleep-mask-uk): room first, then shape; listing notes, not a wear test`);
   lines.push(`- [Sleep mask vs blackout curtains](${site}/blog/sleep-mask-vs-blackout-curtains): curtains darken the room first; a mask is the extra step`);
   lines.push(`- [Sleeping face mask vs sleep mask](${site}/blog/sleeping-face-mask-vs-skincare): a skincare mask is not an eye cover`);
+  lines.push(`- [Sleep masks and dry eyes](${site}/blog/sleep-masks-and-dry-eyes): a mask is not a treatment for dry eyes or blepharitis`);
+  lines.push(`- [Sleep masks with CPAP](${site}/blog/sleep-masks-with-cpap): ask the clinic before adding an eye mask to a prescribed CPAP mask`);
   lines.push(`- [Contact and corrections](${site}/contact): Jobber request form for corrections and enquiries`);
   lines.push(`- [Sleeping next to someone who snores](${site}/blog/sleeping-with-a-partner-who-snores): earplugs and sound for the listener; see a GP for warning signs`);
   lines.push('');

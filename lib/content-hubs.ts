@@ -55,6 +55,8 @@ const postHubs: Record<string, HubId> = {
   'sleep-mask-vs-blackout-curtains': 'sleep-masks',
   'sleep-masks-for-stomach-sleepers': 'sleep-masks',
   'sleeping-face-mask-vs-skincare': 'sleep-masks',
+  'sleep-masks-and-dry-eyes': 'sleep-masks',
+  'sleep-masks-with-cpap': 'sleep-masks',
   'best-earplugs-uk': 'earplugs',
   'best-earplugs-for-side-sleepers': 'earplugs',
   'sleep-supplements-stack-2026': 'supplements',

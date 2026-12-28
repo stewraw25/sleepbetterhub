@@ -14,6 +14,14 @@ const LINKS = [
   { href: '/blog/best-sleep-mask-for-travel', label: 'Travel' },
   { href: '/blog/how-to-wash-a-sleep-mask', label: 'How to wash a sleep mask' },
   { href: '/blog/sleeping-face-mask-vs-skincare', label: 'Sleeping face mask vs sleep mask' },
+  { href: '/blog/sleep-masks-and-dry-eyes', label: 'Dry eyes' },
+  { href: '/blog/sleep-masks-with-cpap', label: 'CPAP caution' },
+  { href: '/blog/sleep-masks-for-lash-extensions', label: 'Lash extensions' },
+  { href: '/blog/sleep-masks-and-migraines', label: 'Migraines' },
+  { href: '/blog/weighted-sleep-mask', label: 'Weighted masks' },
+  { href: '/blog/silk-vs-contoured-foam-sleep-masks', label: 'Silk vs foam' },
+  { href: '/blog/how-to-wash-silk-foam-sleep-masks', label: 'Washing silk and foam' },
+  { href: '/blog/blackout-sleep-masks-shift-workers-summer', label: 'Shift work and summer light' },
 ];
 
 export function SleepMaskClusterNav({ currentPath }: { currentPath: string }) {
@@ -24,10 +32,13 @@ export function SleepMaskClusterNav({ currentPath }: { currentPath: string }) {
       <p className="mt-2 text-sm text-muted-foreground">
         These pages are research-based. This site has not worn the masks. Darken the room first.
       </p>
-      <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+      <ul className="mt-4 grid gap-1 sm:grid-cols-2">
         {links.map((link) => (
           <li key={link.href}>
-            <Link href={link.href} className="text-sm font-medium text-primary underline underline-offset-2">
+            <Link
+              href={link.href}
+              className="inline-flex min-h-11 items-center text-sm font-medium text-primary underline underline-offset-2"
+            >
               {link.label}
             </Link>
           </li>

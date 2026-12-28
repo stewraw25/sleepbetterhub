@@ -113,7 +113,7 @@ The picture at the top is a dim bedroom. It is not a photograph of glasses or a 
 
 A sleep mask is worn over closed eyelids. Glasses stay off. Sleeping in glasses is a different question, and this page does not recommend it. If you need glasses to find the bathroom at night, keep them within reach, not under the mask.
 
-If you wear contact lenses, follow the advice that came with the lenses and from your optician. This site does not give contact-lens advice. A mask is not a substitute for taking lenses out if your instructions say to.
+If you wear contact lenses, follow the advice that came with the lenses and from your optician. This site does not give contact-lens advice. A mask is not a substitute for taking lenses out if your instructions say to. Dry-eye cautions are on [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes).
 
 ## What to check when a mask sits where glasses sat
 

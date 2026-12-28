@@ -20,6 +20,10 @@ const faqs = [
     q: 'Is this medical advice?',
     a: 'No. If sleep problems last, or you snore with pauses, choking, or daytime sleepiness, speak to a GP.',
   },
+  {
+    q: 'What if I use CPAP or have dry eyes?',
+    a: 'The selector points to caution notes. A sleep mask is not a CPAP mask and is not a treatment for dry eyes. Ask the clinic, optician or GP as those pages say.',
+  },
 ];
 
 export const metadata: Metadata = pageMeta({

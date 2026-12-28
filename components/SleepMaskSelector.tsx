@@ -4,7 +4,7 @@ import { useId, useMemo, useState } from 'react';
 import Link from 'next/link';
 
 type Position = 'back' | 'side' | 'front' | 'varies';
-type Problem = 'light' | 'pressure' | 'strap' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash' | 'curtains';
+type Problem = 'light' | 'pressure' | 'strap' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash' | 'curtains' | 'dry-eyes' | 'cpap';
 
 const POSITIONS: { id: Position; label: string }[] = [
   { id: 'back', label: 'On my back' },
@@ -24,11 +24,13 @@ const PROBLEMS: { id: Problem; label: string }[] = [
   { id: 'slip', label: 'The mask slips off or rides up' },
   { id: 'wash', label: 'I need to wash the mask without spoiling it' },
   { id: 'curtains', label: 'I am deciding between a mask and blackout curtains' },
+  { id: 'dry-eyes', label: 'I have dry eyes or sore eyelids' },
+  { id: 'cpap', label: 'I use a CPAP mask' },
 ];
 
 type GuideLink = { href: string; label: string; note: string };
 
-function guidesFor(position: Position | null, problem: Problem | null): { intro: string; links: GuideLink[] } | null {
+function guidesFor(position: Position | null, problem: Problem | null): { intro: string; caution?: string; links: GuideLink[] } | null {
   if (!position || !problem) return null;
 
   const links: GuideLink[] = [
@@ -176,6 +178,32 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
     });
   }
 
+  if (problem === 'dry-eyes') {
+    links.push({
+      href: '/blog/sleep-masks-and-dry-eyes',
+      label: 'Sleep masks and dry eyes',
+      note: 'A mask is not a treatment for dry eyes or blepharitis.',
+    });
+    links.push({
+      href: '/blog/how-to-wash-a-sleep-mask',
+      label: 'How to wash a sleep mask',
+      note: 'A clean mask is not a substitute for eyelid care.',
+    });
+  }
+
+  if (problem === 'cpap') {
+    links.push({
+      href: '/blog/sleep-masks-with-cpap',
+      label: 'Sleep masks with CPAP',
+      note: 'Ask the clinic before you add an eye mask to a prescribed mask.',
+    });
+    links.push({
+      href: '/blog/mouth-tape-with-cpap',
+      label: 'Mouth tape with CPAP',
+      note: 'A separate caution: ask the clinic first.',
+    });
+  }
+
   if (problem === 'wash') {
     links.push({
       href: '/blog/how-to-wash-a-sleep-mask',
@@ -196,9 +224,17 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
     return true;
   });
 
+  const caution =
+    problem === 'cpap'
+      ? 'A sleep mask is not a CPAP mask and is not a treatment for sleep apnoea. Ask the sleep clinic or CPAP provider before you add an eye mask to a prescribed setup.'
+      : problem === 'dry-eyes'
+        ? 'A sleep mask is not a treatment for dry eyes or blepharitis. Follow the NHS pages and ask a pharmacist, optician or GP if symptoms last.'
+        : undefined;
+
   return {
     intro:
       'These links are guides already on this site. The selector does not name a winning mask, does not rank a product, and is not a wear test. Darken the room first.',
+    caution,
     links: unique,
   };
 }
@@ -281,6 +317,11 @@ export function SleepMaskSelector() {
           <section>
             <h2 className="text-2xl font-semibold tracking-tight">Guides that match those answers</h2>
             <p className="mt-3 text-muted-foreground">{result.intro}</p>
+            {result.caution ? (
+              <p className="mt-3 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-950 dark:border-amber-900 dark:bg-amber-950/40 dark:text-amber-100">
+                {result.caution}
+              </p>
+            ) : null}
             <ul className="mt-5 space-y-3">
               {result.links.map((link) => (
                 <li key={link.href} className="rounded-xl border p-4">
