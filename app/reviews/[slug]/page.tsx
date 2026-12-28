@@ -10,7 +10,7 @@ import { Separator } from '@/components/ui/separator';
 import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
 import { SafetyAlert } from '@/components/SafetyAlert';
 import { SupplementCaution } from '@/components/SupplementCaution';
-import { getProductBySlug, allProducts, categoryLabels } from '@/lib/products';
+import { getProductBySlug, getLiveProducts, categoryLabels } from '@/lib/products';
 import { reviewPriceNote, reviewAudience } from '@/lib/review-notes';
 import { buyerNotes } from '@/lib/buyer-notes';
 import { getInternalAffiliateLink, productShopLabel, SPONSORED_REL } from '@/lib/affiliates';
@@ -20,6 +20,7 @@ import { UsReaderNote, US_READER_NOTE_SLUGS } from '@/components/UsReaderNote';
 import { EvaluationNote } from '@/components/EvaluationNote';
 import { JsonLd } from '@/components/JsonLd';
 import { faqJsonLd } from '@/lib/schema';
+import { isMergedProductSlug } from '@/lib/consolidation';
 
 /** Renders [label](/path) links inside buyer-note paragraphs. */
 function renderNoteInline(text: string): React.ReactNode[] {
@@ -46,26 +47,26 @@ interface Props {
 }
 
 export async function generateStaticParams() {
-  return allProducts.map((product) => ({
+  return getLiveProducts().map((product) => ({
     slug: product.slug,
   }));
 }
 
 const categoryMeta: Record<string, { label: string; backLink: string; backText: string }> = {
   'mouth-tape': { label: 'Mouth Tape', backLink: '/mouth-tape', backText: 'Back to Mouth Tape Hub' },
-  'nasal': { label: 'Nasal Product', backLink: '/categories/nasal', backText: 'Back to Nasal Products' },
-  'gadgets': { label: 'Sleep Tech', backLink: '/categories/gadgets', backText: 'Back to Sleep Tech' },
+  'nasal': { label: 'Nasal Product', backLink: '/blog/mouth-tape-vs-nasal-strips-for-snoring', backText: 'Back to Nasal Products' },
+  'gadgets': { label: 'Sleep Tech', backLink: '/blog/sleep-trackers-what-they-mean', backText: 'Back to Sleep Tech' },
   'mattresses': { label: 'Mattress', backLink: '/categories/mattresses', backText: 'Back to Mattresses' },
-  'supplements': { label: 'Supplement', backLink: '/categories/supplements', backText: 'Back to Supplements' },
-  'bedding': { label: 'Eight Sleep accessory', backLink: '/categories/bedding', backText: 'Back to Eight Sleep accessories' },
-  'sleep-masks': { label: 'Sleep Mask', backLink: '/categories/sleep-masks', backText: 'Back to Sleep Masks' },
-  'earplugs': { label: 'Earplugs', backLink: '/categories/earplugs', backText: 'Back to Earplugs' },
+  'supplements': { label: 'Supplement', backLink: '/blog/sleep-supplements-stack-2027', backText: 'Back to Supplements' },
+  'bedding': { label: 'Eight Sleep accessory', backLink: '/reviews/eight-sleep-pod-6', backText: 'Back to Eight Sleep accessories' },
+  'sleep-masks': { label: 'Sleep Mask', backLink: '/blog/best-sleep-mask-uk', backText: 'Back to Sleep Masks' },
+  'earplugs': { label: 'Earplugs', backLink: '/blog/best-earplugs-uk', backText: 'Back to Earplugs' },
 };
 
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const product = getProductBySlug(slug);
-  if (!product) return { title: 'Review Not Found' };
+  if (!product || isMergedProductSlug(slug)) return { title: 'Review Not Found' };
 
   const description = product.seoDescription || `${product.name}. ${product.description}`;
 
@@ -80,7 +81,8 @@ export default async function ProductReviewPage({ params }: Props) {
   const { slug } = await params;
   const product = getProductBySlug(slug);
 
-  if (!product) {
+  // Merged notes are 301-redirected in next.config.ts; never serve them as a page.
+  if (!product || isMergedProductSlug(slug)) {
     notFound();
   }
 
@@ -90,16 +92,25 @@ export default async function ProductReviewPage({ params }: Props) {
   // Walk forward through the same category so every product note is linked
   // from its neighbours. Taking the first three of the category left the
   // later notes with no links in from related products.
-  const peers = allProducts.filter((p) => p.category === product.category);
+  const peers = getLiveProducts().filter((p) => p.category === product.category);
   const peerIndex = peers.findIndex((p) => p.id === product.id);
   const related = Array.from({ length: Math.min(3, peers.length - 1) }, (_, i) =>
     peers[(peerIndex + i + 1) % peers.length],
   );
 
   const catInfo = categoryMeta[product.category] || { backLink: '/categories', backText: 'Back to Categories' };
-  const categoryPath = product.category === 'mouth-tape'
-    ? '/mouth-tape'
-    : `/categories/${product.category}`;
+  // Breadcrumb hub: merged or noindexed category hubs point at the kept page for that topic.
+  const categoryHubPaths: Record<string, string> = {
+    'mouth-tape': '/mouth-tape',
+    nasal: '/blog/mouth-tape-vs-nasal-strips-for-snoring',
+    gadgets: '/blog/sleep-trackers-what-they-mean',
+    mattresses: '/categories/mattresses',
+    supplements: '/blog/sleep-supplements-stack-2027',
+    bedding: '/reviews/eight-sleep-pod-6',
+    'sleep-masks': '/blog/best-sleep-mask-uk',
+    earplugs: '/blog/best-earplugs-uk',
+  };
+  const categoryPath = categoryHubPaths[product.category] ?? '/categories';
 
   return (
     <div className="bg-background">

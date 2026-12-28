@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { allProducts } from '@/lib/products';
+import { getLiveProducts } from '@/lib/products';
 import { getPublishedPosts } from '@/lib/blog';
 
 type Suggestion = { slug: string; name: string; link: string };
@@ -26,7 +26,7 @@ export async function POST(req: NextRequest) {
     reply = 'There is a UK guide for earplugs if you sleep on your side and the pillow presses the plug into your ear. Three Amazon UK listings were checked on 30 November 2026. This site has not worn them. Earplugs do not treat the person who snores.';
     suggestions = [
       { slug: 'best-earplugs-for-side-sleepers', name: 'Earplugs for side sleepers', link: '/blog/best-earplugs-for-side-sleepers' },
-      ...allProducts
+      ...getLiveProducts()
         .filter((p) => p.category === 'earplugs')
         .map((p) => productLink(p.slug, p.name)),
     ];
@@ -35,12 +35,12 @@ export async function POST(req: NextRequest) {
     suggestions = [
       { slug: 'best-sleep-mask-uk', name: 'Sleep mask guide (UK)', link: '/blog/best-sleep-mask-uk' },
       { slug: 'best-sleep-mask-for-side-sleepers', name: 'Side-sleeper sleep mask guide', link: '/blog/best-sleep-mask-for-side-sleepers' },
-      ...allProducts
+      ...getLiveProducts()
         .filter((p) => p.category === 'sleep-masks')
         .map((p) => productLink(p.slug, p.name)),
     ];
   } else if (lower.includes('mouth tape') || lower.includes('tape')) {
-    const mouthTapes = allProducts.filter((p) => p.category === 'mouth-tape').slice(0, 3);
+    const mouthTapes = getLiveProducts().filter((p) => p.category === 'mouth-tape').slice(0, 3);
     reply = 'The mouth-tape hub compares strips listed for side sleepers, beards, CPAP users, and sensitive skin. Read the safety notes before you try one. This site has not tested the tapes, and mouth tape is not a treatment.';
     suggestions = mouthTapes.map((p) => productLink(p.slug, p.name));
   } else if (lower.includes('mattress protector') || lower.includes('protector') || lower.includes('waterproof mattress')) {
@@ -62,14 +62,14 @@ export async function POST(req: NextRequest) {
     suggestions = [
       { slug: 'best-pillow-for-side-sleepers', name: 'Pillow guide', link: '/blog/best-pillow-for-side-sleepers' },
       { slug: 'best-earplugs-for-side-sleepers', name: 'Earplugs for side sleepers', link: '/blog/best-earplugs-for-side-sleepers' },
-      ...allProducts
+      ...getLiveProducts()
         .filter((p) => p.bestFor.includes('Side Sleepers'))
         .slice(0, 2)
         .map((p) => productLink(p.slug, p.name)),
     ];
   } else if (lower.includes('supplement') || lower.includes('magnesium') || lower.includes('theanine') || lower.includes('apigenin')) {
     reply = 'The supplement pages describe magnesium glycinate, L-theanine, and apigenin as they are sold. The shop buttons go to specific Amazon UK listings. Confirm the brand, dose, and price on Amazon. This is not a dose and not a test.';
-    suggestions = allProducts
+    suggestions = getLiveProducts()
       .filter((p) => p.category === 'supplements')
       .slice(0, 3)
       .map((p) => productLink(p.slug, p.name));
@@ -78,15 +78,15 @@ export async function POST(req: NextRequest) {
     suggestions = [{ slug: 'quiz', name: 'Sleep quiz', link: '/quiz' }];
   } else if (lower.includes('nasal') || lower.includes('strips') || lower.includes('breathing')) {
     reply = 'Nasal strips and the Mute dilator have their own pages. The snoring guide explains when a nose strip is the first thing to look at. This site has not tested them.';
-    suggestions = allProducts
+    suggestions = getLiveProducts()
       .filter((p) => p.category === 'nasal')
       .map((p) => productLink(p.slug, p.name));
   } else if (lower.includes('tracker') || lower.includes('oura') || lower.includes('eight sleep') || lower.includes('pod')) {
     reply = 'Oura and the Eight Sleep Pod have their own pages. This site has not tested them and has not verified any athlete or Formula 1 use. Confirm the price and membership on the brand or Amazon page.';
     suggestions = [
       productLink('eight-sleep-pod-6', 'Eight Sleep Pod 6'),
-      productLink('oura-ring-gen3', 'Oura Ring Gen3'),
-      { slug: 'bedding', name: 'Eight Sleep accessories', link: '/categories/bedding' },
+      productLink('oura-ring-4', 'Oura Ring 4'),
+      { slug: 'bedding', name: 'Eight Sleep accessories', link: '/reviews/eight-sleep-pod-6' },
     ];
   } else if (lower.includes('duvet') || lower.includes('tog')) {
     reply = 'The duvet guide matches tog to the bedroom, using Which? and The Sleep Charity, plus three Silentnight prices checked on 30 November 2026. The 10.5 tog buy box that day was £26.59 and in stock. On 5 December 2026 the same 10.5 listing had no featured offer. On 12 December 2026 a buy box was back at £17.99, with only 8 left, sold by NEEHAM LTD. On 19 December 2026 it was in stock at £23.99, sold by Branded_Bedding. This site has not slept under them.';
@@ -95,7 +95,7 @@ export async function POST(req: NextRequest) {
     reply = 'The UK sunrise alarm clock guide compares wake-up lights and explains that a sunrise alarm is not a SAD lamp. Three Amazon UK listings were in stock on 19 December 2026. This site has not tested them, and it does not claim they treat SAD.';
     suggestions = [
       { slug: 'sunrise-alarm-clocks-uk', name: 'Best sunrise alarm clock UK', link: '/blog/sunrise-alarm-clocks-uk' },
-      { slug: 'gadgets', name: 'Sleep gadgets', link: '/categories/gadgets' },
+      { slug: 'gadgets', name: 'Sleep gadgets', link: '/blog/sleep-trackers-what-they-mean' },
     ];
   } else {
     const recentPosts = getPublishedPosts().slice(0, 2);

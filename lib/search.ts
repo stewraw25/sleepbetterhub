@@ -1,5 +1,5 @@
 import { getPublishedPosts } from './blog';
-import { allProducts, categoryLabels, type Product } from './products';
+import { getLiveProducts, categoryLabels, type Product } from './products';
 import type { BlogPost } from './blog';
 
 export type ProductHit = Product;
@@ -17,7 +17,7 @@ function matches(haystack: string, terms: string[]): boolean {
 export function searchProducts(raw: string): Product[] {
   const terms = termsOf(raw);
   if (terms.length === 0) return [];
-  return allProducts.filter((product) =>
+  return getLiveProducts().filter((product) =>
     matches(
       [
         product.name,

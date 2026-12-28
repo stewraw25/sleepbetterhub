@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import { DEFAULT_SITE_URL, LEGACY_VERCEL_HOST, isProductionDeployment } from "./lib/site";
+import { MERGED_REDIRECTS } from "./lib/consolidation";
 
 const NOINDEX = { key: "X-Robots-Tag", value: "noindex, nofollow" };
 
@@ -47,12 +48,12 @@ const nextConfig: NextConfig = {
       // 2027 refresh redirects from 2026 slugs
       {
         source: '/blog/best-mouth-tape-2026',
-        destination: '/blog/best-mouth-tape-2027',
+        destination: '/mouth-tape',
         statusCode: 301,
       },
       {
         source: '/blog/sleep-hygiene-2026',
-        destination: '/blog/sleep-hygiene-2027',
+        destination: '/blog/bedtime-routine-uk',
         statusCode: 301,
       },
       {
@@ -62,7 +63,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/blog/mouth-taping-mistakes-2026',
-        destination: '/blog/mouth-taping-mistakes-2027',
+        destination: '/blog/is-mouth-tape-safe',
         statusCode: 301,
       },
       {
@@ -70,6 +71,12 @@ const nextConfig: NextConfig = {
         destination: '/blog/sleep-myths-debunked-2027',
         statusCode: 301,
       },
+      // 28 Dec 2026 recovery plan: 29 thin/overlapping URLs merged into their stronger page.
+      ...Object.entries(MERGED_REDIRECTS).map(([source, destination]) => ({
+        source,
+        destination,
+        statusCode: 301,
+      })),
     ];
   },
 };

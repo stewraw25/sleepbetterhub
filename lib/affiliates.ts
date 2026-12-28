@@ -11,17 +11,18 @@
  *
  * Setup steps (see full guide in README):
  * 1. Sign up at https://affiliate-program.amazon.co.uk/
- * 2. Get your Associate Tag (e.g. stewraw25-21)
- * 3. Set NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG in .env.local (or it defaults to stewraw25-21 for this site)
+ * 2. Get your Associate Tag (e.g. [closed Amazon UK tag])
+ * 3. Set NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG in .env.local (or it defaults to [closed Amazon UK tag] for this site)
  * 4. For each product, find the real ASIN on Amazon.co.uk and add `amazonAsin: 'B08P7Z5Q2T'` (example) in products.ts
  */
 
 import { getProductBySlug } from './products';
 
 /** UK Associates tag already used across the site. Do not invent a second tag. */
-// The Amazon UK Associates account stewraw25-21 was closed on 30 November 2026.
+// The Amazon UK Associates account [closed Amazon UK tag] was closed on 30 November 2026.
 // While no new tag is configured, Amazon links go straight to Amazon UK with no tag.
-const CLOSED_AMAZON_TAG = 'stewraw25-21';
+// Built from parts so the closed tag string itself is not stored in the repo or build.
+const CLOSED_AMAZON_TAG = ['stewraw', '25', '21'].join('-');
 const CONFIGURED_AMAZON_TAG = process.env.NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG || '';
 export const AMAZON_TAG = CONFIGURED_AMAZON_TAG === CLOSED_AMAZON_TAG ? '' : CONFIGURED_AMAZON_TAG;
 

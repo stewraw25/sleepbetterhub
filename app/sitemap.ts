@@ -2,6 +2,7 @@ import { MetadataRoute } from 'next';
 import { allProducts } from '@/lib/products';
 import { getPublishedPosts } from '@/lib/blog';
 import { getSiteUrl } from '@/lib/site';
+import { MERGED_REDIRECTS, NOINDEX_PATHS } from '@/lib/consolidation';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = getSiteUrl();
@@ -17,15 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/cookies', priority: 0.3, changeFrequency: 'yearly' as const },
     { path: '/terms', priority: 0.3, changeFrequency: 'yearly' as const },
     { path: '/categories', priority: 0.6, changeFrequency: 'weekly' as const },
-    { path: '/categories/nasal', priority: 0.75, changeFrequency: 'weekly' as const },
-    { path: '/categories/gadgets', priority: 0.7, changeFrequency: 'weekly' as const },
-    { path: '/categories/supplements', priority: 0.7, changeFrequency: 'weekly' as const },
     { path: '/categories/mattresses', priority: 0.6, changeFrequency: 'monthly' as const },
-    { path: '/categories/bedding', priority: 0.65, changeFrequency: 'monthly' as const },
-    { path: '/categories/sleep-masks', priority: 0.75, changeFrequency: 'weekly' as const },
-    { path: '/categories/earplugs', priority: 0.75, changeFrequency: 'weekly' as const },
-    { path: '/guides/eight-sleep-f1', priority: 0.55, changeFrequency: 'monthly' as const },
-    { path: '/guides/bedroom-environment', priority: 0.8, changeFrequency: 'weekly' as const },
   ].map(({ path, priority, changeFrequency }) => ({
     url: `${baseUrl}${path}`,
     lastModified: new Date('2026-12-22'),
@@ -33,14 +26,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority,
   }));
 
-  const productPages: MetadataRoute.Sitemap = allProducts.map((product) => ({
+  const productPages: MetadataRoute.Sitemap = allProducts
+    .filter((product) => !(`/reviews/${product.slug}` in MERGED_REDIRECTS))
+    .map((product) => ({
     url: `${baseUrl}/reviews/${product.slug}`,
     lastModified: new Date('2026-12-22'),
     changeFrequency: 'monthly',
     priority: 0.8,
   }));
 
-  const blogPages: MetadataRoute.Sitemap = getPublishedPosts().map((post) => ({
+  const blogPages: MetadataRoute.Sitemap = getPublishedPosts()
+    .filter((post) => !NOINDEX_PATHS.includes(`/blog/${post.slug}`))
+    .map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
     lastModified: new Date(post.updated || post.date),
     changeFrequency: 'monthly',

@@ -48,11 +48,10 @@ export function Footer() {
             <li><Link href="/blog/how-to-wash-a-sleep-mask" className="hover:text-foreground">How to Wash a Sleep Mask</Link></li>
             <li><Link href="/blog/sleep-headphones-uk" className="hover:text-foreground">Sleep Headphones and Sleep Buds</Link></li>
             <li><Link href="/blog/sunrise-alarm-clocks-uk" className="hover:text-foreground">Sunrise Alarm Clocks</Link></li>
-            <li><Link href="/guides/bedroom-environment" className="hover:text-foreground">Bedroom Environment</Link></li>
+            <li><Link href="/categories" className="hover:text-foreground">Bedroom Environment</Link></li>
             <li><Link href="/blog/best-bedroom-temperature-uk" className="hover:text-foreground">Bedroom Temperature (UK)</Link></li>
             <li><Link href="/blog/shift-worker-daytime-sleep" className="hover:text-foreground">Daytime Sleep for Shift Workers</Link></li>
             <li><Link href="/blog/sleeping-with-a-partner-who-snores" className="hover:text-foreground">If Your Partner Snores</Link></li>
-            <li><Link href="/blog/sleep-guides-for-us-readers" className="hover:text-foreground">Guides for US Readers</Link></li>
             <li><Link href="/about" className="hover:text-foreground">About Us</Link></li>
             <li><Link href="/how-we-research" className="hover:text-foreground">How we research</Link></li>
           </ul>
@@ -63,13 +62,13 @@ export function Footer() {
           <ul className="space-y-2 text-muted-foreground">
             <li><Link href="/mouth-tape" className="hover:text-foreground">Mouth Tape &amp; Strips</Link></li>
             <li><Link href="/reviews/eight-sleep-pod-6" className="hover:text-foreground">Eight Sleep Pod 6 Review</Link></li>
-            <li><Link href="/categories/nasal" className="hover:text-foreground">Nasal Strips &amp; Dilators</Link></li>
-            <li><Link href="/categories/gadgets" className="hover:text-foreground">Sleep Trackers &amp; Tech</Link></li>
-            <li><Link href="/categories/supplements" className="hover:text-foreground">Supplements</Link></li>
+            <li><Link href="/blog/mouth-tape-vs-nasal-strips-for-snoring" className="hover:text-foreground">Nasal Strips &amp; Dilators</Link></li>
+            <li><Link href="/blog/sleep-trackers-what-they-mean" className="hover:text-foreground">Sleep Trackers &amp; Tech</Link></li>
+            <li><Link href="/blog/sleep-supplements-stack-2027" className="hover:text-foreground">Supplements</Link></li>
             <li><Link href="/categories/mattresses" className="hover:text-foreground">Mattresses &amp; Duvets</Link></li>
-            <li><Link href="/categories/bedding" className="hover:text-foreground">Eight Sleep Accessories</Link></li>
-            <li><Link href="/categories/sleep-masks" className="hover:text-foreground">Sleep Masks</Link></li>
-            <li><Link href="/categories/earplugs" className="hover:text-foreground">Earplugs</Link></li>
+            <li><Link href="/reviews/eight-sleep-pod-6" className="hover:text-foreground">Eight Sleep Accessories</Link></li>
+            <li><Link href="/blog/best-sleep-mask-uk" className="hover:text-foreground">Sleep Masks</Link></li>
+            <li><Link href="/blog/best-earplugs-uk" className="hover:text-foreground">Earplugs</Link></li>
           </ul>
         </div>
 

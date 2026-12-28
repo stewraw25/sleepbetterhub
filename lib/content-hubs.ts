@@ -15,11 +15,11 @@ export type ContentHub = {
 
 export const hubs: Record<HubId, ContentHub> = {
   'mouth-tape': { id: 'mouth-tape', name: 'Mouth tape', path: '/mouth-tape' },
-  'sleep-masks': { id: 'sleep-masks', name: 'Sleep masks', path: '/categories/sleep-masks' },
-  earplugs: { id: 'earplugs', name: 'Earplugs', path: '/categories/earplugs' },
-  supplements: { id: 'supplements', name: 'Supplements', path: '/categories/supplements' },
-  bedroom: { id: 'bedroom', name: 'Bedroom environment', path: '/guides/bedroom-environment' },
-  gadgets: { id: 'gadgets', name: 'Sleep gadgets', path: '/categories/gadgets' },
+  'sleep-masks': { id: 'sleep-masks', name: 'Sleep masks', path: '/blog/best-sleep-mask-uk' },
+  earplugs: { id: 'earplugs', name: 'Earplugs', path: '/blog/best-earplugs-uk' },
+  supplements: { id: 'supplements', name: 'Supplements', path: '/blog/sleep-supplements-stack-2027' },
+  bedroom: { id: 'bedroom', name: 'Bedroom environment', path: '/categories' },
+  gadgets: { id: 'gadgets', name: 'Sleep gadgets', path: '/blog/sleep-trackers-what-they-mean' },
   guides: { id: 'guides', name: 'Guides', path: '/blog' },
 };
 
