@@ -15,6 +15,7 @@ import { getSiteUrl } from '@/lib/site';
 const DISALLOW = ['/api/', '/admin/', '/go/'];
 
 const AI_CRAWLERS = [
+  'Googlebot',
   'Bingbot',
   'OAI-SearchBot',
   'ChatGPT-User',
@@ -24,6 +25,7 @@ const AI_CRAWLERS = [
   'Google-Extended',
   'ClaudeBot',
   'Claude-SearchBot',
+  'Applebot',
   'Applebot-Extended',
   'DuckAssistBot',
   'CCBot',
