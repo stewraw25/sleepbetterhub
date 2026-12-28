@@ -24,7 +24,7 @@ export default function PrivacyPage() {
         <h2>Who is responsible</h2>
         <p>
           The site is published as SleepBetterHub. The data controller is {DATA_CONTROLLER_NAME}. A street address is not published on this page.
-          To ask a privacy question, or to ask for your email to be deleted, use <ContactEmail className="underline" />.
+          To ask a privacy question, or to ask for your email to be deleted, use the <Link href="/contact" className="underline">Jobber request form</Link> or email <ContactEmail className="underline" />.
         </p>
 
         <h2>Email you type into the newsletter form</h2>

@@ -1,0 +1,342 @@
+'use client';
+
+import { useId, useMemo, useState } from 'react';
+import Link from 'next/link';
+
+type Position = 'back' | 'side' | 'front' | 'varies';
+type Problem = 'light' | 'pressure' | 'strap' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash' | 'curtains' | 'dry-eyes' | 'cpap';
+
+const POSITIONS: { id: Position; label: string }[] = [
+  { id: 'back', label: 'On my back' },
+  { id: 'side', label: 'On my side' },
+  { id: 'front', label: 'On my front' },
+  { id: 'varies', label: 'I change position in the night' },
+];
+
+const PROBLEMS: { id: Problem; label: string }[] = [
+  { id: 'light', label: 'Light still gets in, including at the nose' },
+  { id: 'pressure', label: 'The mask presses an eye or a temple' },
+  { id: 'strap', label: 'The strap feels too tight or leaves marks' },
+  { id: 'heat', label: 'The mask feels warm on my face' },
+  { id: 'lashes', label: 'I wear lash extensions' },
+  { id: 'shift', label: 'I sleep in daylight, or summer mornings are bright' },
+  { id: 'travel', label: 'I need a mask for travel' },
+  { id: 'slip', label: 'The mask slips off or rides up' },
+  { id: 'wash', label: 'I need to wash the mask without spoiling it' },
+  { id: 'curtains', label: 'I am deciding between a mask and blackout curtains' },
+  { id: 'dry-eyes', label: 'I have dry eyes or sore eyelids' },
+  { id: 'cpap', label: 'I use a CPAP mask' },
+];
+
+type GuideLink = { href: string; label: string; note: string };
+
+function guidesFor(position: Position | null, problem: Problem | null): { intro: string; caution?: string; links: GuideLink[] } | null {
+  if (!position || !problem) return null;
+
+  const links: GuideLink[] = [
+    { href: '/blog/best-sleep-mask-uk', label: 'How to choose a sleep mask in the UK', note: 'Room first, then the shape. Not a wear test.' },
+  ];
+
+  if (position === 'side' || position === 'varies') {
+    links.push({
+      href: '/blog/best-sleep-mask-for-side-sleepers',
+      label: 'Best sleep mask for side sleepers',
+      note: 'The eye that is on the pillow, the temple, and the nose seal.',
+    });
+    links.push({
+      href: '/blog/side-sleeper-sleep-masks-flat-vs-contoured',
+      label: 'Flat silk vs contoured 3D foam for side sleepers',
+      note: 'A shape comparison, not a ranking.',
+    });
+  }
+
+  if (position === 'back' || position === 'varies') {
+    links.push({
+      href: '/blog/sleep-masks-for-back-sleepers',
+      label: 'Sleep masks for back sleepers',
+      note: 'Eyelid pressure and light, without a pillow on one eye.',
+    });
+  }
+
+  if (position === 'front' || position === 'varies') {
+    links.push({
+      href: '/blog/sleep-masks-for-stomach-sleepers',
+      label: 'Sleep masks for stomach sleepers',
+      note: 'Bulk against the pillow when you lie face down.',
+    });
+  }
+
+  if (problem === 'light') {
+    links.push({
+      href: '/blog/sleep-mask-light-leaks-nose-bridge',
+      label: 'Light leaks at the nose bridge',
+      note: 'A one-minute seal check. Not a light-meter test.',
+    });
+    links.push({
+      href: '/blog/blackout-curtains-uk',
+      label: 'Blackout curtains and blinds',
+      note: 'The room comes before a mask.',
+    });
+    links.push({
+      href: '/blog/sleep-mask-vs-blackout-curtains',
+      label: 'Sleep mask vs blackout curtains',
+      note: 'Which job each one does.',
+    });
+  }
+
+  if (problem === 'pressure') {
+    links.push({
+      href: '/blog/best-sleep-mask-for-side-sleepers',
+      label: 'Side-sleeper mask checks',
+      note: 'If a cup or a flat panel is what hurts.',
+    });
+    links.push({
+      href: '/blog/sleep-masks-and-glasses',
+      label: 'Sleep masks if you wear glasses',
+      note: 'Nose and temple pressure after the glasses come off.',
+    });
+    links.push({
+      href: '/blog/sleep-mask-strap-pressure',
+      label: 'Sleep mask strap pressure',
+      note: 'Tightness, marks and comfort. Not a wear test.',
+    });
+  }
+
+  if (problem === 'strap') {
+    links.push({
+      href: '/blog/sleep-mask-strap-pressure',
+      label: 'Sleep mask strap pressure',
+      note: 'How tight is too tight, and what listings say about straps.',
+    });
+    links.push({
+      href: '/blog/sleep-mask-keeps-slipping-off',
+      label: 'Sleep mask keeps slipping off',
+      note: 'If the strap is too loose rather than too tight.',
+    });
+  }
+
+  if (problem === 'heat') {
+    links.push({
+      href: '/blog/silk-vs-contoured-foam-sleep-masks',
+      label: 'Silk vs contoured foam: breathability',
+      note: 'Fabric and cup depth, not a cooling treatment.',
+    });
+    links.push({
+      href: '/blog/hot-sleepers-temperature-solutions',
+      label: 'Hot sleepers',
+      note: 'The room and the duvet come first.',
+    });
+  }
+
+  if (problem === 'lashes') {
+    links.push({
+      href: '/blog/sleep-masks-for-lash-extensions',
+      label: 'Sleep masks and lash extensions',
+      note: 'Cup depth, not a lash test.',
+    });
+  }
+
+  if (problem === 'shift') {
+    links.push({
+      href: '/blog/blackout-sleep-masks-shift-workers-summer',
+      label: 'Blackout masks for shift workers and summer mornings',
+      note: 'True blackout checks after the curtains.',
+    });
+    links.push({
+      href: '/blog/shift-worker-daytime-sleep',
+      label: 'Daytime sleep for shift workers',
+      note: 'Room, noise and temperature as well as a mask.',
+    });
+  }
+
+  if (problem === 'travel') {
+    links.push({
+      href: '/blog/best-sleep-mask-for-travel',
+      label: 'Sleep masks for travel',
+      note: 'Packing and a seat that is not your bed.',
+    });
+  }
+
+  if (problem === 'slip') {
+    links.push({
+      href: '/blog/sleep-mask-keeps-slipping-off',
+      label: 'Sleep mask keeps slipping off',
+      note: 'Strap, hair, pillow and worn elastic.',
+    });
+  }
+
+  if (problem === 'curtains') {
+    links.push({
+      href: '/blog/sleep-mask-vs-blackout-curtains',
+      label: 'Sleep mask vs blackout curtains',
+      note: 'Room first, then a mask if light is still a problem.',
+    });
+    links.push({
+      href: '/blog/blackout-curtains-uk',
+      label: 'Blackout curtains and blinds',
+      note: 'How to darken a UK bedroom.',
+    });
+  }
+
+  if (problem === 'dry-eyes') {
+    links.push({
+      href: '/blog/sleep-masks-and-dry-eyes',
+      label: 'Sleep masks and dry eyes',
+      note: 'A mask is not a treatment for dry eyes or blepharitis.',
+    });
+    links.push({
+      href: '/blog/how-to-wash-a-sleep-mask',
+      label: 'How to wash a sleep mask',
+      note: 'A clean mask is not a substitute for eyelid care.',
+    });
+  }
+
+  if (problem === 'cpap') {
+    links.push({
+      href: '/blog/sleep-masks-with-cpap',
+      label: 'Sleep masks with CPAP',
+      note: 'Ask the clinic before you add an eye mask to a prescribed mask.',
+    });
+    links.push({
+      href: '/blog/mouth-tape-with-cpap',
+      label: 'Mouth tape with CPAP',
+      note: 'A separate caution: ask the clinic first.',
+    });
+  }
+
+  if (problem === 'wash') {
+    links.push({
+      href: '/blog/how-to-wash-a-sleep-mask',
+      label: 'How to wash a sleep mask',
+      note: 'Follow the care label. Not a laundry test.',
+    });
+    links.push({
+      href: '/blog/how-to-wash-silk-foam-sleep-masks',
+      label: 'Washing silk and foam masks without ruining the seal',
+      note: 'Hand wash, drying, and the nose piece.',
+    });
+  }
+
+  const seen = new Set<string>();
+  const unique = links.filter((link) => {
+    if (seen.has(link.href)) return false;
+    seen.add(link.href);
+    return true;
+  });
+
+  const caution =
+    problem === 'cpap'
+      ? 'A sleep mask is not a CPAP mask and is not a treatment for sleep apnoea. Ask the sleep clinic or CPAP provider before you add an eye mask to a prescribed setup.'
+      : problem === 'dry-eyes'
+        ? 'A sleep mask is not a treatment for dry eyes or blepharitis. Follow the NHS pages and ask a pharmacist, optician or GP if symptoms last.'
+        : undefined;
+
+  return {
+    intro:
+      'These links are guides already on this site. The selector does not name a winning mask, does not rank a product, and is not a wear test. Darken the room first.',
+    caution,
+    links: unique,
+  };
+}
+
+export function SleepMaskSelector() {
+  const positionName = useId();
+  const problemName = useId();
+  const [position, setPosition] = useState<Position | null>(null);
+  const [problem, setProblem] = useState<Problem | null>(null);
+  const result = useMemo(() => guidesFor(position, problem), [position, problem]);
+
+  return (
+    <div className="mt-8 space-y-10">
+      <fieldset>
+        <legend className="text-xl font-semibold tracking-tight">How do you usually sleep?</legend>
+        <p className="mt-2 text-sm text-muted-foreground" id={`${positionName}-hint`}>
+          Pick the position you use most. If you change sides, choose the last option.
+        </p>
+        <div className="mt-4 grid gap-2" role="radiogroup" aria-describedby={`${positionName}-hint`}>
+          {POSITIONS.map((item) => {
+            const inputId = `${positionName}-${item.id}`;
+            const isOn = position === item.id;
+            return (
+              <div key={item.id}>
+                <input
+                  type="radio"
+                  id={inputId}
+                  name={positionName}
+                  value={item.id}
+                  checked={isOn}
+                  onChange={() => setPosition(item.id)}
+                  className="peer sr-only"
+                />
+                <label
+                  htmlFor={inputId}
+                  className="flex min-h-11 cursor-pointer items-center rounded-xl border bg-card px-4 py-3 text-sm leading-snug peer-focus-visible:ring-2 peer-focus-visible:ring-ring peer-checked:border-primary peer-checked:bg-primary/5"
+                >
+                  {item.label}
+                </label>
+              </div>
+            );
+          })}
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend className="text-xl font-semibold tracking-tight">What is the main problem with the mask, or with light?</legend>
+        <p className="mt-2 text-sm text-muted-foreground" id={`${problemName}-hint`}>
+          Pick one. You can open more than one guide afterwards.
+        </p>
+        <div className="mt-4 grid gap-2" role="radiogroup" aria-describedby={`${problemName}-hint`}>
+          {PROBLEMS.map((item) => {
+            const inputId = `${problemName}-${item.id}`;
+            const isOn = problem === item.id;
+            return (
+              <div key={item.id}>
+                <input
+                  type="radio"
+                  id={inputId}
+                  name={problemName}
+                  value={item.id}
+                  checked={isOn}
+                  onChange={() => setProblem(item.id)}
+                  className="peer sr-only"
+                />
+                <label
+                  htmlFor={inputId}
+                  className="flex min-h-11 cursor-pointer items-center rounded-xl border bg-card px-4 py-3 text-sm leading-snug peer-focus-visible:ring-2 peer-focus-visible:ring-ring peer-checked:border-primary peer-checked:bg-primary/5"
+                >
+                  {item.label}
+                </label>
+              </div>
+            );
+          })}
+        </div>
+      </fieldset>
+
+      <div aria-live="polite">
+        {result ? (
+          <section>
+            <h2 className="text-2xl font-semibold tracking-tight">Guides that match those answers</h2>
+            <p className="mt-3 text-muted-foreground">{result.intro}</p>
+            {result.caution ? (
+              <p className="mt-3 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-950 dark:border-amber-900 dark:bg-amber-950/40 dark:text-amber-100">
+                {result.caution}
+              </p>
+            ) : null}
+            <ul className="mt-5 space-y-3">
+              {result.links.map((link) => (
+                <li key={link.href} className="rounded-xl border p-4">
+                  <Link href={link.href} className="font-medium text-primary underline underline-offset-2">
+                    {link.label}
+                  </Link>
+                  <p className="mt-1 text-sm text-muted-foreground">{link.note}</p>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : (
+          <p className="text-sm text-muted-foreground">Choose a sleeping position and a problem to see the matching guides.</p>
+        )}
+      </div>
+    </div>
+  );
+}
