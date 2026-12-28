@@ -54,7 +54,7 @@ const CHOICES: Choice[] = [
     label: 'The bedroom is too warm, cold, or hard to darken',
     intro: 'Temperature, light, and bedding sit together in the published UK bedroom advice. These guides cite those sources and dated shop listings. They are not a climate test.',
     links: [
-      { href: '/guides/bedroom-environment', label: 'Bedroom environment', note: 'Darker, quieter, cooler, in one place.' },
+      { href: '/categories', label: 'Bedroom environment', note: 'Darker, quieter, cooler, in one place.' },
       { href: '/blog/best-bedroom-temperature-uk', label: 'Bedroom temperature in the UK', note: 'The Sleep Charity’s 16–18°C guide.' },
       { href: '/blog/what-tog-duvet', label: 'What tog duvet do I need?', note: 'Match the tog to the room.' },
       { href: '/blog/weighted-blankets-uk', label: 'Weighted blankets', note: 'Safety notes first; not a treatment.' },
@@ -92,7 +92,7 @@ const CHOICES: Choice[] = [
     label: 'I am not sure — show me the main guides',
     intro: 'Start with the room and the published advice, then pick a product type. Search if you already have a name in mind. Nothing here is medical advice.',
     links: [
-      { href: '/guides/bedroom-environment', label: 'Bedroom environment', note: 'Light, sound, and temperature.' },
+      { href: '/categories', label: 'Bedroom environment', note: 'Light, sound, and temperature.' },
       { href: '/blog', label: 'All guides', note: 'The full list.' },
       { href: '/search', label: 'Search the site', note: 'Type a product, brand, or topic.' },
       { href: '/how-we-research', label: 'How we research', note: 'Products are not tested here.' },

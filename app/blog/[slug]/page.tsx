@@ -11,6 +11,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { EvaluationNote } from '@/components/EvaluationNote';
 import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
 import { hubForPost } from '@/lib/content-hubs';
+import { isMergedBlogSlug, isNoindexBlogSlug } from '@/lib/consolidation';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -23,13 +24,14 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const post = getPostBySlug(slug);
-  if (!post) return {};
+  if (!post || isMergedBlogSlug(slug)) return {};
   const description = post.seoDescription || post.excerpt;
   return pageMeta({
     title: post.seoTitle || post.title,
     description,
     path: `/blog/${post.slug}`,
     type: 'article',
+    ...(isNoindexBlogSlug(slug) ? { robots: { index: false, follow: true } } : {}),
   });
 }
 
@@ -37,7 +39,8 @@ export default async function BlogPost({ params }: Props) {
   const { slug } = await params;
   const post = getPostBySlug(slug);
 
-  if (!post) notFound();
+  // Merged guides are 301-redirected in next.config.ts; never serve them as a page.
+  if (!post || isMergedBlogSlug(slug)) notFound();
 
   const publishDate = new Date(post.date);
   publishDate.setHours(0, 0, 0, 0);

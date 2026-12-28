@@ -11,6 +11,7 @@ export const metadata: Metadata = pageMeta({
   title: 'Best Sleep Trackers UK 2027',
   description: 'Sleep gadgets listed on this site, plus UK guides to sleep headphones, sunrise alarms, and what tracker numbers can and cannot tell you.',
   path: '/categories/gadgets',
+  robots: { index: false, follow: true },
 });
 
 export default function GadgetsCategory() {
@@ -26,7 +27,7 @@ export default function GadgetsCategory() {
         <p className="mt-3 text-sm max-w-prose">
           Related guides: <Link href="/blog/sleep-headphones-uk" className="text-primary underline underline-offset-2">sleep headphones and sleep buds</Link>,{' '}
           <Link href="/blog/sunrise-alarm-clocks-uk" className="text-primary underline underline-offset-2">sunrise alarm clocks</Link>, and{' '}
-          <Link href="/blog/sleep-trackers-what-they-mean" className="text-primary underline underline-offset-2">what sleep-tracker numbers can mean</Link>. For the ring itself, see the <Link href="/reviews/oura-ring-gen3" className="text-primary underline underline-offset-2">Oura Ring Gen3 listing notes</Link>, including the sizing-kit check.
+          <Link href="/blog/sleep-trackers-what-they-mean" className="text-primary underline underline-offset-2">what sleep-tracker numbers can mean</Link>. For the ring itself, see the <Link href="/reviews/oura-ring-4" className="text-primary underline underline-offset-2">Oura Ring Gen3 listing notes</Link>, including the sizing-kit check.
         </p>
         <UsReaderNote />
         <EvaluationNote className="mt-3 max-w-prose" />
@@ -37,7 +38,7 @@ export default function GadgetsCategory() {
       </div>
 
       <p className="mt-8 text-sm">
-        <Link href="/categories/bedding" className="text-primary underline underline-offset-2">Eight Sleep Base, Blanket, and Pillow Cover</Link>
+        <Link href="/reviews/eight-sleep-pod-6" className="text-primary underline underline-offset-2">Eight Sleep Base, Blanket, and Pillow Cover</Link>
       </p>
     </div>
   );

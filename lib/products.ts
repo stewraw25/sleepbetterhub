@@ -1,3 +1,4 @@
+import { isMergedProductSlug } from './consolidation';
 export type Product = {
   id: string;
   slug: string;
@@ -1568,12 +1569,17 @@ export function getProductBySlug(slug: string): Product | undefined {
   return allProducts.find((p) => p.slug === slug);
 }
 
+/** Products whose own note page is still live (merged notes 301 to their buying guide). */
+export function getLiveProducts(): Product[] {
+  return allProducts.filter((p) => !isMergedProductSlug(p.slug));
+}
+
 export function getProductsByCategory(category: Product['category']): Product[] {
-  return allProducts.filter((p) => p.category === category);
+  return getLiveProducts().filter((p) => p.category === category);
 }
 
 export function getFeaturedProducts(): Product[] {
-  return allProducts.filter((p) => p.featured);
+  return getLiveProducts().filter((p) => p.featured);
 }
 
 export const bestForOptions = [
