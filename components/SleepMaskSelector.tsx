@@ -4,7 +4,7 @@ import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 
 type Position = 'back' | 'side' | 'front' | 'varies';
-type Problem = 'light' | 'pressure' | 'strap' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash' | 'curtains' | 'dry-eyes' | 'cpap' | 'child' | 'noise' | 'lenses' | 'hearing' | 'sunrise' | 'replace' | 'blocked-nose' | 'partner-light' | 'conjunctivitis' | 'cataract' | 'stye' | 'shared-room';
+type Problem = 'light' | 'pressure' | 'strap' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash' | 'curtains' | 'dry-eyes' | 'cpap' | 'child' | 'noise' | 'lenses' | 'glasses' | 'hearing' | 'sunrise' | 'replace' | 'blocked-nose' | 'partner-light' | 'conjunctivitis' | 'cataract' | 'stye' | 'migraine' | 'shared-room';
 
 const POSITIONS: { id: Position; label: string }[] = [
   { id: 'back', label: 'On my back' },
@@ -29,6 +29,7 @@ const PROBLEMS: { id: Problem; label: string }[] = [
   { id: 'child', label: 'I am asking about a child or a baby' },
   { id: 'noise', label: 'I also wear earplugs or sleep headphones' },
   { id: 'lenses', label: 'I wear contact lenses' },
+  { id: 'glasses', label: 'I wear glasses' },
   { id: 'hearing', label: 'I wear hearing aids' },
   { id: 'sunrise', label: 'I use a sunrise alarm or wake-up light' },
   { id: 'replace', label: 'The strap, seal or foam has worn out' },
@@ -37,7 +38,15 @@ const PROBLEMS: { id: Problem; label: string }[] = [
   { id: 'conjunctivitis', label: 'My eyes are red, sticky or gritty' },
   { id: 'cataract', label: 'I have had cataract surgery' },
   { id: 'stye', label: 'I have a stye or a painful eyelid lump' },
+  { id: 'migraine', label: 'Light bothers me during a migraine or headache' },
   { id: 'shared-room', label: 'I sleep in halls, a dormitory or a shared house' },
+];
+
+const PROBLEM_GROUPS: { title: string; ids: Problem[] }[] = [
+  { title: 'Light and the room', ids: ['light', 'curtains', 'shift', 'sunrise', 'partner-light', 'shared-room', 'travel'] },
+  { title: 'Fit and comfort', ids: ['pressure', 'strap', 'slip', 'heat', 'lashes', 'glasses'] },
+  { title: 'Care', ids: ['wash', 'replace'] },
+  { title: 'Eyes, ears and health cautions', ids: ['dry-eyes', 'conjunctivitis', 'stye', 'cataract', 'lenses', 'hearing', 'blocked-nose', 'cpap', 'child', 'noise', 'migraine'] },
 ];
 
 type GuideLink = { href: string; label: string; note: string };
@@ -154,7 +163,7 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
     links.push({
       href: '/blog/blackout-sleep-masks-shift-workers-summer',
       label: 'Blackout masks for shift workers and summer mornings',
-      note: 'True blackout checks after the curtains.',
+      note: 'Blackout checks after the curtains.',
     });
     links.push({
       href: '/blog/shift-worker-daytime-sleep',
@@ -366,6 +375,32 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
     });
   }
 
+  if (problem === 'glasses') {
+    links.push({
+      href: '/blog/sleep-masks-and-glasses',
+      label: 'Sleep masks if you wear glasses',
+      note: 'Nose and temple pressure after the glasses come off.',
+    });
+    links.push({
+      href: '/blog/sleep-mask-strap-pressure',
+      label: 'Sleep mask strap pressure',
+      note: 'A strap can sit where glasses arms sat.',
+    });
+  }
+
+  if (problem === 'migraine') {
+    links.push({
+      href: '/blog/sleep-masks-and-migraines',
+      label: 'Sleep masks and migraines',
+      note: 'A darker room first. A mask is not a migraine treatment.',
+    });
+    links.push({
+      href: '/blog/blackout-curtains-uk',
+      label: 'Blackout curtains and blinds',
+      note: 'Darken the room before adding a mask.',
+    });
+  }
+
   if (problem === 'shared-room') {
     links.push({
       href: '/blog/sleep-masks-for-shared-rooms-and-halls',
@@ -454,7 +489,8 @@ export function SleepMaskSelector() {
 
   useEffect(() => {
     if (!result || !resultRef.current) return;
-    resultRef.current.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    resultRef.current.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
   }, [result]);
 
   return (
@@ -496,30 +532,39 @@ export function SleepMaskSelector() {
         <p className="mt-2 text-sm text-muted-foreground" id={`${problemName}-hint`}>
           Pick one. You can open more than one guide afterwards.
         </p>
-        <div className="mt-4 grid gap-2" role="radiogroup" aria-describedby={`${problemName}-hint`}>
-          {PROBLEMS.map((item) => {
-            const inputId = `${problemName}-${item.id}`;
-            const isOn = problem === item.id;
-            return (
-              <div key={item.id}>
-                <input
-                  type="radio"
-                  id={inputId}
-                  name={problemName}
-                  value={item.id}
-                  checked={isOn}
-                  onChange={() => setProblem(item.id)}
-                  className="peer sr-only"
-                />
-                <label
-                  htmlFor={inputId}
-                  className="flex min-h-11 cursor-pointer items-center break-words rounded-xl border bg-card px-4 py-3 text-sm leading-snug peer-focus-visible:ring-2 peer-focus-visible:ring-ring peer-checked:border-primary peer-checked:bg-primary/5"
-                >
-                  {item.label}
-                </label>
+        <div className="mt-4 space-y-6" role="radiogroup" aria-describedby={`${problemName}-hint`}>
+          {PROBLEM_GROUPS.map((group) => (
+            <div key={group.title}>
+              <p className="text-sm font-semibold tracking-tight">{group.title}</p>
+              <div className="mt-2 grid gap-2">
+                {group.ids.map((id) => {
+                  const item = PROBLEMS.find((problemItem) => problemItem.id === id);
+                  if (!item) return null;
+                  const inputId = `${problemName}-${item.id}`;
+                  const isOn = problem === item.id;
+                  return (
+                    <div key={item.id}>
+                      <input
+                        type="radio"
+                        id={inputId}
+                        name={problemName}
+                        value={item.id}
+                        checked={isOn}
+                        onChange={() => setProblem(item.id)}
+                        className="peer sr-only"
+                      />
+                      <label
+                        htmlFor={inputId}
+                        className="flex min-h-11 cursor-pointer items-center break-words rounded-xl border bg-card px-4 py-3 text-sm leading-snug peer-focus-visible:ring-2 peer-focus-visible:ring-ring peer-checked:border-primary peer-checked:bg-primary/5"
+                      >
+                        {item.label}
+                      </label>
+                    </div>
+                  );
+                })}
               </div>
-            );
-          })}
+            </div>
+          ))}
         </div>
       </fieldset>
 

@@ -48,6 +48,10 @@ const faqs = [
     q: 'What if I sleep in halls, a dormitory or a shared house?',
     a: 'The selector points to the shared-rooms note. Darken the covering the room already has, keep your own mask, and treat noise as a separate job. A mask does not soundproof a wall.',
   },
+  {
+    q: 'What if I wear glasses, or light bothers me during a migraine?',
+    a: 'The selector points to matching notes. Take glasses off before a mask unless a guide says otherwise, and keep them within reach. A sleep mask is not a migraine treatment. Darken the room first.',
+  },
 ];
 
 export const metadata: Metadata = pageMeta({

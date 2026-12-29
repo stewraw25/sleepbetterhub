@@ -380,7 +380,7 @@ export default function Home() {
       <section className="section bg-primary text-primary-foreground">
         <div className="container text-center">
           <div className="max-w-xl mx-auto">
-            <div className="uppercase text-xs tracking-[3px] mb-3 text-primary-foreground/80">TWO-MINUTE QUIZ</div>
+            <div className="uppercase text-xs tracking-[3px] mb-3 text-primary-foreground">TWO-MINUTE QUIZ</div>
             <h2 className="text-3xl md:text-4xl font-semibold tracking-tighter mb-4">Not sure where to start?</h2>
             <p className="text-primary-foreground/90 text-lg mb-8">
               Answer a few questions about your sleep, breathing, and lifestyle. 
@@ -389,7 +389,7 @@ export default function Home() {
             <Link href="/quiz" prefetch={false} className={cn(buttonVariants({ size: 'lg', variant: 'secondary' }), 'px-10 h-12 text-base')}>
               Start the Free Sleep Quiz →
             </Link>
-            <p className="text-xs mt-4 text-primary-foreground/70">Takes about two minutes. No email required.</p>
+            <p className="text-xs mt-4 text-primary-foreground">Takes about two minutes. No email required.</p>
           </div>
         </div>
       </section>

@@ -4,6 +4,7 @@ import { SPONSORED_REL } from '@/lib/affiliates';
 import { ListingNotesTable } from '@/components/ListingNotesTable';
 import type { ListingTableId } from '@/lib/listing-tables';
 import { listingTables } from '@/lib/listing-tables';
+import { headingIdsInOrder, plainHeadingText } from '@/lib/article-nav';
 
 export function renderInline(text: string) {
   const tokens = text.split(/(\*\*[\s\S]+?\*\*|\[[^\]]+\]\([^)]+\))/g);
@@ -138,11 +139,27 @@ function MarkdownTable({ header, rows }: { header: string[]; rows: string[][] })
 
 export function BlogBody({ content }: { content: string }) {
   const blocks = content.trim().split(/\n\n+/);
+  const headingIds = headingIdsInOrder(content);
+  const headingIdsByBlock = blocks.map((block, blockIndex) => {
+    const previousHeadings = blocks
+      .slice(0, blockIndex)
+      .reduce((count, previous) => count + previous.split('\n').filter((line) => {
+        const trimmed = line.trim();
+        return trimmed.startsWith('## ') || trimmed.startsWith('### ');
+      }).length, 0);
+    const blockHeadings = block.split('\n').filter((line) => {
+      const trimmed = line.trim();
+      return trimmed.startsWith('## ') || trimmed.startsWith('### ');
+    }).length;
+    return headingIds.slice(previousHeadings, previousHeadings + blockHeadings);
+  });
 
   return (
     <div className="text-[15.5px] leading-relaxed text-foreground">
       {blocks.map((block, blockIndex) => {
         const lines = block.split('\n');
+        const blockHeadingIds = headingIdsByBlock[blockIndex] ?? [];
+        let blockHeadingIndex = 0;
         const nodes: ReactNode[] = [];
         let list: string[] = [];
         let listKind: ListKind | null = null;
@@ -183,8 +200,10 @@ export function BlogBody({ content }: { content: string }) {
 
           if (line.startsWith('### ')) {
             flushList();
+            const headingId = blockHeadingIds[blockHeadingIndex] ?? plainHeadingText(line.slice(4));
+            blockHeadingIndex += 1;
             nodes.push(
-              <h3 key={`h-${nodes.length}`} className="text-xl font-semibold tracking-tight mt-8 mb-2">
+              <h3 key={`h-${nodes.length}`} id={headingId} className="scroll-mt-24 text-xl font-semibold tracking-tight mt-8 mb-2">
                 {renderInline(line.slice(4))}
               </h3>
             );
@@ -192,8 +211,10 @@ export function BlogBody({ content }: { content: string }) {
           }
           if (line.startsWith('## ')) {
             flushList();
+            const headingId = blockHeadingIds[blockHeadingIndex] ?? plainHeadingText(line.slice(3));
+            blockHeadingIndex += 1;
             nodes.push(
-              <h2 key={`h-${nodes.length}`} className="text-2xl font-semibold tracking-tight mt-10 mb-3">
+              <h2 key={`h-${nodes.length}`} id={headingId} className="scroll-mt-24 text-2xl font-semibold tracking-tight mt-10 mb-3">
                 {renderInline(line.slice(3))}
               </h2>
             );

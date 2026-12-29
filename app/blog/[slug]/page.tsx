@@ -14,6 +14,9 @@ import { hubForPost } from '@/lib/content-hubs';
 import { isMergedBlogSlug, isNoindexBlogSlug } from '@/lib/consolidation';
 import { SleepMaskClusterNav } from '@/components/SleepMaskClusterNav';
 import { relatedSleepMaskSlugs } from '@/lib/sleep-mask-hub';
+import { articleHeadings, articleSources } from '@/lib/article-nav';
+import { ArticleToc } from '@/components/ArticleToc';
+import { ArticleSources } from '@/components/ArticleSources';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -107,7 +110,9 @@ export default async function BlogPost({ params }: Props) {
       </div>
       <EvaluationNote className="mb-6" />
       {post.slug === 'best-sleep-mask-uk' ? <SleepMaskClusterNav currentPath={`/blog/${post.slug}`} /> : null}
+      <ArticleToc headings={articleHeadings(post.content)} />
       <BlogBody content={post.content} />
+      <ArticleSources sources={articleSources(post.content)} />
 
       <p className="mt-10 text-sm text-muted-foreground">
         This guide sits in the{' '}
@@ -127,7 +132,7 @@ export default async function BlogPost({ params }: Props) {
 
       {post.faqs && post.faqs.length > 0 && (
         <section className="mt-12 border-t pt-8">
-          <h2 className="text-2xl font-semibold tracking-tight">Questions people ask</h2>
+          <h2 id="questions-people-ask" className="scroll-mt-24 text-2xl font-semibold tracking-tight">Questions people ask</h2>
           <div className="mt-4 space-y-5">
             {post.faqs.map((faq) => (
               <div key={faq.q}>

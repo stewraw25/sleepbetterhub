@@ -64,7 +64,7 @@ export default function RootLayout({
             Skip to content
           </a>
           <Navbar />
-          <main id="main-content" className="flex-1" tabIndex={-1}>
+          <main id="main-content" className="flex-1 scroll-mt-24" tabIndex={-1}>
             {children}
           </main>
           <Footer />
