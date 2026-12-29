@@ -17,7 +17,7 @@ If you are reading this in the United States, the same cautions apply. Shop butt
 
 ## What the NHS pages actually say
 
-[The NHS dry eyes page](https://www.nhs.uk/conditions/dry-eyes/), last reviewed on 6 January 2025, says many people get dry eyes, that it is not usually serious, and that there are things you can do to help. Symptoms can include itchy, sore, gritty, red, or blurry eyes, eyes that are sensitive to light, or eyes that are more watery than normal.
+[The NHS dry eyes page](https://www.nhs.uk/symptoms/dry-eyes/), last reviewed on 6 January 2025, says many people get dry eyes, that it is not usually serious, and that there are things you can do to help. Symptoms can include itchy, sore, gritty, red, or blurry eyes, eyes that are sensitive to light, or eyes that are more watery than normal.
 
 The same page lists possible reasons, including contact lenses, long screen use, dry or heated air, smoking, alcohol, some medicines, and conditions such as blepharitis, Sjögren’s syndrome or lupus. Self-care on that page includes cleaning the eyelids, screen breaks, a humidifier, and taking contact lenses out. A pharmacist may suggest drops, gels or ointments. An eye mask is not on that treatment list.
 
@@ -61,6 +61,7 @@ A shop button is not on those lists.
 - [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
 - [Sleep masks and migraines](/blog/sleep-masks-and-migraines) — a mask is not a migraine treatment either
 - [Sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses)
+- [Sleep masks and conjunctivitis](/blog/sleep-masks-and-conjunctivitis)
 
 This page is not medical advice.`,
     category: 'Guides',

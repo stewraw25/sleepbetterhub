@@ -211,7 +211,7 @@ Some practical steps that follow from that advice, and are not a treatment:
 
 - Keep water by the bed, in line with the NHS advice to drink lots of fluid.
 - Keep tissues and a bin within reach, so a blocked or runny nose does not mean getting up.
-- If you use a [sleep mask](/blog/best-sleep-mask-uk) or [earplugs](/blog/best-earplugs-uk), keep them clean. See [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask).
+- If you use a [sleep mask](/blog/best-sleep-mask-uk) or [earplugs](/blog/best-earplugs-uk), keep them clean. See [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask). If a blocked or sore nose makes the mask feel worse, see [sleep masks and a blocked nose](/blog/sleep-masks-and-a-blocked-nose).
 - The [bedroom temperature guide](/blog/best-bedroom-temperature-uk) explains what the NHS and other sources say about a comfortable room.
 
 Propping yourself up with extra pillows is a common habit when the nose is blocked. The NHS cold page does not give advice on sleeping position, so treat it as a comfort choice, and check that your neck is comfortable.
@@ -233,6 +233,7 @@ The NHS says to see a GP if you have a high temperature for more than 3 days, yo
     category: 'Guides',
     readTime: '5 min',
     date: '2026-12-23',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of someone with a cold.',

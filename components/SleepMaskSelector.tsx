@@ -4,7 +4,7 @@ import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 
 type Position = 'back' | 'side' | 'front' | 'varies';
-type Problem = 'light' | 'pressure' | 'strap' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash' | 'curtains' | 'dry-eyes' | 'cpap' | 'child' | 'noise' | 'lenses' | 'hearing' | 'sunrise' | 'replace' | 'blocked-nose' | 'partner-light';
+type Problem = 'light' | 'pressure' | 'strap' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash' | 'curtains' | 'dry-eyes' | 'cpap' | 'child' | 'noise' | 'lenses' | 'hearing' | 'sunrise' | 'replace' | 'blocked-nose' | 'partner-light' | 'conjunctivitis';
 
 const POSITIONS: { id: Position; label: string }[] = [
   { id: 'back', label: 'On my back' },
@@ -34,6 +34,7 @@ const PROBLEMS: { id: Problem; label: string }[] = [
   { id: 'replace', label: 'The strap, seal or foam has worn out' },
   { id: 'blocked-nose', label: 'I have a blocked nose, hay fever or a cold' },
   { id: 'partner-light', label: 'A partner still has a lamp, TV or phone on' },
+  { id: 'conjunctivitis', label: 'My eyes are red, sticky or gritty' },
 ];
 
 type GuideLink = { href: string; label: string; note: string };
@@ -315,6 +316,24 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
       href: '/blog/sleep-mask-vs-blackout-curtains',
       label: 'Sleep mask vs blackout curtains',
       note: 'Room first, then a mask.',
+    });
+  }
+
+  if (problem === 'conjunctivitis') {
+    links.push({
+      href: '/blog/sleep-masks-and-conjunctivitis',
+      label: 'Sleep masks and conjunctivitis',
+      note: 'A mask is not a conjunctivitis treatment.',
+    });
+    links.push({
+      href: '/blog/sleep-masks-and-dry-eyes',
+      label: 'Sleep masks and dry eyes',
+      note: 'A mask is not a treatment for dry eyes or blepharitis.',
+    });
+    links.push({
+      href: '/blog/how-to-wash-a-sleep-mask',
+      label: 'How to wash a sleep mask',
+      note: 'Wash the mask if it has been against sticky eyes.',
     });
   }
 

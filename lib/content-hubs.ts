@@ -66,6 +66,7 @@ const postHubs: Record<string, HubId> = {
   'when-to-replace-a-sleep-mask': 'sleep-masks',
   'sleep-masks-and-a-blocked-nose': 'sleep-masks',
   'sleep-mask-and-a-partners-light': 'sleep-masks',
+  'sleep-masks-and-conjunctivitis': 'sleep-masks',
   'best-earplugs-uk': 'earplugs',
   'best-earplugs-for-side-sleepers': 'earplugs',
   'sleep-supplements-stack-2026': 'supplements',

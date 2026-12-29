@@ -36,6 +36,10 @@ const faqs = [
     q: 'What if the mask is worn out, I have a blocked nose, or a partner still has a light on?',
     a: 'The selector points to matching notes. Replace a mask when the strap or seal has gone. A mask is not a hay-fever or cold treatment. Darken lamps and screens first; a mask is the extra step for leftover light.',
   },
+  {
+    q: 'What if my eyes are red, sticky or gritty?',
+    a: 'The selector points to the conjunctivitis caution. A sleep mask is not a conjunctivitis treatment. Follow the NHS page: do not rub the eyes, do not share pillows, and do not wear contact lenses until the eyes are better.',
+  },
 ];
 
 export const metadata: Metadata = pageMeta({

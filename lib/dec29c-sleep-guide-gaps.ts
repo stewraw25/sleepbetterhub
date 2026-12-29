@@ -19,7 +19,7 @@ If you are reading this in the United States, the same practical checks apply. S
 
 [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) lists an eye mask if light is still a problem after the curtains are closed. [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) names an eye mask as the extra step after lined curtains and a blackout blind. Neither page sets a month or a year for throwing a mask away.
 
-The useful test is whether the mask still blocks leftover light without a tight strap. If it does not, replace it. Washing notes are on [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask).
+The useful check is whether the mask still blocks leftover light without a tight strap. If it does not, replace it. Washing notes are on [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask).
 
 ## Signs the mask is finished
 
@@ -109,12 +109,12 @@ A sleep mask is not on those treatment lists. The “mask” on the hay-fever pa
 ## What to check if you still want a sleep mask
 
 1. Treat the blocked nose as the NHS and a pharmacist describe. A mask will not unblock it.
-2. If itchy eyes are the hay-fever problem, follow that NHS page. A sleep mask is not eye-drop advice. Dry-eye cautions are on [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes).
+2. If itchy eyes are the hay-fever problem, follow that NHS page. A sleep mask is not eye-drop advice. Dry-eye cautions are on [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes). If the eyes are red, sticky or gritty, see [sleep masks and conjunctivitis](/blog/sleep-masks-and-conjunctivitis).
 3. If the nose is swollen, a mask that sits on the bridge can feel tighter. Loosen the strap. See [sleep mask light leaks](/blog/sleep-mask-light-leaks-nose-bridge) and [sleep mask strap pressure](/blog/sleep-mask-strap-pressure).
 4. Wash the mask as the pack says if it has been against a runny nose or watery eyes. Let it dry fully.
 5. Make sure you can take the mask off yourself if you need to blow your nose or sit up.
 
-If you cannot breathe comfortably through your nose, that is a reason to deal with the nose first. Mouth tape is a separate caution and is not for a blocked nose: [is mouth tape safe](/blog/is-mouth-tape-safe).
+If you cannot breathe comfortably through your nose, that is a reason to deal with the nose first. Mouth tape is a separate caution and is not for a blocked nose: [is mouth tape safe](/blog/is-mouth-tape-safe). The wider cold-night notes are on [how to sleep with a cold](/blog/how-to-sleep-with-a-cold).
 
 ## Related guides
 

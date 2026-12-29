@@ -213,7 +213,7 @@ The choosing pages are [how to choose earplugs](/blog/best-earplugs-uk) and [ear
 
 ## What an NHS trust leaflet says about cleaning plugs
 
-[Royal Berkshire NHS Foundation Trust](https://www.royalberkshire.nhs.uk/leaflets/wearing-and-cleaning-your-new-ear-protection) publishes a leaflet, dated October 2025, for people using the custom ear protection that trust supplies, including sleep plugs. It says:
+[Royal Berkshire NHS Foundation Trust](https://www.royalberkshire.nhs.uk/media/jpmfksqn/wearing-and-cleaning-ear-protection_pa-16_oct25.pdf) publishes a leaflet, dated October 2025, for people using the custom ear protection that trust supplies, including sleep plugs. It says:
 
 - Wipe the ear protection with a soft damp cloth after each use.
 - Check regularly for wax and use a soft brush or the supplied cleaning tool to remove debris.

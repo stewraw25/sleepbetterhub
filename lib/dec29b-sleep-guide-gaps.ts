@@ -19,11 +19,11 @@ If you are reading this in the United States, follow your own eye-care advice. T
 
 These pages are about contact lenses and sleep. They do not name a sleep mask.
 
-[NHS Wales and the College of Optometrists](https://www.nhs.wales/sa/eye-care-wales/wgos/eye-health-professional/practice-resources/patient-facing-leaflets-under-review-not-for-forward-sharing/contact-lenses/) say some contact lenses have been designed to wear overnight, but research has shown that sleeping in contact lenses increases the risk of infection. Their advice is to remove lenses before you go to bed. If an optometrist has said you can sleep in your lenses, they say you must know what complications may develop, how to look out for them, and that you must be able to take the lenses out in an emergency.
+[Gloucestershire Hospitals NHS Foundation Trust](https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/handling-and-care-soft-contact-lenses-ghpi0589/) says overnight wear of soft lenses significantly increases the risk of infections, so you should not sleep in your lenses unless instructed otherwise by your optometrist. The same page says you should not wear the lenses if your eyes are red, painful, or vision has become blurred.
 
 [Moorfields Eye Hospital](https://www.moorfields.nhs.uk/for-patients/visual-aids/contact-lenses/care-of-your-soft-contact-lenses/) says not to sleep with soft contact lenses in, unless you have been advised to by your contact lens practitioner. The same page says not to rinse lenses or the case with tap water, because that can increase the risk of eye infections.
 
-[The NHS dry-eyes page](https://www.nhs.uk/conditions/dry-eyes/), last reviewed on 6 January 2025, lists wearing contact lenses among reasons you may be more likely to get dry eyes. If you wear contact lenses, it says to take them out and wear glasses to rest your eyes. It says to ask for an urgent GP appointment or get help from NHS 111 if you have a red eye and wear contact lenses, because you could have an eye infection.
+[The NHS dry-eyes page](https://www.nhs.uk/symptoms/dry-eyes/), last reviewed on 6 January 2025, lists wearing contact lenses among reasons you may be more likely to get dry eyes. If you wear contact lenses, it says to take them out and wear glasses to rest your eyes. It says to ask for an urgent GP appointment or get help from NHS 111 if you have a red eye and wear contact lenses, because you could have an eye infection.
 
 A sleep mask is not on those lists. Putting a mask over lenses you were told to take out does not change the lens advice.
 
@@ -35,7 +35,7 @@ A sleep mask is not on those lists. Putting a mask over lenses you were told to 
 4. Then put the mask on, if light is still a problem after the curtains are closed.
 5. Make sure you can take the mask off yourself.
 
-If you have dry eyes, a mask is not the treatment: [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes). If you wear glasses in the day, take them off before sleep as well.
+If you have dry eyes, a mask is not the treatment: [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes). If your eyes are red, sticky or gritty, see [sleep masks and conjunctivitis](/blog/sleep-masks-and-conjunctivitis). If you wear glasses in the day, take them off before sleep as well.
 
 ## If you fell asleep in your lenses
 
@@ -47,6 +47,7 @@ Do not use a sleep mask to “rest” an eye that is already red or painful.
 
 - [Sleep masks and glasses](/blog/sleep-masks-and-glasses)
 - [Sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes)
+- [Sleep masks and conjunctivitis](/blog/sleep-masks-and-conjunctivitis)
 - [Sleep mask selector](/sleep-mask-selector)
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)
 
@@ -64,7 +65,7 @@ This page is not medical or optical advice.`,
     faqs: [
       {
         q: 'Can I wear a sleep mask over contact lenses?',
-        a: 'Take the lenses out first, unless your contact lens practitioner has said you may sleep in them. NHS Wales advises removing lenses before bed. Moorfields says not to sleep with soft lenses in unless you have been advised to. A mask does not change that.',
+        a: 'Take the lenses out first, unless your contact lens practitioner has said you may sleep in them. Gloucestershire Hospitals NHS Foundation Trust says not to sleep in soft lenses unless your optometrist has instructed otherwise. Moorfields says not to sleep with soft lenses in unless you have been advised to. A mask does not change that.',
       },
       {
         q: 'Does a sleep mask make it safer to sleep in contact lenses?',

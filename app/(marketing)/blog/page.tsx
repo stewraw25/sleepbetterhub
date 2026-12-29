@@ -54,6 +54,11 @@ const startRows: StartRow[] = [
     extra: { label: 'Sleep mask and a partner’s light', href: '/blog/sleep-mask-and-a-partners-light' },
   },
   {
+    problem: 'Red, sticky or gritty eyes',
+    start: { label: 'Sleep masks and conjunctivitis', href: '/blog/sleep-masks-and-conjunctivitis' },
+    also: { label: 'Sleep masks and dry eyes', href: '/blog/sleep-masks-and-dry-eyes' },
+  },
+  {
     problem: 'Waking with a dry mouth or breathing through your mouth',
     start: { label: 'Mouth breathing at night: what to check first', href: '/blog/how-to-stop-mouth-breathing-at-night' },
     also: { label: 'Is mouth tape safe?', href: '/blog/is-mouth-tape-safe' },

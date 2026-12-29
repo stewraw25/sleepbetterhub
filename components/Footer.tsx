@@ -56,6 +56,7 @@ export function Footer() {
             <li><Link href="/blog/when-to-replace-a-sleep-mask" className="inline-flex min-h-11 items-center hover:text-foreground">When to Replace a Sleep Mask</Link></li>
             <li><Link href="/blog/sleep-masks-and-a-blocked-nose" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Masks and a Blocked Nose</Link></li>
             <li><Link href="/blog/sleep-mask-and-a-partners-light" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Mask and a Partner’s Light</Link></li>
+            <li><Link href="/blog/sleep-masks-and-conjunctivitis" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Masks and Conjunctivitis</Link></li>
             <li><Link href="/blog/best-earplugs-for-side-sleepers" className="inline-flex min-h-11 items-center hover:text-foreground">Earplugs for Side Sleepers</Link></li>
             <li><Link href="/blog/blackout-curtains-uk" className="inline-flex min-h-11 items-center hover:text-foreground">Blackout Curtains and Blinds</Link></li>
             <li><Link href="/blog/is-mouth-tape-safe" className="inline-flex min-h-11 items-center hover:text-foreground">Is Mouth Tape Safe?</Link></li>

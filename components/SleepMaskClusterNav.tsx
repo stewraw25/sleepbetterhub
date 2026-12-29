@@ -30,6 +30,7 @@ const LINKS = [
   { href: '/blog/when-to-replace-a-sleep-mask', label: 'When to replace a mask' },
   { href: '/blog/sleep-masks-and-a-blocked-nose', label: 'Blocked nose' },
   { href: '/blog/sleep-mask-and-a-partners-light', label: 'A partner’s light' },
+  { href: '/blog/sleep-masks-and-conjunctivitis', label: 'Conjunctivitis' },
 ];
 
 export function SleepMaskClusterNav({ currentPath }: { currentPath: string }) {

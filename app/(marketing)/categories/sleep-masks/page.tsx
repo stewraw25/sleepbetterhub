@@ -85,6 +85,7 @@ export default function SleepMasksCategory() {
           If the strap or seal has gone, see <Link href="/blog/when-to-replace-a-sleep-mask" className="text-primary underline underline-offset-2">when to replace a sleep mask</Link>.
           If you have a blocked nose, see <Link href="/blog/sleep-masks-and-a-blocked-nose" className="text-primary underline underline-offset-2">sleep masks and a blocked nose</Link>.
           If a partner’s lamp or screen is still on, see <Link href="/blog/sleep-mask-and-a-partners-light" className="text-primary underline underline-offset-2">sleep mask and a partner’s light</Link>.
+          If your eyes are red, sticky or gritty, see <Link href="/blog/sleep-masks-and-conjunctivitis" className="text-primary underline underline-offset-2">sleep masks and conjunctivitis</Link>.
         </p>
       </section>
 
@@ -161,6 +162,13 @@ export default function SleepMasksCategory() {
               <Link href="/blog/sleep-mask-and-a-partners-light" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">Sleep mask and a partner’s light</Link>
             </p>
             <p className="mt-1 text-sm text-muted-foreground">Darken lamps and screens first. A mask is the extra step for leftover light.</p>
+          </li>
+          <li className="rounded-xl border bg-card p-4">
+            <p className="font-medium">Red, sticky or gritty eyes</p>
+            <p className="mt-2 text-sm">
+              <Link href="/blog/sleep-masks-and-conjunctivitis" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">Sleep masks and conjunctivitis</Link>
+            </p>
+            <p className="mt-1 text-sm text-muted-foreground">A sleep mask is not a conjunctivitis treatment. Follow the NHS page for the eyes themselves.</p>
           </li>
         </ul>
         <div className="hidden overflow-x-auto rounded-xl border md:block">
@@ -239,6 +247,13 @@ export default function SleepMasksCategory() {
                   <Link href="/blog/sleep-mask-and-a-partners-light" className="text-primary underline underline-offset-2">Sleep mask and a partner’s light</Link>
                 </td>
                 <td className="py-3 px-4 text-muted-foreground">Darken lamps and screens first. A mask is the extra step for leftover light.</td>
+              </tr>
+              <tr>
+                <td className="py-3 px-4 font-medium">Red, sticky or gritty eyes</td>
+                <td className="py-3 px-4 text-muted-foreground">
+                  <Link href="/blog/sleep-masks-and-conjunctivitis" className="text-primary underline underline-offset-2">Sleep masks and conjunctivitis</Link>
+                </td>
+                <td className="py-3 px-4 text-muted-foreground">A sleep mask is not a conjunctivitis treatment. Follow the NHS page for the eyes themselves.</td>
               </tr>
             </tbody>
           </table>
