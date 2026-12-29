@@ -88,6 +88,7 @@ export default function SleepMasksCategory() {
           If your eyes are red, sticky or gritty, see <Link href="/blog/sleep-masks-and-conjunctivitis" className="text-primary underline underline-offset-2">sleep masks and conjunctivitis</Link>.
           If you have had cataract surgery, see <Link href="/blog/sleep-masks-after-cataract-surgery" className="text-primary underline underline-offset-2">sleep masks after cataract surgery</Link>.
           If you have a stye, see <Link href="/blog/sleep-masks-and-a-stye" className="text-primary underline underline-offset-2">sleep masks and a stye</Link>.
+          If you sleep in halls or a shared house, see <Link href="/blog/sleep-masks-for-shared-rooms-and-halls" className="text-primary underline underline-offset-2">sleep masks for shared rooms and halls</Link>.
         </p>
       </section>
 

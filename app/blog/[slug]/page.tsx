@@ -13,6 +13,7 @@ import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
 import { hubForPost } from '@/lib/content-hubs';
 import { isMergedBlogSlug, isNoindexBlogSlug } from '@/lib/consolidation';
 import { SleepMaskClusterNav } from '@/components/SleepMaskClusterNav';
+import { relatedSleepMaskSlugs } from '@/lib/sleep-mask-hub';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -53,13 +54,18 @@ export default async function BlogPost({ params }: Props) {
 
   const hub = hubForPost(post.slug);
   const others = getPublishedPosts().filter((candidate) => candidate.slug !== post.slug);
+  const preferred = relatedSleepMaskSlugs(post.slug)
+    .map((relatedSlug) => others.find((candidate) => candidate.slug === relatedSlug))
+    .filter((candidate): candidate is NonNullable<typeof candidate> => Boolean(candidate));
   const sameHub = others.filter((candidate) => hubForPost(candidate.slug).id === hub.id);
   const tagged = others.filter((candidate) =>
     !sameHub.includes(candidate) && (
       candidate.category === post.category || candidate.tags.some((tag) => post.tags.includes(tag))
     ),
   );
-  const related = [...sameHub, ...tagged].slice(0, 3);
+  const related = [...preferred, ...sameHub, ...tagged]
+    .filter((candidate, index, list) => list.findIndex((item) => item.slug === candidate.slug) === index)
+    .slice(0, 3);
 
   return (
     <article className="container max-w-3xl py-10">
@@ -100,6 +106,7 @@ export default async function BlogPost({ params }: Props) {
         </AffiliateDisclosure>
       </div>
       <EvaluationNote className="mb-6" />
+      {post.slug === 'best-sleep-mask-uk' ? <SleepMaskClusterNav currentPath={`/blog/${post.slug}`} /> : null}
       <BlogBody content={post.content} />
 
       <p className="mt-10 text-sm text-muted-foreground">
@@ -132,7 +139,9 @@ export default async function BlogPost({ params }: Props) {
         </section>
       )}
 
-      {hub.id === 'sleep-masks' ? <SleepMaskClusterNav currentPath={`/blog/${post.slug}`} /> : null}
+      {hub.id === 'sleep-masks' && post.slug !== 'best-sleep-mask-uk' ? (
+        <SleepMaskClusterNav currentPath={`/blog/${post.slug}`} />
+      ) : null}
 
       {related.length > 0 && (
         <section className="mt-12 border-t pt-8">
@@ -140,7 +149,7 @@ export default async function BlogPost({ params }: Props) {
           <ul className="mt-4 space-y-3">
             {related.map((item) => (
               <li key={item.slug}>
-                <Link href={`/blog/${item.slug}`} className="font-medium text-primary underline underline-offset-2">
+                <Link href={`/blog/${item.slug}`} className="inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-2">
                   {item.title}
                 </Link>
               </li>

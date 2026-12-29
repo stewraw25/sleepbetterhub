@@ -9,6 +9,8 @@ export const dec29cSleepGuideGaps: BlogPost[] = [
       'There is no NHS replace-by date for a sleep mask. Replace it when the strap, nose seal or foam no longer does the job, or when washing no longer leaves it clean. Not a wear test.',
     content: `A sleep mask is a fabric or foam eye cover. It wears out. This page is about when washing and adjusting are no longer enough. It is not a wear test, and this site has not timed how long any mask lasts.
 
+This page is about a worn strap, seal or foam. It is not the wash guide, and it is not a hygiene claim about how many nights a clean mask can be worn.
+
 The picture at the top is a dim bedroom. It is not a photograph of a worn sleep mask.
 
 **Affiliate disclosure.** This page has no shop buttons. A replacement date is not printed on the NHS sleep pages linked below.
@@ -43,21 +45,25 @@ A stretched strap is also a comfort problem: [sleep mask strap pressure](/blog/s
 
 If you also wear reusable earplugs, those have their own pack job: [how to clean sleep earplugs](/blog/how-to-clean-sleep-earplugs).
 
+Keep a spare only if you already know the shape that suits you. Do not keep wearing a mask that smells after a full wash and dry, even if the strap still holds.
+
 ## Related guides
 
 - [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
 - [Washing silk and foam masks](/blog/how-to-wash-silk-foam-sleep-masks)
 - [Sleep mask strap pressure](/blog/sleep-mask-strap-pressure)
+- [Sleep mask light leaks at the nose](/blog/sleep-mask-light-leaks-nose-bridge)
 - [Sleep mask selector](/sleep-mask-selector)
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)
 
 This page is not medical advice.`,
     category: 'Guides',
-    readTime: '5 min',
     date: '2026-12-29',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a worn sleep mask.',
+    readTime: '6 min',
     seoTitle: 'When to Replace a Sleep Mask',
     seoDescription:
       'Replace a sleep mask when the strap, nose seal or foam no longer works, or washing no longer leaves it clean. There is no NHS replace-by date. Not a wear test.',
@@ -128,6 +134,7 @@ This page is not medical advice.`,
     category: 'Guides',
     readTime: '6 min',
     date: '2026-12-29',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a blocked nose or a sleep mask.',
@@ -175,7 +182,7 @@ If you are reading this in the United States, the same light order applies. Shop
 
 Neither page says a mask replaces turning the lamp down. The order is the room first, then a mask if light is still left.
 
-If the other problem is snoring, that is noise, not light: [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores).
+If the other problem is snoring, that is noise, not light: [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores). If you share halls, a dormitory or a house with people who are not your partner, that is a different room problem: [sleep masks for shared rooms and halls](/blog/sleep-masks-for-shared-rooms-and-halls).
 
 ## What to do in a shared room
 
@@ -194,12 +201,14 @@ A mask on one person does not darken the room for the other person. If both of y
 - [Blackout curtains and blinds](/blog/blackout-curtains-uk)
 - [Sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores)
 - [Sleep and screens](/blog/sleep-and-screens)
+- [Sleep masks for shared rooms and halls](/blog/sleep-masks-for-shared-rooms-and-halls)
 - [Sleep mask selector](/sleep-mask-selector)
 
 This page is not medical advice.`,
     category: 'Guides',
     readTime: '6 min',
     date: '2026-12-29',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a lamp, a TV, or a sleep mask.',

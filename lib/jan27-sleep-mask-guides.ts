@@ -125,14 +125,14 @@ This is not medical advice. If sleep problems last, speak to a GP.`,
     slug: 'blackout-sleep-masks-shift-workers-summer',
     title: 'Best Blackout Sleep Masks for Shift Workers & Bright Summer Mornings',
     excerpt:
-      'Shift workers and light sleepers in summer need a mask that blocks daylight completely. How to check for true blackout, and what The Sleep Charity says about daytime sleep. Not a wear test.',
-    content: `If you work night shifts or wake too early on bright summer mornings, you need a mask that actually blocks daylight, not one that just dims it. This guide is about choosing a blackout sleep mask. It is not a wear test.
+      'Shift workers and light sleepers in summer may still have leftover daylight after the curtains. How to check a blackout claim, and what The Sleep Charity says about daytime sleep. Not a wear test.',
+    content: `If you work night shifts or wake too early on bright summer mornings, leftover daylight is the problem. Darken the window first. A mask is the extra step only if light still reaches your eyes, and only if it actually blocks that leftover light rather than dimming it. This guide is about those checks. It is not a wear test.
 
 The picture at the top is a dim bedroom. It is not a photograph of a sleep mask.
 
 **Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). This page has no shop buttons of its own.
 
-## Why shift workers and summer sleepers need true blackout
+## Why leftover daylight still matters for shift workers and summer sleepers
 
 [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) names shift workers who are trying to sleep in daylight as a reason for an eye mask. It says light can be detected through the eyelids, so the room needs to be dark to stay asleep. It also says well-lined curtains and a blackout blind come first, and an eye mask is the extra step.
 
@@ -153,7 +153,7 @@ A "blackout" claim on a listing is the seller's word. This site has not tested t
 
 If you sleep on your side, the mask is pressed against the pillow on one side. A cup that blocks light when you are on your back can let light in when you turn. A flat mask can seal better against the pillow, but it also presses the eyelid. The [side-sleeper comparison](/blog/side-sleeper-sleep-masks-flat-vs-contoured) covers that trade-off.
 
-For shift workers who sleep on their side, test the mask on your usual side in a bright room before the return window closes.
+For shift workers who sleep on their side, check the mask on your usual side in a bright room before the return window closes.
 
 ## Blackout for summer mornings
 
@@ -197,10 +197,11 @@ The mask is a layer, not the whole plan. Start with the window.`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask or a shift worker.',
-    seoTitle: 'Best Blackout Sleep Masks for Shift Workers & Summer Mornings',
+    seoTitle: 'Blackout Masks: Shift Work and Summer',
     seoDescription:
       'Blackout sleep masks for shift workers and bright summer mornings: how to check for true blackout, nose seal and edge fit. Not a wear test.',
     tags: ['sleep mask', 'blackout', 'shift work', 'summer', 'daytime sleep', 'light block'],

@@ -44,6 +44,10 @@ const faqs = [
     q: 'What if I have had cataract surgery, or I have a stye?',
     a: 'The selector points to matching notes. A sleep mask is not the plastic eye shield used after cataract surgery. A mask is not a stye treatment and is not the warm flannel compress on the NHS page.',
   },
+  {
+    q: 'What if I sleep in halls, a dormitory or a shared house?',
+    a: 'The selector points to the shared-rooms note. Darken the covering the room already has, keep your own mask, and treat noise as a separate job. A mask does not soundproof a wall.',
+  },
 ];
 
 export const metadata: Metadata = pageMeta({

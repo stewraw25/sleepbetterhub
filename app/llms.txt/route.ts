@@ -49,7 +49,7 @@ export function GET() {
   lines.push(`- [Bedroom temperature in the UK](${site}/blog/best-bedroom-temperature-uk): The Sleep Charity’s 16–18°C guide, and when a child’s room is different`);
   lines.push(`- [Daytime sleep for shift workers](${site}/blog/shift-worker-daytime-sleep): darken the room first, then a mask, noise and temperature`);
   lines.push(`- [Sleep mask selector](${site}/sleep-mask-selector): two questions, then links to existing sleep-mask guides; it does not rank a product`);
-  lines.push(`- [How to choose a sleep mask in the UK](${site}/blog/best-sleep-mask-uk): room first, then shape; listing notes, not a wear test`);
+  lines.push(`- [How to choose a sleep mask in the UK](${site}/blog/best-sleep-mask-uk): room first, then shape; grouped hub for fit, rooms, care and cautions; listing notes, not a wear test`);
   lines.push(`- [Sleep mask vs blackout curtains](${site}/blog/sleep-mask-vs-blackout-curtains): curtains darken the room first; a mask is the extra step`);
   lines.push(`- [Sleeping face mask vs sleep mask](${site}/blog/sleeping-face-mask-vs-skincare): a skincare mask is not an eye cover`);
   lines.push(`- [Sleep masks and dry eyes](${site}/blog/sleep-masks-and-dry-eyes): a mask is not a treatment for dry eyes or blepharitis`);
@@ -66,6 +66,7 @@ export function GET() {
   lines.push(`- [Sleep masks and conjunctivitis](${site}/blog/sleep-masks-and-conjunctivitis): a mask is not a conjunctivitis treatment`);
   lines.push(`- [Sleep masks after cataract surgery](${site}/blog/sleep-masks-after-cataract-surgery): a sleep mask is not the plastic eye shield`);
   lines.push(`- [Sleep masks and a stye](${site}/blog/sleep-masks-and-a-stye): a mask is not a stye treatment or a warm compress`);
+  lines.push(`- [Sleep masks for shared rooms and halls](${site}/blog/sleep-masks-for-shared-rooms-and-halls): leftover light in halls or a shared house; keep your own mask`);
   lines.push(`- [Contact and corrections](${site}/contact): Jobber request form for corrections and enquiries`);
   lines.push(`- [Sleeping next to someone who snores](${site}/blog/sleeping-with-a-partner-who-snores): earplugs and sound for the listener; see a GP for warning signs`);
   lines.push('');

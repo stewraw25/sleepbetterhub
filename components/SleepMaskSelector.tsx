@@ -4,7 +4,7 @@ import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 
 type Position = 'back' | 'side' | 'front' | 'varies';
-type Problem = 'light' | 'pressure' | 'strap' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash' | 'curtains' | 'dry-eyes' | 'cpap' | 'child' | 'noise' | 'lenses' | 'hearing' | 'sunrise' | 'replace' | 'blocked-nose' | 'partner-light' | 'conjunctivitis' | 'cataract' | 'stye';
+type Problem = 'light' | 'pressure' | 'strap' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash' | 'curtains' | 'dry-eyes' | 'cpap' | 'child' | 'noise' | 'lenses' | 'hearing' | 'sunrise' | 'replace' | 'blocked-nose' | 'partner-light' | 'conjunctivitis' | 'cataract' | 'stye' | 'shared-room';
 
 const POSITIONS: { id: Position; label: string }[] = [
   { id: 'back', label: 'On my back' },
@@ -37,6 +37,7 @@ const PROBLEMS: { id: Problem; label: string }[] = [
   { id: 'conjunctivitis', label: 'My eyes are red, sticky or gritty' },
   { id: 'cataract', label: 'I have had cataract surgery' },
   { id: 'stye', label: 'I have a stye or a painful eyelid lump' },
+  { id: 'shared-room', label: 'I sleep in halls, a dormitory or a shared house' },
 ];
 
 type GuideLink = { href: string; label: string; note: string };
@@ -365,6 +366,24 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
     });
   }
 
+  if (problem === 'shared-room') {
+    links.push({
+      href: '/blog/sleep-masks-for-shared-rooms-and-halls',
+      label: 'Sleep masks for shared rooms and halls',
+      note: 'Leftover light in halls or a shared house. Not a wear test.',
+    });
+    links.push({
+      href: '/blog/sleep-mask-with-earplugs-or-headphones',
+      label: 'Sleep mask with earplugs or headphones',
+      note: 'Noise is a separate job from leftover light.',
+    });
+    links.push({
+      href: '/blog/sleep-mask-vs-blackout-curtains',
+      label: 'Sleep mask vs blackout curtains',
+      note: 'Use the covering the room already has first.',
+    });
+  }
+
   if (problem === 'wash') {
     links.push({
       href: '/blog/how-to-wash-a-sleep-mask',
@@ -413,6 +432,8 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
                           ? 'A sleep mask is not the plastic eye shield used after cataract surgery. Follow the hospital that treated you, and do not rub the eye.'
                           : problem === 'stye'
                             ? 'A sleep mask is not a stye treatment and is not the warm flannel compress on the NHS page. Do not burst the stye, and do not share towels or flannels.'
+                            : problem === 'shared-room'
+                              ? 'Darken the covering the room already has, cover screens, and keep your own mask. A mask does not soundproof a wall. Noise is a separate job.'
                             : undefined;
 
   return {

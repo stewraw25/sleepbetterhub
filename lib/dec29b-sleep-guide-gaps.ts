@@ -19,9 +19,11 @@ If you are reading this in the United States, follow your own eye-care advice. T
 
 These pages are about contact lenses and sleep. They do not name a sleep mask.
 
-[Gloucestershire Hospitals NHS Foundation Trust](https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/handling-and-care-soft-contact-lenses-ghpi0589/) says overnight wear of soft lenses significantly increases the risk of infections, so you should not sleep in your lenses unless instructed otherwise by your optometrist. The same page says you should not wear the lenses if your eyes are red, painful, or vision has become blurred.
+[University Hospitals Coventry and Warwickshire NHS Trust](https://www.uhcw.nhs.uk/download/clientfiles/files/Patient%20Information%20Leaflets/Surgical%20Services/Ophthalmology/Information%20for%20soft%20contact%20lens%20wearers.pdf), in a soft-contact-lens leaflet updated in December 2024, says not to sleep in your contact lenses. The same leaflet says sight-threatening contact-lens infections are rare, and that the chance is higher if you wear lenses when you sleep.
 
 [Moorfields Eye Hospital](https://www.moorfields.nhs.uk/for-patients/visual-aids/contact-lenses/care-of-your-soft-contact-lenses/) says not to sleep with soft contact lenses in, unless you have been advised to by your contact lens practitioner. The same page says not to rinse lenses or the case with tap water, because that can increase the risk of eye infections.
+
+[Gloucestershire Hospitals NHS Foundation Trust](https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/handling-and-care-soft-contact-lenses-ghpi0589/) still has an overnight-wear line: do not sleep in soft lenses unless your optometrist has instructed otherwise. The opening line on that page currently mentions scleral lenses, so use the UHCW and Moorfields pages if the Gloucestershire page looks mixed. Follow your own optometrist either way.
 
 [The NHS dry-eyes page](https://www.nhs.uk/symptoms/dry-eyes/), last reviewed on 6 January 2025, lists wearing contact lenses among reasons you may be more likely to get dry eyes. If you wear contact lenses, it says to take them out and wear glasses to rest your eyes. It says to ask for an urgent GP appointment or get help from NHS 111 if you have a red eye and wear contact lenses, because you could have an eye infection.
 
@@ -55,6 +57,7 @@ This page is not medical or optical advice.`,
     category: 'Guides',
     readTime: '6 min',
     date: '2026-12-29',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of contact lenses or a sleep mask.',
@@ -65,7 +68,7 @@ This page is not medical or optical advice.`,
     faqs: [
       {
         q: 'Can I wear a sleep mask over contact lenses?',
-        a: 'Take the lenses out first, unless your contact lens practitioner has said you may sleep in them. Gloucestershire Hospitals NHS Foundation Trust says not to sleep in soft lenses unless your optometrist has instructed otherwise. Moorfields says not to sleep with soft lenses in unless you have been advised to. A mask does not change that.',
+        a: 'Take the lenses out first, unless your contact lens practitioner has said you may sleep in them. University Hospitals Coventry and Warwickshire says not to sleep in soft contact lenses. Moorfields says not to sleep with soft lenses in unless you have been advised to. A mask does not change that.',
       },
       {
         q: 'Does a sleep mask make it safer to sleep in contact lenses?',
@@ -83,9 +86,9 @@ This page is not medical or optical advice.`,
   },
   {
     slug: 'sleep-masks-and-hearing-aids',
-    title: 'Sleep Masks and Hearing Aids: Take the Aids Out, Then Check the Strap',
+    title: 'Sleep Masks and Hearing Aids: Follow the Clinic, Then Check the Strap',
     excerpt:
-      'NHS trust pages say to take hearing aids out before bed. A sleep mask strap can sit where a behind-the-ear aid sat. This is not hearing-aid advice and not a wear test.',
+      'Follow the clinic that fitted the aids. A sleep mask strap can sit where a behind-the-ear aid sat. Not hearing-aid advice, and not a wear test.',
     content: `A sleep mask strap often sits over or near the ears. A hearing aid can sit in the same place. This page is a caution note. It is not a wear test, and this site has not worn a mask with a hearing aid.
 
 The picture at the top is a dim bedroom. It is not a photograph of a hearing aid or a sleep mask.
@@ -139,6 +142,7 @@ This page is not medical or audiology advice.`,
     category: 'Guides',
     readTime: '6 min',
     date: '2026-12-29',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a hearing aid or a sleep mask.',

@@ -9,6 +9,8 @@ export const dec29dSleepGuideGaps: BlogPost[] = [
       'A sleep mask is not a conjunctivitis treatment. The NHS page says not to rub your eyes, not to share pillows, and not to wear contact lenses until the eyes are better. Not a wear test.',
     content: `A sleep mask covers the eyes. Conjunctivitis is an eye condition. Those are different jobs. This page is a caution note. It is not a wear test, and this site has not worn a mask on anyone with conjunctivitis.
 
+If there is a painful lump on the eyelid, that is more likely a stye: [sleep masks and a stye](/blog/sleep-masks-and-a-stye). If the eyes are dry or the lids are crusted without sticky pus, start with [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes). This page is only about red, sticky or gritty eyes as the NHS conjunctivitis page describes them.
+
 The picture at the top is a dim bedroom. It is not a photograph of eyes or a sleep mask.
 
 **Affiliate disclosure.** This page has no shop buttons. A sleep mask is not a treatment for conjunctivitis.
@@ -51,6 +53,7 @@ This page is not medical advice.`,
     category: 'Guides',
     readTime: '6 min',
     date: '2026-12-29',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of eyes or a sleep mask.',

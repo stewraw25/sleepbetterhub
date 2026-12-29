@@ -111,7 +111,7 @@ export function NavbarControls() {
                 key={link.href}
                 href={link.href}
                 prefetch={false}
-                className="text-lg font-medium"
+                className="inline-flex min-h-11 items-center text-lg font-medium"
                 onClick={() => setMenuOpen(false)}
               >
                 {link.label}

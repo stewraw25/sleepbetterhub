@@ -88,6 +88,8 @@ This page is not medical advice.`,
       'A sleep mask is not a stye treatment. The NHS page says to use a warm flannel, not to burst the stye, and not to share towels or flannels. Not a wear test.',
     content: `A sleep mask covers the eyes. A stye is a small, painful lump on the eyelid. Those are different jobs. This page is a caution note. It is not a wear test, and this site has not worn a mask on anyone with a stye.
 
+If there is no lump, and the eyes are red, sticky or gritty, start with [sleep masks and conjunctivitis](/blog/sleep-masks-and-conjunctivitis). This page is only about a stye as the NHS page describes it.
+
 The picture at the top is a dim bedroom. It is not a photograph of an eyelid or a sleep mask.
 
 **Affiliate disclosure.** This page has no shop buttons. A sleep mask is not a treatment for a stye.
@@ -132,6 +134,7 @@ This page is not medical advice.`,
     category: 'Guides',
     readTime: '6 min',
     date: '2026-12-29',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of an eyelid or a sleep mask.',

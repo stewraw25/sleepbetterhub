@@ -14,6 +14,7 @@ import { dec29bSleepGuideGaps } from './dec29b-sleep-guide-gaps';
 import { dec29cSleepGuideGaps } from './dec29c-sleep-guide-gaps';
 import { dec29dSleepGuideGaps } from './dec29d-sleep-guide-gaps';
 import { dec29eSleepGuideGaps } from './dec29e-sleep-guide-gaps';
+import { dec29fSleepGuideGaps } from './dec29f-sleep-guide-gaps';
 import { isMergedBlogSlug, isNoindexBlogSlug } from './consolidation';
 
 export type BlogPost = {
@@ -1633,7 +1634,54 @@ These are the makers’ descriptions, not a wear test.
     slug: 'best-sleep-mask-uk',
     title: 'How to Choose a Sleep Mask in the UK',
     excerpt: 'A general UK guide to sleep masks: when an eye mask is worth having, how shapes differ, and three Amazon listings last checked on 30 November 2026. This site has not worn them.',
-    content: `This is the general UK chooser for sleep masks: start with the room, then the shape. A short [sleep mask selector](/sleep-mask-selector) points to the matching guide. Side sleepers have their own guide, [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers), [back sleepers](/blog/sleep-masks-for-back-sleepers) have a separate page, and [travel](/blog/best-sleep-mask-for-travel) has its own page. Contoured, silk and cooling masks are covered in sections further down this page. If light leaks at the nose, see [sleep mask light leaks](/blog/sleep-mask-light-leaks-nose-bridge). If the mask slips off, see [sleep mask keeps slipping off](/blog/sleep-mask-keeps-slipping-off). If you wear glasses, see [sleep masks and glasses](/blog/sleep-masks-and-glasses). If the strap presses, see [sleep mask strap pressure](/blog/sleep-mask-strap-pressure). If you sleep on your front, see [sleep masks for stomach sleepers](/blog/sleep-masks-for-stomach-sleepers). For curtains versus a mask, see [sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains). If you searched for a sleeping face mask, see [sleeping face mask vs sleep mask](/blog/sleeping-face-mask-vs-skincare). If you have dry eyes, see [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes). If you use CPAP, see [sleep masks with CPAP](/blog/sleep-masks-with-cpap) and ask the clinic first. If you are buying for a child, see [sleep masks and children](/blog/sleep-masks-and-children). If you also wear earplugs or sleep headphones, see [sleep mask with earplugs or headphones](/blog/sleep-mask-with-earplugs-or-headphones). If you wear contact lenses, see [sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses). If you wear hearing aids, see [sleep masks and hearing aids](/blog/sleep-masks-and-hearing-aids). If you use a sunrise alarm, see [sleep mask and sunrise alarm](/blog/sleep-mask-and-sunrise-alarm). If the strap or seal has gone, see [when to replace a sleep mask](/blog/when-to-replace-a-sleep-mask). If you have a blocked nose, see [sleep masks and a blocked nose](/blog/sleep-masks-and-a-blocked-nose). If a partner’s lamp or screen is still on, see [sleep mask and a partner’s light](/blog/sleep-mask-and-a-partners-light). If your eyes are red, sticky or gritty, see [sleep masks and conjunctivitis](/blog/sleep-masks-and-conjunctivitis). If you have had cataract surgery, see [sleep masks after cataract surgery](/blog/sleep-masks-after-cataract-surgery). If you have a stye, see [sleep masks and a stye](/blog/sleep-masks-and-a-stye).
+    content: `This is the general UK chooser for sleep masks: start with the room, then the shape. A short [sleep mask selector](/sleep-mask-selector) points to the matching guide. The grouped list below is the hub. Contoured, silk and cooling masks are covered in sections further down this page.
+
+## Find the matching guide
+
+The same five groups appear in the grouped list near the top of this page, with one link on each line. Open the group that matches the problem.
+
+**Start here.**
+- [Sleep mask selector](/sleep-mask-selector)
+- [Mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains)
+- [Blackout curtains and blinds](/blog/blackout-curtains-uk)
+
+**Fit and sleeping position.**
+- [Side sleepers](/blog/best-sleep-mask-for-side-sleepers)
+- [Back sleepers](/blog/sleep-masks-for-back-sleepers)
+- [Stomach sleepers](/blog/sleep-masks-for-stomach-sleepers)
+- [Light leaks at the nose](/blog/sleep-mask-light-leaks-nose-bridge)
+- [Strap pressure](/blog/sleep-mask-strap-pressure)
+- [A mask that slips off](/blog/sleep-mask-keeps-slipping-off)
+- [Glasses](/blog/sleep-masks-and-glasses)
+- [Lash extensions](/blog/sleep-masks-for-lash-extensions)
+
+**Rooms, light and noise.**
+- [Shift work and summer light](/blog/blackout-sleep-masks-shift-workers-summer)
+- [Sunrise alarm](/blog/sleep-mask-and-sunrise-alarm)
+- [A partner’s light](/blog/sleep-mask-and-a-partners-light)
+- [Shared rooms and halls](/blog/sleep-masks-for-shared-rooms-and-halls)
+- [Travel](/blog/best-sleep-mask-for-travel)
+- [Mask with earplugs or headphones](/blog/sleep-mask-with-earplugs-or-headphones)
+
+**Care and replacement.**
+- [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
+- [Washing silk and foam](/blog/how-to-wash-silk-foam-sleep-masks)
+- [When to replace a mask](/blog/when-to-replace-a-sleep-mask)
+- [Silk vs foam](/blog/silk-vs-contoured-foam-sleep-masks)
+- [Sleeping face mask vs sleep mask](/blog/sleeping-face-mask-vs-skincare)
+- [Weighted masks](/blog/weighted-sleep-mask)
+
+**Eye, ear and health cautions.**
+- [Children](/blog/sleep-masks-and-children)
+- [Contact lenses](/blog/sleep-masks-and-contact-lenses)
+- [Hearing aids](/blog/sleep-masks-and-hearing-aids)
+- [Dry eyes](/blog/sleep-masks-and-dry-eyes)
+- [Conjunctivitis](/blog/sleep-masks-and-conjunctivitis)
+- [A stye](/blog/sleep-masks-and-a-stye)
+- [Cataract surgery](/blog/sleep-masks-after-cataract-surgery)
+- [A blocked nose](/blog/sleep-masks-and-a-blocked-nose)
+- [CPAP](/blog/sleep-masks-with-cpap)
+- [Migraines](/blog/sleep-masks-and-migraines)
 
 **Affiliate disclosure.** The three mask links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. Confirm the buy box before you pay. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
 
@@ -1713,7 +1761,7 @@ A general chooser also has to deal with how UK listings are written. These check
 
 If you are buying for travel, the packing and hygiene questions are different again: see [sleep masks for travel](/blog/best-sleep-mask-for-travel).
 
-If mornings are dark and you want a gradual light rather than a sudden beep, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). This page is not medical advice.
+If mornings are dark and you want a gradual light rather than a sudden beep, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). If you share halls, a dormitory or a house, see [sleep masks for shared rooms and halls](/blog/sleep-masks-for-shared-rooms-and-halls). This page is not medical advice.
 ## Which shape for which sleeper?
 
 The shape matters more than the fabric or the price. This table sums up the shape notes on this page. They are descriptions of how each design is built, not results of a test this site ran.
@@ -3740,4 +3788,5 @@ If the habit that keeps breaking is lying awake with racing thoughts, the [sleep
   ...dec29cSleepGuideGaps,
   ...dec29dSleepGuideGaps,
   ...dec29eSleepGuideGaps,
+  ...dec29fSleepGuideGaps,
 ];
