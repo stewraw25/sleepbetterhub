@@ -48,6 +48,12 @@ const startRows: StartRow[] = [
     extra: { label: 'Sleep mask and sunrise alarm', href: '/blog/sleep-mask-and-sunrise-alarm' },
   },
   {
+    problem: 'A worn mask, a blocked nose, or a partner’s light',
+    start: { label: 'When to replace a sleep mask', href: '/blog/when-to-replace-a-sleep-mask' },
+    also: { label: 'Sleep masks and a blocked nose', href: '/blog/sleep-masks-and-a-blocked-nose' },
+    extra: { label: 'Sleep mask and a partner’s light', href: '/blog/sleep-mask-and-a-partners-light' },
+  },
+  {
     problem: 'Waking with a dry mouth or breathing through your mouth',
     start: { label: 'Mouth breathing at night: what to check first', href: '/blog/how-to-stop-mouth-breathing-at-night' },
     also: { label: 'Is mouth tape safe?', href: '/blog/is-mouth-tape-safe' },

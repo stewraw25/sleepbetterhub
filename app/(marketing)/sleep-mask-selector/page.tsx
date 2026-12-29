@@ -32,6 +32,10 @@ const faqs = [
     q: 'What if I wear contact lenses or hearing aids, or I use a sunrise alarm?',
     a: 'The selector points to caution notes. Take lenses and hearing aids out as your practitioner or audiologist said. A mask blocks light, so a sunrise alarm cannot reach your eyes while the mask is on.',
   },
+  {
+    q: 'What if the mask is worn out, I have a blocked nose, or a partner still has a light on?',
+    a: 'The selector points to matching notes. Replace a mask when the strap or seal has gone. A mask is not a hay-fever or cold treatment. Darken lamps and screens first; a mask is the extra step for leftover light.',
+  },
 ];
 
 export const metadata: Metadata = pageMeta({

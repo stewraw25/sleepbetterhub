@@ -11,6 +11,7 @@ import { dec28bSleepMaskGuides } from './dec28b-sleep-mask-guides';
 import { dec28cSleepMaskGuides } from './dec28c-sleep-mask-guides';
 import { dec29SleepGuideGaps } from './dec29-sleep-guide-gaps';
 import { dec29bSleepGuideGaps } from './dec29b-sleep-guide-gaps';
+import { dec29cSleepGuideGaps } from './dec29c-sleep-guide-gaps';
 import { isMergedBlogSlug, isNoindexBlogSlug } from './consolidation';
 
 export type BlogPost = {
@@ -83,7 +84,7 @@ The picture at the top is a dim bedroom. It is not a photograph of a sleep mask 
 
 Silk, foam, cotton, and gel masks are not the same job in the sink. A rule that works for one can spoil another. If the pack says hand wash only, do not put it in the machine to “be sure”. If it says machine wash, use the cycle and temperature the pack allows, not a hotter one.
 
-A damp mask should not go back on your face for the night. Let it dry fully. If the elastic has gone, or the fabric smells musty after a wash, replace it.
+A damp mask should not go back on your face for the night. Let it dry fully. If the elastic has gone, or the fabric smells musty after a wash, replace it. The longer replace checks are [when to replace a sleep mask](/blog/when-to-replace-a-sleep-mask).
 
 For how to choose a mask in the first place, start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). Fabric is a separate choice on the [silk sleep mask](/blog/best-sleep-mask-uk) page. A stretched strap is a comfort problem as well as a wash problem: [sleep mask strap pressure](/blog/sleep-mask-strap-pressure).
 
@@ -320,7 +321,7 @@ If you would rather play a sound at the ear than block noise, [sleep headphones 
 
 None of this treats the person who snores. A second room, for some nights, is sometimes the practical answer. That is a household choice, not medical advice.
 
-Do not put adult earplugs in a child’s ears because an adult snores. See [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights).
+Do not put adult earplugs in a child’s ears because an adult snores. See [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights). If the leftover problem is a lamp or a screen rather than snoring, see [sleep mask and a partner’s light](/blog/sleep-mask-and-a-partners-light).
 
 ## For the person who snores
 
@@ -337,6 +338,7 @@ If the snorer breathes through the mouth and adhesive strips irritate their skin
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of earplugs or a couple sleeping.',
@@ -1245,7 +1247,7 @@ The Sleep Charity names shift workers who are trying to sleep in daylight as a r
 
 In a child’s room, darkening the window is still about the curtains or the blind. Do not use an adult sleep mask on a baby, and do not buy an adult mask for a child unless the listing says it is suitable. If you are unsure about a baby’s sleep, use NHS Start for Life or speak to a health visitor, not a shop page. There is a longer guide to [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights).
 
-For noise that remains after the room is dark, see [earplugs](/blog/best-earplugs-uk) and [white noise machines](/blog/white-noise-machines-uk). For a wake-up light after a dark winter night, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). This page is not medical advice.
+For noise that remains after the room is dark, see [earplugs](/blog/best-earplugs-uk) and [white noise machines](/blog/white-noise-machines-uk). For a wake-up light after a dark winter night, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). If a partner’s lamp or screen is still on after the curtains are closed, see [sleep mask and a partner’s light](/blog/sleep-mask-and-a-partners-light). This page is not medical advice.
 ## Lining types: blackout, dim-out and thermal
 
 - **Blackout lining.** Made to stop light. A pale curtain can still be a blackout curtain if the lining does the work.
@@ -1268,7 +1270,7 @@ The three Amazon UK listings on this page are ready-made panels in set sizes, fo
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
-    updated: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a particular curtain or blind.',
@@ -1629,7 +1631,7 @@ These are the makers’ descriptions, not a wear test.
     slug: 'best-sleep-mask-uk',
     title: 'How to Choose a Sleep Mask in the UK',
     excerpt: 'A general UK guide to sleep masks: when an eye mask is worth having, how shapes differ, and three Amazon listings last checked on 30 November 2026. This site has not worn them.',
-    content: `This is the general UK chooser for sleep masks: start with the room, then the shape. A short [sleep mask selector](/sleep-mask-selector) points to the matching guide. Side sleepers have their own guide, [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers), [back sleepers](/blog/sleep-masks-for-back-sleepers) have a separate page, and [travel](/blog/best-sleep-mask-for-travel) has its own page. Contoured, silk and cooling masks are covered in sections further down this page. If light leaks at the nose, see [sleep mask light leaks](/blog/sleep-mask-light-leaks-nose-bridge). If the mask slips off, see [sleep mask keeps slipping off](/blog/sleep-mask-keeps-slipping-off). If you wear glasses, see [sleep masks and glasses](/blog/sleep-masks-and-glasses). If the strap presses, see [sleep mask strap pressure](/blog/sleep-mask-strap-pressure). If you sleep on your front, see [sleep masks for stomach sleepers](/blog/sleep-masks-for-stomach-sleepers). For curtains versus a mask, see [sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains). If you searched for a sleeping face mask, see [sleeping face mask vs sleep mask](/blog/sleeping-face-mask-vs-skincare). If you have dry eyes, see [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes). If you use CPAP, see [sleep masks with CPAP](/blog/sleep-masks-with-cpap) and ask the clinic first. If you are buying for a child, see [sleep masks and children](/blog/sleep-masks-and-children). If you also wear earplugs or sleep headphones, see [sleep mask with earplugs or headphones](/blog/sleep-mask-with-earplugs-or-headphones). If you wear contact lenses, see [sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses). If you wear hearing aids, see [sleep masks and hearing aids](/blog/sleep-masks-and-hearing-aids). If you use a sunrise alarm, see [sleep mask and sunrise alarm](/blog/sleep-mask-and-sunrise-alarm).
+    content: `This is the general UK chooser for sleep masks: start with the room, then the shape. A short [sleep mask selector](/sleep-mask-selector) points to the matching guide. Side sleepers have their own guide, [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers), [back sleepers](/blog/sleep-masks-for-back-sleepers) have a separate page, and [travel](/blog/best-sleep-mask-for-travel) has its own page. Contoured, silk and cooling masks are covered in sections further down this page. If light leaks at the nose, see [sleep mask light leaks](/blog/sleep-mask-light-leaks-nose-bridge). If the mask slips off, see [sleep mask keeps slipping off](/blog/sleep-mask-keeps-slipping-off). If you wear glasses, see [sleep masks and glasses](/blog/sleep-masks-and-glasses). If the strap presses, see [sleep mask strap pressure](/blog/sleep-mask-strap-pressure). If you sleep on your front, see [sleep masks for stomach sleepers](/blog/sleep-masks-for-stomach-sleepers). For curtains versus a mask, see [sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains). If you searched for a sleeping face mask, see [sleeping face mask vs sleep mask](/blog/sleeping-face-mask-vs-skincare). If you have dry eyes, see [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes). If you use CPAP, see [sleep masks with CPAP](/blog/sleep-masks-with-cpap) and ask the clinic first. If you are buying for a child, see [sleep masks and children](/blog/sleep-masks-and-children). If you also wear earplugs or sleep headphones, see [sleep mask with earplugs or headphones](/blog/sleep-mask-with-earplugs-or-headphones). If you wear contact lenses, see [sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses). If you wear hearing aids, see [sleep masks and hearing aids](/blog/sleep-masks-and-hearing-aids). If you use a sunrise alarm, see [sleep mask and sunrise alarm](/blog/sleep-mask-and-sunrise-alarm). If the strap or seal has gone, see [when to replace a sleep mask](/blog/when-to-replace-a-sleep-mask). If you have a blocked nose, see [sleep masks and a blocked nose](/blog/sleep-masks-and-a-blocked-nose). If a partner’s lamp or screen is still on, see [sleep mask and a partner’s light](/blog/sleep-mask-and-a-partners-light).
 
 **Affiliate disclosure.** The three mask links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. Confirm the buy box before you pay. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
 
@@ -3733,4 +3735,5 @@ If the habit that keeps breaking is lying awake with racing thoughts, the [sleep
   ...dec28cSleepMaskGuides,
   ...dec29SleepGuideGaps,
   ...dec29bSleepGuideGaps,
+  ...dec29cSleepGuideGaps,
 ];

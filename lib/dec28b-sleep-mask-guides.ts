@@ -59,7 +59,7 @@ If you wear a hearing aid, follow the advice that came with it. This site does n
 
 ## Washing and a worn strap
 
-Follow the care label. A stretched elastic will not hold the mask without extra tightness. See [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask). If the elastic has gone, replace the mask.
+Follow the care label. A stretched elastic will not hold the mask without extra tightness. See [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask). If the elastic has gone, replace the mask. The longer replace checks are [when to replace a sleep mask](/blog/when-to-replace-a-sleep-mask). If the nose is sore or blocked, see [sleep masks and a blocked nose](/blog/sleep-masks-and-a-blocked-nose).
 
 ## Related guides
 
@@ -68,6 +68,7 @@ Follow the care label. A stretched elastic will not hold the mask without extra 
 - [Sleep mask keeps slipping off](/blog/sleep-mask-keeps-slipping-off)
 - [Sleep mask light leaks at the nose](/blog/sleep-mask-light-leaks-nose-bridge)
 - [Sleep masks and hearing aids](/blog/sleep-masks-and-hearing-aids)
+- [When to replace a sleep mask](/blog/when-to-replace-a-sleep-mask)
 
 This page is not medical advice.`,
     category: 'Guides',
@@ -153,11 +154,13 @@ Many people close the curtains and still wear a mask on a bright morning. That i
 - [Blackout curtains and blinds](/blog/blackout-curtains-uk)
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)
 - [Blackout sleep masks for shift workers and summer mornings](/blog/blackout-sleep-masks-shift-workers-summer)
+- [Sleep mask and a partner’s light](/blog/sleep-mask-and-a-partners-light)
 
 This page is not medical advice.`,
     category: 'Guides',
     readTime: '6 min',
     date: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of blackout curtains or a sleep mask.',

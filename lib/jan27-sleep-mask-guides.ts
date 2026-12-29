@@ -403,6 +403,8 @@ Signs it is time to replace:
 - The foam cups have collapsed or lost their shape.
 - The fabric feels rough or the mask smells even after washing.
 
+The longer replace checks are [when to replace a sleep mask](/blog/when-to-replace-a-sleep-mask).
+
 ## Care notes from three UK silk masks
 
 These are the care fields from three Amazon UK silk-mask listings, opened on 30 November 2026. They are examples of what the care label may say. Confirm the care line on the listing you buy, and on the pack when it arrives.
@@ -433,6 +435,7 @@ This is not medical advice. If sleep problems last, speak to a GP.`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask being washed.',

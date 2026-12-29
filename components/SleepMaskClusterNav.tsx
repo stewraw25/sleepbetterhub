@@ -27,6 +27,9 @@ const LINKS = [
   { href: '/blog/sleep-masks-and-contact-lenses', label: 'Contact lenses' },
   { href: '/blog/sleep-masks-and-hearing-aids', label: 'Hearing aids' },
   { href: '/blog/sleep-mask-and-sunrise-alarm', label: 'Sunrise alarm' },
+  { href: '/blog/when-to-replace-a-sleep-mask', label: 'When to replace a mask' },
+  { href: '/blog/sleep-masks-and-a-blocked-nose', label: 'Blocked nose' },
+  { href: '/blog/sleep-mask-and-a-partners-light', label: 'A partner’s light' },
 ];
 
 export function SleepMaskClusterNav({ currentPath }: { currentPath: string }) {

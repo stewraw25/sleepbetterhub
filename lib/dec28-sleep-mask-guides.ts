@@ -54,7 +54,7 @@ A “flexible nose piece” on a listing is the maker’s description. This site
 - Cover a clock or a standby LED. The Sleep Charity names those small lights.
 - Adjust the strap so the mask stays put when you turn, without pressing hard on the eyes.
 - If you sleep on your side, use the on-your-side check in the [side-sleeper guide](/blog/best-sleep-mask-for-side-sleepers).
-- If the mask is old, the elastic may have gone. The [wash and care guides](/blog/how-to-wash-a-sleep-mask) say to replace a mask whose elastic has failed.
+- If the mask is old, the elastic may have gone. The [wash and care guides](/blog/how-to-wash-a-sleep-mask) say to replace a mask whose elastic has failed. The longer checks are [when to replace a sleep mask](/blog/when-to-replace-a-sleep-mask). If the nose is blocked or sore, see [sleep masks and a blocked nose](/blog/sleep-masks-and-a-blocked-nose).
 
 A new mask is worth considering only after those steps, and only if you can take it off yourself.
 
@@ -72,6 +72,7 @@ This page is not medical advice. If sleep problems last, speak to a GP.`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask or a light-leak test.',

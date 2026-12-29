@@ -60,6 +60,9 @@ export function GET() {
   lines.push(`- [Sleep masks and contact lenses](${site}/blog/sleep-masks-and-contact-lenses): take lenses out before sleep unless a practitioner said otherwise`);
   lines.push(`- [Sleep masks and hearing aids](${site}/blog/sleep-masks-and-hearing-aids): take aids out if your audiologist says so; check the strap`);
   lines.push(`- [Sleep mask and sunrise alarm](${site}/blog/sleep-mask-and-sunrise-alarm): a mask blocks the wake-up light`);
+  lines.push(`- [When to replace a sleep mask](${site}/blog/when-to-replace-a-sleep-mask): no NHS replace-by date; replace when strap, seal or foam fails`);
+  lines.push(`- [Sleep masks and a blocked nose](${site}/blog/sleep-masks-and-a-blocked-nose): a mask is not a hay-fever or cold treatment`);
+  lines.push(`- [Sleep mask and a partner's light](${site}/blog/sleep-mask-and-a-partners-light): darken lamps and screens first; a mask is the extra step`);
   lines.push(`- [Contact and corrections](${site}/contact): Jobber request form for corrections and enquiries`);
   lines.push(`- [Sleeping next to someone who snores](${site}/blog/sleeping-with-a-partner-who-snores): earplugs and sound for the listener; see a GP for warning signs`);
   lines.push('');

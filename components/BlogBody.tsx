@@ -81,40 +81,57 @@ function splitTableRow(line: string) {
 
 function MarkdownTable({ header, rows }: { header: string[]; rows: string[][] }) {
   return (
-    <div
-      role="region"
-      aria-label="Table, scroll sideways to see all columns"
-      tabIndex={0}
-      className="not-prose my-6 overflow-x-auto rounded-xl border focus-visible:outline-2 focus-visible:outline-primary"
-    >
-      <table className="w-full min-w-[32rem] border-collapse text-left text-sm leading-relaxed">
-        <thead>
-          <tr className="border-b bg-muted/40">
-            {header.map((cell, i) => (
-              <th key={i} scope="col" className="px-4 py-2.5 align-bottom font-semibold text-foreground">
-                {renderInline(cell)}
-              </th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map((row, r) => (
-            <tr key={r} className="border-b last:border-b-0 align-top even:bg-muted/15">
-              {header.map((_, c) =>
-                c === 0 ? (
-                  <th key={c} scope="row" className="px-4 py-3 text-left align-top font-medium text-foreground">
-                    {renderInline(row[c] ?? '')}
-                  </th>
-                ) : (
-                  <td key={c} className="px-4 py-3 align-top text-muted-foreground">
-                    {renderInline(row[c] ?? '')}
-                  </td>
-                )
-              )}
+    <div className="not-prose my-6">
+      <ul className="space-y-3 md:hidden">
+        {rows.map((row, r) => (
+          <li key={r} className="rounded-xl border bg-card p-4">
+            <p className="font-medium text-foreground">{renderInline(row[0] ?? '')}</p>
+            <dl className="mt-2 space-y-2">
+              {header.slice(1).map((label, c) => (
+                <div key={c}>
+                  <dt className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">{renderInline(label)}</dt>
+                  <dd className="mt-0.5 text-sm text-foreground">{renderInline(row[c + 1] ?? '')}</dd>
+                </div>
+              ))}
+            </dl>
+          </li>
+        ))}
+      </ul>
+      <div
+        role="region"
+        aria-label="Table"
+        className="hidden overflow-x-auto rounded-xl border focus-visible:outline-2 focus-visible:outline-primary md:block"
+        tabIndex={0}
+      >
+        <table className="w-full min-w-[32rem] border-collapse text-left text-sm leading-relaxed">
+          <thead>
+            <tr className="border-b bg-muted/40">
+              {header.map((cell, i) => (
+                <th key={i} scope="col" className="px-4 py-2.5 align-bottom font-semibold text-foreground">
+                  {renderInline(cell)}
+                </th>
+              ))}
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {rows.map((row, r) => (
+              <tr key={r} className="border-b last:border-b-0 align-top even:bg-muted/15">
+                {header.map((_, c) =>
+                  c === 0 ? (
+                    <th key={c} scope="row" className="px-4 py-3 text-left align-top font-medium text-foreground">
+                      {renderInline(row[c] ?? '')}
+                    </th>
+                  ) : (
+                    <td key={c} className="px-4 py-3 align-top text-muted-foreground">
+                      {renderInline(row[c] ?? '')}
+                    </td>
+                  )
+                )}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </div>
   );
 }

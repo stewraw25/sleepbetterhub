@@ -4,7 +4,7 @@ import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 
 type Position = 'back' | 'side' | 'front' | 'varies';
-type Problem = 'light' | 'pressure' | 'strap' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash' | 'curtains' | 'dry-eyes' | 'cpap' | 'child' | 'noise' | 'lenses' | 'hearing' | 'sunrise';
+type Problem = 'light' | 'pressure' | 'strap' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash' | 'curtains' | 'dry-eyes' | 'cpap' | 'child' | 'noise' | 'lenses' | 'hearing' | 'sunrise' | 'replace' | 'blocked-nose' | 'partner-light';
 
 const POSITIONS: { id: Position; label: string }[] = [
   { id: 'back', label: 'On my back' },
@@ -31,6 +31,9 @@ const PROBLEMS: { id: Problem; label: string }[] = [
   { id: 'lenses', label: 'I wear contact lenses' },
   { id: 'hearing', label: 'I wear hearing aids' },
   { id: 'sunrise', label: 'I use a sunrise alarm or wake-up light' },
+  { id: 'replace', label: 'The strap, seal or foam has worn out' },
+  { id: 'blocked-nose', label: 'I have a blocked nose, hay fever or a cold' },
+  { id: 'partner-light', label: 'A partner still has a lamp, TV or phone on' },
 ];
 
 type GuideLink = { href: string; label: string; note: string };
@@ -70,6 +73,8 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
       note: 'Bulk against the pillow when you lie face down.',
     });
   }
+
+  const afterPosition = links.length;
 
   if (problem === 'light') {
     links.push({
@@ -274,6 +279,45 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
     });
   }
 
+  if (problem === 'replace') {
+    links.push({
+      href: '/blog/when-to-replace-a-sleep-mask',
+      label: 'When to replace a sleep mask',
+      note: 'No NHS replace-by date. Check strap, seal and foam.',
+    });
+    links.push({
+      href: '/blog/how-to-wash-a-sleep-mask',
+      label: 'How to wash a sleep mask',
+      note: 'Wash and dry first, then decide.',
+    });
+  }
+
+  if (problem === 'blocked-nose') {
+    links.push({
+      href: '/blog/sleep-masks-and-a-blocked-nose',
+      label: 'Sleep masks and a blocked nose',
+      note: 'A mask is not a hay-fever or cold treatment.',
+    });
+    links.push({
+      href: '/blog/sleep-mask-light-leaks-nose-bridge',
+      label: 'Light leaks at the nose bridge',
+      note: 'A sore or swollen nose can change the seal.',
+    });
+  }
+
+  if (problem === 'partner-light') {
+    links.push({
+      href: '/blog/sleep-mask-and-a-partners-light',
+      label: 'Sleep mask and a partner’s light',
+      note: 'Darken lamps and screens first. Not a wear test.',
+    });
+    links.push({
+      href: '/blog/sleep-mask-vs-blackout-curtains',
+      label: 'Sleep mask vs blackout curtains',
+      note: 'Room first, then a mask.',
+    });
+  }
+
   if (problem === 'wash') {
     links.push({
       href: '/blog/how-to-wash-a-sleep-mask',
@@ -286,6 +330,9 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
       note: 'Hand wash, drying, and the nose piece.',
     });
   }
+
+  const problemLinks = links.splice(afterPosition);
+  links.unshift(...problemLinks);
 
   const seen = new Set<string>();
   const unique = links.filter((link) => {
@@ -307,7 +354,13 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
               ? 'Follow the advice that came with your hearing aids. NHS trust pages say to take aids out before bed. A mask strap can sit where a behind-the-ear aid sat.'
               : problem === 'sunrise'
                 ? 'A sleep mask blocks light. If the mask is still on, a sunrise alarm cannot reach your eyes. Use a sound alarm, or take the mask off. A sunrise alarm is not a SAD treatment.'
-                : undefined;
+                : problem === 'replace'
+                  ? 'There is no NHS replace-by date. Replace the mask when the strap, nose seal or foam no longer does the job, or when washing no longer leaves it clean.'
+                  : problem === 'blocked-nose'
+                    ? 'A sleep mask is not a hay-fever or cold treatment. If the nose is sore, loosen the strap. Follow the NHS pages and a pharmacist for the illness itself.'
+                    : problem === 'partner-light'
+                      ? 'Darken lamps, screens and standby lights first. A sleep mask is the extra step for leftover light. It does not switch a partner’s lamp off.'
+                      : undefined;
 
   return {
     intro:
@@ -409,7 +462,7 @@ export function SleepMaskSelector() {
             <ul className="mt-5 space-y-3">
               {result.links.map((link) => (
                 <li key={link.href} className="rounded-xl border p-4">
-                  <Link href={link.href} className="font-medium text-primary underline underline-offset-2">
+                  <Link href={link.href} className="inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-2">
                     {link.label}
                   </Link>
                   <p className="mt-1 text-sm text-muted-foreground">{link.note}</p>

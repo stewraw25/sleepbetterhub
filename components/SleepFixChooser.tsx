@@ -34,6 +34,9 @@ const CHOICES: Choice[] = [
       { href: '/blog/sleep-mask-and-sunrise-alarm', label: 'Sleep mask and sunrise alarm', note: 'A mask blocks the wake-up light.' },
       { href: '/blog/sleep-masks-and-contact-lenses', label: 'Sleep masks and contact lenses', note: 'Take lenses out first, unless told otherwise.' },
       { href: '/blog/sleep-masks-and-hearing-aids', label: 'Sleep masks and hearing aids', note: 'Take aids out if your audiologist says so.' },
+      { href: '/blog/when-to-replace-a-sleep-mask', label: 'When to replace a sleep mask', note: 'Replace it when the strap or seal has gone.' },
+      { href: '/blog/sleep-masks-and-a-blocked-nose', label: 'Sleep masks and a blocked nose', note: 'A mask is not a hay-fever or cold treatment.' },
+      { href: '/blog/sleep-mask-and-a-partners-light', label: 'Sleep mask and a partner’s light', note: 'Darken lamps and screens first.' },
     ],
   },
   {
