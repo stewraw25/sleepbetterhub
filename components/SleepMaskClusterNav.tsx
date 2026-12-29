@@ -22,6 +22,8 @@ const LINKS = [
   { href: '/blog/silk-vs-contoured-foam-sleep-masks', label: 'Silk vs foam' },
   { href: '/blog/how-to-wash-silk-foam-sleep-masks', label: 'Washing silk and foam' },
   { href: '/blog/blackout-sleep-masks-shift-workers-summer', label: 'Shift work and summer light' },
+  { href: '/blog/sleep-masks-and-children', label: 'Children and babies' },
+  { href: '/blog/sleep-mask-with-earplugs-or-headphones', label: 'Mask with earplugs or headphones' },
 ];
 
 export function SleepMaskClusterNav({ currentPath }: { currentPath: string }) {
@@ -37,7 +39,7 @@ export function SleepMaskClusterNav({ currentPath }: { currentPath: string }) {
           <li key={link.href}>
             <Link
               href={link.href}
-              className="inline-flex min-h-11 items-center text-sm font-medium text-primary underline underline-offset-2"
+              className="inline-flex min-h-11 max-w-full items-center break-words text-sm font-medium text-primary underline underline-offset-2"
             >
               {link.label}
             </Link>

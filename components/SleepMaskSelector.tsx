@@ -4,7 +4,7 @@ import { useId, useMemo, useState } from 'react';
 import Link from 'next/link';
 
 type Position = 'back' | 'side' | 'front' | 'varies';
-type Problem = 'light' | 'pressure' | 'strap' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash' | 'curtains' | 'dry-eyes' | 'cpap';
+type Problem = 'light' | 'pressure' | 'strap' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash' | 'curtains' | 'dry-eyes' | 'cpap' | 'child' | 'noise';
 
 const POSITIONS: { id: Position; label: string }[] = [
   { id: 'back', label: 'On my back' },
@@ -26,6 +26,8 @@ const PROBLEMS: { id: Problem; label: string }[] = [
   { id: 'curtains', label: 'I am deciding between a mask and blackout curtains' },
   { id: 'dry-eyes', label: 'I have dry eyes or sore eyelids' },
   { id: 'cpap', label: 'I use a CPAP mask' },
+  { id: 'child', label: 'I am asking about a child or a baby' },
+  { id: 'noise', label: 'I also wear earplugs or sleep headphones' },
 ];
 
 type GuideLink = { href: string; label: string; note: string };
@@ -191,6 +193,32 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
     });
   }
 
+  if (problem === 'child') {
+    links.push({
+      href: '/blog/sleep-masks-and-children',
+      label: 'Sleep masks and children',
+      note: 'Do not put a sleep mask on a baby. Darken the room first.',
+    });
+    links.push({
+      href: '/blog/kids-blackout-and-night-lights',
+      label: 'Kids’ bedrooms: blackout and night lights',
+      note: 'Curtains, cords and a low night light.',
+    });
+  }
+
+  if (problem === 'noise') {
+    links.push({
+      href: '/blog/sleep-mask-with-earplugs-or-headphones',
+      label: 'Sleep mask with earplugs or headphones',
+      note: 'A mask blocks light. Plugs reduce noise. Not a wear test.',
+    });
+    links.push({
+      href: '/blog/best-earplugs-uk',
+      label: 'How to choose earplugs',
+      note: 'Noise is a separate job from a mask.',
+    });
+  }
+
   if (problem === 'cpap') {
     links.push({
       href: '/blog/sleep-masks-with-cpap',
@@ -229,7 +257,9 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
       ? 'A sleep mask is not a CPAP mask and is not a treatment for sleep apnoea. Ask the sleep clinic or CPAP provider before you add an eye mask to a prescribed setup.'
       : problem === 'dry-eyes'
         ? 'A sleep mask is not a treatment for dry eyes or blepharitis. Follow the NHS pages and ask a pharmacist, optician or GP if symptoms last.'
-        : undefined;
+        : problem === 'child'
+          ? 'Do not put a sleep mask on a baby. NHS and Lullaby Trust safer-sleep advice is to keep a baby’s face clear. Darken the window first. Do not buy an adult mask for a child unless the listing says it is suitable.'
+          : undefined;
 
   return {
     intro:
@@ -270,7 +300,7 @@ export function SleepMaskSelector() {
                 />
                 <label
                   htmlFor={inputId}
-                  className="flex min-h-11 cursor-pointer items-center rounded-xl border bg-card px-4 py-3 text-sm leading-snug peer-focus-visible:ring-2 peer-focus-visible:ring-ring peer-checked:border-primary peer-checked:bg-primary/5"
+                  className="flex min-h-11 cursor-pointer items-center break-words rounded-xl border bg-card px-4 py-3 text-sm leading-snug peer-focus-visible:ring-2 peer-focus-visible:ring-ring peer-checked:border-primary peer-checked:bg-primary/5"
                 >
                   {item.label}
                 </label>
@@ -302,7 +332,7 @@ export function SleepMaskSelector() {
                 />
                 <label
                   htmlFor={inputId}
-                  className="flex min-h-11 cursor-pointer items-center rounded-xl border bg-card px-4 py-3 text-sm leading-snug peer-focus-visible:ring-2 peer-focus-visible:ring-ring peer-checked:border-primary peer-checked:bg-primary/5"
+                  className="flex min-h-11 cursor-pointer items-center break-words rounded-xl border bg-card px-4 py-3 text-sm leading-snug peer-focus-visible:ring-2 peer-focus-visible:ring-ring peer-checked:border-primary peer-checked:bg-primary/5"
                 >
                   {item.label}
                 </label>

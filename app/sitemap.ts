@@ -23,7 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/contact', priority: 0.4, changeFrequency: 'yearly' as const },
   ].map(({ path, priority, changeFrequency }) => ({
     url: `${baseUrl}${path}`,
-    lastModified: new Date('2026-12-28'),
+    lastModified: new Date('2026-12-29'),
     changeFrequency,
     priority,
   }));
@@ -43,7 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}/blog/${post.slug}`,
     lastModified: new Date(post.updated || post.date),
     changeFrequency: 'monthly',
-    priority: ['mouth-tape-vs-nasal-strips-for-snoring', 'best-pillow-for-side-sleepers', 'best-mattress-topper-uk', 'best-mattress-protector-uk', 'what-tog-duvet', 'best-sleep-mask-for-side-sleepers', 'best-sleep-mask-uk', 'best-earplugs-for-side-sleepers', 'contoured-sleep-mask', 'silk-sleep-mask', 'best-sleep-mask-for-travel', 'best-earplugs-uk', 'white-noise-machines-uk', 'sunrise-alarm-clocks-uk', 'blackout-curtains-uk', 'is-mouth-tape-safe', 'bedtime-routine-uk', 'how-to-wash-a-sleep-mask', 'best-bedroom-temperature-uk', 'shift-worker-daytime-sleep', 'sleeping-with-a-partner-who-snores', 'kids-blackout-and-night-lights', 'sleep-guides-for-us-readers', 'side-sleeper-sleep-masks-flat-vs-contoured', 'blackout-sleep-masks-shift-workers-summer', 'silk-vs-contoured-foam-sleep-masks', 'how-to-wash-silk-foam-sleep-masks', 'sleep-mask-light-leaks-nose-bridge', 'sleep-masks-and-glasses', 'sleep-mask-keeps-slipping-off', 'sleep-masks-for-back-sleepers', 'sleep-mask-strap-pressure', 'sleep-mask-vs-blackout-curtains', 'sleep-masks-for-stomach-sleepers', 'sleeping-face-mask-vs-skincare', 'sleep-masks-and-dry-eyes', 'sleep-masks-with-cpap'].includes(post.slug) ? 0.9 : 0.7,
+    priority: ['mouth-tape-vs-nasal-strips-for-snoring', 'best-pillow-for-side-sleepers', 'best-mattress-topper-uk', 'best-mattress-protector-uk', 'what-tog-duvet', 'best-sleep-mask-for-side-sleepers', 'best-sleep-mask-uk', 'best-earplugs-for-side-sleepers', 'contoured-sleep-mask', 'silk-sleep-mask', 'best-sleep-mask-for-travel', 'best-earplugs-uk', 'white-noise-machines-uk', 'sunrise-alarm-clocks-uk', 'blackout-curtains-uk', 'is-mouth-tape-safe', 'bedtime-routine-uk', 'how-to-wash-a-sleep-mask', 'best-bedroom-temperature-uk', 'shift-worker-daytime-sleep', 'sleeping-with-a-partner-who-snores', 'kids-blackout-and-night-lights', 'sleep-guides-for-us-readers', 'side-sleeper-sleep-masks-flat-vs-contoured', 'blackout-sleep-masks-shift-workers-summer', 'silk-vs-contoured-foam-sleep-masks', 'how-to-wash-silk-foam-sleep-masks', 'sleep-mask-light-leaks-nose-bridge', 'sleep-masks-and-glasses', 'sleep-mask-keeps-slipping-off', 'sleep-masks-for-back-sleepers', 'sleep-mask-strap-pressure', 'sleep-mask-vs-blackout-curtains', 'sleep-masks-for-stomach-sleepers', 'sleeping-face-mask-vs-skincare', 'sleep-masks-and-dry-eyes', 'sleep-masks-with-cpap', 'sleep-masks-and-children', 'sleep-mask-with-earplugs-or-headphones', 'how-to-clean-sleep-earplugs'].includes(post.slug) ? 0.9 : 0.7,
   }));
 
   return [...staticPages, ...productPages, ...blogPages];

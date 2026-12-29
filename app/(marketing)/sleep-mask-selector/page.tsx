@@ -24,6 +24,10 @@ const faqs = [
     q: 'What if I use CPAP or have dry eyes?',
     a: 'The selector points to caution notes. A sleep mask is not a CPAP mask and is not a treatment for dry eyes. Ask the clinic, optician or GP as those pages say.',
   },
+  {
+    q: 'What if I am asking about a child, or I also wear earplugs?',
+    a: 'The selector points to caution notes. Do not put a sleep mask on a baby. A mask blocks light; earplugs reduce noise. Those are different jobs.',
+  },
 ];
 
 export const metadata: Metadata = pageMeta({

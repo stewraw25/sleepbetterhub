@@ -127,7 +127,7 @@ Confirm the buy box, the seller, and the fit before you pay. This site has not c
 
 If the problem is a snorer in the same room, see [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores). Headphones will not treat the snoring.
 
-This guide sits with the [sleep gadgets](/blog/sleep-trackers-what-they-mean) notes. Related: [white noise machines](/blog/white-noise-machines-uk), [how to choose earplugs](/blog/best-earplugs-uk), and [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk).
+This guide sits with the [sleep gadgets](/blog/sleep-trackers-what-they-mean) notes. Related: [white noise machines](/blog/white-noise-machines-uk), [how to choose earplugs](/blog/best-earplugs-uk), and [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). If you also wear a sleep mask, see [sleep mask with earplugs or headphones](/blog/sleep-mask-with-earplugs-or-headphones).
 ## Headband vs mask with speakers vs sleep buds
 
 The three shapes do different jobs. This table uses only what the listings on this page said on 30 November 2026, plus ordinary design points. It is not a comfort or battery test.
@@ -164,7 +164,7 @@ Earplugs reduce the sound that reaches the ear. Sleep headphones play a sound. N
     category: 'Guides',
     readTime: '6 min',
     date: '2026-11-30',
-    updated: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of sleep headphones.',

@@ -26,6 +26,8 @@ const CHOICES: Choice[] = [
       { href: '/blog/sleep-mask-strap-pressure', label: 'Sleep mask strap pressure', note: 'If the strap feels too tight.' },
       { href: '/blog/sleep-masks-and-dry-eyes', label: 'Sleep masks and dry eyes', note: 'A mask is not an eye treatment.' },
       { href: '/blog/sleep-masks-with-cpap', label: 'Sleep masks with CPAP', note: 'Ask the clinic first.' },
+      { href: '/blog/sleep-masks-and-children', label: 'Sleep masks and children', note: 'Do not put a mask on a baby.' },
+      { href: '/blog/sleep-mask-with-earplugs-or-headphones', label: 'Sleep mask with earplugs or headphones', note: 'Light and noise are different jobs.' },
       { href: '/blog/blackout-curtains-uk', label: 'Blackout curtains and blinds', note: 'The room comes before a mask.' },
       { href: '/blog/shift-worker-daytime-sleep', label: 'Daytime sleep for shift workers', note: 'When you need the room dark in daylight.' },
       { href: '/blog/sunrise-alarm-clocks-uk', label: 'Sunrise alarm clocks', note: 'A wake-up light, not a SAD treatment.' },
@@ -41,6 +43,8 @@ const CHOICES: Choice[] = [
       { href: '/blog/white-noise-machines-uk', label: 'White noise machines', note: 'Steady sound, not a medical device claim.' },
       { href: '/blog/sleep-headphones-uk', label: 'Sleep headphones and sleep buds', note: 'Another way to play a sound, not a treatment.' },
       { href: '/blog/sleeping-with-a-partner-who-snores', label: 'Sleeping next to someone who snores', note: 'For the person listening, not a snoring cure.' },
+      { href: '/blog/sleep-mask-with-earplugs-or-headphones', label: 'Sleep mask with earplugs or headphones', note: 'Light and noise are different jobs.' },
+      { href: '/blog/how-to-clean-sleep-earplugs', label: 'How to clean sleep earplugs', note: 'Follow the pack. Not a lab test.' },
     ],
   },
   {

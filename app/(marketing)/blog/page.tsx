@@ -27,6 +27,16 @@ const startRows: StartRow[] = [
     also: { label: 'Sleeping next to someone who snores', href: '/blog/sleeping-with-a-partner-who-snores' },
   },
   {
+    problem: 'Light and noise together',
+    start: { label: 'Sleep mask with earplugs or headphones', href: '/blog/sleep-mask-with-earplugs-or-headphones' },
+    also: { label: 'How to clean sleep earplugs', href: '/blog/how-to-clean-sleep-earplugs' },
+  },
+  {
+    problem: 'A child’s bedroom is too bright',
+    start: { label: 'Kids’ blackout and night lights', href: '/blog/kids-blackout-and-night-lights' },
+    also: { label: 'Sleep masks and children', href: '/blog/sleep-masks-and-children' },
+  },
+  {
     problem: 'Waking with a dry mouth or breathing through your mouth',
     start: { label: 'Mouth breathing at night: what to check first', href: '/blog/how-to-stop-mouth-breathing-at-night' },
     also: { label: 'Is mouth tape safe?', href: '/blog/is-mouth-tape-safe' },

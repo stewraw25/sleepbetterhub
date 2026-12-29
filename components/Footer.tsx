@@ -26,7 +26,7 @@ export function Footer() {
 
         <div>
           <div className="font-medium mb-3">Explore</div>
-          <ul className="space-y-1 text-muted-foreground">
+          <ul className="space-y-1 text-muted-foreground break-words">
             <li><Link href="/mouth-tape" className="inline-flex min-h-11 items-center hover:text-foreground">Mouth Tape Hub</Link></li>
             <li><Link href="/find" prefetch={false} className="inline-flex min-h-11 items-center hover:text-foreground">Find a guide</Link></li>
             <li><Link href="/quiz" prefetch={false} className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Assessment Quiz</Link></li>
@@ -47,6 +47,9 @@ export function Footer() {
             <li><Link href="/blog/sleep-mask-vs-blackout-curtains" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Mask vs Blackout Curtains</Link></li>
             <li><Link href="/blog/sleep-masks-and-dry-eyes" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Masks and Dry Eyes</Link></li>
             <li><Link href="/blog/sleep-masks-with-cpap" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Masks and CPAP</Link></li>
+            <li><Link href="/blog/sleep-masks-and-children" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Masks and Children</Link></li>
+            <li><Link href="/blog/sleep-mask-with-earplugs-or-headphones" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Mask with Earplugs</Link></li>
+            <li><Link href="/blog/how-to-clean-sleep-earplugs" className="inline-flex min-h-11 items-center hover:text-foreground">How to Clean Sleep Earplugs</Link></li>
             <li><Link href="/blog/best-earplugs-for-side-sleepers" className="inline-flex min-h-11 items-center hover:text-foreground">Earplugs for Side Sleepers</Link></li>
             <li><Link href="/blog/blackout-curtains-uk" className="inline-flex min-h-11 items-center hover:text-foreground">Blackout Curtains and Blinds</Link></li>
             <li><Link href="/blog/is-mouth-tape-safe" className="inline-flex min-h-11 items-center hover:text-foreground">Is Mouth Tape Safe?</Link></li>
