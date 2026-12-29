@@ -54,7 +54,7 @@ A “flexible nose piece” on a listing is the maker’s description. This site
 - Cover a clock or a standby LED. The Sleep Charity names those small lights.
 - Adjust the strap so the mask stays put when you turn, without pressing hard on the eyes.
 - If you sleep on your side, use the on-your-side check in the [side-sleeper guide](/blog/best-sleep-mask-for-side-sleepers).
-- If the mask is old, the elastic may have gone. The [wash and care guides](/blog/how-to-wash-a-sleep-mask) say to replace a mask whose elastic has failed.
+- If the mask is old, the elastic may have gone. The [wash and care guides](/blog/how-to-wash-a-sleep-mask) say to replace a mask whose elastic has failed. The longer checks are [when to replace a sleep mask](/blog/when-to-replace-a-sleep-mask). If the nose is blocked or sore, see [sleep masks and a blocked nose](/blog/sleep-masks-and-a-blocked-nose).
 
 A new mask is worth considering only after those steps, and only if you can take it off yourself.
 
@@ -72,12 +72,13 @@ This page is not medical advice. If sleep problems last, speak to a GP.`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask or a light-leak test.',
     seoTitle: 'Sleep Mask Light Leaks at the Nose Bridge',
     seoDescription:
-      'How to check a sleep mask for light leaks at the nose bridge, what UK listings say about a flexible nose piece, and why the room still comes first. Not a wear test.',
+      'How to check a sleep mask for light leaks at the nose bridge, and why the room still comes first. Not a wear test.',
     tags: ['sleep mask', 'light leak', 'nose bridge', 'blackout', 'fit'],
     faqs: [
       {
@@ -113,7 +114,7 @@ The picture at the top is a dim bedroom. It is not a photograph of glasses or a 
 
 A sleep mask is worn over closed eyelids. Glasses stay off. Sleeping in glasses is a different question, and this page does not recommend it. If you need glasses to find the bathroom at night, keep them within reach, not under the mask.
 
-If you wear contact lenses, follow the advice that came with the lenses and from your optician. This site does not give contact-lens advice. A mask is not a substitute for taking lenses out if your instructions say to. Dry-eye cautions are on [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes).
+If you wear contact lenses, follow the advice that came with the lenses and from your optician. This site does not give contact-lens advice. A mask is not a substitute for taking lenses out if your instructions say to. The longer caution is [sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses). Dry-eye cautions are on [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes).
 
 ## What to check when a mask sits where glasses sat
 
@@ -149,11 +150,13 @@ Do not use an adult mask on a child because the child wears glasses. Manta’s l
 - [Best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers)
 - [Sleep mask light leaks at the nose](/blog/sleep-mask-light-leaks-nose-bridge)
 - [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
+- [Sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses)
 
 This page is not medical or optical advice. For eye pain, sudden vision changes, or a sore that does not heal, speak to an optician or GP.`,
     category: 'Guides',
     readTime: '6 min',
     date: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of glasses or a sleep mask.',
@@ -172,7 +175,7 @@ This page is not medical or optical advice. For eye pain, sudden vision changes,
       },
       {
         q: 'Should I wear contact lenses under a sleep mask?',
-        a: 'Follow the instructions that came with the lenses and the advice from your optician. This site does not give contact-lens advice.',
+        a: 'Follow the instructions that came with the lenses and the advice from your optician. This site does not give contact-lens advice. The longer caution is on the sleep masks and contact lenses guide.',
       },
       {
         q: 'Does a contoured mask work better if I wear glasses?',
@@ -240,6 +243,7 @@ This page is not medical advice. If sleep problems last, speak to a GP.`,
     category: 'Guides',
     readTime: '6 min',
     date: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask slipping off.',
@@ -329,6 +333,7 @@ This page is not medical advice. If sleep problems last, speak to a GP.`,
     category: 'Guides',
     readTime: '6 min',
     date: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask or a back sleeper.',

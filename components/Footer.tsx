@@ -26,7 +26,7 @@ export function Footer() {
 
         <div>
           <div className="font-medium mb-3">Explore</div>
-          <ul className="space-y-1 text-muted-foreground">
+          <ul className="space-y-1 text-muted-foreground break-words">
             <li><Link href="/mouth-tape" className="inline-flex min-h-11 items-center hover:text-foreground">Mouth Tape Hub</Link></li>
             <li><Link href="/find" prefetch={false} className="inline-flex min-h-11 items-center hover:text-foreground">Find a guide</Link></li>
             <li><Link href="/quiz" prefetch={false} className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Assessment Quiz</Link></li>
@@ -47,6 +47,19 @@ export function Footer() {
             <li><Link href="/blog/sleep-mask-vs-blackout-curtains" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Mask vs Blackout Curtains</Link></li>
             <li><Link href="/blog/sleep-masks-and-dry-eyes" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Masks and Dry Eyes</Link></li>
             <li><Link href="/blog/sleep-masks-with-cpap" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Masks and CPAP</Link></li>
+            <li><Link href="/blog/sleep-masks-and-children" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Masks and Children</Link></li>
+            <li><Link href="/blog/sleep-mask-with-earplugs-or-headphones" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Mask with Earplugs</Link></li>
+            <li><Link href="/blog/how-to-clean-sleep-earplugs" className="inline-flex min-h-11 items-center hover:text-foreground">How to Clean Sleep Earplugs</Link></li>
+            <li><Link href="/blog/sleep-masks-and-contact-lenses" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Masks and Contact Lenses</Link></li>
+            <li><Link href="/blog/sleep-masks-and-hearing-aids" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Masks and Hearing Aids</Link></li>
+            <li><Link href="/blog/sleep-mask-and-sunrise-alarm" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Mask and Sunrise Alarm</Link></li>
+            <li><Link href="/blog/when-to-replace-a-sleep-mask" className="inline-flex min-h-11 items-center hover:text-foreground">When to Replace a Sleep Mask</Link></li>
+            <li><Link href="/blog/sleep-masks-and-a-blocked-nose" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Masks and a Blocked Nose</Link></li>
+            <li><Link href="/blog/sleep-mask-and-a-partners-light" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Mask and a Partner’s Light</Link></li>
+            <li><Link href="/blog/sleep-masks-and-conjunctivitis" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Masks and Conjunctivitis</Link></li>
+            <li><Link href="/blog/sleep-masks-after-cataract-surgery" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Masks After Cataract Surgery</Link></li>
+            <li><Link href="/blog/sleep-masks-and-a-stye" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Masks and a Stye</Link></li>
+            <li><Link href="/blog/sleep-masks-for-shared-rooms-and-halls" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Masks for Shared Rooms</Link></li>
             <li><Link href="/blog/best-earplugs-for-side-sleepers" className="inline-flex min-h-11 items-center hover:text-foreground">Earplugs for Side Sleepers</Link></li>
             <li><Link href="/blog/blackout-curtains-uk" className="inline-flex min-h-11 items-center hover:text-foreground">Blackout Curtains and Blinds</Link></li>
             <li><Link href="/blog/is-mouth-tape-safe" className="inline-flex min-h-11 items-center hover:text-foreground">Is Mouth Tape Safe?</Link></li>
@@ -69,7 +82,7 @@ export function Footer() {
           <div className="font-medium mb-3">Categories</div>
           <ul className="space-y-2 text-muted-foreground">
             <li><Link href="/mouth-tape" className="inline-flex min-h-11 items-center hover:text-foreground">Mouth Tape &amp; Strips</Link></li>
-            <li><Link href="/reviews/eight-sleep-pod-6" className="inline-flex min-h-11 items-center hover:text-foreground">Eight Sleep Pod 6 Review</Link></li>
+            <li><Link href="/reviews/eight-sleep-pod-6" className="inline-flex min-h-11 items-center hover:text-foreground">Eight Sleep Pod 6 notes</Link></li>
             <li><Link href="/blog/mouth-tape-vs-nasal-strips-for-snoring" className="inline-flex min-h-11 items-center hover:text-foreground">Nasal Strips &amp; Dilators</Link></li>
             <li><Link href="/blog/sleep-trackers-what-they-mean" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Trackers &amp; Tech</Link></li>
             <li><Link href="/blog/sleep-supplements-stack-2027" className="inline-flex min-h-11 items-center hover:text-foreground">Supplements</Link></li>

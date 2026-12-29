@@ -13,8 +13,8 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { EvaluationNote } from '@/components/EvaluationNote';
 
 export const metadata = pageMeta({
-  title: 'Eight Sleep Pod 6 UK Review 2027',
-  description: 'Eight Sleep Pod 6 Cover UK review for 2027: temperature-controlled mattress cover, pricing, membership, and what this site has not tested.',
+  title: 'Eight Sleep Pod 6 UK Notes 2027',
+  description: 'Eight Sleep Pod 6 Cover listing notes for UK buyers: temperature range, membership, and what this site has not tested.',
   path: '/reviews/eight-sleep-pod-6',
 });
 
@@ -450,7 +450,7 @@ export default function EightSleepPod6Review() {
 
         {/* RELATED */}
         <div className="mt-10">
-          <h3 className="font-semibold text-xl mb-4 tracking-tight">Related Reviews</h3>
+          <h3 className="font-semibold text-xl mb-4 tracking-tight">Related listing notes</h3>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <Link href="/reviews/oura-ring-4" className="block rounded-xl border p-4 hover:bg-muted/40 transition">
               <div className="font-medium">Oura Ring Gen3</div>

@@ -59,12 +59,13 @@ The NHS says to see a GP if neck pain or stiffness does not go away after a few 
     category: 'Guides',
     readTime: '5 min',
     date: '2026-12-23',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/mattress.jpg',
     imageAlt: 'A made bed. This is not a photograph of a stomach sleeper.',
     seoTitle: 'Best Pillow for Stomach Sleepers',
     seoDescription:
-      'Best pillow for stomach sleepers: the NHS says not to sleep on your front and to keep your head level with your body. What that means for pillow height. Not a test.',
+      'Stomach sleepers: the NHS says not to sleep on your front and to keep your head level with your body. Pillow height notes. Not a test.',
     tags: ['pillow', 'stomach sleepers', 'neck support', 'sleeping position'],
     faqs: [
       {
@@ -145,12 +146,13 @@ If you have a dust mite allergy, Allergy UK says symptoms can become worse after
     category: 'Guides',
     readTime: '5 min',
     date: '2026-12-23',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/mattress.jpg',
     imageAlt: 'A made bed. This is not a photograph of a worn pillow or mattress.',
     seoTitle: 'How Often to Replace Pillows and Mattresses',
     seoDescription:
-      'How often should you replace pillows and your mattress? Signs of wear, how often Which? says to wash pillows, and when a lumpy or saggy mattress may need replacing.',
+      'How often to replace pillows and a mattress: signs of wear, how often Which? says to wash pillows, and when a saggy mattress may need replacing.',
     tags: ['pillow', 'mattress', 'bedding care', 'bedroom'],
     faqs: [
       {
@@ -211,7 +213,7 @@ Some practical steps that follow from that advice, and are not a treatment:
 
 - Keep water by the bed, in line with the NHS advice to drink lots of fluid.
 - Keep tissues and a bin within reach, so a blocked or runny nose does not mean getting up.
-- If you use a [sleep mask](/blog/best-sleep-mask-uk) or [earplugs](/blog/best-earplugs-uk), keep them clean. See [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask).
+- If you use a [sleep mask](/blog/best-sleep-mask-uk) or [earplugs](/blog/best-earplugs-uk), keep them clean. See [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask). If a blocked or sore nose makes the mask feel worse, see [sleep masks and a blocked nose](/blog/sleep-masks-and-a-blocked-nose).
 - The [bedroom temperature guide](/blog/best-bedroom-temperature-uk) explains what the NHS and other sources say about a comfortable room.
 
 Propping yourself up with extra pillows is a common habit when the nose is blocked. The NHS cold page does not give advice on sleeping position, so treat it as a comfort choice, and check that your neck is comfortable.
@@ -233,12 +235,13 @@ The NHS says to see a GP if you have a high temperature for more than 3 days, yo
     category: 'Guides',
     readTime: '5 min',
     date: '2026-12-23',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of someone with a cold.',
     seoTitle: 'How to Sleep with a Cold: NHS Tips',
     seoDescription:
-      'How to sleep with a cold or blocked nose: NHS cold self-care, pharmacist advice on decongestants, a dark and quiet bedroom, and when to see a GP. Not medical advice.',
+      'How to sleep with a cold or blocked nose: NHS self-care, a dark quiet bedroom, and when to see a GP. Not medical advice.',
     tags: ['cold', 'blocked nose', 'sleep advice', 'bedroom'],
     faqs: [
       {
@@ -323,6 +326,7 @@ The NHS says to see a GP if changing your sleeping habits has not helped your in
     category: 'Guides',
     readTime: '5 min',
     date: '2026-12-23',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a clock at 3am.',
@@ -410,12 +414,13 @@ The NHS says to contact your GP if you think you have symptoms of menopause or p
     category: 'Guides',
     readTime: '6 min',
     date: '2026-12-23',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of anyone going through the menopause.',
     seoTitle: 'Menopause and Sleep: What Helps',
     seoDescription:
-      'Menopause and sleep: what the NHS says about sleep problems and night sweats, keeping the bedroom cool, regular routines, melatonin in the UK, and when to see a GP.',
+      'Menopause and sleep: NHS notes on night sweats, a cool bedroom, regular routines, UK melatonin, and when to see a GP.',
     tags: ['menopause', 'night sweats', 'sleep advice', 'waking up at night'],
     faqs: [
       {

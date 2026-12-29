@@ -1,49 +1,37 @@
 import Link from 'next/link';
-
-const LINKS = [
-  { href: '/sleep-mask-selector', label: 'Sleep mask selector' },
-  { href: '/blog/best-sleep-mask-uk', label: 'How to choose a sleep mask in the UK' },
-  { href: '/blog/best-sleep-mask-for-side-sleepers', label: 'Side sleepers' },
-  { href: '/blog/sleep-masks-for-back-sleepers', label: 'Back sleepers' },
-  { href: '/blog/sleep-masks-for-stomach-sleepers', label: 'Stomach sleepers' },
-  { href: '/blog/sleep-mask-light-leaks-nose-bridge', label: 'Light leaks at the nose' },
-  { href: '/blog/sleep-mask-strap-pressure', label: 'Strap pressure' },
-  { href: '/blog/sleep-mask-keeps-slipping-off', label: 'Mask keeps slipping off' },
-  { href: '/blog/sleep-masks-and-glasses', label: 'If you wear glasses' },
-  { href: '/blog/sleep-mask-vs-blackout-curtains', label: 'Mask vs blackout curtains' },
-  { href: '/blog/best-sleep-mask-for-travel', label: 'Travel' },
-  { href: '/blog/how-to-wash-a-sleep-mask', label: 'How to wash a sleep mask' },
-  { href: '/blog/sleeping-face-mask-vs-skincare', label: 'Sleeping face mask vs sleep mask' },
-  { href: '/blog/sleep-masks-and-dry-eyes', label: 'Dry eyes' },
-  { href: '/blog/sleep-masks-with-cpap', label: 'CPAP caution' },
-  { href: '/blog/sleep-masks-for-lash-extensions', label: 'Lash extensions' },
-  { href: '/blog/sleep-masks-and-migraines', label: 'Migraines' },
-  { href: '/blog/weighted-sleep-mask', label: 'Weighted masks' },
-  { href: '/blog/silk-vs-contoured-foam-sleep-masks', label: 'Silk vs foam' },
-  { href: '/blog/how-to-wash-silk-foam-sleep-masks', label: 'Washing silk and foam' },
-  { href: '/blog/blackout-sleep-masks-shift-workers-summer', label: 'Shift work and summer light' },
-];
+import { sleepMaskHubGroups } from '@/lib/sleep-mask-hub';
 
 export function SleepMaskClusterNav({ currentPath }: { currentPath: string }) {
-  const links = LINKS.filter((link) => link.href !== currentPath);
   return (
     <nav aria-label="Sleep mask guides" className="mt-10 rounded-2xl border bg-card p-5">
-      <h2 className="text-lg font-semibold tracking-tight">More sleep mask guides</h2>
+      <h2 className="text-lg font-semibold tracking-tight">Sleep mask guides, grouped</h2>
       <p className="mt-2 text-sm text-muted-foreground">
         These pages are research-based. This site has not worn the masks. Darken the room first.
+        Open the group that matches the problem, rather than scanning one long list.
       </p>
-      <ul className="mt-4 grid gap-1 sm:grid-cols-2">
-        {links.map((link) => (
-          <li key={link.href}>
-            <Link
-              href={link.href}
-              className="inline-flex min-h-11 items-center text-sm font-medium text-primary underline underline-offset-2"
-            >
-              {link.label}
-            </Link>
-          </li>
-        ))}
-      </ul>
+      <div className="mt-5 space-y-6">
+        {sleepMaskHubGroups.map((group) => {
+          const links = group.links.filter((link) => link.href !== currentPath);
+          if (links.length === 0) return null;
+          return (
+            <section key={group.title}>
+              <h3 className="text-sm font-semibold tracking-tight text-foreground">{group.title}</h3>
+              <ul className={`mt-2 grid gap-1 ${links.length > 3 ? 'sm:grid-cols-2' : ''}`}>
+                {links.map((link) => (
+                  <li key={link.href}>
+                    <Link
+                      href={link.href}
+                      className="inline-flex min-h-11 max-w-full items-center break-words text-sm font-medium text-primary underline underline-offset-2"
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          );
+        })}
+      </div>
     </nav>
   );
 }

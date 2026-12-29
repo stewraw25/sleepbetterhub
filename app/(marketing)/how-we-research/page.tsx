@@ -6,7 +6,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 export const metadata: Metadata = pageMeta({
   title: 'How we research',
   description:
-    'How SleepBetterHub writes listing notes: products are not tested, prices are dated snapshots of pages we opened, and sources are public pages such as the NHS and the Sleep Foundation.',
+    'How SleepBetterHub writes listing notes: products are not tested, prices are dated snapshots, and sources are public pages such as the NHS.',
   path: '/how-we-research',
 });
 

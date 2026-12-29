@@ -6,7 +6,7 @@ import { pageMeta } from '@/lib/seo';
 import { SPONSORED_REL } from '@/lib/affiliates';
 
 export const metadata: Metadata = pageMeta({
-  title: 'SleepBetterHub | UK Sleep Mask & Mouth Tape Reviews 2027',
+  title: 'SleepBetterHub | UK Sleep Mask and Mouth Tape Guides',
   description: 'Research-based UK guides on sleep masks, mouth tape, nasal strips, pillows, and earplugs for 2027. Prices from live listings. Not a wear test.',
   path: '/',
   absoluteTitle: true,
@@ -25,7 +25,7 @@ import { faqJsonLd } from '@/lib/schema';
 const homepageFaqs = [
   {
     q: "What is the best sleep mask for side sleepers in 2027?",
-    a: "Side sleepers need a contoured mask that doesn't press on the eyes when lying on a pillow. Look for masks with deep eye cups or a 3D moulded design. This site's sleep mask category page compares UK listings by shape, material, and stated features—not from a wear test."
+    a: "Side sleepers need a contoured mask that doesn't press on the eyes when lying on a pillow. Look for masks with deep eye cups or a 3D moulded design. The UK sleep mask chooser compares listings by shape, material, and stated features. This site has not worn the masks."
   },
   {
     q: "Is mouth tape safe to use while sleeping?",
@@ -268,9 +268,9 @@ export default function Home() {
             </div>
 
             <div className="md:col-span-7 order-1 md:order-2">
-              <div className="uppercase tracking-[2px] text-xs text-primary mb-3 font-medium">FEATURED REVIEW</div>
+              <div className="uppercase tracking-[2px] text-xs text-primary mb-3 font-medium">FEATURED LISTING NOTE</div>
               <h2 className="text-3xl md:text-4xl font-semibold tracking-tighter mb-4 leading-tight">
-                Eight Sleep Pod<br />UK Review 2027
+                Eight Sleep Pod<br />UK listing note
               </h2>
               <p className="max-w-lg text-muted-foreground mb-4">
                 Eight Sleep&apos;s temperature-controlled cover. The product note repeats a stated range of 12°C to 43°C and dual-zone control. 
@@ -281,7 +281,7 @@ export default function Home() {
               </p>
               <div className="flex flex-wrap gap-3">
                 <Link href="/reviews/eight-sleep-pod-6" className={cn(buttonVariants({ size: 'lg' }))}>
-                  Read Full Review
+                  Read the listing note
                 </Link>
                 <a href="/go/eight-sleep-pod-6" target="_blank" rel={SPONSORED_REL} className={cn(buttonVariants({ size: 'lg', variant: 'outline' }))}>
                   Shop Eight Sleep UK
@@ -380,7 +380,7 @@ export default function Home() {
       <section className="section bg-primary text-primary-foreground">
         <div className="container text-center">
           <div className="max-w-xl mx-auto">
-            <div className="uppercase text-xs tracking-[3px] mb-3 text-primary-foreground/80">TWO-MINUTE QUIZ</div>
+            <div className="uppercase text-xs tracking-[3px] mb-3 text-primary-foreground">TWO-MINUTE QUIZ</div>
             <h2 className="text-3xl md:text-4xl font-semibold tracking-tighter mb-4">Not sure where to start?</h2>
             <p className="text-primary-foreground/90 text-lg mb-8">
               Answer a few questions about your sleep, breathing, and lifestyle. 
@@ -389,7 +389,7 @@ export default function Home() {
             <Link href="/quiz" prefetch={false} className={cn(buttonVariants({ size: 'lg', variant: 'secondary' }), 'px-10 h-12 text-base')}>
               Start the Free Sleep Quiz →
             </Link>
-            <p className="text-xs mt-4 text-primary-foreground/70">Takes about two minutes. No email required.</p>
+            <p className="text-xs mt-4 text-primary-foreground">Takes about two minutes. No email required.</p>
           </div>
         </div>
       </section>

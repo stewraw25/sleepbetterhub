@@ -7,7 +7,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 export const metadata: Metadata = pageMeta({
   title: 'Editorial policy',
   description:
-    'SleepBetterHub’s editorial rules: no invented tests, reviews, prices or credentials, sources must be pages we have opened, and corrections are made when we are shown to be wrong.',
+    'Editorial rules: no invented tests, reviews, prices or credentials. Sources must be pages we opened. Corrections are made when we are wrong.',
   path: '/editorial-policy',
 });
 

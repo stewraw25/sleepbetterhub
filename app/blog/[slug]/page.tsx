@@ -13,6 +13,11 @@ import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
 import { hubForPost } from '@/lib/content-hubs';
 import { isMergedBlogSlug, isNoindexBlogSlug } from '@/lib/consolidation';
 import { SleepMaskClusterNav } from '@/components/SleepMaskClusterNav';
+import { relatedSleepMaskSlugs } from '@/lib/sleep-mask-hub';
+import { articleHeadings, articleSources } from '@/lib/article-nav';
+import { ArticleToc } from '@/components/ArticleToc';
+import { ArticleSources } from '@/components/ArticleSources';
+import { ShortAnswer } from '@/components/ShortAnswer';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -53,13 +58,18 @@ export default async function BlogPost({ params }: Props) {
 
   const hub = hubForPost(post.slug);
   const others = getPublishedPosts().filter((candidate) => candidate.slug !== post.slug);
+  const preferred = relatedSleepMaskSlugs(post.slug)
+    .map((relatedSlug) => others.find((candidate) => candidate.slug === relatedSlug))
+    .filter((candidate): candidate is NonNullable<typeof candidate> => Boolean(candidate));
   const sameHub = others.filter((candidate) => hubForPost(candidate.slug).id === hub.id);
   const tagged = others.filter((candidate) =>
     !sameHub.includes(candidate) && (
       candidate.category === post.category || candidate.tags.some((tag) => post.tags.includes(tag))
     ),
   );
-  const related = [...sameHub, ...tagged].slice(0, 3);
+  const related = [...preferred, ...sameHub, ...tagged]
+    .filter((candidate, index, list) => list.findIndex((item) => item.slug === candidate.slug) === index)
+    .slice(0, 3);
 
   return (
     <article className="container max-w-3xl py-10">
@@ -86,15 +96,26 @@ export default async function BlogPost({ params }: Props) {
         </div>
       </header>
 
+      <ShortAnswer text={post.excerpt} />
+
       {post.image && (
         <div className="mb-10 rounded-2xl overflow-hidden border relative aspect-[1200/630]">
           <Image src={post.image} alt={post.imageAlt || post.title} fill sizes="(max-width: 768px) 100vw, 768px" className="object-cover" priority />
         </div>
       )}
 
-      <div className="mb-6"><AffiliateDisclosure /></div>
+      <div className="mb-6">
+        <AffiliateDisclosure>
+          {/no shop buttons/i.test(post.content) && !/amazon\./i.test(post.content) ? (
+            <>This page has no shop buttons. Other guides on this site may link to Amazon UK with no affiliate tag.</>
+          ) : undefined}
+        </AffiliateDisclosure>
+      </div>
       <EvaluationNote className="mb-6" />
+      {post.slug === 'best-sleep-mask-uk' ? <SleepMaskClusterNav currentPath={`/blog/${post.slug}`} /> : null}
+      <ArticleToc headings={articleHeadings(post.content)} />
       <BlogBody content={post.content} />
+      <ArticleSources sources={articleSources(post.content)} />
 
       <p className="mt-10 text-sm text-muted-foreground">
         This guide sits in the{' '}
@@ -114,7 +135,7 @@ export default async function BlogPost({ params }: Props) {
 
       {post.faqs && post.faqs.length > 0 && (
         <section className="mt-12 border-t pt-8">
-          <h2 className="text-2xl font-semibold tracking-tight">Questions people ask</h2>
+          <h2 id="questions-people-ask" className="scroll-mt-24 text-2xl font-semibold tracking-tight">Questions people ask</h2>
           <div className="mt-4 space-y-5">
             {post.faqs.map((faq) => (
               <div key={faq.q}>
@@ -126,7 +147,9 @@ export default async function BlogPost({ params }: Props) {
         </section>
       )}
 
-      {hub.id === 'sleep-masks' ? <SleepMaskClusterNav currentPath={`/blog/${post.slug}`} /> : null}
+      {hub.id === 'sleep-masks' && post.slug !== 'best-sleep-mask-uk' ? (
+        <SleepMaskClusterNav currentPath={`/blog/${post.slug}`} />
+      ) : null}
 
       {related.length > 0 && (
         <section className="mt-12 border-t pt-8">
@@ -134,7 +157,7 @@ export default async function BlogPost({ params }: Props) {
           <ul className="mt-4 space-y-3">
             {related.map((item) => (
               <li key={item.slug}>
-                <Link href={`/blog/${item.slug}`} className="font-medium text-primary underline underline-offset-2">
+                <Link href={`/blog/${item.slug}`} className="inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-2">
                   {item.title}
                 </Link>
               </li>

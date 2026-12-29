@@ -67,7 +67,7 @@ Those are the makers’ claims. This site has not used either product with a CPA
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
-    updated: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a CPAP mask or mouth tape.',
@@ -127,7 +127,7 @@ Confirm the buy box, the seller, and the fit before you pay. This site has not c
 
 If the problem is a snorer in the same room, see [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores). Headphones will not treat the snoring.
 
-This guide sits with the [sleep gadgets](/blog/sleep-trackers-what-they-mean) notes. Related: [white noise machines](/blog/white-noise-machines-uk), [how to choose earplugs](/blog/best-earplugs-uk), and [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk).
+This guide sits with the [sleep gadgets](/blog/sleep-trackers-what-they-mean) notes. Related: [white noise machines](/blog/white-noise-machines-uk), [how to choose earplugs](/blog/best-earplugs-uk), and [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). If you also wear a sleep mask, see [sleep mask with earplugs or headphones](/blog/sleep-mask-with-earplugs-or-headphones).
 ## Headband vs mask with speakers vs sleep buds
 
 The three shapes do different jobs. This table uses only what the listings on this page said on 30 November 2026, plus ordinary design points. It is not a comfort or battery test.
@@ -164,7 +164,7 @@ Earplugs reduce the sound that reaches the ear. Sleep headphones play a sound. N
     category: 'Guides',
     readTime: '6 min',
     date: '2026-11-30',
-    updated: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of sleep headphones.',
@@ -202,7 +202,7 @@ If you are reading this in the United States, the choosing notes still apply, bu
 
 A sunrise alarm is a bedside lamp that brightens slowly before the alarm time. Some models also dim at bedtime, play a sound, or include a radio. The idea the makers describe is a gentler start than a sudden beep in a dark room. This site has not tested whether that helps anyone wake.
 
-If the room is still bright at night, start with [blackout curtains](/blog/blackout-curtains-uk) or a [sleep mask](/blog/best-sleep-mask-uk), not with a new alarm. For a regular get-up time, the [bedtime routine](/blog/bedtime-routine-uk) and [habits](/blog/bedtime-routine-uk) guides follow NHS advice on keeping a similar schedule. Dark mornings after a night shift are a different problem: that is [daytime sleep for shift workers](/blog/shift-worker-daytime-sleep). For more on how much sleep matters, see [how much sleep do I need](/blog/how-much-sleep-do-i-need).
+If the room is still bright at night, start with [blackout curtains](/blog/blackout-curtains-uk) or a [sleep mask](/blog/best-sleep-mask-uk), not with a new alarm. If you already wear a sleep mask, the wake-up light cannot reach your eyes while the mask is on: [sleep mask and sunrise alarm](/blog/sleep-mask-and-sunrise-alarm). For a regular get-up time, the [bedtime routine](/blog/bedtime-routine-uk) and [habits](/blog/bedtime-routine-uk) guides follow NHS advice on keeping a similar schedule. Dark mornings after a night shift are a different problem: that is [daytime sleep for shift workers](/blog/shift-worker-daytime-sleep). For more on how much sleep matters, see [how much sleep do I need](/blog/how-much-sleep-do-i-need).
 
 ## Sunrise alarm clock vs sunrise lamp vs SAD light box
 
@@ -331,7 +331,7 @@ In winter, many UK mornings are dark at the time people get up. A sunrise alarm 
     category: 'Guides',
     readTime: '11 min',
     date: '2026-11-30',
-    updated: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sunrise alarm clock.',
@@ -355,6 +355,10 @@ In winter, many UK mornings are dark at the time people get up. A sunrise alarm 
       {
         q: 'Do sunrise alarm clocks help you wake more gently?',
         a: 'That is the idea the makers describe. This site has not tested it and does not rank a model. A regular get-up time still matters; the habits guide follows NHS advice on that.',
+      },
+      {
+        q: 'Can I wear a sleep mask and use a sunrise alarm?',
+        a: 'A sleep mask blocks light. If the mask is still on, the wake-up light cannot reach your eyes. Use a sound alarm, or take the mask off before the light comes up. See the sleep mask and sunrise alarm guide on this site.',
       },
     ],
   },
@@ -398,12 +402,13 @@ This guide sits with the [bedroom environment](/categories) notes. Related: [wha
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a weighted blanket.',
     seoTitle: 'Weighted Blankets: A UK Guide',
     seoDescription:
-      'Safety notes from a published NHS children’s page, and two dated Silentnight adult listings. This site has not tested weighted blankets and does not call them a treatment.',
+      'Weighted blankets: NHS children’s safety notes and two dated Silentnight listings. This site has not tested them and does not call them a treatment.',
     tags: ['weighted blanket', 'bedding', 'bedroom', 'safety'],
     faqs: [
       {
@@ -473,12 +478,13 @@ This guide sits with the [bedroom environment](/categories) notes. Related: [wha
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a hot water bottle or an electric blanket.',
     seoTitle: 'Hot Water Bottle vs Electric Blanket',
     seoDescription:
-      'UK running costs worked from Ofgem’s 26.32p cap and Energy Saving Trust’s 0.2 kWh kettle figure, plus Electrical Safety First advice. This site has not metered the appliances.',
+      'UK running costs from Ofgem’s 26.32p cap and Energy Saving Trust’s kettle figure, plus Electrical Safety First advice. Not a meter test.',
     tags: ['electric blanket', 'hot water bottle', 'running costs', 'bedroom'],
     faqs: [
       {

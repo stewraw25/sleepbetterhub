@@ -41,12 +41,13 @@ If naps seem to make it harder to fall asleep at night, [how to fall asleep fast
     category: 'Guides',
     readTime: '6 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of someone napping.',
     seoTitle: 'Napping and Sleep: NHS Advice',
     seoDescription:
-      'NHS tiredness advice includes avoiding naps in the day. Other NHS and Sleep Foundation pages give different lengths if a nap is needed. This site does not invent a third rule.',
+      'NHS tiredness advice includes avoiding naps in the day. Other pages give different nap lengths. This site does not invent a third rule.',
     tags: ['napping', 'daytime sleep', 'sleep hygiene', 'NHS'],
     faqs: [
       {
@@ -88,7 +89,7 @@ It also says reducing screen time in the hour before bed, or using features like
 
 ## A darker room still comes first
 
-A phone face down reduces one light source. It does not replace closed curtains. If light is still getting in, start with [blackout curtains and blinds](/blog/blackout-curtains-uk). A [sleep mask](/blog/best-sleep-mask-uk) is only for leftover light, not a treatment for late-night scrolling. A regular wind-down without a bright phone in bed is already on [a simple UK bedtime routine](/blog/bedtime-routine-uk).
+A phone face down reduces one light source. It does not replace closed curtains. If light is still getting in, start with [blackout curtains and blinds](/blog/blackout-curtains-uk). A [sleep mask](/blog/best-sleep-mask-uk) is only for leftover light, not a treatment for late-night scrolling. If a partner’s screen or lamp is the leftover light, see [sleep mask and a partner’s light](/blog/sleep-mask-and-a-partners-light). A regular wind-down without a bright phone in bed is already on [a simple UK bedtime routine](/blog/bedtime-routine-uk).
 
 For teenagers, screens and a later body clock have their own note: [sleep for teenagers](/blog/teen-sleep).
 
@@ -101,12 +102,13 @@ If you lie awake scrolling and your mind starts racing, [sleep anxiety remedies]
     category: 'Guides',
     readTime: '6 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a phone or a measured screen.',
     seoTitle: 'Sleep and Screens: NHS Advice',
     seoDescription:
-      'NHS Every Mind Matters says to try not to use phones, tablets or computers for an hour before bed, because blue light can make it harder to fall asleep. Not a product test.',
+      'NHS Every Mind Matters says to try not to use phones or computers for an hour before bed. Blue light can make sleep harder. Not a product test.',
     tags: ['screens', 'blue light', 'phones', 'sleep hygiene', 'NHS'],
     faqs: [
       {
@@ -164,12 +166,13 @@ If you have worries about your sleep that are not covered here, Evelina London s
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a teenager, and it is not a measured night of sleep.',
     seoTitle: 'Sleep for Teenagers: An Overview',
     seoDescription:
-      'NHS pages for young people say most teenagers need more sleep than adults, but they do not all give the same hours. This overview attributes those figures. Not a treatment guide.',
+      'NHS pages say most teenagers need more sleep than adults, but they do not all give the same hours. This overview attributes those figures.',
     tags: ['teenagers', 'teen sleep', 'screens', 'NHS', 'how much sleep'],
     faqs: [
       {
@@ -236,12 +239,13 @@ This is not medical advice.`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a drink, and it is not a timed last glass.',
     seoTitle: 'Alcohol and Sleep: NHS Advice',
     seoDescription:
-      'NHS pages say alcohol can make you feel sleepy at first, but can lead to poorer sleep later in the night. This site does not recommend it as a sleep aid, and does not invent a cut-off.',
+      'NHS pages say alcohol can make you sleepy at first, then lead to poorer sleep later. This site does not recommend it as a sleep aid.',
     tags: ['alcohol', 'sleep hygiene', 'NHS', 'insomnia'],
     faqs: [
       {
@@ -289,12 +293,13 @@ This is not medical advice. If sleep problems last, speak to a GP.`,
     category: 'Guides',
     readTime: '6 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a workout, and it is not a timed session.',
     seoTitle: 'Exercise and Sleep: NHS Advice',
     seoDescription:
-      'NHS pages say being active in the day can help, and advise avoiding exercise in the 4 hours before bed. A UCLH page uses a shorter gap for strenuous exercise. No third rule is invented.',
+      'NHS pages say daytime activity can help, and advise avoiding exercise in the 4 hours before bed. A UCLH page uses a shorter gap.',
     tags: ['exercise', 'sleep hygiene', 'NHS', 'bedtime'],
     faqs: [
       {

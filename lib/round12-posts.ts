@@ -125,6 +125,7 @@ For a diagnosed dust-mite allergy, the notes above explain why a fully enclosing
     category: 'Guides',
     readTime: '12 min',
     date: '2026-12-12',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/mattress.jpg',
     imageAlt: 'A made bed. This is not a photograph of a mattress protector.',
