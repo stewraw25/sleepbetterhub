@@ -12,7 +12,12 @@ export const metadata: Metadata = pageMeta({
   path: '/blog',
 });
 
-type StartRow = { problem: string; start: { label: string; href: string }; also?: { label: string; href: string } };
+type StartRow = {
+  problem: string;
+  start: { label: string; href: string };
+  also?: { label: string; href: string };
+  extra?: { label: string; href: string };
+};
 
 /** “Where to start” shortcuts. Links only; no new claims, prices or tests. */
 const startRows: StartRow[] = [
@@ -35,6 +40,12 @@ const startRows: StartRow[] = [
     problem: 'A child’s bedroom is too bright',
     start: { label: 'Kids’ blackout and night lights', href: '/blog/kids-blackout-and-night-lights' },
     also: { label: 'Sleep masks and children', href: '/blog/sleep-masks-and-children' },
+  },
+  {
+    problem: 'Contact lenses, hearing aids, or a sunrise alarm',
+    start: { label: 'Sleep masks and contact lenses', href: '/blog/sleep-masks-and-contact-lenses' },
+    also: { label: 'Sleep masks and hearing aids', href: '/blog/sleep-masks-and-hearing-aids' },
+    extra: { label: 'Sleep mask and sunrise alarm', href: '/blog/sleep-mask-and-sunrise-alarm' },
   },
   {
     problem: 'Waking with a dry mouth or breathing through your mouth',
@@ -78,7 +89,7 @@ const startRows: StartRow[] = [
 
 function GuideLink({ link }: { link: { label: string; href: string } }) {
   return (
-    <Link href={link.href} className="font-medium text-primary underline underline-offset-2">
+    <Link href={link.href} className="inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-2">
       {link.label}
     </Link>
   );
@@ -108,13 +119,28 @@ export default function BlogIndex() {
           For how these guides are put together, see{' '}
           <GuideLink link={{ label: 'how we research', href: '/how-we-research' }} />.
         </p>
-        <div
-          role="region"
-          aria-label="Table, scroll sideways to see all columns"
-          tabIndex={0}
-          className="mt-6 overflow-x-auto rounded-xl border focus-visible:outline-2 focus-visible:outline-primary"
-        >
-          <table className="w-full min-w-[32rem] border-collapse text-left text-sm leading-relaxed">
+        <ul className="mt-6 space-y-3 md:hidden">
+          {startRows.map((row) => (
+            <li key={row.problem} className="rounded-xl border bg-card p-4">
+              <p className="font-medium text-foreground">{row.problem}</p>
+              <p className="mt-2 text-sm text-muted-foreground">
+                Start with <GuideLink link={row.start} />
+              </p>
+              {row.also ? (
+                <p className="mt-1 text-sm text-muted-foreground">
+                  Also useful: <GuideLink link={row.also} />
+                </p>
+              ) : null}
+              {row.extra ? (
+                <p className="mt-1 text-sm text-muted-foreground">
+                  Also useful: <GuideLink link={row.extra} />
+                </p>
+              ) : null}
+            </li>
+          ))}
+        </ul>
+        <div className="mt-6 hidden overflow-x-auto rounded-xl border md:block">
+          <table className="w-full border-collapse text-left text-sm leading-relaxed">
             <thead>
               <tr className="border-b bg-muted/40">
                 <th scope="col" className="px-4 py-2.5 align-bottom font-semibold text-foreground">If your problem is…</th>
@@ -127,7 +153,16 @@ export default function BlogIndex() {
                 <tr key={row.problem} className="border-b last:border-b-0 align-top even:bg-muted/15">
                   <th scope="row" className="px-4 py-3 text-left align-top font-medium text-foreground">{row.problem}</th>
                   <td className="px-4 py-3 align-top text-muted-foreground"><GuideLink link={row.start} /></td>
-                  <td className="px-4 py-3 align-top text-muted-foreground">{row.also ? <GuideLink link={row.also} /> : <span aria-hidden="true">—</span>}</td>
+                  <td className="px-4 py-3 align-top text-muted-foreground">
+                    {row.also || row.extra ? (
+                      <span className="flex flex-col gap-1">
+                        {row.also ? <GuideLink link={row.also} /> : null}
+                        {row.extra ? <GuideLink link={row.extra} /> : null}
+                      </span>
+                    ) : (
+                      <span aria-hidden="true">—</span>
+                    )}
+                  </td>
                 </tr>
               ))}
             </tbody>

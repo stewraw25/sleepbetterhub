@@ -24,6 +24,9 @@ const LINKS = [
   { href: '/blog/blackout-sleep-masks-shift-workers-summer', label: 'Shift work and summer light' },
   { href: '/blog/sleep-masks-and-children', label: 'Children and babies' },
   { href: '/blog/sleep-mask-with-earplugs-or-headphones', label: 'Mask with earplugs or headphones' },
+  { href: '/blog/sleep-masks-and-contact-lenses', label: 'Contact lenses' },
+  { href: '/blog/sleep-masks-and-hearing-aids', label: 'Hearing aids' },
+  { href: '/blog/sleep-mask-and-sunrise-alarm', label: 'Sunrise alarm' },
 ];
 
 export function SleepMaskClusterNav({ currentPath }: { currentPath: string }) {

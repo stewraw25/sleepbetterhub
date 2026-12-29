@@ -50,6 +50,9 @@ export function Footer() {
             <li><Link href="/blog/sleep-masks-and-children" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Masks and Children</Link></li>
             <li><Link href="/blog/sleep-mask-with-earplugs-or-headphones" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Mask with Earplugs</Link></li>
             <li><Link href="/blog/how-to-clean-sleep-earplugs" className="inline-flex min-h-11 items-center hover:text-foreground">How to Clean Sleep Earplugs</Link></li>
+            <li><Link href="/blog/sleep-masks-and-contact-lenses" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Masks and Contact Lenses</Link></li>
+            <li><Link href="/blog/sleep-masks-and-hearing-aids" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Masks and Hearing Aids</Link></li>
+            <li><Link href="/blog/sleep-mask-and-sunrise-alarm" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Mask and Sunrise Alarm</Link></li>
             <li><Link href="/blog/best-earplugs-for-side-sleepers" className="inline-flex min-h-11 items-center hover:text-foreground">Earplugs for Side Sleepers</Link></li>
             <li><Link href="/blog/blackout-curtains-uk" className="inline-flex min-h-11 items-center hover:text-foreground">Blackout Curtains and Blinds</Link></li>
             <li><Link href="/blog/is-mouth-tape-safe" className="inline-flex min-h-11 items-center hover:text-foreground">Is Mouth Tape Safe?</Link></li>

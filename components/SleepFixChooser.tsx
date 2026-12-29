@@ -31,6 +31,9 @@ const CHOICES: Choice[] = [
       { href: '/blog/blackout-curtains-uk', label: 'Blackout curtains and blinds', note: 'The room comes before a mask.' },
       { href: '/blog/shift-worker-daytime-sleep', label: 'Daytime sleep for shift workers', note: 'When you need the room dark in daylight.' },
       { href: '/blog/sunrise-alarm-clocks-uk', label: 'Sunrise alarm clocks', note: 'A wake-up light, not a SAD treatment.' },
+      { href: '/blog/sleep-mask-and-sunrise-alarm', label: 'Sleep mask and sunrise alarm', note: 'A mask blocks the wake-up light.' },
+      { href: '/blog/sleep-masks-and-contact-lenses', label: 'Sleep masks and contact lenses', note: 'Take lenses out first, unless told otherwise.' },
+      { href: '/blog/sleep-masks-and-hearing-aids', label: 'Sleep masks and hearing aids', note: 'Take aids out if your audiologist says so.' },
     ],
   },
   {

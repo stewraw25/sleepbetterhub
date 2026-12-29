@@ -202,7 +202,7 @@ If you are reading this in the United States, the choosing notes still apply, bu
 
 A sunrise alarm is a bedside lamp that brightens slowly before the alarm time. Some models also dim at bedtime, play a sound, or include a radio. The idea the makers describe is a gentler start than a sudden beep in a dark room. This site has not tested whether that helps anyone wake.
 
-If the room is still bright at night, start with [blackout curtains](/blog/blackout-curtains-uk) or a [sleep mask](/blog/best-sleep-mask-uk), not with a new alarm. For a regular get-up time, the [bedtime routine](/blog/bedtime-routine-uk) and [habits](/blog/bedtime-routine-uk) guides follow NHS advice on keeping a similar schedule. Dark mornings after a night shift are a different problem: that is [daytime sleep for shift workers](/blog/shift-worker-daytime-sleep). For more on how much sleep matters, see [how much sleep do I need](/blog/how-much-sleep-do-i-need).
+If the room is still bright at night, start with [blackout curtains](/blog/blackout-curtains-uk) or a [sleep mask](/blog/best-sleep-mask-uk), not with a new alarm. If you already wear a sleep mask, the wake-up light cannot reach your eyes while the mask is on: [sleep mask and sunrise alarm](/blog/sleep-mask-and-sunrise-alarm). For a regular get-up time, the [bedtime routine](/blog/bedtime-routine-uk) and [habits](/blog/bedtime-routine-uk) guides follow NHS advice on keeping a similar schedule. Dark mornings after a night shift are a different problem: that is [daytime sleep for shift workers](/blog/shift-worker-daytime-sleep). For more on how much sleep matters, see [how much sleep do I need](/blog/how-much-sleep-do-i-need).
 
 ## Sunrise alarm clock vs sunrise lamp vs SAD light box
 
@@ -331,7 +331,7 @@ In winter, many UK mornings are dark at the time people get up. A sunrise alarm 
     category: 'Guides',
     readTime: '11 min',
     date: '2026-11-30',
-    updated: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sunrise alarm clock.',
@@ -355,6 +355,10 @@ In winter, many UK mornings are dark at the time people get up. A sunrise alarm 
       {
         q: 'Do sunrise alarm clocks help you wake more gently?',
         a: 'That is the idea the makers describe. This site has not tested it and does not rank a model. A regular get-up time still matters; the habits guide follows NHS advice on that.',
+      },
+      {
+        q: 'Can I wear a sleep mask and use a sunrise alarm?',
+        a: 'A sleep mask blocks light. If the mask is still on, the wake-up light cannot reach your eyes. Use a sound alarm, or take the mask off before the light comes up. See the sleep mask and sunrise alarm guide on this site.',
       },
     ],
   },

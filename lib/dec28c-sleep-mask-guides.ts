@@ -39,7 +39,7 @@ If your eyes are sensitive to light, start with the room: [sleep mask vs blackou
 
 ## Checks before you wear a mask
 
-- **Contact lenses.** The NHS dry-eyes page says to take lenses out and wear glasses to rest your eyes. The blepharitis page says not to wear contact lenses while you have symptoms. Follow those pages and your optician, not a shop title.
+- **Contact lenses.** The NHS dry-eyes page says to take lenses out and wear glasses to rest your eyes. The blepharitis page says not to wear contact lenses while you have symptoms. Follow those pages and your optician, not a shop title. The longer caution is [sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses).
 - **A dirty mask.** Wash the mask as the pack says. See [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask). A mask that sits on the eyelids is not a substitute for the eyelid cleaning the NHS describes.
 - **Pressure.** A tight strap or a flat mask can press the eyelids. Loosen the strap: [sleep mask strap pressure](/blog/sleep-mask-strap-pressure). If you wear glasses, take them off first: [sleep masks and glasses](/blog/sleep-masks-and-glasses).
 - **Drops or ointment.** If a pharmacist or optician has given you a product to use at night, follow that pack. This site does not say whether a mask should go over it.
@@ -60,11 +60,13 @@ A shop button is not on those lists.
 - [Sleep masks and glasses](/blog/sleep-masks-and-glasses)
 - [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
 - [Sleep masks and migraines](/blog/sleep-masks-and-migraines) — a mask is not a migraine treatment either
+- [Sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses)
 
 This page is not medical advice.`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of dry eyes or a sleep mask.',
@@ -83,7 +85,7 @@ This page is not medical advice.`,
       },
       {
         q: 'Should I wear contact lenses under a sleep mask?',
-        a: 'The NHS dry-eyes page says to take lenses out and wear glasses to rest your eyes. The blepharitis page says not to wear contact lenses while you have symptoms. Follow those pages and your optician.',
+        a: 'The NHS dry-eyes page says to take lenses out and wear glasses to rest your eyes. The blepharitis page says not to wear contact lenses while you have symptoms. Follow those pages and your optician. The longer caution is on the sleep masks and contact lenses guide.',
       },
       {
         q: 'Why do my eyes feel sensitive to light?',

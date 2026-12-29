@@ -113,7 +113,7 @@ The picture at the top is a dim bedroom. It is not a photograph of glasses or a 
 
 A sleep mask is worn over closed eyelids. Glasses stay off. Sleeping in glasses is a different question, and this page does not recommend it. If you need glasses to find the bathroom at night, keep them within reach, not under the mask.
 
-If you wear contact lenses, follow the advice that came with the lenses and from your optician. This site does not give contact-lens advice. A mask is not a substitute for taking lenses out if your instructions say to. Dry-eye cautions are on [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes).
+If you wear contact lenses, follow the advice that came with the lenses and from your optician. This site does not give contact-lens advice. A mask is not a substitute for taking lenses out if your instructions say to. The longer caution is [sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses). Dry-eye cautions are on [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes).
 
 ## What to check when a mask sits where glasses sat
 
@@ -149,11 +149,13 @@ Do not use an adult mask on a child because the child wears glasses. Manta’s l
 - [Best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers)
 - [Sleep mask light leaks at the nose](/blog/sleep-mask-light-leaks-nose-bridge)
 - [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
+- [Sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses)
 
 This page is not medical or optical advice. For eye pain, sudden vision changes, or a sore that does not heal, speak to an optician or GP.`,
     category: 'Guides',
     readTime: '6 min',
     date: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of glasses or a sleep mask.',
@@ -172,7 +174,7 @@ This page is not medical or optical advice. For eye pain, sudden vision changes,
       },
       {
         q: 'Should I wear contact lenses under a sleep mask?',
-        a: 'Follow the instructions that came with the lenses and the advice from your optician. This site does not give contact-lens advice.',
+        a: 'Follow the instructions that came with the lenses and the advice from your optician. This site does not give contact-lens advice. The longer caution is on the sleep masks and contact lenses guide.',
       },
       {
         q: 'Does a contoured mask work better if I wear glasses?',

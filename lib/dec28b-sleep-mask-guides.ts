@@ -55,7 +55,7 @@ A hook-and-loop strap can be set looser or tighter. An elastic strap depends on 
 
 If you wear glasses, take them off before sleep. The strap and the nose piece can sit where the frames sat. See [sleep masks and glasses](/blog/sleep-masks-and-glasses).
 
-If you wear a hearing aid, follow the advice that came with it. This site does not give hearing-aid advice. A strap that sits over an aid is a fit problem to raise with your audiologist, not a reason to invent a tighter setting.
+If you wear a hearing aid, follow the advice that came with it. This site does not give hearing-aid advice. A strap that sits over an aid is a fit problem to raise with your audiologist, not a reason to invent a tighter setting. The longer caution is [sleep masks and hearing aids](/blog/sleep-masks-and-hearing-aids).
 
 ## Washing and a worn strap
 
@@ -67,11 +67,13 @@ Follow the care label. A stretched elastic will not hold the mask without extra 
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)
 - [Sleep mask keeps slipping off](/blog/sleep-mask-keeps-slipping-off)
 - [Sleep mask light leaks at the nose](/blog/sleep-mask-light-leaks-nose-bridge)
+- [Sleep masks and hearing aids](/blog/sleep-masks-and-hearing-aids)
 
 This page is not medical advice.`,
     category: 'Guides',
     readTime: '6 min',
     date: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask strap.',

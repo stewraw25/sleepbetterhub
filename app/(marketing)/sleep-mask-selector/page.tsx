@@ -28,6 +28,10 @@ const faqs = [
     q: 'What if I am asking about a child, or I also wear earplugs?',
     a: 'The selector points to caution notes. Do not put a sleep mask on a baby. A mask blocks light; earplugs reduce noise. Those are different jobs.',
   },
+  {
+    q: 'What if I wear contact lenses or hearing aids, or I use a sunrise alarm?',
+    a: 'The selector points to caution notes. Take lenses and hearing aids out as your practitioner or audiologist said. A mask blocks light, so a sunrise alarm cannot reach your eyes while the mask is on.',
+  },
 ];
 
 export const metadata: Metadata = pageMeta({

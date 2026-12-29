@@ -1,10 +1,10 @@
 'use client';
 
-import { useId, useMemo, useState } from 'react';
+import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 
 type Position = 'back' | 'side' | 'front' | 'varies';
-type Problem = 'light' | 'pressure' | 'strap' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash' | 'curtains' | 'dry-eyes' | 'cpap' | 'child' | 'noise';
+type Problem = 'light' | 'pressure' | 'strap' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash' | 'curtains' | 'dry-eyes' | 'cpap' | 'child' | 'noise' | 'lenses' | 'hearing' | 'sunrise';
 
 const POSITIONS: { id: Position; label: string }[] = [
   { id: 'back', label: 'On my back' },
@@ -28,6 +28,9 @@ const PROBLEMS: { id: Problem; label: string }[] = [
   { id: 'cpap', label: 'I use a CPAP mask' },
   { id: 'child', label: 'I am asking about a child or a baby' },
   { id: 'noise', label: 'I also wear earplugs or sleep headphones' },
+  { id: 'lenses', label: 'I wear contact lenses' },
+  { id: 'hearing', label: 'I wear hearing aids' },
+  { id: 'sunrise', label: 'I use a sunrise alarm or wake-up light' },
 ];
 
 type GuideLink = { href: string; label: string; note: string };
@@ -219,6 +222,45 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
     });
   }
 
+  if (problem === 'lenses') {
+    links.push({
+      href: '/blog/sleep-masks-and-contact-lenses',
+      label: 'Sleep masks and contact lenses',
+      note: 'Take lenses out first, unless your practitioner said otherwise.',
+    });
+    links.push({
+      href: '/blog/sleep-masks-and-glasses',
+      label: 'Sleep masks if you wear glasses',
+      note: 'Keep glasses within reach if you need them at night.',
+    });
+  }
+
+  if (problem === 'hearing') {
+    links.push({
+      href: '/blog/sleep-masks-and-hearing-aids',
+      label: 'Sleep masks and hearing aids',
+      note: 'Take aids out if your audiologist says so. Check the strap.',
+    });
+    links.push({
+      href: '/blog/sleep-mask-strap-pressure',
+      label: 'Sleep mask strap pressure',
+      note: 'A strap can sit where a behind-the-ear aid sat.',
+    });
+  }
+
+  if (problem === 'sunrise') {
+    links.push({
+      href: '/blog/sleep-mask-and-sunrise-alarm',
+      label: 'Sleep mask and sunrise alarm',
+      note: 'A mask blocks the wake-up light. Not a wear test.',
+    });
+    links.push({
+      href: '/blog/sunrise-alarm-clocks-uk',
+      label: 'Sunrise alarm clocks in the UK',
+      note: 'A wake-up light, not a SAD treatment.',
+    });
+  }
+
   if (problem === 'cpap') {
     links.push({
       href: '/blog/sleep-masks-with-cpap',
@@ -259,7 +301,13 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
         ? 'A sleep mask is not a treatment for dry eyes or blepharitis. Follow the NHS pages and ask a pharmacist, optician or GP if symptoms last.'
         : problem === 'child'
           ? 'Do not put a sleep mask on a baby. NHS and Lullaby Trust safer-sleep advice is to keep a baby’s face clear. Darken the window first. Do not buy an adult mask for a child unless the listing says it is suitable.'
-          : undefined;
+          : problem === 'lenses'
+            ? 'Take contact lenses out before sleep unless your practitioner has said you may sleep in them. A sleep mask does not make overnight lens wear safe.'
+            : problem === 'hearing'
+              ? 'Follow the advice that came with your hearing aids. NHS trust pages say to take aids out before bed. A mask strap can sit where a behind-the-ear aid sat.'
+              : problem === 'sunrise'
+                ? 'A sleep mask blocks light. If the mask is still on, a sunrise alarm cannot reach your eyes. Use a sound alarm, or take the mask off. A sunrise alarm is not a SAD treatment.'
+                : undefined;
 
   return {
     intro:
@@ -275,6 +323,12 @@ export function SleepMaskSelector() {
   const [position, setPosition] = useState<Position | null>(null);
   const [problem, setProblem] = useState<Problem | null>(null);
   const result = useMemo(() => guidesFor(position, problem), [position, problem]);
+  const resultRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!result || !resultRef.current) return;
+    resultRef.current.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, [result]);
 
   return (
     <div className="mt-8 space-y-10">
@@ -342,7 +396,7 @@ export function SleepMaskSelector() {
         </div>
       </fieldset>
 
-      <div aria-live="polite">
+      <div aria-live="polite" ref={resultRef} className="scroll-mt-24">
         {result ? (
           <section>
             <h2 className="text-2xl font-semibold tracking-tight">Guides that match those answers</h2>

@@ -57,6 +57,9 @@ export function GET() {
   lines.push(`- [Sleep masks and children](${site}/blog/sleep-masks-and-children): do not put a sleep mask on a baby; darken a child’s room first`);
   lines.push(`- [Sleep mask with earplugs or headphones](${site}/blog/sleep-mask-with-earplugs-or-headphones): light and noise are different jobs`);
   lines.push(`- [How to clean sleep earplugs](${site}/blog/how-to-clean-sleep-earplugs): follow the pack; do not put cotton buds in the ear`);
+  lines.push(`- [Sleep masks and contact lenses](${site}/blog/sleep-masks-and-contact-lenses): take lenses out before sleep unless a practitioner said otherwise`);
+  lines.push(`- [Sleep masks and hearing aids](${site}/blog/sleep-masks-and-hearing-aids): take aids out if your audiologist says so; check the strap`);
+  lines.push(`- [Sleep mask and sunrise alarm](${site}/blog/sleep-mask-and-sunrise-alarm): a mask blocks the wake-up light`);
   lines.push(`- [Contact and corrections](${site}/contact): Jobber request form for corrections and enquiries`);
   lines.push(`- [Sleeping next to someone who snores](${site}/blog/sleeping-with-a-partner-who-snores): earplugs and sound for the listener; see a GP for warning signs`);
   lines.push('');
