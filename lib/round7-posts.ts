@@ -67,7 +67,7 @@ Those are the makers’ claims. This site has not used either product with a CPA
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
-    updated: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a CPAP mask or mouth tape.',
@@ -402,12 +402,13 @@ This guide sits with the [bedroom environment](/categories) notes. Related: [wha
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a weighted blanket.',
     seoTitle: 'Weighted Blankets: A UK Guide',
     seoDescription:
-      'Safety notes from a published NHS children’s page, and two dated Silentnight adult listings. This site has not tested weighted blankets and does not call them a treatment.',
+      'Weighted blankets: NHS children’s safety notes and two dated Silentnight listings. This site has not tested them and does not call them a treatment.',
     tags: ['weighted blanket', 'bedding', 'bedroom', 'safety'],
     faqs: [
       {
@@ -477,12 +478,13 @@ This guide sits with the [bedroom environment](/categories) notes. Related: [wha
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a hot water bottle or an electric blanket.',
     seoTitle: 'Hot Water Bottle vs Electric Blanket',
     seoDescription:
-      'UK running costs worked from Ofgem’s 26.32p cap and Energy Saving Trust’s 0.2 kWh kettle figure, plus Electrical Safety First advice. This site has not metered the appliances.',
+      'UK running costs from Ofgem’s 26.32p cap and Energy Saving Trust’s kettle figure, plus Electrical Safety First advice. Not a meter test.',
     tags: ['electric blanket', 'hot water bottle', 'running costs', 'bedroom'],
     faqs: [
       {

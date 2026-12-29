@@ -82,7 +82,7 @@ export function Footer() {
           <div className="font-medium mb-3">Categories</div>
           <ul className="space-y-2 text-muted-foreground">
             <li><Link href="/mouth-tape" className="inline-flex min-h-11 items-center hover:text-foreground">Mouth Tape &amp; Strips</Link></li>
-            <li><Link href="/reviews/eight-sleep-pod-6" className="inline-flex min-h-11 items-center hover:text-foreground">Eight Sleep Pod 6 Review</Link></li>
+            <li><Link href="/reviews/eight-sleep-pod-6" className="inline-flex min-h-11 items-center hover:text-foreground">Eight Sleep Pod 6 notes</Link></li>
             <li><Link href="/blog/mouth-tape-vs-nasal-strips-for-snoring" className="inline-flex min-h-11 items-center hover:text-foreground">Nasal Strips &amp; Dilators</Link></li>
             <li><Link href="/blog/sleep-trackers-what-they-mean" className="inline-flex min-h-11 items-center hover:text-foreground">Sleep Trackers &amp; Tech</Link></li>
             <li><Link href="/blog/sleep-supplements-stack-2027" className="inline-flex min-h-11 items-center hover:text-foreground">Supplements</Link></li>

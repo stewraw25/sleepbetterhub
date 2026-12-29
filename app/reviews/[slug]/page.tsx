@@ -66,7 +66,7 @@ const categoryMeta: Record<string, { label: string; backLink: string; backText: 
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const product = getProductBySlug(slug);
-  if (!product || isMergedProductSlug(slug)) return { title: 'Review Not Found' };
+  if (!product || isMergedProductSlug(slug)) return { title: 'Listing note not found' };
 
   const description = product.seoDescription || `${product.name}. ${product.description}`;
 

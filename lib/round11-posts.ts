@@ -133,7 +133,7 @@ A thicker topper needs deeper fitted sheets. Check the pocket depth of your shee
     category: 'Guides',
     readTime: '11 min',
     date: '2026-12-05',
-    updated: '2026-12-12',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/mattress.jpg',
     imageAlt: 'A made bed. This is not a photograph of a mattress topper.',

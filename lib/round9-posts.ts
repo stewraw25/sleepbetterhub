@@ -56,7 +56,7 @@ For babies, safe-sleep advice is separate from hours. See [NHS Start for Life](h
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
-    updated: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sleep study or a measured night of sleep.',
@@ -131,12 +131,13 @@ This is not medical advice.`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of tea, coffee, or a timed last cup.',
     seoTitle: 'Caffeine and Sleep: NHS Advice',
     seoDescription:
-      'NHS pages agree caffeine can make it harder to sleep, but they do not all give the same cut-off. This guide attributes those figures and does not invent a third rule.',
+      'NHS pages agree caffeine can make sleep harder, but they do not all give the same cut-off. This guide does not invent a third rule.',
     tags: ['caffeine', 'coffee', 'tea', 'alcohol', 'sleep hygiene'],
     faqs: [
       {
@@ -198,12 +199,13 @@ This is not medical advice. If you are unwell after a flight, or sleep problems 
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a cabin or a timed flight.',
     seoTitle: 'Jet Lag: What the NHS Says',
     seoDescription:
-      'The NHS says jet lag usually improves in a few days, medicines are not usually needed, and melatonin is not recommended on the NHS for jet lag. A mask is not a treatment.',
+      'The NHS says jet lag usually improves in a few days. Melatonin is not recommended on the NHS for jet lag. A mask is not a treatment.',
     tags: ['jet lag', 'travel', 'NHS', 'melatonin'],
     faqs: [
       {

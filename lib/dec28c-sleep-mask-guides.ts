@@ -75,7 +75,7 @@ This page is not medical advice.`,
     imageAlt: 'A dim bedroom. This is not a photograph of dry eyes or a sleep mask.',
     seoTitle: 'Sleep Masks and Dry Eyes',
     seoDescription:
-      'A sleep mask blocks light. It is not a treatment for dry eyes or blepharitis. NHS notes, contact-lens cautions, and when to see an optician or GP. Not a wear test.',
+      'A sleep mask blocks light. It is not a treatment for dry eyes or blepharitis. NHS notes and when to see an optician or GP. Not a wear test.',
     tags: ['sleep mask', 'dry eyes', 'blepharitis', 'eye mask', 'safety'],
     faqs: [
       {
@@ -162,6 +162,7 @@ This page is not medical advice.`,
     category: 'Guides',
     readTime: '6 min',
     date: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a CPAP mask or a sleep mask.',

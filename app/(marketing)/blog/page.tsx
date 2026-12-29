@@ -8,7 +8,7 @@ import { listedHubs, hubForPost } from '@/lib/content-hubs';
 
 export const metadata: Metadata = pageMeta({
   title: 'UK Sleep Guides',
-  description: 'UK guides on earplugs, sleep masks, mouth tape, snoring, side-sleeper pillows, and duvet tog. Prices are from the listings. This site does not lab-test products.',
+  description: 'UK guides on earplugs, sleep masks, mouth tape, snoring, pillows and duvet tog. Prices come from the listings. This site does not lab-test products.',
   path: '/blog',
 });
 

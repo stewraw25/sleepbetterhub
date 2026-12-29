@@ -57,7 +57,7 @@ const faqs = [
 export const metadata: Metadata = pageMeta({
   title: 'Sleep Mask Selector UK',
   description:
-    'A short sleep mask selector for UK readers: sleeping position and the main problem, then links to research-based guides. Not a wear test and not a product ranking.',
+    'A short UK sleep mask selector: sleeping position and the main problem, then links to research-based guides. Not a wear test or a ranking.',
   path: '/sleep-mask-selector',
 });
 

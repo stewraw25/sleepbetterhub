@@ -73,6 +73,7 @@ This page is not medical advice. If sleep problems last, speak to a GP or a univ
     category: 'Guides',
     readTime: '7 min',
     date: '2026-12-29',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a hall of residence or a sleep mask.',

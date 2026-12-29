@@ -17,6 +17,7 @@ import { relatedSleepMaskSlugs } from '@/lib/sleep-mask-hub';
 import { articleHeadings, articleSources } from '@/lib/article-nav';
 import { ArticleToc } from '@/components/ArticleToc';
 import { ArticleSources } from '@/components/ArticleSources';
+import { ShortAnswer } from '@/components/ShortAnswer';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -94,6 +95,8 @@ export default async function BlogPost({ params }: Props) {
           {new Date(post.updated || post.date).toLocaleDateString('en-GB', { month: 'long', day: 'numeric', year: 'numeric' })}
         </div>
       </header>
+
+      <ShortAnswer text={post.excerpt} />
 
       {post.image && (
         <div className="mb-10 rounded-2xl overflow-hidden border relative aspect-[1200/630]">

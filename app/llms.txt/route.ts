@@ -58,7 +58,7 @@ export function GET() {
   lines.push(`- [Sleep mask with earplugs or headphones](${site}/blog/sleep-mask-with-earplugs-or-headphones): light and noise are different jobs`);
   lines.push(`- [How to clean sleep earplugs](${site}/blog/how-to-clean-sleep-earplugs): follow the pack; do not put cotton buds in the ear`);
   lines.push(`- [Sleep masks and contact lenses](${site}/blog/sleep-masks-and-contact-lenses): take lenses out before sleep unless a practitioner said otherwise`);
-  lines.push(`- [Sleep masks and hearing aids](${site}/blog/sleep-masks-and-hearing-aids): take aids out if your audiologist says so; check the strap`);
+  lines.push(`- [Sleep masks and hearing aids](${site}/blog/sleep-masks-and-hearing-aids): follow the clinic, then check the strap`);
   lines.push(`- [Sleep mask and sunrise alarm](${site}/blog/sleep-mask-and-sunrise-alarm): a mask blocks the wake-up light`);
   lines.push(`- [When to replace a sleep mask](${site}/blog/when-to-replace-a-sleep-mask): no NHS replace-by date; replace when strap, seal or foam fails`);
   lines.push(`- [Sleep masks and a blocked nose](${site}/blog/sleep-masks-and-a-blocked-nose): a mask is not a hay-fever or cold treatment`);
