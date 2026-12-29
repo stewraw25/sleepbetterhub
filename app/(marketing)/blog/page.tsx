@@ -59,6 +59,11 @@ const startRows: StartRow[] = [
     also: { label: 'Sleep masks and dry eyes', href: '/blog/sleep-masks-and-dry-eyes' },
   },
   {
+    problem: 'Cataract surgery, or a painful eyelid lump',
+    start: { label: 'Sleep masks after cataract surgery', href: '/blog/sleep-masks-after-cataract-surgery' },
+    also: { label: 'Sleep masks and a stye', href: '/blog/sleep-masks-and-a-stye' },
+  },
+  {
     problem: 'Waking with a dry mouth or breathing through your mouth',
     start: { label: 'Mouth breathing at night: what to check first', href: '/blog/how-to-stop-mouth-breathing-at-night' },
     also: { label: 'Is mouth tape safe?', href: '/blog/is-mouth-tape-safe' },

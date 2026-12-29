@@ -38,6 +38,8 @@ const CHOICES: Choice[] = [
       { href: '/blog/sleep-masks-and-a-blocked-nose', label: 'Sleep masks and a blocked nose', note: 'A mask is not a hay-fever or cold treatment.' },
       { href: '/blog/sleep-mask-and-a-partners-light', label: 'Sleep mask and a partner’s light', note: 'Darken lamps and screens first.' },
       { href: '/blog/sleep-masks-and-conjunctivitis', label: 'Sleep masks and conjunctivitis', note: 'A mask is not a conjunctivitis treatment.' },
+      { href: '/blog/sleep-masks-after-cataract-surgery', label: 'Sleep masks after cataract surgery', note: 'A sleep mask is not the plastic eye shield.' },
+      { href: '/blog/sleep-masks-and-a-stye', label: 'Sleep masks and a stye', note: 'A mask is not a stye treatment or a warm compress.' },
     ],
   },
   {

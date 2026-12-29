@@ -41,6 +41,7 @@ Hay-fever conjunctivitis is not contagious, the NHS page says, but the eyes can 
 ## Related guides
 
 - [Sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes)
+- [Sleep masks and a stye](/blog/sleep-masks-and-a-stye)
 - [Sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses)
 - [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
 - [Sleep mask selector](/sleep-mask-selector)

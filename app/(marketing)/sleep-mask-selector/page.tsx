@@ -40,6 +40,10 @@ const faqs = [
     q: 'What if my eyes are red, sticky or gritty?',
     a: 'The selector points to the conjunctivitis caution. A sleep mask is not a conjunctivitis treatment. Follow the NHS page: do not rub the eyes, do not share pillows, and do not wear contact lenses until the eyes are better.',
   },
+  {
+    q: 'What if I have had cataract surgery, or I have a stye?',
+    a: 'The selector points to matching notes. A sleep mask is not the plastic eye shield used after cataract surgery. A mask is not a stye treatment and is not the warm flannel compress on the NHS page.',
+  },
 ];
 
 export const metadata: Metadata = pageMeta({

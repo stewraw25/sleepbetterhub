@@ -4,7 +4,7 @@ import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 
 type Position = 'back' | 'side' | 'front' | 'varies';
-type Problem = 'light' | 'pressure' | 'strap' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash' | 'curtains' | 'dry-eyes' | 'cpap' | 'child' | 'noise' | 'lenses' | 'hearing' | 'sunrise' | 'replace' | 'blocked-nose' | 'partner-light' | 'conjunctivitis';
+type Problem = 'light' | 'pressure' | 'strap' | 'heat' | 'lashes' | 'shift' | 'travel' | 'slip' | 'wash' | 'curtains' | 'dry-eyes' | 'cpap' | 'child' | 'noise' | 'lenses' | 'hearing' | 'sunrise' | 'replace' | 'blocked-nose' | 'partner-light' | 'conjunctivitis' | 'cataract' | 'stye';
 
 const POSITIONS: { id: Position; label: string }[] = [
   { id: 'back', label: 'On my back' },
@@ -35,6 +35,8 @@ const PROBLEMS: { id: Problem; label: string }[] = [
   { id: 'blocked-nose', label: 'I have a blocked nose, hay fever or a cold' },
   { id: 'partner-light', label: 'A partner still has a lamp, TV or phone on' },
   { id: 'conjunctivitis', label: 'My eyes are red, sticky or gritty' },
+  { id: 'cataract', label: 'I have had cataract surgery' },
+  { id: 'stye', label: 'I have a stye or a painful eyelid lump' },
 ];
 
 type GuideLink = { href: string; label: string; note: string };
@@ -337,6 +339,32 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
     });
   }
 
+  if (problem === 'cataract') {
+    links.push({
+      href: '/blog/sleep-masks-after-cataract-surgery',
+      label: 'Sleep masks after cataract surgery',
+      note: 'A sleep mask is not the plastic eye shield.',
+    });
+    links.push({
+      href: '/blog/sleep-mask-vs-blackout-curtains',
+      label: 'Sleep mask vs blackout curtains',
+      note: 'Darken the room first. Ask the surgical team before adding a mask.',
+    });
+  }
+
+  if (problem === 'stye') {
+    links.push({
+      href: '/blog/sleep-masks-and-a-stye',
+      label: 'Sleep masks and a stye',
+      note: 'A mask is not a stye treatment or a warm compress.',
+    });
+    links.push({
+      href: '/blog/how-to-wash-a-sleep-mask',
+      label: 'How to wash a sleep mask',
+      note: 'Wash the mask if it has been against the eyelid.',
+    });
+  }
+
   if (problem === 'wash') {
     links.push({
       href: '/blog/how-to-wash-a-sleep-mask',
@@ -377,9 +405,15 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
                   ? 'There is no NHS replace-by date. Replace the mask when the strap, nose seal or foam no longer does the job, or when washing no longer leaves it clean.'
                   : problem === 'blocked-nose'
                     ? 'A sleep mask is not a hay-fever or cold treatment. If the nose is sore, loosen the strap. Follow the NHS pages and a pharmacist for the illness itself.'
-                    : problem === 'partner-light'
+                      : problem === 'partner-light'
                       ? 'Darken lamps, screens and standby lights first. A sleep mask is the extra step for leftover light. It does not switch a partner’s lamp off.'
-                      : undefined;
+                      : problem === 'conjunctivitis'
+                        ? 'A sleep mask is not a conjunctivitis treatment. Follow the NHS page: do not rub the eyes, do not share pillows, and do not wear contact lenses until the eyes are better.'
+                        : problem === 'cataract'
+                          ? 'A sleep mask is not the plastic eye shield used after cataract surgery. Follow the hospital that treated you, and do not rub the eye.'
+                          : problem === 'stye'
+                            ? 'A sleep mask is not a stye treatment and is not the warm flannel compress on the NHS page. Do not burst the stye, and do not share towels or flannels.'
+                            : undefined;
 
   return {
     intro:

@@ -62,6 +62,8 @@ A shop button is not on those lists.
 - [Sleep masks and migraines](/blog/sleep-masks-and-migraines) — a mask is not a migraine treatment either
 - [Sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses)
 - [Sleep masks and conjunctivitis](/blog/sleep-masks-and-conjunctivitis)
+- [Sleep masks after cataract surgery](/blog/sleep-masks-after-cataract-surgery)
+- [Sleep masks and a stye](/blog/sleep-masks-and-a-stye)
 
 This page is not medical advice.`,
     category: 'Guides',

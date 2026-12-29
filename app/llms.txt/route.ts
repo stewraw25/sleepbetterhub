@@ -64,6 +64,8 @@ export function GET() {
   lines.push(`- [Sleep masks and a blocked nose](${site}/blog/sleep-masks-and-a-blocked-nose): a mask is not a hay-fever or cold treatment`);
   lines.push(`- [Sleep mask and a partner's light](${site}/blog/sleep-mask-and-a-partners-light): darken lamps and screens first; a mask is the extra step`);
   lines.push(`- [Sleep masks and conjunctivitis](${site}/blog/sleep-masks-and-conjunctivitis): a mask is not a conjunctivitis treatment`);
+  lines.push(`- [Sleep masks after cataract surgery](${site}/blog/sleep-masks-after-cataract-surgery): a sleep mask is not the plastic eye shield`);
+  lines.push(`- [Sleep masks and a stye](${site}/blog/sleep-masks-and-a-stye): a mask is not a stye treatment or a warm compress`);
   lines.push(`- [Contact and corrections](${site}/contact): Jobber request form for corrections and enquiries`);
   lines.push(`- [Sleeping next to someone who snores](${site}/blog/sleeping-with-a-partner-who-snores): earplugs and sound for the listener; see a GP for warning signs`);
   lines.push('');

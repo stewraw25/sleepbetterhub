@@ -31,6 +31,8 @@ const LINKS = [
   { href: '/blog/sleep-masks-and-a-blocked-nose', label: 'Blocked nose' },
   { href: '/blog/sleep-mask-and-a-partners-light', label: 'A partner’s light' },
   { href: '/blog/sleep-masks-and-conjunctivitis', label: 'Conjunctivitis' },
+  { href: '/blog/sleep-masks-after-cataract-surgery', label: 'After cataract surgery' },
+  { href: '/blog/sleep-masks-and-a-stye', label: 'A stye' },
 ];
 
 export function SleepMaskClusterNav({ currentPath }: { currentPath: string }) {
