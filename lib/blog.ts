@@ -16,6 +16,7 @@ import { dec29dSleepGuideGaps } from './dec29d-sleep-guide-gaps';
 import { dec29eSleepGuideGaps } from './dec29e-sleep-guide-gaps';
 import { dec29fSleepGuideGaps } from './dec29f-sleep-guide-gaps';
 import { isMergedBlogSlug, isNoindexBlogSlug } from './consolidation';
+import { applyRecoveryPass } from './recovery-merges';
 
 export type BlogPost = {
   slug: string;
@@ -71,7 +72,7 @@ export function getAllPosts(): BlogPost[] {
   return [...blogPosts].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 }
 
-export const blogPosts: BlogPost[] = [
+const rawBlogPosts: BlogPost[] = [
 
   {
     slug: 'how-to-wash-a-sleep-mask',
@@ -87,9 +88,9 @@ The picture at the top is a dim bedroom. It is not a photograph of a sleep mask 
 
 Silk, foam, cotton, and gel masks are not the same job in the sink. A rule that works for one can spoil another. If the pack says hand wash only, do not put it in the machine to “be sure”. If it says machine wash, use the cycle and temperature the pack allows, not a hotter one.
 
-A damp mask should not go back on your face for the night. Let it dry fully. If the elastic has gone, or the fabric smells musty after a wash, replace it. The longer replace checks are [when to replace a sleep mask](/blog/when-to-replace-a-sleep-mask).
+A damp mask should not go back on your face for the night. Let it dry fully. If the elastic has gone, or the fabric smells musty after a wash, replace it. The longer replace checks are [when to replace a sleep mask](/blog/how-to-wash-a-sleep-mask).
 
-For how to choose a mask in the first place, start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). Fabric is a separate choice on the [silk sleep mask](/blog/best-sleep-mask-uk) page. A stretched strap is a comfort problem as well as a wash problem: [sleep mask strap pressure](/blog/sleep-mask-strap-pressure).
+For how to choose a mask in the first place, start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). Fabric is a separate choice on the [silk sleep mask](/blog/best-sleep-mask-uk) page. A stretched strap is a comfort problem as well as a wash problem: [sleep mask strap pressure](/blog/best-sleep-mask-uk).
 
 ## What three silk listings said on 30 November 2026
 
@@ -115,7 +116,7 @@ If you wear [lash extensions](/blog/sleep-masks-for-lash-extensions), follow the
 
 ## A simple habit
 
-Wash the mask often enough that the strap and the face fabric stay clean. Let it dry fully, then store it somewhere dry, not in a sealed damp pouch. Pack a spare if you travel, so you are not wearing a wet mask the same night you washed it. If you also wear reusable earplugs, cleaning those is a separate pack job: [how to clean sleep earplugs](/blog/how-to-clean-sleep-earplugs).
+Wash the mask often enough that the strap and the face fabric stay clean. Let it dry fully, then store it somewhere dry, not in a sealed damp pouch. Pack a spare if you travel, so you are not wearing a wet mask the same night you washed it. If you also wear reusable earplugs, cleaning those is a separate pack job: [how to clean sleep earplugs](/blog/best-earplugs-uk).
 
 This page is not medical advice.`,
     category: 'Guides',
@@ -326,7 +327,7 @@ If you would rather play a sound at the ear than block noise, [sleep headphones 
 
 None of this treats the person who snores. A second room, for some nights, is sometimes the practical answer. That is a household choice, not medical advice.
 
-Do not put adult earplugs in a child’s ears because an adult snores. See [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights). If the leftover problem is a lamp or a screen rather than snoring, see [sleep mask and a partner’s light](/blog/sleep-mask-and-a-partners-light).
+Do not put adult earplugs in a child’s ears because an adult snores. See [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights). If the leftover problem is a lamp or a screen rather than snoring, see [sleep mask and a partner’s light](/blog/sleeping-with-a-partner-who-snores).
 
 ## For the person who snores
 
@@ -900,7 +901,7 @@ The picture at the top is a dim bedroom. It is not a photograph of a travel slee
 
 A sleep mask for travel is the same product as an eye mask for sleeping, sold in a smaller pouch or a slimmer cut so it packs in a bag. The job is the same as at home: to block light that is still getting in. On a plane that light may be the cabin. In a hotel it may be a thin curtain, a bright hallway, or a standby LED. A mask is not a treatment for jet lag, anxiety, or insomnia.
 
-The general chooser is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). A short [sleep mask selector](/sleep-mask-selector) points to the matching guide. If you sleep sitting up, or you end up on your side against a window, the pressure notes on [contoured sleep masks](/blog/best-sleep-mask-uk) and [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers) still apply. In a hotel you often cannot change the curtains: [sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains).
+The general chooser is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). A short [sleep mask selector](/sleep-mask-selector) points to the matching guide. If you sleep sitting up, or you end up on your side against a window, the pressure notes on [contoured sleep masks](/blog/best-sleep-mask-uk) and [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers) still apply. In a hotel you often cannot change the curtains: [sleep mask vs blackout curtains](/blog/blackout-curtains-uk).
 
 ## What the published advice actually says
 
@@ -916,7 +917,7 @@ The NHS also publishes separate advice on [jet lag](https://www.nhs.uk/condition
 - **Pack size.** A flat mask usually packs smaller than a deep 3D cup. A cup can still be the right choice if a flat mask presses your eye when you lean on a window.
 - **A pouch or strap that stays clean.** Bags and tray tables are not a bedside table. A pouch is a practical detail, not a quality score.
 - **Light at the nose.** Travel lighting is often from the side. The nose bridge is still the usual leak.
-- **Noise and light together.** If the problem is also engine noise or a hotel corridor, [earplugs](/blog/best-earplugs-uk) and, at home, [white noise](/blog/white-noise-machines-uk) are separate choices. The NHS list puts earplugs first when noise is the problem. See [sleep mask with earplugs or headphones](/blog/sleep-mask-with-earplugs-or-headphones).
+- **Noise and light together.** If the problem is also engine noise or a hotel corridor, [earplugs](/blog/best-earplugs-uk) and, at home, [white noise](/blog/white-noise-machines-uk) are separate choices. The NHS list puts earplugs first when noise is the problem. See [sleep mask with earplugs or headphones](/blog/sleep-headphones-uk).
 - **Safety.** Do not use a mask if you cannot take it off yourself. On a plane, you still need to be able to remove it quickly. Do not buy an adult mask for a child unless the listing says it is suitable.
 
 ## About the listings already on this site
@@ -1081,7 +1082,7 @@ They are discussed in detail, with the 30 November 2026 prices, on the [side-sle
 This page is not medical advice. If noise is not the main problem, and you are still awake for hours, start with the [sleep hygiene checklist](/blog/bedtime-routine-uk) and, if needed, a GP.
 ## Which earplug guide should you read?
 
-This page is the general guide to earplugs for sleeping: foam, reusable and putty shapes, what the NHS and The Sleep Charity say, and the safety notes that apply to every shape. If you sleep on your side and the pillow presses the ear, the [side-sleeper earplug guide](/blog/best-earplugs-for-side-sleepers) covers pillow pressure, low-profile shapes and a side-sleeper checklist. If you would rather play a steady sound than block noise, see [sleep headphones and sleep buds](/blog/sleep-headphones-uk) or [white noise machines](/blog/white-noise-machines-uk). If you also wear a sleep mask, see [sleep mask with earplugs or headphones](/blog/sleep-mask-with-earplugs-or-headphones). To clean reusable plugs, see [how to clean sleep earplugs](/blog/how-to-clean-sleep-earplugs).
+This page is the general guide to earplugs for sleeping: foam, reusable and putty shapes, what the NHS and The Sleep Charity say, and the safety notes that apply to every shape. If you sleep on your side and the pillow presses the ear, the [side-sleeper earplug guide](/blog/best-earplugs-for-side-sleepers) covers pillow pressure, low-profile shapes and a side-sleeper checklist. If you would rather play a steady sound than block noise, see [sleep headphones and sleep buds](/blog/sleep-headphones-uk) or [white noise machines](/blog/white-noise-machines-uk). If you also wear a sleep mask, see [sleep mask with earplugs or headphones](/blog/sleep-headphones-uk). To clean reusable plugs, see [how to clean sleep earplugs](/blog/best-earplugs-uk).
 `,
     category: 'Guides',
     readTime: '8 min',
@@ -1240,7 +1241,7 @@ A darker room is not a treatment for insomnia. If you are still awake for hours,
 3. **A blackout lining, or a proper blackout curtain.** “Blackout” on a pack should mean the lining is made to stop light, not only that the fabric is dark in colour. A pale curtain can still be a blackout curtain if the lining does the work. Look for the lining description, and for whether the pack mentions a light-blocking rating or only a colour.
 4. **A blackout blind.** The Sleep Charity names a blackout blind alongside lined curtains. A roller or a cassette-style blind can sit closer to the glass than a curtain. You still need to deal with the edges, where streetlight often leaks.
 5. **Film, shutters, or a travel blind.** These are options when you cannot change the rail, including in some rentals or hotel rooms. For a hotel, a [travel sleep mask](/blog/best-sleep-mask-for-travel) is often the extra step you can actually pack.
-6. **An eye mask.** Use one if light is still a problem after the window is dealt with. Start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). Side sleepers should also read the [side-sleeper mask guide](/blog/best-sleep-mask-for-side-sleepers). The comparison of the two jobs is on [sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains). The [sleep masks category page](/blog/best-sleep-mask-uk) compares the three mask listings by shape, material and care.
+6. **An eye mask.** Use one if light is still a problem after the window is dealt with. Start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). Side sleepers should also read the [side-sleeper mask guide](/blog/best-sleep-mask-for-side-sleepers). The comparison of the two jobs is on [sleep mask vs blackout curtains](/blog/blackout-curtains-uk). The [sleep masks category page](/blog/best-sleep-mask-uk) compares the three mask listings by shape, material and care.
 
 **Affiliate disclosure for the three listings below.** The shop links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those product pages on 30 November 2026 and will change. Confirm the size, the fittings, and the buy box before you pay. This site has not installed these curtains.
 
@@ -1258,7 +1259,7 @@ The Sleep Charity names shift workers who are trying to sleep in daylight as a r
 
 In a child’s room, darkening the window is still about the curtains or the blind. Do not use an adult sleep mask on a baby, and do not buy an adult mask for a child unless the listing says it is suitable. If you are unsure about a baby’s sleep, use NHS Start for Life or speak to a health visitor, not a shop page. There is a longer guide to [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights).
 
-For noise that remains after the room is dark, see [earplugs](/blog/best-earplugs-uk) and [white noise machines](/blog/white-noise-machines-uk). For a wake-up light after a dark winter night, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). If a partner’s lamp or screen is still on after the curtains are closed, see [sleep mask and a partner’s light](/blog/sleep-mask-and-a-partners-light). This page is not medical advice.
+For noise that remains after the room is dark, see [earplugs](/blog/best-earplugs-uk) and [white noise machines](/blog/white-noise-machines-uk). For a wake-up light after a dark winter night, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). If a partner’s lamp or screen is still on after the curtains are closed, see [sleep mask and a partner’s light](/blog/sleeping-with-a-partner-who-snores). This page is not medical advice.
 ## Lining types: blackout, dim-out and thermal
 
 - **Blackout lining.** Made to stop light. A pale curtain can still be a blackout curtain if the lining does the work.
@@ -1518,7 +1519,7 @@ A mask, earplugs, mouth tape, a supplement or a new gadget does not make a habit
     slug: 'best-earplugs-for-side-sleepers',
     title: 'Best Earplugs for Side Sleepers',
     excerpt: 'On your side, the pillow presses the ear. NHS and The Sleep Charity say when earplugs are worth trying. Three Amazon UK plugs were in stock on 30 November 2026.',
-    content: `This page is about sleep earplugs when one ear is on the pillow. The general chooser, including smoke-alarm and children’s notes, is [how to choose earplugs](/blog/best-earplugs-uk). If you also wear a sleep mask, see [sleep mask with earplugs or headphones](/blog/sleep-mask-with-earplugs-or-headphones). To clean reusable plugs, see [how to clean sleep earplugs](/blog/how-to-clean-sleep-earplugs).
+    content: `This page is about sleep earplugs when one ear is on the pillow. The general chooser, including smoke-alarm and children’s notes, is [how to choose earplugs](/blog/best-earplugs-uk). If you also wear a sleep mask, see [sleep mask with earplugs or headphones](/blog/sleep-headphones-uk). To clean reusable plugs, see [how to clean sleep earplugs](/blog/best-earplugs-uk).
 
 **Affiliate disclosure.** The three earplug links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not worn these plugs. The star counts below are Amazon’s, not scores we gave them.
 
@@ -1605,7 +1606,7 @@ These are the makers’ descriptions, not a wear test.
 5. Check the pillow is not pushing the plug. Pillow height is covered in [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers).
 6. Check you can still hear a smoke alarm.
 7. If plugs are uncomfortable, a steady sound is the other option on the NHS list: see [white noise machines](/blog/white-noise-machines-uk) or [sleep headphones](/blog/sleep-headphones-uk).
-8. Clean reusable plugs as the pack says: [how to clean sleep earplugs](/blog/how-to-clean-sleep-earplugs).
+8. Clean reusable plugs as the pack says: [how to clean sleep earplugs](/blog/best-earplugs-uk).
 `,
     category: 'Guides',
     readTime: '10 min',
@@ -1643,7 +1644,7 @@ These are the makers’ descriptions, not a wear test.
   {
     slug: 'best-sleep-mask-uk',
     title: 'How to Choose a Sleep Mask in the UK',
-    excerpt: 'A general UK guide to sleep masks: when an eye mask is worth having, how shapes differ, and three Amazon listings last checked on 30 November 2026. This site has not worn them.',
+    excerpt: 'Darken the room first, then choose a sleep-mask shape for the way you lie. NHS Every Mind Matters lists an eye mask only after curtains, a silent phone, and clocks out of view. This site has not worn the listings.',
     content: `This is the general UK chooser for sleep masks: start with the room, then the shape. A short [sleep mask selector](/sleep-mask-selector) points to the matching guide. The grouped list below is the hub. Contoured, silk and cooling masks are covered in sections further down this page.
 
 ## Find the matching guide
@@ -1652,44 +1653,44 @@ The same five groups appear in the grouped list near the top of this page, with 
 
 **Start here.**
 - [Sleep mask selector](/sleep-mask-selector)
-- [Mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains)
+- [Mask vs blackout curtains](/blog/blackout-curtains-uk)
 - [Blackout curtains and blinds](/blog/blackout-curtains-uk)
 
 **Fit and sleeping position.**
 - [Side sleepers](/blog/best-sleep-mask-for-side-sleepers)
-- [Back sleepers](/blog/sleep-masks-for-back-sleepers)
-- [Stomach sleepers](/blog/sleep-masks-for-stomach-sleepers)
-- [Light leaks at the nose](/blog/sleep-mask-light-leaks-nose-bridge)
-- [Strap pressure](/blog/sleep-mask-strap-pressure)
-- [A mask that slips off](/blog/sleep-mask-keeps-slipping-off)
-- [Glasses](/blog/sleep-masks-and-glasses)
+- [Back sleepers](/blog/best-sleep-mask-uk)
+- [Stomach sleepers](/blog/best-sleep-mask-uk)
+- [Light leaks at the nose](/blog/best-sleep-mask-uk)
+- [Strap pressure](/blog/best-sleep-mask-uk)
+- [A mask that slips off](/blog/best-sleep-mask-uk)
+- [Glasses](/blog/best-sleep-mask-uk)
 - [Lash extensions](/blog/sleep-masks-for-lash-extensions)
 
 **Rooms, light and noise.**
-- [Shift work and summer light](/blog/blackout-sleep-masks-shift-workers-summer)
-- [Sunrise alarm](/blog/sleep-mask-and-sunrise-alarm)
-- [A partner’s light](/blog/sleep-mask-and-a-partners-light)
-- [Shared rooms and halls](/blog/sleep-masks-for-shared-rooms-and-halls)
+- [Shift work and summer light](/blog/shift-worker-daytime-sleep)
+- [Sunrise alarm](/blog/sunrise-alarm-clocks-uk)
+- [A partner’s light](/blog/sleeping-with-a-partner-who-snores)
+- [Shared rooms and halls](/blog/best-sleep-mask-for-travel)
 - [Travel](/blog/best-sleep-mask-for-travel)
-- [Mask with earplugs or headphones](/blog/sleep-mask-with-earplugs-or-headphones)
+- [Mask with earplugs or headphones](/blog/sleep-headphones-uk)
 
 **Care and replacement.**
 - [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
-- [Washing silk and foam](/blog/how-to-wash-silk-foam-sleep-masks)
-- [When to replace a mask](/blog/when-to-replace-a-sleep-mask)
-- [Silk vs foam](/blog/silk-vs-contoured-foam-sleep-masks)
-- [Sleeping face mask vs sleep mask](/blog/sleeping-face-mask-vs-skincare)
+- [Washing silk and foam](/blog/how-to-wash-a-sleep-mask)
+- [When to replace a mask](/blog/how-to-wash-a-sleep-mask)
+- [Silk vs foam](/blog/best-sleep-mask-uk)
+- [Sleeping face mask vs sleep mask](/blog/best-sleep-mask-uk)
 - [Weighted masks](/blog/weighted-sleep-mask)
 
 **Eye, ear and health cautions.**
 - [Children](/blog/sleep-masks-and-children)
-- [Contact lenses](/blog/sleep-masks-and-contact-lenses)
-- [Hearing aids](/blog/sleep-masks-and-hearing-aids)
+- [Contact lenses](/blog/sleep-masks-and-dry-eyes)
+- [Hearing aids](/blog/best-earplugs-uk)
 - [Dry eyes](/blog/sleep-masks-and-dry-eyes)
-- [Conjunctivitis](/blog/sleep-masks-and-conjunctivitis)
-- [A stye](/blog/sleep-masks-and-a-stye)
-- [Cataract surgery](/blog/sleep-masks-after-cataract-surgery)
-- [A blocked nose](/blog/sleep-masks-and-a-blocked-nose)
+- [Conjunctivitis](/blog/sleep-masks-and-dry-eyes)
+- [A stye](/blog/sleep-masks-and-dry-eyes)
+- [Cataract surgery](/blog/sleep-masks-and-dry-eyes)
+- [A blocked nose](/blog/how-to-stop-mouth-breathing-at-night)
 - [CPAP](/blog/sleep-masks-with-cpap)
 - [Migraines](/blog/sleep-masks-and-migraines)
 
@@ -1771,7 +1772,7 @@ A general chooser also has to deal with how UK listings are written. These check
 
 If you are buying for travel, the packing and hygiene questions are different again: see [sleep masks for travel](/blog/best-sleep-mask-for-travel).
 
-If mornings are dark and you want a gradual light rather than a sudden beep, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). If you share halls, a dormitory or a house, see [sleep masks for shared rooms and halls](/blog/sleep-masks-for-shared-rooms-and-halls). This page is not medical advice.
+If mornings are dark and you want a gradual light rather than a sudden beep, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). If you share halls, a dormitory or a house, see [sleep masks for shared rooms and halls](/blog/best-sleep-mask-for-travel). This page is not medical advice.
 ## Which shape for which sleeper?
 
 The shape matters more than the fabric or the price. This table sums up the shape notes on this page. They are descriptions of how each design is built, not results of a test this site ran.
@@ -1835,7 +1836,7 @@ This site has not worn, measured, or light-tested any mask on this page. Until a
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask.',
-    seoTitle: 'Best Sleep Masks UK: Shapes, Silk & Cooling',
+    seoTitle: 'How to Choose a Sleep Mask in the UK',
     seoDescription: 'Best sleep masks for UK buyers: flat, contoured, silk and cooling masks compared by shape and sleeper, with three Amazon UK eye masks. Not a wear test.',
     tags: ['sleep masks', 'eye mask', 'blackout', 'side sleepers', 'UK buying guide'],
     faqs: [
@@ -1887,7 +1888,7 @@ This site has not worn, measured, or light-tested any mask on this page. Until a
 
 If you are reading this in the United States, the choosing advice still applies, but shop buttons and prices on this site are Amazon UK, in pounds. This site has not checked Amazon.com prices.
 
-This page is for side sleepers. The general chooser, including back sleepers, is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). A short [sleep mask selector](/sleep-mask-selector) points to the matching guide. If the strap presses, see [sleep mask strap pressure](/blog/sleep-mask-strap-pressure). If light leaks at the nose, see [sleep mask light leaks](/blog/sleep-mask-light-leaks-nose-bridge). If you are looking for the best sleep mask for side sleepers, start with the eye that is on the pillow, not with a silk claim. A flat mask presses that eye. A deep cup can press the temple instead, and then the mask is the thing keeping you awake. Light also leaks in beside the nose when the mask does not meet the bridge.
+This page is for side sleepers. The general chooser, including back sleepers, is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). A short [sleep mask selector](/sleep-mask-selector) points to the matching guide. If the strap presses, see [sleep mask strap pressure](/blog/best-sleep-mask-uk). If light leaks at the nose, see [sleep mask light leaks](/blog/best-sleep-mask-uk). If you are looking for the best sleep mask for side sleepers, start with the eye that is on the pillow, not with a silk claim. A flat mask presses that eye. A deep cup can press the temple instead, and then the mask is the thing keeping you awake. Light also leaks in beside the nose when the mask does not meet the bridge.
 
 ## What is the best sleep mask for side sleepers?
 
@@ -2972,7 +2973,7 @@ Speak to your GP if adjusting your schedule and bedroom environment has not help
 
 The season changes which lever matters most. In December and January, much of the UK is still dark when people get up for work, so the morning daylight signal in step 1 is harder to get. On a dark morning, turning on bright indoor lights and sitting near a window is a practical substitute until it is light outside. A sunrise alarm clock is a wake-up aid, not a way to fall asleep, but the [sunrise alarm clocks UK](/blog/sunrise-alarm-clocks-uk) guide explains how those listings describe their gradual light.
 
-In June and July the problem is the opposite: it can still be light late in the evening and bright again well before a normal wake time. That is when blackout linings, or a contoured mask if the curtains cannot be changed, do the most work. The clocks change adds a one-off shift on top of the seasons, and [clocks go forward 2027](/blog/clocks-go-forward-sleep-2027) sets out a gradual way to move bedtime and wake time. In January, [getting your sleep back on track](/blog/january-sleep-routine-uk) covers the return to a work routine.
+In June and July the problem is the opposite: it can still be light late in the evening and bright again well before a normal wake time. That is when blackout linings, or a contoured mask if the curtains cannot be changed, do the most work. The clocks change adds a one-off shift on top of the seasons, and [clocks go forward 2027](/blog/clocks-go-forward-sleep-2027) sets out a gradual way to move bedtime and wake time. In January, [getting your sleep back on track](/blog/bedtime-routine-uk) covers the return to a work routine.
 
 ## 7. A bedtime checklist for nights when you cannot drop off
 
@@ -3800,3 +3801,5 @@ If the habit that keeps breaking is lying awake with racing thoughts, the [sleep
   ...dec29eSleepGuideGaps,
   ...dec29fSleepGuideGaps,
 ];
+
+export const blogPosts: BlogPost[] = applyRecoveryPass(rawBlogPosts);

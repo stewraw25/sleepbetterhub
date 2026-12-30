@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { AUTHOR_NAME } from '@/lib/site';
 
 export const metadata: Metadata = pageMeta({
   title: 'How we research',
@@ -23,8 +24,8 @@ export default function HowWeResearchPage() {
 
       <div className="prose prose-neutral dark:prose-invert mt-10 max-w-none text-[15px]">
         <p>
-          SleepBetterHub is written by the site’s editorial team. There is no doctor on staff to name, and
-          there is no tester panel. Older pages that named clinicians or a 12-person trial were wrong; those
+          SleepBetterHub is published by {AUTHOR_NAME}. He is not a doctor, and there is no tester panel.
+          Older pages that named clinicians or a 12-person trial were wrong; those
           claims have been removed. If you want the short version of who writes the site, see the{' '}
           <Link href="/about">about page</Link>. The rules for corrections and what we will not claim are on
           the <Link href="/editorial-policy">editorial policy</Link>.
@@ -68,7 +69,16 @@ export default function HowWeResearchPage() {
           <Link href="/about#affiliate-disclosure">affiliate disclosure</Link>.
         </p>
 
-        <p className="text-sm text-muted-foreground">This page was updated on 30 November 2026.</p>
+        <h2>How a guide is put together</h2>
+        <p>
+          A useful guide starts with the question a reader actually has, then the published advice, then
+          the listing notes if a product is involved. Comparison tables on this site compare what listings
+          or official pages said. They are not scores from a wear test. FAQs repeat the same limits in
+          shorter form. If two pages would answer the same question, the thinner URL is redirected to the
+          stronger one.
+        </p>
+
+        <p className="text-sm text-muted-foreground">This page was updated on 30 December 2026.</p>
       </div>
     </div>
   );

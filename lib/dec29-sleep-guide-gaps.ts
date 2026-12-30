@@ -62,7 +62,7 @@ The adult chooser, for adults, is [how to choose a sleep mask in the UK](/blog/b
 
 - [Kids’ bedrooms: blackout and night lights](/blog/kids-blackout-and-night-lights)
 - [Sleep mask selector](/sleep-mask-selector)
-- [Sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains)
+- [Sleep mask vs blackout curtains](/blog/blackout-curtains-uk)
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)
 
 This page is not medical advice.`,
@@ -143,13 +143,13 @@ If a partner snores, plugs or sound are for the person listening. They do not tr
 
 ## A simple order
 
-1. Darken the room: [sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains).
+1. Darken the room: [sleep mask vs blackout curtains](/blog/blackout-curtains-uk).
 2. Quiet the obvious noise: silent phone, and whatever the building itself can do.
 3. If light is still a problem, add a mask that you can take off yourself.
 4. If noise is still a problem, add earplugs or a steady sound.
-5. If both products press, slip, or keep you awake, drop one. Do not tighten a strap to hold both in place: [sleep mask strap pressure](/blog/sleep-mask-strap-pressure).
+5. If both products press, slip, or keep you awake, drop one. Do not tighten a strap to hold both in place: [sleep mask strap pressure](/blog/best-sleep-mask-uk).
 
-Clean reusable plugs as the pack says: [how to clean sleep earplugs](/blog/how-to-clean-sleep-earplugs). Wash a mask as its pack says: [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask).
+Clean reusable plugs as the pack says: [how to clean sleep earplugs](/blog/best-earplugs-uk). Wash a mask as its pack says: [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask).
 
 ## Related guides
 
@@ -241,7 +241,7 @@ Do not use sleep plugs if you have an ear infection, a discharge, or a sudden ch
 - Do not dig wax out of your ear with a plug, a cotton bud, or a fingernail.
 - Keep a travel pair in a clean case, not loose in a bag: the same packing point as on [sleep masks for travel](/blog/best-sleep-mask-for-travel).
 
-If you also wear a mask, the two products are separate jobs: [sleep mask with earplugs or headphones](/blog/sleep-mask-with-earplugs-or-headphones).
+If you also wear a mask, the two products are separate jobs: [sleep mask with earplugs or headphones](/blog/sleep-headphones-uk).
 
 ## When to get help
 
@@ -253,7 +253,7 @@ A shop listing is not on those lists.
 
 - [How to choose earplugs for sleep in the UK](/blog/best-earplugs-uk)
 - [Earplugs for side sleepers](/blog/best-earplugs-for-side-sleepers)
-- [Sleep mask with earplugs or headphones](/blog/sleep-mask-with-earplugs-or-headphones)
+- [Sleep mask with earplugs or headphones](/blog/sleep-headphones-uk)
 - [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
 - [Sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores)
 

@@ -25,7 +25,7 @@ A mask is not a treatment for headaches. If headaches are new, severe, or come w
 
 The strap should hold the mask in place when you turn, without pressing the eyes or leaving a lasting dent.
 
-- **Too loose.** The mask rides up or falls off. That is a different problem: [sleep mask keeps slipping off](/blog/sleep-mask-keeps-slipping-off).
+- **Too loose.** The mask rides up or falls off. That is a different problem: [sleep mask keeps slipping off](/blog/best-sleep-mask-uk).
 - **Too tight.** You may push the mask off because it hurts, or wake with a mark behind the ears or across the forehead.
 - **Hair under the strap.** Hair can lift the strap, so you tighten it more than you need.
 - **A bulky cup.** On your side, the pillow can press a cup into the temple. Tightening the strap will not fix bulk. See [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers).
@@ -53,22 +53,22 @@ A hook-and-loop strap can be set looser or tighter. An elastic strap depends on 
 
 ## Glasses, hearing aids, and the strap
 
-If you wear glasses, take them off before sleep. The strap and the nose piece can sit where the frames sat. See [sleep masks and glasses](/blog/sleep-masks-and-glasses).
+If you wear glasses, take them off before sleep. The strap and the nose piece can sit where the frames sat. See [sleep masks and glasses](/blog/best-sleep-mask-uk).
 
-If you wear a hearing aid, follow the advice that came with it. This site does not give hearing-aid advice. A strap that sits over an aid is a fit problem to raise with your audiologist, not a reason to invent a tighter setting. The longer caution is [sleep masks and hearing aids](/blog/sleep-masks-and-hearing-aids).
+If you wear a hearing aid, follow the advice that came with it. This site does not give hearing-aid advice. A strap that sits over an aid is a fit problem to raise with your audiologist, not a reason to invent a tighter setting. The longer caution is [sleep masks and hearing aids](/blog/best-earplugs-uk).
 
 ## Washing and a worn strap
 
-Follow the care label. A stretched elastic will not hold the mask without extra tightness. See [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask). If the elastic has gone, replace the mask. The longer replace checks are [when to replace a sleep mask](/blog/when-to-replace-a-sleep-mask). If the nose is sore or blocked, see [sleep masks and a blocked nose](/blog/sleep-masks-and-a-blocked-nose).
+Follow the care label. A stretched elastic will not hold the mask without extra tightness. See [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask). If the elastic has gone, replace the mask. The longer replace checks are [when to replace a sleep mask](/blog/how-to-wash-a-sleep-mask). If the nose is sore or blocked, see [sleep masks and a blocked nose](/blog/how-to-stop-mouth-breathing-at-night).
 
 ## Related guides
 
 - [Sleep mask selector](/sleep-mask-selector)
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)
-- [Sleep mask keeps slipping off](/blog/sleep-mask-keeps-slipping-off)
-- [Sleep mask light leaks at the nose](/blog/sleep-mask-light-leaks-nose-bridge)
-- [Sleep masks and hearing aids](/blog/sleep-masks-and-hearing-aids)
-- [When to replace a sleep mask](/blog/when-to-replace-a-sleep-mask)
+- [Sleep mask keeps slipping off](/blog/best-sleep-mask-uk)
+- [Sleep mask light leaks at the nose](/blog/best-sleep-mask-uk)
+- [Sleep masks and hearing aids](/blog/best-earplugs-uk)
+- [When to replace a sleep mask](/blog/how-to-wash-a-sleep-mask)
 
 This page is not medical advice.`,
     category: 'Guides',
@@ -140,9 +140,9 @@ If you rent and cannot change the curtains, a well-fitted blind or a temporary b
 
 ## When a mask is the extra step
 
-Use a mask after the room is as dark as you can make it, if light still gets in, or if you sleep in daylight. Shift-work notes are on [blackout sleep masks for shift workers](/blog/blackout-sleep-masks-shift-workers-summer) and [daytime sleep for shift workers](/blog/shift-worker-daytime-sleep). Travel notes are on [sleep masks for travel](/blog/best-sleep-mask-for-travel).
+Use a mask after the room is as dark as you can make it, if light still gets in, or if you sleep in daylight. Shift-work notes are on [blackout sleep masks for shift workers](/blog/shift-worker-daytime-sleep) and [daytime sleep for shift workers](/blog/shift-worker-daytime-sleep). Travel notes are on [sleep masks for travel](/blog/best-sleep-mask-for-travel).
 
-If the mask still lets light in at the nose, see [sleep mask light leaks](/blog/sleep-mask-light-leaks-nose-bridge).
+If the mask still lets light in at the nose, see [sleep mask light leaks](/blog/best-sleep-mask-uk).
 
 ## Using both
 
@@ -153,8 +153,8 @@ Many people close the curtains and still wear a mask on a bright morning. That i
 - [Sleep mask selector](/sleep-mask-selector)
 - [Blackout curtains and blinds](/blog/blackout-curtains-uk)
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)
-- [Blackout sleep masks for shift workers and summer mornings](/blog/blackout-sleep-masks-shift-workers-summer)
-- [Sleep mask and a partner’s light](/blog/sleep-mask-and-a-partners-light)
+- [Blackout sleep masks for shift workers and summer mornings](/blog/shift-worker-daytime-sleep)
+- [Sleep mask and a partner’s light](/blog/sleeping-with-a-partner-who-snores)
 
 This page is not medical advice.`,
     category: 'Guides',
@@ -213,7 +213,7 @@ This page is not advice to start sleeping on your front. If you want to change p
 - **The pillow presses the mask into the face.** A deep 3D cup that feels fine on your back can dig in when you lie face down.
 - **A flat mask** sits closer to the eyelids. It may feel less bulky, or it may press the eyes. This site has not compared those fits on a face.
 - **Light** can still leak at the nose if the mask twists.
-- **The strap** can press the back of the head into the pillow. See [sleep mask strap pressure](/blog/sleep-mask-strap-pressure).
+- **The strap** can press the back of the head into the pillow. See [sleep mask strap pressure](/blog/best-sleep-mask-uk).
 
 ## Flat or contoured on your front
 
@@ -224,14 +224,14 @@ This page is not advice to start sleeping on your front. If you want to change p
 | Light at the nose | Depends on the seal | Depends on the seal |
 | If you roll onto your side | Pillow can press the eye that is down | Cup edge can press the temple |
 
-This table is a design comparison, not a ranking. Side-sleeper checks are on [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers). Back-sleeper checks are on [sleep masks for back sleepers](/blog/sleep-masks-for-back-sleepers).
+This table is a design comparison, not a ranking. Side-sleeper checks are on [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers). Back-sleeper checks are on [sleep masks for back sleepers](/blog/best-sleep-mask-uk).
 
 ## A check for stomach sleepers
 
 1. Darken the room first.
 2. Put the mask on and lie on your front for a minute, with the pillow you actually use.
 3. Notice pressure on the eyes, the nose, and the strap.
-4. Look for light at the nose: [light leaks at the nose bridge](/blog/sleep-mask-light-leaks-nose-bridge).
+4. Look for light at the nose: [light leaks at the nose bridge](/blog/best-sleep-mask-uk).
 5. If the cup is what hurts, try a lower-profile mask before you tighten the strap.
 6. Make sure you can take the mask off yourself.
 
@@ -243,7 +243,7 @@ A stiff neck is a pillow problem. See [best pillow for stomach sleepers](/blog/b
 
 - [Sleep mask selector](/sleep-mask-selector)
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)
-- [Sleep mask strap pressure](/blog/sleep-mask-strap-pressure)
+- [Sleep mask strap pressure](/blog/best-sleep-mask-uk)
 - [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
 
 This page is not medical advice. If sleep problems last, speak to a GP.`,
@@ -319,14 +319,14 @@ Do not wear a skincare mask under a sleep mask unless the skincare pack says tha
 
 1. Darken the room first: [blackout curtains and blinds](/blog/blackout-curtains-uk).
 2. Choose a shape for how you lie: [sleep mask selector](/sleep-mask-selector).
-3. Check the nose seal: [light leaks at the nose](/blog/sleep-mask-light-leaks-nose-bridge).
+3. Check the nose seal: [light leaks at the nose](/blog/best-sleep-mask-uk).
 4. Wash the mask as the pack says: [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask).
 
 ## Related guides
 
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)
-- [Sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains)
-- [Silk vs contoured 3D foam sleep masks](/blog/silk-vs-contoured-foam-sleep-masks)
+- [Sleep mask vs blackout curtains](/blog/blackout-curtains-uk)
+- [Silk vs contoured 3D foam sleep masks](/blog/best-sleep-mask-uk)
 - [Sleep masks and lash extensions](/blog/sleep-masks-for-lash-extensions)
 
 This page is not medical or skincare advice.`,

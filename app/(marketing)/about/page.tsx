@@ -4,10 +4,11 @@ import { Newsletter } from '@/components/Newsletter';
 import { ContactEmail } from '@/components/ContactEmail';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { AUTHOR_NAME } from '@/lib/site';
 
 export const metadata: Metadata = pageMeta({
-  title: 'About and how we research',
-  description: 'Who writes SleepBetterHub, how listing notes are researched, that products are not tested, the sources we cite, and how shop links are labelled.',
+  title: 'About SleepBetterHub and who writes it',
+  description: 'SleepBetterHub is published by Stewart Rawson. How listing notes are researched, that products are not tested, the sources cited, and how shop links work.',
   path: '/about',
 });
 
@@ -17,17 +18,23 @@ export default function AboutPage() {
       <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'About', path: '/about' }]} />
       <h1 className="mt-6 text-4xl font-semibold tracking-tighter">About SleepBetterHub</h1>
       <p className="mt-3 text-xl text-muted-foreground">
-        UK-focused guides to mouth tape, sleep masks, earplugs, pillows, and other sleep products.
+        UK guides to mouth tape, sleep masks, earplugs, pillows, and other sleep products.
         This site has not tested the products it lists.
       </p>
 
       <div className="prose prose-neutral dark:prose-invert mt-10 max-w-none text-[15px]">
+        <h2 id="who-writes-this">Who writes this</h2>
         <p>
-          SleepBetterHub is written by the site’s editorial team. Pages are based on the current product
-          listing, the maker’s own description, and public sources such as the NHS, The Sleep Charity,
-          and the Lullaby Trust when a baby’s room is the subject. We do not run a sleep clinic, and we
-          do not have a tester panel. Older pages that named doctors or a 12-person trial were wrong.
-          Those bylines and those test claims have been removed.
+          SleepBetterHub is published by {AUTHOR_NAME}. He is not a doctor, pharmacist, or sleep clinician,
+          and this site does not invent those credentials. There is no tester panel. Older pages that named
+          doctors or a 12-person trial were wrong. Those bylines and those test claims have been removed.
+        </p>
+        <p>
+          Pages are based on the current product listing, the maker’s own description, and public sources
+          such as the NHS, The Sleep Charity, and the Lullaby Trust when a baby’s room is the subject.
+          This site does not run a sleep clinic. If you want a correction, use the{' '}
+          <Link href="/contact">Jobber request form</Link> on the contact page, the email link below, or read the{' '}
+          <Link href="/editorial-policy">editorial policy</Link>.
         </p>
 
         <h2 id="how-we-research">How we research</h2>
@@ -96,7 +103,7 @@ export default function AboutPage() {
         <p>
           Each guide has a published date. Where a page has been revised, it also has an updated date.
           Product notes show the day the listing was opened, not a claim that the price is still the same.
-          This About page was updated on 30 November 2026.
+          This About page was updated on 30 December 2026.
         </p>
 
         <h2>Our standards</h2>
@@ -124,13 +131,6 @@ export default function AboutPage() {
           condition such as COPD. Speak to a GP or a sleep specialist before you change your sleep
           routine, especially if you have or suspect a sleep disorder. If snoring comes with pauses,
           choking, or daytime sleepiness, that belongs with a GP, not with a shop button.
-        </p>
-
-        <h2>Who writes this</h2>
-        <p>
-          The byline on every guide is the SleepBetterHub editorial team. There is no doctor on staff
-          to name. If a page describes a product, it should say whether that detail came from the
-          listing or from a public source. If you want a correction, use the <Link href="/contact">Jobber request form</Link> on the contact page, the email link below, or read the <Link href="/editorial-policy">editorial policy</Link>.
         </p>
       </div>
 

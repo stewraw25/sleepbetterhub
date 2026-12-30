@@ -1,5 +1,5 @@
 import type { BlogPost } from './blog';
-import { getSiteUrl, SITE_NAME } from './site';
+import { AUTHOR_NAME, AUTHOR_PATH, getSiteUrl, SITE_NAME } from './site';
 
 export type BreadcrumbItem = { name: string; path: string };
 
@@ -8,10 +8,9 @@ export function jsonLdScript(data: object): string {
 }
 
 /**
- * BreadcrumbList for Google. Every ListItem must have a non-empty name and an
- * item URL. The name is also repeated on the item object so parsers that only
- * read item.name still have a label (the Search Console API had been showing
- * "Unnamed item" on otherwise valid pages).
+ * BreadcrumbList for Google. `item` is the page URL, which is the form in
+ * Google's breadcrumb documentation. A nested WebPage object had been showing
+ * as "Unnamed item" in URL Inspection.
  */
 export function breadcrumbJsonLd(items: BreadcrumbItem[]) {
   const site = getSiteUrl();
@@ -26,11 +25,7 @@ export function breadcrumbJsonLd(items: BreadcrumbItem[]) {
         '@type': 'ListItem',
         position: index + 1,
         name,
-        item: {
-          '@type': 'WebPage',
-          '@id': url,
-          name,
-        },
+        item: url,
       };
     }),
   };
@@ -45,7 +40,7 @@ export function breadcrumbJsonLd(items: BreadcrumbItem[]) {
 
 export function articleJsonLd(post: BlogPost) {
   const site = getSiteUrl();
-  const authorIsOrg = /editorial team/i.test(post.author);
+  const authorName = post.author?.trim() || AUTHOR_NAME;
   return {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -53,9 +48,11 @@ export function articleJsonLd(post: BlogPost) {
     description: post.seoDescription || post.excerpt,
     datePublished: post.date,
     dateModified: post.updated || post.date,
-    author: authorIsOrg
-      ? { '@type': 'Organization', name: post.author }
-      : { '@type': 'Person', name: post.author },
+    author: {
+      '@type': 'Person',
+      name: authorName,
+      url: `${site}${AUTHOR_PATH}`,
+    },
     publisher: {
       '@type': 'Organization',
       name: SITE_NAME,

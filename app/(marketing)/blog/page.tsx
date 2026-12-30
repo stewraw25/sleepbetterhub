@@ -24,7 +24,7 @@ const startRows: StartRow[] = [
   {
     problem: 'Light in the bedroom, or early summer mornings',
     start: { label: 'Sleep mask selector', href: '/sleep-mask-selector' },
-    also: { label: 'Sleep mask vs blackout curtains', href: '/blog/sleep-mask-vs-blackout-curtains' },
+    also: { label: 'Sleep mask vs blackout curtains', href: '/blog/blackout-curtains-uk' },
   },
   {
     problem: 'Noise, or a partner who snores',
@@ -33,8 +33,8 @@ const startRows: StartRow[] = [
   },
   {
     problem: 'Light and noise together',
-    start: { label: 'Sleep mask with earplugs or headphones', href: '/blog/sleep-mask-with-earplugs-or-headphones' },
-    also: { label: 'How to clean sleep earplugs', href: '/blog/how-to-clean-sleep-earplugs' },
+    start: { label: 'Sleep headphones and a mask', href: '/blog/sleep-headphones-uk' },
+    also: { label: 'How to choose earplugs', href: '/blog/best-earplugs-uk' },
   },
   {
     problem: 'A child’s bedroom is too bright',
@@ -43,30 +43,30 @@ const startRows: StartRow[] = [
   },
   {
     problem: 'Contact lenses, hearing aids, or a sunrise alarm',
-    start: { label: 'Sleep masks and contact lenses', href: '/blog/sleep-masks-and-contact-lenses' },
-    also: { label: 'Sleep masks and hearing aids', href: '/blog/sleep-masks-and-hearing-aids' },
-    extra: { label: 'Sleep mask and sunrise alarm', href: '/blog/sleep-mask-and-sunrise-alarm' },
+    start: { label: 'Sleep masks and contact lenses', href: '/blog/sleep-masks-and-dry-eyes' },
+    also: { label: 'Sleep masks and hearing aids', href: '/blog/best-earplugs-uk' },
+    extra: { label: 'Sleep mask and sunrise alarm', href: '/blog/sunrise-alarm-clocks-uk' },
   },
   {
     problem: 'A worn mask, a blocked nose, or a partner’s light',
-    start: { label: 'When to replace a sleep mask', href: '/blog/when-to-replace-a-sleep-mask' },
-    also: { label: 'Sleep masks and a blocked nose', href: '/blog/sleep-masks-and-a-blocked-nose' },
-    extra: { label: 'Sleep mask and a partner’s light', href: '/blog/sleep-mask-and-a-partners-light' },
+    start: { label: 'When to replace a sleep mask', href: '/blog/how-to-wash-a-sleep-mask' },
+    also: { label: 'Sleep masks and a blocked nose', href: '/blog/how-to-stop-mouth-breathing-at-night' },
+    extra: { label: 'Sleep mask and a partner’s light', href: '/blog/sleeping-with-a-partner-who-snores' },
   },
   {
     problem: 'Red, sticky or gritty eyes',
-    start: { label: 'Sleep masks and conjunctivitis', href: '/blog/sleep-masks-and-conjunctivitis' },
-    also: { label: 'Sleep masks and dry eyes', href: '/blog/sleep-masks-and-dry-eyes' },
+    start: { label: 'Sleep masks and eye cautions', href: '/blog/sleep-masks-and-dry-eyes' },
+    also: { label: 'How to wash a sleep mask', href: '/blog/how-to-wash-a-sleep-mask' },
   },
   {
     problem: 'Cataract surgery, or a painful eyelid lump',
-    start: { label: 'Sleep masks after cataract surgery', href: '/blog/sleep-masks-after-cataract-surgery' },
-    also: { label: 'Sleep masks and a stye', href: '/blog/sleep-masks-and-a-stye' },
+    start: { label: 'Sleep masks and eye cautions', href: '/blog/sleep-masks-and-dry-eyes' },
+    also: { label: 'How to choose a sleep mask in the UK', href: '/blog/best-sleep-mask-uk' },
   },
   {
     problem: 'Halls, a dormitory, or a shared house',
-    start: { label: 'Sleep masks for shared rooms and halls', href: '/blog/sleep-masks-for-shared-rooms-and-halls' },
-    also: { label: 'Sleep mask with earplugs or headphones', href: '/blog/sleep-mask-with-earplugs-or-headphones' },
+    start: { label: 'Sleep masks for shared rooms and halls', href: '/blog/best-sleep-mask-for-travel' },
+    also: { label: 'Sleep mask with earplugs or headphones', href: '/blog/sleep-headphones-uk' },
   },
   {
     problem: 'Waking with a dry mouth or breathing through your mouth',
@@ -94,8 +94,8 @@ const startRows: StartRow[] = [
   },
   {
     problem: 'Getting back into a routine after Christmas',
-    start: { label: 'January sleep routine UK', href: '/blog/january-sleep-routine-uk' },
-    also: { label: 'A simple UK bedtime routine', href: '/blog/bedtime-routine-uk' },
+    start: { label: 'A simple UK bedtime routine', href: '/blog/bedtime-routine-uk' },
+    also: { label: 'How to fall asleep faster', href: '/blog/how-to-fall-asleep-fast-naturally' },
   },
   {
     problem: 'The spring clock change',

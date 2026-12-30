@@ -89,7 +89,7 @@ It also says reducing screen time in the hour before bed, or using features like
 
 ## A darker room still comes first
 
-A phone face down reduces one light source. It does not replace closed curtains. If light is still getting in, start with [blackout curtains and blinds](/blog/blackout-curtains-uk). A [sleep mask](/blog/best-sleep-mask-uk) is only for leftover light, not a treatment for late-night scrolling. If a partner’s screen or lamp is the leftover light, see [sleep mask and a partner’s light](/blog/sleep-mask-and-a-partners-light). A regular wind-down without a bright phone in bed is already on [a simple UK bedtime routine](/blog/bedtime-routine-uk).
+A phone face down reduces one light source. It does not replace closed curtains. If light is still getting in, start with [blackout curtains and blinds](/blog/blackout-curtains-uk). A [sleep mask](/blog/best-sleep-mask-uk) is only for leftover light, not a treatment for late-night scrolling. If a partner’s screen or lamp is the leftover light, see [sleep mask and a partner’s light](/blog/sleeping-with-a-partner-who-snores). A regular wind-down without a bright phone in bed is already on [a simple UK bedtime routine](/blog/bedtime-routine-uk).
 
 For teenagers, screens and a later body clock have their own note: [sleep for teenagers](/blog/teen-sleep).
 

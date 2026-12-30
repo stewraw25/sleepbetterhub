@@ -217,7 +217,7 @@ The plan above stops on Sunday 28 March. The days after matter too, because GOV.
 
 A sleep mask, blackout curtains or earplugs can make the room darker or quieter, but they do not move the body clock. See [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk) if light in the evening is the problem. This site has not tested any product for adjusting to the clock change.
 
-If you are coming back from a late-night festive season, the [January sleep routine guide](/blog/january-sleep-routine-uk) covers resetting after the holidays. Shift workers have a separate [daytime sleep guide](/blog/shift-worker-daytime-sleep).
+If you are coming back from a late-night festive season, the [January sleep routine guide](/blog/bedtime-routine-uk) covers resetting after the holidays. Shift workers have a separate [daytime sleep guide](/blog/shift-worker-daytime-sleep).
 
 ## When to speak to a GP
 

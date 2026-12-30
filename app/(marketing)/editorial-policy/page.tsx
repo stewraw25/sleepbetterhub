@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { ContactEmail } from '@/components/ContactEmail';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { AUTHOR_NAME } from '@/lib/site';
 
 export const metadata: Metadata = pageMeta({
   title: 'Editorial policy',
@@ -26,7 +27,7 @@ export default function EditorialPolicyPage() {
       <div className="prose prose-neutral dark:prose-invert mt-10 max-w-none text-[15px]">
         <h2>Who writes this</h2>
         <p>
-          Pages are written by the SleepBetterHub editorial team. There is no doctor, pharmacist, or sleep
+          Pages are published by {AUTHOR_NAME}. There is no doctor, pharmacist, or sleep
           clinician on staff to name, and no one here has a medical title to display. We do not invent
           credentials, a tester panel, or a “12-person trial”. Older bylines that implied otherwise were
           wrong and have been removed.
@@ -72,7 +73,7 @@ export default function EditorialPolicyPage() {
           daytime sleepiness, that belongs with a GP.
         </p>
 
-        <p className="text-sm text-muted-foreground">This page was published on 30 November 2026.</p>
+        <p className="text-sm text-muted-foreground">This page was updated on 30 December 2026.</p>
       </div>
     </div>
   );
