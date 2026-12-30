@@ -9,7 +9,7 @@ export const dec29dSleepGuideGaps: BlogPost[] = [
       'A sleep mask is not a conjunctivitis treatment. The NHS page says not to rub your eyes, not to share pillows, and not to wear contact lenses until the eyes are better. Not a wear test.',
     content: `A sleep mask covers the eyes. Conjunctivitis is an eye condition. Those are different jobs. This page is a caution note. It is not a wear test, and this site has not worn a mask on anyone with conjunctivitis.
 
-If there is a painful lump on the eyelid, that is more likely a stye: [sleep masks and a stye](/blog/sleep-masks-and-a-stye). If the eyes are dry or the lids are crusted without sticky pus, start with [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes). This page is only about red, sticky or gritty eyes as the NHS conjunctivitis page describes them.
+If there is a painful lump on the eyelid, that is more likely a stye: [sleep masks and a stye](/blog/sleep-masks-and-dry-eyes). If the eyes are dry or the lids are crusted without sticky pus, start with [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes). This page is only about red, sticky or gritty eyes as the NHS conjunctivitis page describes them.
 
 The picture at the top is a dim bedroom. It is not a photograph of eyes or a sleep mask.
 
@@ -32,19 +32,19 @@ That page does not name a sleep mask.
 ## What to check if you still want a sleep mask
 
 1. Follow the NHS page for the eyes themselves. A mask will not treat conjunctivitis.
-2. Do not wear contact lenses until the eyes are better, as that NHS page says. The longer lens caution is [sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses).
+2. Do not wear contact lenses until the eyes are better, as that NHS page says. The longer lens caution is [sleep masks and contact lenses](/blog/sleep-masks-and-dry-eyes).
 3. Do not rub the eyes. A mask that you keep adjusting can mean more touching. Leave the mask off if putting it on or taking it off makes you rub the eyes.
 4. Do not share a sleep mask. The NHS page says not to share towels and pillows. A mask sits on the same area.
 5. Wash the mask as the pack says if it has been against sticky or watery eyes. Let it dry fully. See [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask).
 6. Make sure you can take the mask off yourself.
 
-Hay-fever conjunctivitis is not contagious, the NHS page says, but the eyes can still be red and watery. Dry-eye cautions are on [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes). A blocked nose with hay fever is a separate note: [sleep masks and a blocked nose](/blog/sleep-masks-and-a-blocked-nose).
+Hay-fever conjunctivitis is not contagious, the NHS page says, but the eyes can still be red and watery. Dry-eye cautions are on [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes). A blocked nose with hay fever is a separate note: [sleep masks and a blocked nose](/blog/how-to-stop-mouth-breathing-at-night).
 
 ## Related guides
 
 - [Sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes)
-- [Sleep masks and a stye](/blog/sleep-masks-and-a-stye)
-- [Sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses)
+- [Sleep masks and a stye](/blog/sleep-masks-and-dry-eyes)
+- [Sleep masks and contact lenses](/blog/sleep-masks-and-dry-eyes)
 - [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
 - [Sleep mask selector](/sleep-mask-selector)
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)

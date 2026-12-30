@@ -265,7 +265,7 @@ export default function CategoriesIndex() {
           The <Link href="/blog/bedtime-routine-uk" className="text-primary underline underline-offset-2">UK bedtime routine and sleep hygiene checklist</Link> brings those habits together.
         </p>
         <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
-          For timing problems, see <Link href="/blog/january-sleep-routine-uk" className="text-primary underline underline-offset-2">getting your sleep back on track in January</Link> and{' '}
+          For timing problems, see <Link href="/blog/bedtime-routine-uk" className="text-primary underline underline-offset-2">getting your sleep back on track in January</Link> and{' '}
           <Link href="/blog/clocks-go-forward-sleep-2027" className="text-primary underline underline-offset-2">clocks go forward 2027</Link>.
           If you are in the United States, the advice on this page still applies, but the shop buttons on this site go to Amazon UK or UK brand sites, and prices are in pounds.
         </p>

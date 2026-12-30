@@ -88,7 +88,7 @@ export default async function BlogPost({ params }: Props) {
         <div className="text-xs uppercase tracking-widest text-primary">{post.category} • {post.readTime} read</div>
         <h1 className="mt-3 text-4xl md:text-5xl font-semibold tracking-tighter leading-none">{post.title}</h1>
         <div className="mt-4 text-muted-foreground">
-          {post.author}
+          <Link href="/about" className="underline underline-offset-2 hover:text-foreground">{post.author}</Link>
           {' • Published '}
           {new Date(post.date).toLocaleDateString('en-GB', { month: 'long', day: 'numeric', year: 'numeric' })}
           {' • Last reviewed '}

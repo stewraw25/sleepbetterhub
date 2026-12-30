@@ -28,12 +28,12 @@ The useful check is whether the mask still blocks leftover light without a tight
 These are practical checks, not a lab test.
 
 - The strap stays slack even on the tightest setting, or the elastic has gone.
-- Light leaks at the nose after you have adjusted the fit. See [sleep mask light leaks](/blog/sleep-mask-light-leaks-nose-bridge).
+- Light leaks at the nose after you have adjusted the fit. See [sleep mask light leaks](/blog/best-sleep-mask-uk).
 - Foam cups have gone flat, cracked, or no longer hold their shape.
 - The fabric feels rough, or the mask still smells after it has been washed and dried as the pack says.
-- The mask slips off because the strap or closure no longer holds. See [sleep mask keeps slipping off](/blog/sleep-mask-keeps-slipping-off).
+- The mask slips off because the strap or closure no longer holds. See [sleep mask keeps slipping off](/blog/best-sleep-mask-uk).
 
-A stretched strap is also a comfort problem: [sleep mask strap pressure](/blog/sleep-mask-strap-pressure). Tightening a dead elastic is not a repair.
+A stretched strap is also a comfort problem: [sleep mask strap pressure](/blog/best-sleep-mask-uk). Tightening a dead elastic is not a repair.
 
 ## What to do before you buy another
 
@@ -43,16 +43,16 @@ A stretched strap is also a comfort problem: [sleep mask strap pressure](/blog/s
 4. Store the new mask somewhere dry, not in a sealed damp pouch.
 5. Make sure you can still take the new mask off yourself.
 
-If you also wear reusable earplugs, those have their own pack job: [how to clean sleep earplugs](/blog/how-to-clean-sleep-earplugs).
+If you also wear reusable earplugs, those have their own pack job: [how to clean sleep earplugs](/blog/best-earplugs-uk).
 
 Keep a spare only if you already know the shape that suits you. Do not keep wearing a mask that smells after a full wash and dry, even if the strap still holds.
 
 ## Related guides
 
 - [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
-- [Washing silk and foam masks](/blog/how-to-wash-silk-foam-sleep-masks)
-- [Sleep mask strap pressure](/blog/sleep-mask-strap-pressure)
-- [Sleep mask light leaks at the nose](/blog/sleep-mask-light-leaks-nose-bridge)
+- [Washing silk and foam masks](/blog/how-to-wash-a-sleep-mask)
+- [Sleep mask strap pressure](/blog/best-sleep-mask-uk)
+- [Sleep mask light leaks at the nose](/blog/best-sleep-mask-uk)
 - [Sleep mask selector](/sleep-mask-selector)
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)
 
@@ -115,8 +115,8 @@ A sleep mask is not on those treatment lists. The “mask” on the hay-fever pa
 ## What to check if you still want a sleep mask
 
 1. Treat the blocked nose as the NHS and a pharmacist describe. A mask will not unblock it.
-2. If itchy eyes are the hay-fever problem, follow that NHS page. A sleep mask is not eye-drop advice. Dry-eye cautions are on [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes). If the eyes are red, sticky or gritty, see [sleep masks and conjunctivitis](/blog/sleep-masks-and-conjunctivitis).
-3. If the nose is swollen, a mask that sits on the bridge can feel tighter. Loosen the strap. See [sleep mask light leaks](/blog/sleep-mask-light-leaks-nose-bridge) and [sleep mask strap pressure](/blog/sleep-mask-strap-pressure).
+2. If itchy eyes are the hay-fever problem, follow that NHS page. A sleep mask is not eye-drop advice. Dry-eye cautions are on [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes). If the eyes are red, sticky or gritty, see [sleep masks and conjunctivitis](/blog/sleep-masks-and-dry-eyes).
+3. If the nose is swollen, a mask that sits on the bridge can feel tighter. Loosen the strap. See [sleep mask light leaks](/blog/best-sleep-mask-uk) and [sleep mask strap pressure](/blog/best-sleep-mask-uk).
 4. Wash the mask as the pack says if it has been against a runny nose or watery eyes. Let it dry fully.
 5. Make sure you can take the mask off yourself if you need to blow your nose or sit up.
 
@@ -125,7 +125,7 @@ If you cannot breathe comfortably through your nose, that is a reason to deal wi
 ## Related guides
 
 - [Sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes)
-- [Sleep mask light leaks at the nose](/blog/sleep-mask-light-leaks-nose-bridge)
+- [Sleep mask light leaks at the nose](/blog/best-sleep-mask-uk)
 - [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
 - [Sleep mask selector](/sleep-mask-selector)
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)
@@ -182,11 +182,11 @@ If you are reading this in the United States, the same light order applies. Shop
 
 Neither page says a mask replaces turning the lamp down. The order is the room first, then a mask if light is still left.
 
-If the other problem is snoring, that is noise, not light: [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores). If you share halls, a dormitory or a house with people who are not your partner, that is a different room problem: [sleep masks for shared rooms and halls](/blog/sleep-masks-for-shared-rooms-and-halls).
+If the other problem is snoring, that is noise, not light: [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores). If you share halls, a dormitory or a house with people who are not your partner, that is a different room problem: [sleep masks for shared rooms and halls](/blog/best-sleep-mask-for-travel).
 
 ## What to do in a shared room
 
-1. Close the curtains or blinds fully. See [sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains).
+1. Close the curtains or blinds fully. See [sleep mask vs blackout curtains](/blog/blackout-curtains-uk).
 2. Cover or turn off standby lights and clock displays.
 3. If one person wants to read, use a dim lamp aimed away from the other person’s face, as The Sleep Charity suggests a low light for reading.
 4. Keep phones face down. Screens before bed are covered on [sleep and screens](/blog/sleep-and-screens).
@@ -197,11 +197,11 @@ A mask on one person does not darken the room for the other person. If both of y
 
 ## Related guides
 
-- [Sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains)
+- [Sleep mask vs blackout curtains](/blog/blackout-curtains-uk)
 - [Blackout curtains and blinds](/blog/blackout-curtains-uk)
 - [Sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores)
 - [Sleep and screens](/blog/sleep-and-screens)
-- [Sleep masks for shared rooms and halls](/blog/sleep-masks-for-shared-rooms-and-halls)
+- [Sleep masks for shared rooms and halls](/blog/best-sleep-mask-for-travel)
 - [Sleep mask selector](/sleep-mask-selector)
 
 This page is not medical advice.`,

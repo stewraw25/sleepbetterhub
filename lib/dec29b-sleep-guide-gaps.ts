@@ -33,11 +33,11 @@ A sleep mask is not on those lists. Putting a mask over lenses you were told to 
 
 1. Take contact lenses out as your practitioner told you, unless that practitioner has said you may sleep in them.
 2. Put the lenses in the case, or throw away daily disposables, as the pack and the clinic say.
-3. Keep glasses within reach if you need them to get up in the night. The glasses notes are on [sleep masks and glasses](/blog/sleep-masks-and-glasses).
+3. Keep glasses within reach if you need them to get up in the night. The glasses notes are on [sleep masks and glasses](/blog/best-sleep-mask-uk).
 4. Then put the mask on, if light is still a problem after the curtains are closed.
 5. Make sure you can take the mask off yourself.
 
-If you have dry eyes, a mask is not the treatment: [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes). If your eyes are red, sticky or gritty, see [sleep masks and conjunctivitis](/blog/sleep-masks-and-conjunctivitis). If you wear glasses in the day, take them off before sleep as well.
+If you have dry eyes, a mask is not the treatment: [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes). If your eyes are red, sticky or gritty, see [sleep masks and conjunctivitis](/blog/sleep-masks-and-dry-eyes). If you wear glasses in the day, take them off before sleep as well.
 
 ## If you fell asleep in your lenses
 
@@ -47,9 +47,9 @@ Do not use a sleep mask to “rest” an eye that is already red or painful.
 
 ## Related guides
 
-- [Sleep masks and glasses](/blog/sleep-masks-and-glasses)
+- [Sleep masks and glasses](/blog/best-sleep-mask-uk)
 - [Sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes)
-- [Sleep masks and conjunctivitis](/blog/sleep-masks-and-conjunctivitis)
+- [Sleep masks and conjunctivitis](/blog/sleep-masks-and-dry-eyes)
 - [Sleep mask selector](/sleep-mask-selector)
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)
 
@@ -118,7 +118,7 @@ The usual order is:
 1. Take the hearing aids out as your audiologist told you.
 2. Switch them off and store them as the clinic said.
 3. Then put the mask on, if light is still a problem.
-4. Check the strap is not tight: [sleep mask strap pressure](/blog/sleep-mask-strap-pressure).
+4. Check the strap is not tight: [sleep mask strap pressure](/blog/best-sleep-mask-uk).
 5. Make sure you can take the mask off yourself.
 
 If you wear a hearing aid, the strap page already says to raise a fit problem with your audiologist, not to invent a tighter setting.
@@ -129,12 +129,12 @@ The NHS hearing aids page lists assistive listening devices, including smoke ala
 
 [The NHS hearing loss page](https://www.nhs.uk/conditions/hearing-loss/), last reviewed on 30 May 2025, says to ask a GP or specialist about tools that can help, including flashing or vibrating alarms.
 
-A sleep mask does not help you hear an alarm. Earplugs and sleep headphones can make an alarm quieter: [sleep mask with earplugs or headphones](/blog/sleep-mask-with-earplugs-or-headphones). This site has not tested any alarm with a mask.
+A sleep mask does not help you hear an alarm. Earplugs and sleep headphones can make an alarm quieter: [sleep mask with earplugs or headphones](/blog/sleep-headphones-uk). This site has not tested any alarm with a mask.
 
 ## Related guides
 
-- [Sleep mask strap pressure](/blog/sleep-mask-strap-pressure)
-- [Sleep mask with earplugs or headphones](/blog/sleep-mask-with-earplugs-or-headphones)
+- [Sleep mask strap pressure](/blog/best-sleep-mask-uk)
+- [Sleep mask with earplugs or headphones](/blog/sleep-headphones-uk)
 - [Sleep mask selector](/sleep-mask-selector)
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)
 
@@ -192,7 +192,7 @@ If the mask is covering your eyes, the wake-up light cannot do the job the maker
 
 ## What to do if you use both
 
-1. Darken the room for sleep: curtains first, then a mask if light is still a problem. See [sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains).
+1. Darken the room for sleep: curtains first, then a mask if light is still a problem. See [sleep mask vs blackout curtains](/blog/blackout-curtains-uk).
 2. Decide how you will wake. If you want the sunrise light to reach your eyes, the mask has to come off before that light, or you need a sound alarm as well.
 3. Check whether the clock also has a sound alarm. Many listings do. That is the maker’s feature list, not a test this site ran.
 4. Keep a clock display dim or off at night if the light bothers you. The NHS list says to keep clocks out of view.
@@ -200,7 +200,7 @@ If the mask is covering your eyes, the wake-up light cannot do the job the maker
 
 If you sleep in daylight after a night shift, a mask may still be the extra step after blackout. A sunrise alarm is usually a morning wake-up tool, not a daytime-sleep tool. See [daytime sleep for shift workers](/blog/shift-worker-daytime-sleep).
 
-In summer, early light can wake you before the alarm. A mask can extend the dark until you want to get up. That is the opposite job from a wake-up light. See [blackout sleep masks for shift work and summer](/blog/blackout-sleep-masks-shift-workers-summer).
+In summer, early light can wake you before the alarm. A mask can extend the dark until you want to get up. That is the opposite job from a wake-up light. See [blackout sleep masks for shift work and summer](/blog/shift-worker-daytime-sleep).
 
 ## What this page does not claim
 
@@ -212,7 +212,7 @@ In summer, early light can wake you before the alarm. A mask can extend the dark
 
 - [Sunrise alarm clocks in the UK](/blog/sunrise-alarm-clocks-uk)
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)
-- [Sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains)
+- [Sleep mask vs blackout curtains](/blog/blackout-curtains-uk)
 - [Sleep mask selector](/sleep-mask-selector)
 - [A simple UK bedtime routine](/blog/bedtime-routine-uk)
 

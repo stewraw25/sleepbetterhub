@@ -54,13 +54,13 @@ A “flexible nose piece” on a listing is the maker’s description. This site
 - Cover a clock or a standby LED. The Sleep Charity names those small lights.
 - Adjust the strap so the mask stays put when you turn, without pressing hard on the eyes.
 - If you sleep on your side, use the on-your-side check in the [side-sleeper guide](/blog/best-sleep-mask-for-side-sleepers).
-- If the mask is old, the elastic may have gone. The [wash and care guides](/blog/how-to-wash-a-sleep-mask) say to replace a mask whose elastic has failed. The longer checks are [when to replace a sleep mask](/blog/when-to-replace-a-sleep-mask). If the nose is blocked or sore, see [sleep masks and a blocked nose](/blog/sleep-masks-and-a-blocked-nose).
+- If the mask is old, the elastic may have gone. The [wash and care guides](/blog/how-to-wash-a-sleep-mask) say to replace a mask whose elastic has failed. The longer checks are [when to replace a sleep mask](/blog/how-to-wash-a-sleep-mask). If the nose is blocked or sore, see [sleep masks and a blocked nose](/blog/how-to-stop-mouth-breathing-at-night).
 
 A new mask is worth considering only after those steps, and only if you can take it off yourself.
 
 ## Nose leak or fabric leak?
 
-Hold the mask up to a bright window before you wear it. If light comes through the cloth, the fabric is thin. If the cloth looks dark but you still see a glow at the nose when you wear it, the seal is the problem. Silk and foam comparisons are on [silk vs contoured 3D foam](/blog/silk-vs-contoured-foam-sleep-masks). Blackout for shift work and summer mornings is on [blackout sleep masks](/blog/blackout-sleep-masks-shift-workers-summer).
+Hold the mask up to a bright window before you wear it. If light comes through the cloth, the fabric is thin. If the cloth looks dark but you still see a glow at the nose when you wear it, the seal is the problem. Silk and foam comparisons are on [silk vs contoured 3D foam](/blog/best-sleep-mask-uk). Blackout for shift work and summer mornings is on [blackout sleep masks](/blog/shift-worker-daytime-sleep).
 
 ## Where to go next
 
@@ -114,13 +114,13 @@ The picture at the top is a dim bedroom. It is not a photograph of glasses or a 
 
 A sleep mask is worn over closed eyelids. Glasses stay off. Sleeping in glasses is a different question, and this page does not recommend it. If you need glasses to find the bathroom at night, keep them within reach, not under the mask.
 
-If you wear contact lenses, follow the advice that came with the lenses and from your optician. This site does not give contact-lens advice. A mask is not a substitute for taking lenses out if your instructions say to. The longer caution is [sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses). Dry-eye cautions are on [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes).
+If you wear contact lenses, follow the advice that came with the lenses and from your optician. This site does not give contact-lens advice. A mask is not a substitute for taking lenses out if your instructions say to. The longer caution is [sleep masks and contact lenses](/blog/sleep-masks-and-dry-eyes). Dry-eye cautions are on [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes).
 
 ## What to check when a mask sits where glasses sat
 
 - **The nose.** Glasses rest on the bridge. A mask with a firm nose piece sits on the same place. If the bridge is already sore, a tight mask can add pressure. Loosen the strap. If soreness continues, speak to an optician or GP rather than buying another mask.
 - **The temples.** Side arms of glasses sit near the temples. A bulky mask cup can press that area when you lie on your side. The [side-sleeper guide](/blog/best-sleep-mask-for-side-sleepers) covers temple pressure.
-- **Light at the nose.** The same gap that lets light in beside the nose is covered on [sleep mask light leaks](/blog/sleep-mask-light-leaks-nose-bridge).
+- **Light at the nose.** The same gap that lets light in beside the nose is covered on [sleep mask light leaks](/blog/best-sleep-mask-uk).
 - **Skin.** If the skin on the nose or behind the ears is broken, a mask strap is not the treatment. Ask a pharmacist or GP.
 
 ## Flat, contoured, and the glasses question
@@ -148,9 +148,9 @@ Do not use an adult mask on a child because the child wears glasses. Manta’s l
 
 - [Sleep mask selector](/sleep-mask-selector)
 - [Best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers)
-- [Sleep mask light leaks at the nose](/blog/sleep-mask-light-leaks-nose-bridge)
+- [Sleep mask light leaks at the nose](/blog/best-sleep-mask-uk)
 - [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
-- [Sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses)
+- [Sleep masks and contact lenses](/blog/sleep-masks-and-dry-eyes)
 
 This page is not medical or optical advice. For eye pain, sudden vision changes, or a sore that does not heal, speak to an optician or GP.`,
     category: 'Guides',
@@ -203,7 +203,7 @@ The picture at the top is a dim bedroom. It is not a photograph of a sleep mask.
 - **The strap is too loose.** The mask can ride up when you turn.
 - **The strap is too tight.** You may push it off in the night because it hurts.
 - **Hair under the strap.** Hair can lift the strap so it no longer sits on the head.
-- **A bulky cup against the pillow.** On your side, the pillow can lever the mask off the face. See [side sleeper sleep masks](/blog/side-sleeper-sleep-masks-flat-vs-contoured).
+- **A bulky cup against the pillow.** On your side, the pillow can lever the mask off the face. See [side sleeper sleep masks](/blog/best-sleep-mask-for-side-sleepers).
 - **Worn elastic.** The wash guides say to replace a mask if the elastic has gone.
 - **A silk or satin pillowcase.** A smooth case can let a smooth mask slide. That is a fabric pairing, not a fault this site has measured.
 
@@ -225,12 +225,12 @@ A hook-and-loop strap can be set tighter or looser. An elastic strap depends on 
 2. Lie in your usual position. Turn to the other side if you usually do.
 3. Notice whether hair is under the strap. Tie long hair back if that is comfortable.
 4. Notice whether the pillow is pushing a cup off the temple.
-5. Check the nose seal after you turn. A mask that stays on but leaks light is a different problem: [light leaks at the nose](/blog/sleep-mask-light-leaks-nose-bridge).
+5. Check the nose seal after you turn. A mask that stays on but leaks light is a different problem: [light leaks at the nose](/blog/best-sleep-mask-uk).
 6. If the elastic is slack even on the tightest setting, replace the mask.
 
 ## Washing and the strap
 
-Follow the care label. Machine washing a hand-wash-only mask can stretch a strap. See [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask) and [how to wash silk and foam sleep masks](/blog/how-to-wash-silk-foam-sleep-masks). Let the mask dry fully before the next night.
+Follow the care label. Machine washing a hand-wash-only mask can stretch a strap. See [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask) and [how to wash silk and foam sleep masks](/blog/how-to-wash-a-sleep-mask). Let the mask dry fully before the next night.
 
 ## Related guides
 
@@ -303,14 +303,14 @@ The general chooser already says: on your back, look at a flat mask or a contour
 | Light at the nose | Depends on the seal | Depends on the seal |
 | If you roll onto your side | Pillow can press the eye that is down | Cup edge can press the temple |
 
-This table is a design comparison, not a ranking. Silk vs foam notes are on [silk vs contoured 3D foam](/blog/silk-vs-contoured-foam-sleep-masks).
+This table is a design comparison, not a ranking. Silk vs foam notes are on [silk vs contoured 3D foam](/blog/best-sleep-mask-uk).
 
 ## A check for back sleepers
 
 1. Darken the room first.
 2. Put the mask on and lie on your back for a minute.
 3. Notice pressure on the eyelids. If that bothers you, try a contoured cup.
-4. Look for light at the nose: [light leaks at the nose bridge](/blog/sleep-mask-light-leaks-nose-bridge).
+4. Look for light at the nose: [light leaks at the nose bridge](/blog/best-sleep-mask-uk).
 5. If you roll onto your side, repeat the check on that side.
 6. Make sure you can take the mask off yourself.
 
@@ -326,7 +326,7 @@ A mask sits on the face and can feel warm. If you sleep hot, the room and the du
 
 - [Sleep mask selector](/sleep-mask-selector)
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)
-- [Sleep mask keeps slipping off](/blog/sleep-mask-keeps-slipping-off)
+- [Sleep mask keeps slipping off](/blog/best-sleep-mask-uk)
 - [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
 
 This page is not medical advice. If sleep problems last, speak to a GP.`,

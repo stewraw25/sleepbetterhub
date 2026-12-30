@@ -35,13 +35,13 @@ The same page lists possible reasons, including contact lenses, long screen use,
 | Can light sensitivity happen with dry eyes? | The NHS dry-eyes page lists sensitivity to light as a possible symptom. Darkening the room is a comfort choice, not a treatment |
 | Has this site tested a mask on dry eyes? | No |
 
-If your eyes are sensitive to light, start with the room: [sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains). A mask is the extra step for leftover light, not a substitute for eye care.
+If your eyes are sensitive to light, start with the room: [sleep mask vs blackout curtains](/blog/blackout-curtains-uk). A mask is the extra step for leftover light, not a substitute for eye care.
 
 ## Checks before you wear a mask
 
-- **Contact lenses.** The NHS dry-eyes page says to take lenses out and wear glasses to rest your eyes. The blepharitis page says not to wear contact lenses while you have symptoms. Follow those pages and your optician, not a shop title. The longer caution is [sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses).
+- **Contact lenses.** The NHS dry-eyes page says to take lenses out and wear glasses to rest your eyes. The blepharitis page says not to wear contact lenses while you have symptoms. Follow those pages and your optician, not a shop title. The longer caution is [sleep masks and contact lenses](/blog/sleep-masks-and-dry-eyes).
 - **A dirty mask.** Wash the mask as the pack says. See [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask). A mask that sits on the eyelids is not a substitute for the eyelid cleaning the NHS describes.
-- **Pressure.** A tight strap or a flat mask can press the eyelids. Loosen the strap: [sleep mask strap pressure](/blog/sleep-mask-strap-pressure). If you wear glasses, take them off first: [sleep masks and glasses](/blog/sleep-masks-and-glasses).
+- **Pressure.** A tight strap or a flat mask can press the eyelids. Loosen the strap: [sleep mask strap pressure](/blog/best-sleep-mask-uk). If you wear glasses, take them off first: [sleep masks and glasses](/blog/best-sleep-mask-uk).
 - **Drops or ointment.** If a pharmacist or optician has given you a product to use at night, follow that pack. This site does not say whether a mask should go over it.
 - **Makeup.** The blepharitis page says not to use eye makeup while you have symptoms. That is separate from choosing a mask shape.
 
@@ -57,13 +57,13 @@ A shop button is not on those lists.
 
 - [Sleep mask selector](/sleep-mask-selector)
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)
-- [Sleep masks and glasses](/blog/sleep-masks-and-glasses)
+- [Sleep masks and glasses](/blog/best-sleep-mask-uk)
 - [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
 - [Sleep masks and migraines](/blog/sleep-masks-and-migraines) — a mask is not a migraine treatment either
-- [Sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses)
-- [Sleep masks and conjunctivitis](/blog/sleep-masks-and-conjunctivitis)
-- [Sleep masks after cataract surgery](/blog/sleep-masks-after-cataract-surgery)
-- [Sleep masks and a stye](/blog/sleep-masks-and-a-stye)
+- [Sleep masks and contact lenses](/blog/sleep-masks-and-dry-eyes)
+- [Sleep masks and conjunctivitis](/blog/sleep-masks-and-dry-eyes)
+- [Sleep masks after cataract surgery](/blog/sleep-masks-and-dry-eyes)
+- [Sleep masks and a stye](/blog/sleep-masks-and-dry-eyes)
 
 This page is not medical advice.`,
     category: 'Guides',
@@ -128,7 +128,7 @@ This site has not tested these combinations. The points below are practical caut
 - **The CPAP mask already covers the nose, or the nose and mouth.** An eye mask also sits on the nose bridge. Two masks on the same face can press, slip, or break a seal. Only the clinic can say what is safe with the mask you actually wear.
 - **You must be able to take a sleep mask off yourself.** The same safety line appears on ordinary sleep-mask listings already on this site.
 - **A CPAP mask that feels uncomfortable or hard to use belongs with the doctor**, as the NHS page says. Do not try to fix that with an eye mask.
-- **Light in the room** can still be dealt with by curtains, a covered clock, and a dark bedroom, which the NHS sleep-apnoea page includes under good sleep habits. See [sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains).
+- **Light in the room** can still be dealt with by curtains, a covered clock, and a dark bedroom, which the NHS sleep-apnoea page includes under good sleep habits. See [sleep mask vs blackout curtains](/blog/blackout-curtains-uk).
 
 Mouth tape with CPAP is a separate caution: [mouth tape with CPAP](/blog/mouth-tape-with-cpap). Do not add tape or an eye mask to a prescribed setup unless the clinic has said that is appropriate.
 
@@ -155,7 +155,7 @@ The general sleep-mask chooser, for people who do not use CPAP, is [how to choos
 
 - [Sleep mask selector](/sleep-mask-selector)
 - [Mouth tape with CPAP](/blog/mouth-tape-with-cpap)
-- [Sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains)
+- [Sleep mask vs blackout curtains](/blog/blackout-curtains-uk)
 - [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
 
 This page is not medical advice.`,

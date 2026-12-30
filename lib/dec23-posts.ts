@@ -213,14 +213,14 @@ Some practical steps that follow from that advice, and are not a treatment:
 
 - Keep water by the bed, in line with the NHS advice to drink lots of fluid.
 - Keep tissues and a bin within reach, so a blocked or runny nose does not mean getting up.
-- If you use a [sleep mask](/blog/best-sleep-mask-uk) or [earplugs](/blog/best-earplugs-uk), keep them clean. See [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask). If a blocked or sore nose makes the mask feel worse, see [sleep masks and a blocked nose](/blog/sleep-masks-and-a-blocked-nose).
+- If you use a [sleep mask](/blog/best-sleep-mask-uk) or [earplugs](/blog/best-earplugs-uk), keep them clean. See [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask). If a blocked or sore nose makes the mask feel worse, see [sleep masks and a blocked nose](/blog/how-to-stop-mouth-breathing-at-night).
 - The [bedroom temperature guide](/blog/best-bedroom-temperature-uk) explains what the NHS and other sources say about a comfortable room.
 
 Propping yourself up with extra pillows is a common habit when the nose is blocked. The NHS cold page does not give advice on sleeping position, so treat it as a comfort choice, and check that your neck is comfortable.
 
 ## Rest, naps and routine
 
-The NHS cold page says to get plenty of rest. The NHS insomnia page says not to nap during the day and not to sleep in after a bad night, but that advice is written for insomnia. When you are ill, rest comes first. Once you are better, the [January sleep routine guide](/blog/january-sleep-routine-uk) and [how to fall asleep fast naturally](/blog/how-to-fall-asleep-fast-naturally) cover getting back to a steady routine.
+The NHS cold page says to get plenty of rest. The NHS insomnia page says not to nap during the day and not to sleep in after a bad night, but that advice is written for insomnia. When you are ill, rest comes first. Once you are better, the [January sleep routine guide](/blog/bedtime-routine-uk) and [how to fall asleep fast naturally](/blog/how-to-fall-asleep-fast-naturally) cover getting back to a steady routine.
 
 If you have a high temperature or do not feel well enough to do your normal activities, the NHS says to try to stay at home and avoid contact with other people until you feel better.
 

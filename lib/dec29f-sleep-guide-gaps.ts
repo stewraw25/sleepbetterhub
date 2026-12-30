@@ -15,7 +15,7 @@ The picture at the top is a dim bedroom. It is not a photograph of a hall of res
 
 If you are reading this in the United States, the same light and noise split applies. Shop buttons and prices on this site are Amazon UK, in pounds.
 
-This page is not the partner-lamp guide, and it is not the hotel travel guide. A partner’s reading light is [sleep mask and a partner’s light](/blog/sleep-mask-and-a-partners-light). A flight or hotel is [sleep masks for travel](/blog/best-sleep-mask-for-travel).
+This page is not the partner-lamp guide, and it is not the hotel travel guide. A partner’s reading light is [sleep mask and a partner’s light](/blog/sleeping-with-a-partner-who-snores). A flight or hotel is [sleep masks for travel](/blog/best-sleep-mask-for-travel).
 
 ## What the published pages actually say
 
@@ -38,7 +38,7 @@ A hall or shared house is not the same as a couple sharing a lamp.
 - **You may not be allowed to change the curtains or drill a blind.** Check the accommodation rules before you add film, a tension rod, or extra fabric. If the window covering is broken, report it to the provider.
 - **Corridor and kitchen light can leak under the door.** The Sleep Charity’s door note still applies. A towel at the gap is a room step, not a mask test.
 - **A housemate’s timetable may not match yours.** A mask covers your eyes. It does not darken the room for anyone else.
-- **Noise and light often arrive together.** A mask does not block a corridor conversation. See [sleep mask with earplugs or headphones](/blog/sleep-mask-with-earplugs-or-headphones).
+- **Noise and light often arrive together.** A mask does not block a corridor conversation. See [sleep mask with earplugs or headphones](/blog/sleep-headphones-uk).
 - **Shared bathrooms and laundry are not a reason to share a mask.** Keep your own mask, wash it as the pack says, and do not lend it.
 
 If you are under 18, or you are asking about a younger student in halls, start with [sleep masks and children](/blog/sleep-masks-and-children) and [sleep for teenagers](/blog/teen-sleep). Do not put an adult mask on someone who cannot take it off themselves.
@@ -52,20 +52,20 @@ If you are under 18, or you are asking about a younger student in halls, start w
 5. If noise is still a problem, treat that as a separate job: [how to choose earplugs](/blog/best-earplugs-uk).
 6. Wash the mask as the pack says, and keep it in your own drawer or bag, not on a shared shelf.
 
-If early summer light is the main problem, the longer blackout notes are on [blackout sleep masks for shift work and summer](/blog/blackout-sleep-masks-shift-workers-summer). If you cannot change a hotel curtain either, that packing case is on the travel guide.
+If early summer light is the main problem, the longer blackout notes are on [blackout sleep masks for shift work and summer](/blog/shift-worker-daytime-sleep). If you cannot change a hotel curtain either, that packing case is on the travel guide.
 
 ## Hygiene in a shared building
 
 Do not share a sleep mask. Eye pages on this site already say that for conjunctivitis and a stye, because those NHS pages say not to share towels, pillows or flannels. A mask sits on the same area.
 
-Wash the mask as the pack says after sweaty nights, hay fever, or a cold. Let it dry fully. If the strap or seal has gone, replace it: [when to replace a sleep mask](/blog/when-to-replace-a-sleep-mask).
+Wash the mask as the pack says after sweaty nights, hay fever, or a cold. Let it dry fully. If the strap or seal has gone, replace it: [when to replace a sleep mask](/blog/how-to-wash-a-sleep-mask).
 
 ## Related guides
 
-- [Sleep mask and a partner’s light](/blog/sleep-mask-and-a-partners-light)
-- [Sleep mask with earplugs or headphones](/blog/sleep-mask-with-earplugs-or-headphones)
+- [Sleep mask and a partner’s light](/blog/sleeping-with-a-partner-who-snores)
+- [Sleep mask with earplugs or headphones](/blog/sleep-headphones-uk)
 - [Sleep masks for travel](/blog/best-sleep-mask-for-travel)
-- [Sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains)
+- [Sleep mask vs blackout curtains](/blog/blackout-curtains-uk)
 - [Sleep mask selector](/sleep-mask-selector)
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)
 

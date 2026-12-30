@@ -39,15 +39,15 @@ That is that trust’s instruction. Your own hospital may give a different lengt
 4. Do not wear eye makeup while the NHS page says not to.
 5. Make sure you can take any cover off yourself if you need to get up. After surgery, take extra care on stairs, as the NHS page says.
 
-If leftover light is still a problem after the curtains are closed, darken the room first: [sleep mask vs blackout curtains](/blog/sleep-mask-vs-blackout-curtains). Ask the surgical team before you add a sleep mask.
+If leftover light is still a problem after the curtains are closed, darken the room first: [sleep mask vs blackout curtains](/blog/blackout-curtains-uk). Ask the surgical team before you add a sleep mask.
 
-If the eyes are red, sticky or gritty for another reason, see [sleep masks and conjunctivitis](/blog/sleep-masks-and-conjunctivitis). Dry-eye cautions are on [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes).
+If the eyes are red, sticky or gritty for another reason, see [sleep masks and conjunctivitis](/blog/sleep-masks-and-dry-eyes). Dry-eye cautions are on [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes).
 
 ## Related guides
 
 - [Sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes)
-- [Sleep masks and conjunctivitis](/blog/sleep-masks-and-conjunctivitis)
-- [Sleep masks and glasses](/blog/sleep-masks-and-glasses)
+- [Sleep masks and conjunctivitis](/blog/sleep-masks-and-dry-eyes)
+- [Sleep masks and glasses](/blog/best-sleep-mask-uk)
 - [Sleep mask selector](/sleep-mask-selector)
 - [How to choose a sleep mask in the UK](/blog/best-sleep-mask-uk)
 
@@ -89,7 +89,7 @@ This page is not medical advice.`,
       'A sleep mask is not a stye treatment. The NHS page says to use a warm flannel, not to burst the stye, and not to share towels or flannels. Not a wear test.',
     content: `A sleep mask covers the eyes. A stye is a small, painful lump on the eyelid. Those are different jobs. This page is a caution note. It is not a wear test, and this site has not worn a mask on anyone with a stye.
 
-If there is no lump, and the eyes are red, sticky or gritty, start with [sleep masks and conjunctivitis](/blog/sleep-masks-and-conjunctivitis). This page is only about a stye as the NHS page describes it.
+If there is no lump, and the eyes are red, sticky or gritty, start with [sleep masks and conjunctivitis](/blog/sleep-masks-and-dry-eyes). This page is only about a stye as the NHS page describes it.
 
 The picture at the top is a dim bedroom. It is not a photograph of an eyelid or a sleep mask.
 
@@ -116,18 +116,18 @@ That page does not name a sleep mask. The warm compress it describes is a clean 
 1. Follow the NHS page for the stye itself. A mask will not treat it.
 2. Do not use a sleep mask as the warm compress. The NHS page describes a clean flannel.
 3. Do not burst the stye, and do not press a mask onto a painful lump.
-4. Do not wear contact lenses or eye makeup until the stye has burst and healed, as that NHS page says. The lens caution is [sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses).
+4. Do not wear contact lenses or eye makeup until the stye has burst and healed, as that NHS page says. The lens caution is [sleep masks and contact lenses](/blog/sleep-masks-and-dry-eyes).
 5. Do not share a sleep mask. The NHS page says not to share towels and flannels. A mask sits on the same area.
 6. Wash the mask as the pack says if it has been against the eyelid. See [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask).
 7. Make sure you can take the mask off yourself.
 
-If there is no lump, and the eye is swollen, red and watery, the NHS stye page says that is more likely to be conjunctivitis or blepharitis. See [sleep masks and conjunctivitis](/blog/sleep-masks-and-conjunctivitis) and [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes).
+If there is no lump, and the eye is swollen, red and watery, the NHS stye page says that is more likely to be conjunctivitis or blepharitis. See [sleep masks and conjunctivitis](/blog/sleep-masks-and-dry-eyes) and [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes).
 
 ## Related guides
 
-- [Sleep masks and conjunctivitis](/blog/sleep-masks-and-conjunctivitis)
+- [Sleep masks and conjunctivitis](/blog/sleep-masks-and-dry-eyes)
 - [Sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes)
-- [Sleep masks and contact lenses](/blog/sleep-masks-and-contact-lenses)
+- [Sleep masks and contact lenses](/blog/sleep-masks-and-dry-eyes)
 - [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
 - [Sleep mask selector](/sleep-mask-selector)
 

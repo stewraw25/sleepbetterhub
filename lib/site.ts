@@ -23,6 +23,10 @@ export function isProductionDeployment(): boolean {
 
 export const SITE_NAME = 'SleepBetterHub';
 
+/** Named publisher. Not a clinician, and not a product tester. */
+export const AUTHOR_NAME = 'Stewart Rawson';
+export const AUTHOR_PATH = '/about';
+
 /** Legal name used on the privacy and terms pages. No street address is published. */
 export const DATA_CONTROLLER_NAME = 'Stewart Rawson';
 

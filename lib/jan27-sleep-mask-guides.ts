@@ -152,7 +152,7 @@ A "blackout" claim on a listing is the seller's word. This site has not tested t
 
 ## Blackout for side sleepers
 
-If you sleep on your side, the mask is pressed against the pillow on one side. A cup that blocks light when you are on your back can let light in when you turn. A flat mask can seal better against the pillow, but it also presses the eyelid. The [side-sleeper comparison](/blog/side-sleeper-sleep-masks-flat-vs-contoured) covers that trade-off.
+If you sleep on your side, the mask is pressed against the pillow on one side. A cup that blocks light when you are on your back can let light in when you turn. A flat mask can seal better against the pillow, but it also presses the eyelid. The [side-sleeper comparison](/blog/best-sleep-mask-for-side-sleepers) covers that trade-off.
 
 For shift workers who sleep on their side, check the mask on your usual side in a bright room before the return window closes.
 
@@ -406,7 +406,7 @@ Signs it is time to replace:
 - The foam cups have collapsed or lost their shape.
 - The fabric feels rough or the mask smells even after washing.
 
-The longer replace checks are [when to replace a sleep mask](/blog/when-to-replace-a-sleep-mask).
+The longer replace checks are [when to replace a sleep mask](/blog/how-to-wash-a-sleep-mask).
 
 ## Care notes from three UK silk masks
 

@@ -32,7 +32,9 @@ export const AMAZON_TAG = CONFIGURED_AMAZON_TAG === CLOSED_AMAZON_TAG ? '' : CON
  */
 export const AMAZON_DOMAIN = process.env.NEXT_PUBLIC_AMAZON_DOMAIN || 'www.amazon.co.uk';
 
-export const SPONSORED_REL = 'sponsored nofollow noopener noreferrer';
+/** Unpaid shop links. The Amazon Associates account is closed, so these are not sponsored. */
+export const SPONSORED_REL = 'noopener noreferrer';
+export const SHOP_LINK_REL = SPONSORED_REL;
 
 export function isCommissionedAffiliate(url: string): boolean {
   try {

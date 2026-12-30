@@ -78,6 +78,11 @@ export default function RootLayout({
             url: siteUrl,
             logo: `${siteUrl}/images/logo.jpg`,
             description: 'UK guides on mouth tape, nasal strips, pillows, duvets, sleep masks, and earplugs. This site has not tested the products.',
+            founder: {
+              '@type': 'Person',
+              name: 'Stewart Rawson',
+              url: `${siteUrl}/about`,
+            },
           }}
         />
         <JsonLd

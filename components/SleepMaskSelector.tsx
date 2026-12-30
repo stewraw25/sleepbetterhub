@@ -65,7 +65,7 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
       note: 'The eye that is on the pillow, the temple, and the nose seal.',
     });
     links.push({
-      href: '/blog/side-sleeper-sleep-masks-flat-vs-contoured',
+      href: '/blog/best-sleep-mask-for-side-sleepers',
       label: 'Flat silk vs contoured 3D foam for side sleepers',
       note: 'A shape comparison, not a ranking.',
     });
@@ -73,7 +73,7 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (position === 'back' || position === 'varies') {
     links.push({
-      href: '/blog/sleep-masks-for-back-sleepers',
+      href: '/blog/best-sleep-mask-uk',
       label: 'Sleep masks for back sleepers',
       note: 'Eyelid pressure and light, without a pillow on one eye.',
     });
@@ -81,7 +81,7 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (position === 'front' || position === 'varies') {
     links.push({
-      href: '/blog/sleep-masks-for-stomach-sleepers',
+      href: '/blog/best-sleep-mask-uk',
       label: 'Sleep masks for stomach sleepers',
       note: 'Bulk against the pillow when you lie face down.',
     });
@@ -91,7 +91,7 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (problem === 'light') {
     links.push({
-      href: '/blog/sleep-mask-light-leaks-nose-bridge',
+      href: '/blog/best-sleep-mask-uk',
       label: 'Light leaks at the nose bridge',
       note: 'A one-minute seal check. Not a light-meter test.',
     });
@@ -101,7 +101,7 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
       note: 'The room comes before a mask.',
     });
     links.push({
-      href: '/blog/sleep-mask-vs-blackout-curtains',
+      href: '/blog/blackout-curtains-uk',
       label: 'Sleep mask vs blackout curtains',
       note: 'Which job each one does.',
     });
@@ -114,12 +114,12 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
       note: 'If a cup or a flat panel is what hurts.',
     });
     links.push({
-      href: '/blog/sleep-masks-and-glasses',
+      href: '/blog/best-sleep-mask-uk',
       label: 'Sleep masks if you wear glasses',
       note: 'Nose and temple pressure after the glasses come off.',
     });
     links.push({
-      href: '/blog/sleep-mask-strap-pressure',
+      href: '/blog/best-sleep-mask-uk',
       label: 'Sleep mask strap pressure',
       note: 'Tightness, marks and comfort. Not a wear test.',
     });
@@ -127,12 +127,12 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (problem === 'strap') {
     links.push({
-      href: '/blog/sleep-mask-strap-pressure',
+      href: '/blog/best-sleep-mask-uk',
       label: 'Sleep mask strap pressure',
       note: 'How tight is too tight, and what listings say about straps.',
     });
     links.push({
-      href: '/blog/sleep-mask-keeps-slipping-off',
+      href: '/blog/best-sleep-mask-uk',
       label: 'Sleep mask keeps slipping off',
       note: 'If the strap is too loose rather than too tight.',
     });
@@ -140,7 +140,7 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (problem === 'heat') {
     links.push({
-      href: '/blog/silk-vs-contoured-foam-sleep-masks',
+      href: '/blog/best-sleep-mask-uk',
       label: 'Silk vs contoured foam: breathability',
       note: 'Fabric and cup depth, not a cooling treatment.',
     });
@@ -161,7 +161,7 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (problem === 'shift') {
     links.push({
-      href: '/blog/blackout-sleep-masks-shift-workers-summer',
+      href: '/blog/shift-worker-daytime-sleep',
       label: 'Blackout masks for shift workers and summer mornings',
       note: 'Blackout checks after the curtains.',
     });
@@ -182,7 +182,7 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (problem === 'slip') {
     links.push({
-      href: '/blog/sleep-mask-keeps-slipping-off',
+      href: '/blog/best-sleep-mask-uk',
       label: 'Sleep mask keeps slipping off',
       note: 'Strap, hair, pillow and worn elastic.',
     });
@@ -190,7 +190,7 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (problem === 'curtains') {
     links.push({
-      href: '/blog/sleep-mask-vs-blackout-curtains',
+      href: '/blog/blackout-curtains-uk',
       label: 'Sleep mask vs blackout curtains',
       note: 'Room first, then a mask if light is still a problem.',
     });
@@ -229,7 +229,7 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (problem === 'noise') {
     links.push({
-      href: '/blog/sleep-mask-with-earplugs-or-headphones',
+      href: '/blog/sleep-headphones-uk',
       label: 'Sleep mask with earplugs or headphones',
       note: 'A mask blocks light. Plugs reduce noise. Not a wear test.',
     });
@@ -242,12 +242,12 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (problem === 'lenses') {
     links.push({
-      href: '/blog/sleep-masks-and-contact-lenses',
+      href: '/blog/sleep-masks-and-dry-eyes',
       label: 'Sleep masks and contact lenses',
       note: 'Take lenses out first, unless your practitioner said otherwise.',
     });
     links.push({
-      href: '/blog/sleep-masks-and-glasses',
+      href: '/blog/best-sleep-mask-uk',
       label: 'Sleep masks if you wear glasses',
       note: 'Keep glasses within reach if you need them at night.',
     });
@@ -255,12 +255,12 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (problem === 'hearing') {
     links.push({
-      href: '/blog/sleep-masks-and-hearing-aids',
+      href: '/blog/best-earplugs-uk',
       label: 'Sleep masks and hearing aids',
       note: 'Take aids out if your audiologist says so. Check the strap.',
     });
     links.push({
-      href: '/blog/sleep-mask-strap-pressure',
+      href: '/blog/best-sleep-mask-uk',
       label: 'Sleep mask strap pressure',
       note: 'A strap can sit where a behind-the-ear aid sat.',
     });
@@ -268,7 +268,7 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (problem === 'sunrise') {
     links.push({
-      href: '/blog/sleep-mask-and-sunrise-alarm',
+      href: '/blog/sunrise-alarm-clocks-uk',
       label: 'Sleep mask and sunrise alarm',
       note: 'A mask blocks the wake-up light. Not a wear test.',
     });
@@ -294,7 +294,7 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (problem === 'replace') {
     links.push({
-      href: '/blog/when-to-replace-a-sleep-mask',
+      href: '/blog/how-to-wash-a-sleep-mask',
       label: 'When to replace a sleep mask',
       note: 'No NHS replace-by date. Check strap, seal and foam.',
     });
@@ -307,12 +307,12 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (problem === 'blocked-nose') {
     links.push({
-      href: '/blog/sleep-masks-and-a-blocked-nose',
+      href: '/blog/how-to-stop-mouth-breathing-at-night',
       label: 'Sleep masks and a blocked nose',
       note: 'A mask is not a hay-fever or cold treatment.',
     });
     links.push({
-      href: '/blog/sleep-mask-light-leaks-nose-bridge',
+      href: '/blog/best-sleep-mask-uk',
       label: 'Light leaks at the nose bridge',
       note: 'A sore or swollen nose can change the seal.',
     });
@@ -320,12 +320,12 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (problem === 'partner-light') {
     links.push({
-      href: '/blog/sleep-mask-and-a-partners-light',
+      href: '/blog/sleeping-with-a-partner-who-snores',
       label: 'Sleep mask and a partner’s light',
       note: 'Darken lamps and screens first. Not a wear test.',
     });
     links.push({
-      href: '/blog/sleep-mask-vs-blackout-curtains',
+      href: '/blog/blackout-curtains-uk',
       label: 'Sleep mask vs blackout curtains',
       note: 'Room first, then a mask.',
     });
@@ -333,7 +333,7 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (problem === 'conjunctivitis') {
     links.push({
-      href: '/blog/sleep-masks-and-conjunctivitis',
+      href: '/blog/sleep-masks-and-dry-eyes',
       label: 'Sleep masks and conjunctivitis',
       note: 'A mask is not a conjunctivitis treatment.',
     });
@@ -351,12 +351,12 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (problem === 'cataract') {
     links.push({
-      href: '/blog/sleep-masks-after-cataract-surgery',
+      href: '/blog/sleep-masks-and-dry-eyes',
       label: 'Sleep masks after cataract surgery',
       note: 'A sleep mask is not the plastic eye shield.',
     });
     links.push({
-      href: '/blog/sleep-mask-vs-blackout-curtains',
+      href: '/blog/blackout-curtains-uk',
       label: 'Sleep mask vs blackout curtains',
       note: 'Darken the room first. Ask the surgical team before adding a mask.',
     });
@@ -364,7 +364,7 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (problem === 'stye') {
     links.push({
-      href: '/blog/sleep-masks-and-a-stye',
+      href: '/blog/sleep-masks-and-dry-eyes',
       label: 'Sleep masks and a stye',
       note: 'A mask is not a stye treatment or a warm compress.',
     });
@@ -377,12 +377,12 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (problem === 'glasses') {
     links.push({
-      href: '/blog/sleep-masks-and-glasses',
+      href: '/blog/best-sleep-mask-uk',
       label: 'Sleep masks if you wear glasses',
       note: 'Nose and temple pressure after the glasses come off.',
     });
     links.push({
-      href: '/blog/sleep-mask-strap-pressure',
+      href: '/blog/best-sleep-mask-uk',
       label: 'Sleep mask strap pressure',
       note: 'A strap can sit where glasses arms sat.',
     });
@@ -403,17 +403,17 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
 
   if (problem === 'shared-room') {
     links.push({
-      href: '/blog/sleep-masks-for-shared-rooms-and-halls',
+      href: '/blog/best-sleep-mask-for-travel',
       label: 'Sleep masks for shared rooms and halls',
       note: 'Leftover light in halls or a shared house. Not a wear test.',
     });
     links.push({
-      href: '/blog/sleep-mask-with-earplugs-or-headphones',
+      href: '/blog/sleep-headphones-uk',
       label: 'Sleep mask with earplugs or headphones',
       note: 'Noise is a separate job from leftover light.',
     });
     links.push({
-      href: '/blog/sleep-mask-vs-blackout-curtains',
+      href: '/blog/blackout-curtains-uk',
       label: 'Sleep mask vs blackout curtains',
       note: 'Use the covering the room already has first.',
     });
@@ -426,7 +426,7 @@ function guidesFor(position: Position | null, problem: Problem | null): { intro:
       note: 'Follow the care label. Not a laundry test.',
     });
     links.push({
-      href: '/blog/how-to-wash-silk-foam-sleep-masks',
+      href: '/blog/how-to-wash-a-sleep-mask',
       label: 'Washing silk and foam masks without ruining the seal',
       note: 'Hand wash, drying, and the nose piece.',
     });
