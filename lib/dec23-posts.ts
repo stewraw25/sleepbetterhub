@@ -320,13 +320,15 @@ The NHS Every Mind Matters advice on falling asleep is covered in [how to fall a
 
 The NHS says to see a GP if changing your sleeping habits has not helped your insomnia, if you have had trouble sleeping for months, or if your insomnia is affecting your daily life in a way that makes it hard for you to cope. It also says you may be referred to a sleep clinic if you have symptoms of another sleep disorder such as sleep apnoea. Loud snoring with pauses in breathing, choking or gasping at night, or daytime sleepiness is worth raising with a GP.
 
+If you listen to audio as you fall asleep, read our research-based guide to [sleep headphones and sleeping earbuds](/blog/sleep-headphones-uk) before choosing between a headband and earbuds.
+
 ## Sources
 
 - NHS, [Insomnia](https://www.nhs.uk/conditions/insomnia/), page last reviewed 19 March 2024, opened 23 December 2026.`,
     category: 'Guides',
     readTime: '5 min',
     date: '2026-12-23',
-    updated: '2026-12-29',
+    updated: '2026-12-31',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a clock at 3am.',

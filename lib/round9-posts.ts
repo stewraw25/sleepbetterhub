@@ -195,11 +195,13 @@ The NHS list includes an eye mask and earplugs if they help you sleep on the fli
 
 If the problem at home is an ordinary late caffeine or a room that is still bright, see [caffeine and sleep](/blog/caffeine-and-sleep) and [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). For a short, cautious bedtime routine, see [a simple UK bedtime routine](/blog/bedtime-routine-uk). The NHS jet lag page also says not to sleep during the day after you arrive; that is a different situation from an ordinary nap, which is on [napping and sleep](/blog/napping-and-sleep).
 
+If you want to listen to quiet audio on a flight or in a hotel, our guide to [sleep headphones and sleep earbuds in the UK](/blog/sleep-headphones-uk) compares headbands, masks with speakers and earbuds.
+
 This is not medical advice. If you are unwell after a flight, or sleep problems last once you are home, speak to a GP.`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
-    updated: '2026-12-29',
+    updated: '2026-12-31',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a cabin or a timed flight.',
