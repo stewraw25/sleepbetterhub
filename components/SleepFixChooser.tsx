@@ -51,7 +51,7 @@ const CHOICES: Choice[] = [
       { href: '/blog/best-earplugs-for-side-sleepers', label: 'Earplugs for side sleepers', note: 'Including how a plug feels on your side.' },
       { href: '/blog/best-earplugs-uk', label: 'Earplugs in the UK', note: 'A wider chooser.' },
       { href: '/blog/white-noise-machines-uk', label: 'White noise machines', note: 'Steady sound, not a medical device claim.' },
-      { href: '/blog/sleep-headphones-uk', label: 'Sleep headphones and sleep buds', note: 'Another way to play a sound, not a treatment.' },
+      { href: '/blog/sleep-headphones-uk', label: 'Sleep headphones and sleep earbuds UK', note: 'Another way to play a sound, not a treatment.' },
       { href: '/blog/sleeping-with-a-partner-who-snores', label: 'Sleeping next to someone who snores', note: 'For the person listening, not a snoring cure.' },
       { href: '/blog/sleep-headphones-uk', label: 'Sleep mask with earplugs or headphones', note: 'Light and noise are different jobs.' },
       { href: '/blog/best-earplugs-uk', label: 'How to clean sleep earplugs', note: 'Follow the pack. Not a lab test.' },

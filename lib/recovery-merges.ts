@@ -74,7 +74,7 @@ Noise and light are different jobs. Earplugs are for noise. A mask is for leftov
 A hotel, a hall of residence, or a shared house often has leftover light and noise you do not control. Darken what you can, keep your own mask, and treat noise as a separate job with [earplugs](/blog/best-earplugs-uk). Do not share a sleep mask. A mask does not soundproof a wall.
 `,
   'sleep-headphones-uk': `
-## A mask and earplugs or headphones together
+## Can you wear a sleep mask with earplugs or headphones?
 
 A sleep mask blocks light. Earplugs or sleep headphones deal with sound. They can be worn together if the strap and the speakers do not fight each other, but this site has not worn that combination. If the strap presses a headphone into the ear, loosen the strap or use a room speaker instead. Cleaning notes for reusable plugs are on [how to choose earplugs](/blog/best-earplugs-uk).
 `,
@@ -124,7 +124,7 @@ const INTRO_REWRITES: Record<string, string> = {
   'sunrise-alarm-clocks-uk':
     'A sunrise alarm clock, also sold as a wake-up light, brightens slowly before the alarm time. This UK guide compares what three Amazon listings actually said. It is not a ranking, this site has not tested the clocks, and a wake-up light is not a treatment for seasonal affective disorder.',
   'sleep-headphones-uk':
-    'Sleep headphones are a headband, a mask with speakers, or small sleep buds. They play sound at the ear. They do not treat insomnia or tinnitus. This site has not worn the three Amazon UK listings on this page.',
+    'Sleep headphones in the UK are sold mainly as headbands, sleep masks with speakers, or in-ear sleep earbuds. Choose by whether you want to listen to audio, block light, or reduce noise, and by how you lie in bed. This is a research-based guide, not a wear test: this site has not worn the three Amazon UK listings on this page. Sleep headphones do not treat insomnia or tinnitus.',
   'white-noise-machines-uk':
     'A white noise machine makes a steady sound in the room. NHS Every Mind Matters mentions rainfall, gentle music, or white noise as something some people use. This site has not tested the machines, and a machine is not a treatment for insomnia.',
   'best-sleep-mask-for-side-sleepers':
@@ -167,7 +167,7 @@ export function applyRecoveryPass(posts: BlogPost[]): BlogPost[] {
       excerpt: rewriteMergedLinks(post.excerpt),
       seoDescription: post.seoDescription ? rewriteMergedLinks(post.seoDescription) : post.seoDescription,
       faqs: rewriteFaqs(post.faqs),
-      updated: changed ? RECOVERY_DATE : post.updated,
+      updated: changed ? (post.updated && post.updated > RECOVERY_DATE ? post.updated : RECOVERY_DATE) : post.updated,
     };
   });
 }

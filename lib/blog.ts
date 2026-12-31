@@ -265,11 +265,13 @@ A short, repeatable wind-down still helps when your “bedtime” is after break
 
 If you live with other people, agree the dark room and the noise plan in daylight, not at the bedroom door after a shift. [Sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores) is a different problem, but the same earplugs and sound-machine pages apply to leftover noise. A short nap on top of a normal night’s sleep is also a different situation: see [napping and sleep](/blog/napping-and-sleep).
 
+For daytime rest, if you would rather listen to something than block sound, see [sleep headphones for side sleepers and others](/blog/sleep-headphones-uk), and make sure you can still hear an alarm.
+
 If sleep problems last, or you snore with pauses, choking, or daytime sleepiness, speak to a GP. This page is not medical advice.`,
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
-    updated: '2026-12-29',
+    updated: '2026-12-31',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a shift worker or a clocking-in room.',
@@ -2273,11 +2275,13 @@ The photo test above gives one of a few results. This table says what each resul
 4. If you already know you need a firmer shape that will not collapse, buy the Ultragel and return it if the photo test fails. Amazon’s page was offering free returns when we looked.
 5. Keep the old pillow until the new one has survived a week. A lot of “best pillow” disappointment is a height miss, and you can often send it back.
 
+If the pressure comes from something worn over or in your ear rather than from the pillow, compare [sleep headphones and earbuds for sleeping on your side](/blog/sleep-headphones-uk).
+
 This page is not medical advice.`,
     category: 'Guides',
     readTime: '12 min',
     date: '2026-11-07',
-    updated: '2026-12-29',
+    updated: '2026-12-31',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom with a made bed. Not a photo of a specific pillow.',
