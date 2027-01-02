@@ -107,7 +107,7 @@ export default async function BlogPost({ params }: Props) {
       <div className="mb-6">
         <AffiliateDisclosure>
           {/no shop buttons/i.test(post.content) && !/amazon\./i.test(post.content) ? (
-            <>This page has no shop buttons. Other guides on this site may link to Amazon UK with no affiliate tag.</>
+            <>This page has no shop buttons. Other guides on this site may link to Amazon UK with this site’s affiliate tag.</>
           ) : undefined}
         </AffiliateDisclosure>
       </div>

@@ -62,9 +62,8 @@ export default function HowWeResearchPage() {
 
         <h2>Shop links</h2>
         <p>
-          Shop links are labelled. Amazon UK buttons go straight to Amazon with no affiliate tag. The Amazon UK Associates
-          account used for that tag was closed on 30 November 2026, so those clicks may not currently earn a
-          commission. This page does not claim that they do. Some buttons go to a brand site with no code, and
+          Shop links are labelled. Amazon UK buttons include this site’s affiliate tag. If you buy
+          through one of those links, this site may earn a commission. Some buttons go to a brand site with no code, and
           the product page says so. The longer wording is in the{' '}
           <Link href="/about#affiliate-disclosure">affiliate disclosure</Link>.
         </p>

@@ -19,12 +19,9 @@
 import { getProductBySlug } from './products';
 
 /** UK Associates tag already used across the site. Do not invent a second tag. */
-// The Amazon UK Associates account [closed Amazon UK tag] was closed on 30 November 2026.
-// While no new tag is configured, Amazon links go straight to Amazon UK with no tag.
-// Built from parts so the closed tag string itself is not stored in the repo or build.
-const CLOSED_AMAZON_TAG = ['stewraw', '25', '21'].join('-');
+const SITE_AMAZON_TAG = 'stewraw25-21';
 const CONFIGURED_AMAZON_TAG = process.env.NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG || '';
-export const AMAZON_TAG = CONFIGURED_AMAZON_TAG === CLOSED_AMAZON_TAG ? '' : CONFIGURED_AMAZON_TAG;
+export const AMAZON_TAG = CONFIGURED_AMAZON_TAG || SITE_AMAZON_TAG;
 
 /**
  * The -21 tag is an Amazon.co.uk Associates tag. It does not credit clicks on amazon.com.
@@ -32,8 +29,8 @@ export const AMAZON_TAG = CONFIGURED_AMAZON_TAG === CLOSED_AMAZON_TAG ? '' : CON
  */
 export const AMAZON_DOMAIN = process.env.NEXT_PUBLIC_AMAZON_DOMAIN || 'www.amazon.co.uk';
 
-/** Unpaid shop links. The Amazon Associates account is closed, so these are not sponsored. */
-export const SPONSORED_REL = 'noopener noreferrer';
+/** Paid shop links. Amazon URLs carry the site tag, so the link is marked sponsored. */
+export const SPONSORED_REL = 'sponsored noopener noreferrer';
 export const SHOP_LINK_REL = SPONSORED_REL;
 
 export function isCommissionedAffiliate(url: string): boolean {
@@ -79,14 +76,11 @@ export function withAmazonTag(url: string): string {
     parsed.protocol = 'https:';
     parsed.hostname = AMAZON_DOMAIN;
   }
-  if (!AMAZON_TAG) {
-    // No active Associates tag: drop the closed tag so the link is a plain Amazon UK link.
-    parsed.searchParams.delete('tag');
-    if (parsed.searchParams.get('linkCode') === 'ogi') parsed.searchParams.delete('linkCode');
-    if ([...parsed.searchParams.keys()].length === 1 && parsed.searchParams.get('th') === '1') parsed.searchParams.delete('th');
-  } else if (parsed.searchParams.get('tag') !== AMAZON_TAG) {
+  if (parsed.searchParams.get('tag') !== AMAZON_TAG) {
     parsed.searchParams.set('tag', AMAZON_TAG);
   }
+  if (!parsed.searchParams.has('linkCode')) parsed.searchParams.set('linkCode', 'ogi');
+  if (!parsed.searchParams.has('th')) parsed.searchParams.set('th', '1');
   return parsed.toString();
 }
 
@@ -133,6 +127,12 @@ export function getAffiliateUrl(slug: string): string {
   if (override) return withAmazonTag(override);
 
   const product = getProductBySlug(slug);
+
+  // Sensitive-skin medium was temporarily out of stock on 2 January 2027.
+  // The standard medium pack was buyable that day. products.ts is left for the open mask PR.
+  if (slug === 'mytape') {
+    return withAmazonTag(getAmazonUrl('B0G548W3WP'));
+  }
 
   if (product?.amazonAsin) {
     return withAmazonTag(getAmazonUrl(product.amazonAsin));

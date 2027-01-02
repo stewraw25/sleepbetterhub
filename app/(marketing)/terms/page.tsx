@@ -33,7 +33,7 @@ export default function TermsPage() {
 
         <h2>Affiliate links</h2>
         <p>
-          Shop buttons go straight to Amazon UK with no affiliate tag. The Amazon UK Associates account this site used before was closed on 30 November 2026, so clicks do not earn a commission. You should not pay more because you clicked through. Some buttons go to a brand site with no affiliate code, and the page says so. A purchase is a contract with Amazon or that brand, not with this site.
+          Shop buttons go to Amazon UK with this site’s affiliate tag. If you buy through one of those links, this site may earn a commission. You should not pay more because you clicked through. Some buttons go to a brand site with no affiliate code, and the page says so. A purchase is a contract with Amazon or that brand, not with this site.
         </p>
 
         <h2>What the pages do not claim</h2>

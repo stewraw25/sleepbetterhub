@@ -60,8 +60,7 @@ export default function EditorialPolicyPage() {
 
         <h2>Shop links</h2>
         <p>
-          Amazon UK links go straight to Amazon with no affiliate tag. The Associates account used before was closed on 30 November 2026, so
-          those clicks may not currently earn a commission. We do not claim that they do. Brand-site buttons
+          Amazon UK links include this site’s affiliate tag. If you buy through one of those links, this site may earn a commission. Brand-site buttons
           without a code are labelled as such. See the{' '}
           <Link href="/about#affiliate-disclosure">affiliate disclosure</Link>.
         </p>

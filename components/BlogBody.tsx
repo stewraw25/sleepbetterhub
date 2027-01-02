@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import Link from 'next/link';
-import { SPONSORED_REL } from '@/lib/affiliates';
+import { SPONSORED_REL, withAmazonTag } from '@/lib/affiliates';
 import { ListingNotesTable } from '@/components/ListingNotesTable';
 import type { ListingTableId } from '@/lib/listing-tables';
 import { listingTables } from '@/lib/listing-tables';
@@ -29,9 +29,10 @@ export function renderInline(text: string) {
           </Link>
         );
       }
-      const rel = /amazon\.|[?&]tag=/.test(href) ? SPONSORED_REL : 'noopener noreferrer';
+      const tagged = withAmazonTag(href);
+      const rel = /amazon\.|[?&]tag=/.test(tagged) ? SPONSORED_REL : 'noopener noreferrer';
       return (
-        <a key={index} href={href} target="_blank" rel={rel} className="font-medium text-primary underline underline-offset-2">
+        <a key={index} href={tagged} target="_blank" rel={rel} className="font-medium text-primary underline underline-offset-2">
           {label}
         </a>
       );
