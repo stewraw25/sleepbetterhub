@@ -41,7 +41,7 @@ const homepageFaqs = [
   },
   {
     q: "Are the reviews on this site paid or sponsored?",
-    a: "No brand pays for placement or wording. The Amazon UK Associates account was closed on 30 November 2026, so Amazon clicks do not earn a commission. Shop buttons go to the listing, and each page says that."
+    a: "No brand pays for placement or wording. Amazon UK links include this site’s affiliate tag, and this site may earn a commission if you buy through one of those links. Shop buttons go to the listing, and each page says that."
   }
 ];
 

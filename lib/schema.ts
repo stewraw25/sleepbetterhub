@@ -44,7 +44,7 @@ export function articleJsonLd(post: BlogPost) {
   return {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: post.title,
+    headline: post.seoTitle || post.title,
     description: post.seoDescription || post.excerpt,
     datePublished: post.date,
     dateModified: post.updated || post.date,

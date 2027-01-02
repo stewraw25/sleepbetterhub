@@ -1,6 +1,8 @@
 import type { BlogPost } from './blog';
 import { MERGED_REDIRECTS } from './consolidation';
 import { AUTHOR_NAME } from './site';
+import { rewriteAffiliateCopy, rewriteCheckedAmazonLinks } from './affiliate-copy';
+import { applyWhiteNoiseRefresh } from './white-noise-refresh';
 
 const RECOVERY_DATE = '2026-12-30';
 
@@ -109,6 +111,11 @@ This page is not medical advice.
 
 A sleep mask covers the eyes. It does not clear a blocked nose, hay fever, or a cold. If the nose is swollen, a mask that sits on the bridge can feel tighter. Loosen the strap. For a cold, rest comes first: [how to sleep with a cold](/blog/how-to-sleep-with-a-cold). Do not start mouth tape because a mask is on your face.
 `,
+  'hot-water-bottle-vs-electric-blanket': `
+## January 2027 electricity rate
+
+Ofgem’s price-cap page, as quoted on this guide, lists 32.69 pence per kWh from 1 January to 31 March 2027, with a 54.77 pence daily standing charge. The worked sums further down still use the 26.32 pence rate that was in force on 30 November 2026. At 32.69 pence, one hour of a 40W blanket is about 1.3p, eight hours is about 10.5p, one hour of a 60W blanket is about 2.0p, and eight hours is about 15.7p. Energy Saving Trust’s 0.2 kWh kettle figure is about 6.5p at the January rate. Your own tariff may differ. This site has not metered a blanket or a kettle.
+`,
   'bedtime-routine-uk': `
 ## Getting back to a routine in January
 
@@ -126,7 +133,7 @@ const INTRO_REWRITES: Record<string, string> = {
   'sleep-headphones-uk':
     'Sleep headphones in the UK are sold mainly as headbands, sleep masks with speakers, or in-ear sleep earbuds. Choose by whether you want to listen to audio, block light, or reduce noise, and by how you lie in bed. This is a research-based guide, not a wear test: this site has not worn the three Amazon UK listings on this page. Sleep headphones do not treat insomnia or tinnitus.',
   'white-noise-machines-uk':
-    'A white noise machine makes a steady sound in the room. NHS Every Mind Matters mentions rainfall, gentle music, or white noise as something some people use. This site has not tested the machines, and a machine is not a treatment for insomnia.',
+    'If you are looking for the best white noise machine in the UK, start with the noise in the room, then choose power, a sound you can ignore, and a low volume. NHS Every Mind Matters mentions rainfall, gentle music, or white noise. This site has not tested the machines, and a machine is not a treatment for insomnia.',
   'best-sleep-mask-for-side-sleepers':
     'On your side, one eye is against the pillow. The mask has to block light at the nose without pressing that eye or the temple. Darken the room first. This site has not worn the listings, and there is not one best mask for every side sleeper.',
 };
@@ -140,34 +147,38 @@ function rewriteMergedLinks(text: string): string {
   return next;
 }
 
-function rewriteFaqs(faqs: BlogPost['faqs']): BlogPost['faqs'] {
-  if (!faqs) return faqs;
-  return faqs.map((faq) => ({
-    q: rewriteMergedLinks(faq.q),
-    a: rewriteMergedLinks(faq.a),
-  }));
+function tidyPublishedCopy(text: string): string {
+  return rewriteAffiliateCopy(rewriteCheckedAmazonLinks(rewriteMergedLinks(text)));
 }
 
 export function applyRecoveryPass(posts: BlogPost[]): BlogPost[] {
   return posts.map((post) => {
-    const extra = MERGED_SECTIONS[post.slug];
-    const intro = INTRO_REWRITES[post.slug];
-    let content = rewriteMergedLinks(post.content);
+    const refreshed = applyWhiteNoiseRefresh(post);
+    const extra = MERGED_SECTIONS[refreshed.slug];
+    const intro = refreshed.slug === 'white-noise-machines-uk' ? undefined : INTRO_REWRITES[refreshed.slug];
+    let content = tidyPublishedCopy(refreshed.content);
     if (intro && !content.startsWith(intro)) {
       content = `${intro}\n\n${content}`;
     }
     if (extra && !content.includes(extra.trim().slice(0, 40))) {
       content = `${content.trim()}\n${extra}`;
     }
-    const changed = Boolean(extra || intro) || content !== post.content;
+    const changed = Boolean(extra || intro) || content !== post.content || refreshed !== post;
     return {
-      ...post,
+      ...refreshed,
       author: AUTHOR_NAME,
       content,
-      excerpt: rewriteMergedLinks(post.excerpt),
-      seoDescription: post.seoDescription ? rewriteMergedLinks(post.seoDescription) : post.seoDescription,
-      faqs: rewriteFaqs(post.faqs),
-      updated: changed ? (post.updated && post.updated > RECOVERY_DATE ? post.updated : RECOVERY_DATE) : post.updated,
+      excerpt: tidyPublishedCopy(refreshed.excerpt),
+      seoDescription: refreshed.seoDescription ? tidyPublishedCopy(refreshed.seoDescription) : refreshed.seoDescription,
+      faqs: refreshed.faqs?.map((faq) => ({
+        q: tidyPublishedCopy(faq.q),
+        a: tidyPublishedCopy(faq.a),
+      })),
+      updated: refreshed.slug === 'white-noise-machines-uk' || refreshed.slug === 'hot-water-bottle-vs-electric-blanket'
+        ? '2027-01-02'
+        : changed
+          ? (refreshed.updated && refreshed.updated > RECOVERY_DATE ? refreshed.updated : RECOVERY_DATE)
+          : refreshed.updated,
     };
   });
 }

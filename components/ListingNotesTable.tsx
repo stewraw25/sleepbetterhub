@@ -1,6 +1,7 @@
 import Link from 'next/link';
-import { SPONSORED_REL } from '@/lib/affiliates';
+import { SPONSORED_REL, withAmazonTag } from '@/lib/affiliates';
 import { listingTables, type ListingTableId } from '@/lib/listing-tables';
+import { whiteNoiseListingTable } from '@/lib/white-noise-refresh';
 import { cn } from '@/lib/utils';
 
 export function ListingNotesTable({
@@ -10,18 +11,19 @@ export function ListingNotesTable({
   id: ListingTableId;
   className?: string;
 }) {
-  const table = listingTables[id];
+  const table = id === 'white-noise' ? whiteNoiseListingTable : listingTables[id];
 
   const rows = table.rows.map((row) => {
-    const isInternal = row.href.startsWith('/');
-    const isAmazon = /amazon\.|[?&]tag=/.test(row.href);
+    const href = withAmazonTag(row.href);
+    const isInternal = href.startsWith('/');
+    const isAmazon = /amazon\.|[?&]tag=/.test(href);
     const link = isInternal ? (
-      <Link href={row.href} className="inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-2">
+      <Link href={href} className="inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-2">
         {row.name}
       </Link>
     ) : (
       <a
-        href={row.href}
+        href={href}
         target="_blank"
         rel={isAmazon ? SPONSORED_REL : 'noopener noreferrer'}
         className="inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-2"

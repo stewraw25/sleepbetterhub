@@ -30,7 +30,7 @@ export default function CookiesPage() {
 
         <h2>When you leave via a shop button</h2>
         <p>
-          A shop button redirects you to Amazon UK or to a brand website. Those sites can set their own cookies after you arrive. Those cookies are not set by SleepBetterHub, and this site does not read them. Amazon links go straight to Amazon UK with no affiliate tag; the Amazon UK Associates account this site used before was closed on 30 November 2026.
+          A shop button redirects you to Amazon UK or to a brand website. Those sites can set their own cookies after you arrive. Those cookies are not set by SleepBetterHub, and this site does not read them. Amazon links include this site’s affiliate tag. If you buy through one of those links, this site may earn a commission.
         </p>
 
         <h2>How to clear what is stored on your device</h2>
