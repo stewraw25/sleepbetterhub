@@ -42,19 +42,19 @@ export function rewriteAffiliateCopy(text: string): string {
 /** Point shop links at listings that were buyable on 2 January 2027. */
 export function rewriteCheckedAmazonLinks(text: string): string {
   return text
-    .replaceAll('https://www.amazon.co.uk/dp/B0CJCBHNCJ', 'https://www.amazon.co.uk/dp/B0B7HPNM81')
+    .replaceAll('https://www.amazon.co.uk/dp/B0CJCBHNCJ?tag=stewraw25-21', 'https://www.amazon.co.uk/dp/B0B7HPNM81?tag=stewraw25-21')
     .replaceAll(
-      '[Hotmoon Cocoon 2 white noise machine](https://www.amazon.co.uk/dp/B0B7HPNM81)',
-      '[Dreamegg D11 Max portable white noise machine](https://www.amazon.co.uk/dp/B0B7HPNM81)',
+      '[Hotmoon Cocoon 2 white noise machine](https://www.amazon.co.uk/dp/B0B7HPNM81?tag=stewraw25-21)',
+      '[Dreamegg D11 Max portable white noise machine](https://www.amazon.co.uk/dp/B0B7HPNM81?tag=stewraw25-21)',
     )
-    .replaceAll('https://www.amazon.co.uk/dp/B078RQHZPB', 'https://www.amazon.co.uk/dp/B0BD96VGPW')
+    .replaceAll('https://www.amazon.co.uk/dp/B078RQHZPB?tag=stewraw25-21', 'https://www.amazon.co.uk/dp/B0BD96VGPW?tag=stewraw25-21')
     .replaceAll(
-      '[Revitale luxury 2L hot water bottle with soft plush cover, slate grey](https://www.amazon.co.uk/dp/B0BD96VGPW). Buy box £9.95, against a £11.99 list price. Sold by General Healthcare. In stock.',
-      '[Revitale luxury 2L hot water bottle with soft plush cover, silver knit](https://www.amazon.co.uk/dp/B0BD96VGPW). The slate grey listing this guide used before (B078RQHZPB) did not open on 2 January 2027. This silver knit listing is the same Revitale 2L bottle with a soft cover. The title says British Standard BS1970:2012. Buy box £11.99. In stock. Confirm the seller before you pay.',
+      '[Revitale luxury 2L hot water bottle with soft plush cover, slate grey](https://www.amazon.co.uk/dp/B0BD96VGPW?tag=stewraw25-21). Buy box £9.95, against a £11.99 list price. Sold by General Healthcare. In stock.',
+      '[Revitale luxury 2L hot water bottle with soft plush cover, silver knit](https://www.amazon.co.uk/dp/B0BD96VGPW?tag=stewraw25-21). The slate grey listing this guide used before (B078RQHZPB) did not open on 2 January 2027. This silver knit listing is the same Revitale 2L bottle with a soft cover. The title says British Standard BS1970:2012. Buy box £11.99. In stock. Confirm the seller before you pay.',
     )
     .replaceAll(
-      '[Color Noise](https://www.amazon.co.uk/dp/B093P2D8SS) (£18.55, sold by Color Noise, in stock)',
-      '[Color Noise](https://www.amazon.co.uk/dp/B093P2D8SS) (£23.99, sold by Color Noise, in stock on 2 January 2027)',
+      '[Color Noise](https://www.amazon.co.uk/dp/B093P2D8SS?tag=stewraw25-21) (£18.55, sold by Color Noise, in stock)',
+      '[Color Noise](https://www.amazon.co.uk/dp/B093P2D8SS?tag=stewraw25-21) (£23.99, sold by Color Noise, in stock on 2 January 2027)',
     )
     .replaceAll(
       'The button is the sensitive-skin, medium pack, 30 nights (B0G54CZM1F). On 5 December 2026 that page showed £14.99 and said temporarily out of stock. The beard pack (B0G54DFVX7) was £14.99 and in stock that day, and its page also showed a customs-and-duties line. The shop button still opens the medium pack, not the beard pack.',

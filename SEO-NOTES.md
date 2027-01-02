@@ -2,6 +2,45 @@
 
 Weekly log for Sleep Better Hub (https://sleepmask.tech). Newest week first.
 
+## Week of 26 December 2026
+
+Search Console for https://sleepmask.tech/ (28 November–26 December 2026) showed impressions and almost no clicks. `/blog/best-sleep-mask-uk` was the top page: 350 impressions, 0 clicks, average position 20.5. Queries included “best sleep mask”, “best sleep mask uk” and “best eye mask for sleeping”. The H1 was “How to Choose a Sleep Mask in the UK”, the title did not lead with the UK buyer query, and the Amazon prices were still the 30 November 2026 readings. Google last crawled that URL on 24 November 2026, before the 30 November refresh.
+
+This week refreshes that URL. H1: “Best Sleep Mask UK”. Title: “Best Sleep Mask UK: 3 Picks Compared”. Last reviewed 26 December 2026. The page now has a listing table, a decision table, honest pros and cons, FAQPage schema from the existing blog template, internal links to the side-sleeper, migraine, contour, silk, travel, curtain and earplug guides, and Amazon UK shop buttons through `/go/`. No Product, Offer, Review or AggregateRating schema.
+
+Three Amazon UK mask listings, read on 26 December 2026, each tagged `stewraw25-21`:
+
+| Listing | ASIN | Buy box |
+| --- | --- | --- |
+| Umisleep side sleeper mask | B09DXYX7BQ | £5.39, list £7.99, in stock |
+| MyHalos 3D sleep mask | B0F7HJ428M | £13.99, RRP £17.49, in stock |
+| Manta Pro sleep mask | B0C36K8SJJ | £69.00, in stock |
+
+`/blog/white-noise-machines-uk` had 151 impressions, average position 15.0, and ranked position 7.3 for “best cheap white noise machine”. Title is now “Best Cheap White Noise Machine UK”. Color Noise was £19.53, RRP £26.99, in stock. Zello was £29.98, in stock. Hotmoon Cocoon 2 `B0CJCBHNCJ` was currently unavailable and Amazon pointed to a newer version. The shop button now opens `B0G2XBCTQT` at £29.99, in stock.
+
+`/blog/sunrise-alarm-clocks-uk` had 171 impressions, average position 17.3. Title is now “Best Sunrise Alarm Clock & Lamp UK”. Google last crawled that URL on 1 December 2026, before the 19 December refresh. Prices moved:
+
+| Listing | ASIN | Buy box on 26 December 2026 |
+| --- | --- | --- |
+| Famgoods sunrise alarm clock | B0HDS2QFQX | £34.99, only 1 left, sold by BLR GROUP LTD |
+| Lumie Sunrise Alarm | B07GB2MMK5 | £35.99, list £49.99, only 2 left, sold by Amazon |
+| Lumie Bodyclock Glow 150 | B07HWGS78Y | £118.96, only 13 left |
+
+Amazon link check the same day: every live `amazon.co.uk/dp/` URL in the repo carried `tag=stewraw25-21`. None pointed at amazon.com. `/go/[slug]` still runs destinations through `withAmazonTag`. README examples stay placeholders.
+
+Other shop destinations that were no longer buyable as previously described:
+
+- LC-dolida sleep mask headphones `B07T6FNLQV` was currently unavailable, with a newer version available. The sleep-headphones button now opens `B0DRYK8RV9` at £27.54, RRP £35.99, in stock.
+- Silentnight Impress 5cm double `B006DDGCSC` said no featured offers available. The shop URL is unchanged and the product is marked out of stock.
+- MyoTape sensitive-skin medium `B0G54CZM1F` was still £14.99 and temporarily out of stock. The button stays on that ASIN.
+- Loop Quiet 2 `B0D3V4V1KD` opened, showed a “price higher than typical” warning, and the fetch did not show a buy-box price. The URL and tag are unchanged.
+
+MUSICOZY `B0CLGTSMCF` was £18.49 and in stock. Soundcore Sleep A20 `B0CRGR2TS5` was £75.00 and in stock.
+
+The Associates account is still recorded as closed on 30 November 2026. Tagged links stay. This week does not claim commission. Nothing was deployed.
+
+PR #60 was open and unmerged. This week did not edit the five new guides or the other files that pull request changes, apart from non-overlapping sections of `lib/blog.ts`.
+
 ## Week of 19 December 2026
 
 Search Console for https://sleepmask.tech/ (20 November–18 December 2026) showed near-Page-1 pages with impressions and 0 clicks. `/blog/sunrise-alarm-clocks-uk` had 171 impressions, average position 17.3, including “sunrise alarm clock”, “sad alarm clock” and “sunrise lamp”. Mid-December is peak UK winter darkness. The page was last dated 30 November 2026, had no comparison table, and was not on the homepage popular-guides line. This week refreshes that URL. The mattress-protector guide from 12 December stays on the site.

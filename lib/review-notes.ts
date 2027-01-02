@@ -49,11 +49,11 @@ const PRICE_NOTES: Record<string, string> = {
   'silentnight-135-tog-duvet':
     'On 30 November 2026 the Amazon UK price shown on this page was £25.98. Confirm the current buy box and tog before you pay.',
   'manta-pro-sleep-mask':
-    'On 30 November 2026 the price shown on this page was £55.20. Confirm the current price on the linked shop before you pay.',
+    'On 26 December 2026 the price shown on this page was £69.00. Confirm the current price on the linked shop before you pay.',
   'myhalos-3d-sleep-mask':
-    'On 30 November 2026 the price shown on this page was £9.99. Confirm the current buy box before you pay.',
+    'On 26 December 2026 the price shown on this page was £13.99. Confirm the current buy box before you pay.',
   'umisleep-side-sleeper-mask':
-    'On 30 November 2026 the price shown on this page was £5.12. Confirm the current buy box before you pay.',
+    'On 26 December 2026 the price shown on this page was £5.39. Confirm the current buy box before you pay.',
   'loop-quiet-2':
     'On 30 November 2026 the price shown on this page was £15.95. Confirm the current buy box before you pay.',
   'alpine-sleepdeep':
@@ -306,7 +306,7 @@ const AUDIENCE_OVERRIDES: Record<string, { whoItsFor: string[]; whoShouldSkip: s
   },
   'myhalos-3d-sleep-mask': {
     whoItsFor: [
-      'Back sleepers, or anyone trying a 3D cup mask for the first time, who want the Amazon UK Sleep Masks bestseller from 30 November 2026 at £9.99.',
+      'Back sleepers, or anyone trying a 3D cup mask for the first time, who want a mid-price Amazon UK listing: £13.99 on 26 December 2026.',
       'People who want cups that keep fabric off the eyes and eyelashes, plus a travel pouch.',
     ],
     whoShouldSkip: [
@@ -316,7 +316,7 @@ const AUDIENCE_OVERRIDES: Record<string, { whoItsFor: string[]; whoShouldSkip: s
   },
   'umisleep-side-sleeper-mask': {
     whoItsFor: [
-      'Side sleepers on a small budget: £5.12 on 30 November 2026, with a title written for side sleepers and a curved shape Umisleep says avoids pressure on the face.',
+      'Side sleepers on a small budget: £5.39 on 26 December 2026, with a title written for side sleepers and a curved shape Umisleep says avoids pressure on the face.',
       'People who want a hook-and-loop strap they can adjust and a lighter mask (38 g on the listing).',
     ],
     whoShouldSkip: [
@@ -326,7 +326,7 @@ const AUDIENCE_OVERRIDES: Record<string, { whoItsFor: string[]; whoShouldSkip: s
   },
   'manta-pro-sleep-mask': {
     whoItsFor: [
-      'Side sleepers willing to pay more (£55.20 on 30 November 2026) for C-shaped cups Manta says sit flat against the temple.',
+      'Side sleepers willing to pay more (£69.00 on 26 December 2026) for C-shaped cups Manta says sit flat against the temple.',
       'People who want a polyester mask the care field says is machine washable.',
     ],
     whoShouldSkip: [

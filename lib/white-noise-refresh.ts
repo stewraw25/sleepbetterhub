@@ -8,21 +8,21 @@ export const whiteNoiseListingTable: ListingTable = {
   rows: [
     {
       name: 'Dreamegg D11 Max',
-      href: 'https://www.amazon.co.uk/dp/B0B7HPNM81',
+      href: 'https://www.amazon.co.uk/dp/B0B7HPNM81?tag=stewraw25-21',
       price: '£20.42',
       was: '£29.99',
       note: 'In stock. Title says 21 soothing sounds, USB rechargeable, portable, for baby and adults. The power field says battery powered. The listing also names a child-lock, timers, and 32 volume levels. Those are the maker’s claims. Confirm the seller on the day you buy.',
     },
     {
       name: 'Color Noise machine',
-      href: 'https://www.amazon.co.uk/dp/B093P2D8SS',
+      href: 'https://www.amazon.co.uk/dp/B093P2D8SS?tag=stewraw25-21',
       price: '£23.99',
       was: '£26.99',
       note: 'In stock. Sold by Color Noise, dispatched from Amazon. Title says 25 soothing sounds, a 10-colour night light, 32 volume levels, and 5 timers. The power field says corded electric. This is not a Dreamegg listing.',
     },
     {
       name: 'Zello white noise machine',
-      href: 'https://www.amazon.co.uk/dp/B098XX32MB',
+      href: 'https://www.amazon.co.uk/dp/B098XX32MB?tag=stewraw25-21',
       price: '£29.98',
       note: 'In stock. The power field says battery powered. The title says 30 soothing sounds, a 7-colour night light, memory function, and rechargeable. “Award Winning” in the Amazon title is the seller’s wording, not a prize this site has checked. The brand name on the page is Zello Sleep.',
     },
@@ -74,9 +74,9 @@ Confirm the buy box, the seller, and the stock line before you pay. This site ha
 
 {{listing-table:white-noise}}
 
-- [Dreamegg D11 Max portable white noise machine](https://www.amazon.co.uk/dp/B0B7HPNM81). The title says 21 soothing sounds, USB rechargeable, and portable, for baby and adults. The power field says battery powered. Buy box £20.42, against a £29.99 RRP. In stock. The bullets mention white, pink and brown noise, a fan sound, ocean, rain, a child-lock, and 32 volume levels. The bullets also say a power adapter is not included.
-- [Color Noise sound machine](https://www.amazon.co.uk/dp/B093P2D8SS). The title says 25 soothing sounds and a 10-colour night light. The power field says corded electric. Buy box £23.99, against a £26.99 RRP. Sold by Color Noise. In stock.
-- [Zello sound machine](https://www.amazon.co.uk/dp/B098XX32MB). The title says 30 soothing sounds, a 7-colour night light, and rechargeable. The power field says battery powered. Buy box £29.98. In stock. “Award Winning” in the title is the seller’s wording.
+- [Dreamegg D11 Max portable white noise machine](https://www.amazon.co.uk/dp/B0B7HPNM81?tag=stewraw25-21). The title says 21 soothing sounds, USB rechargeable, and portable, for baby and adults. The power field says battery powered. Buy box £20.42, against a £29.99 RRP. In stock. The bullets mention white, pink and brown noise, a fan sound, ocean, rain, a child-lock, and 32 volume levels. The bullets also say a power adapter is not included.
+- [Color Noise sound machine](https://www.amazon.co.uk/dp/B093P2D8SS?tag=stewraw25-21). The title says 25 soothing sounds and a 10-colour night light. The power field says corded electric. Buy box £23.99, against a £26.99 RRP. Sold by Color Noise. In stock.
+- [Zello sound machine](https://www.amazon.co.uk/dp/B098XX32MB?tag=stewraw25-21). The title says 30 soothing sounds, a 7-colour night light, and rechargeable. The power field says battery powered. Buy box £29.98. In stock. “Award Winning” in the title is the seller’s wording.
 
 Do not put a speaker in a cot, and do not place a machine where a child can pull it down. There is a longer note on [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights). If the noise is a person snoring, see [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores).
 
