@@ -1,3 +1,4 @@
+import { isMergedProductSlug } from './consolidation';
 export type Product = {
   id: string;
   slug: string;
@@ -131,7 +132,7 @@ export const mouthTapeProducts: Product[] = [
     linkNote: 'Goes to SomniFix’s UK shop and has no affiliate code. On 30 November 2026 a 30-strip month plan was £21, or £16.80 with code SLEEP20 (through 1 December). Amazon UK listing B076CQ1NR8 was re-opened later on 30 November 2026 and was still currently unavailable.',
     image: '/images/somnifix-tape.jpg',
     seoTitle: 'SomniFix Sleep Strips UK 2027',
-    seoDescription: '2027 buying guide for SomniFix mouth tape / sleep strips, sold on the brand’s UK site. This page is not a wear test, and this site does not publish a star rating.',
+    seoDescription: 'SomniFix mouth tape notes from the brand’s UK site. This page is not a wear test, and this site does not publish a star rating.',
     featured: true,
     inStock: true,
     directAnswers: [
@@ -177,8 +178,8 @@ export const mouthTapeProducts: Product[] = [
     amazonAsin: 'B0FBTK5YGG',
     linkNote: 'Hostage Tape for Women, 30-pack, colour Rose (B0FBTK5YGG). On 30 November 2026 the old ASIN B0C9B492LN opened this page. Buy box £12.90. A £17.75 crossed-out price was not shown on this check. The title says for women and the bullets still say beard-friendly and PAP-friendly.',
     image: '/images/hostage-tape.jpg',
-    seoTitle: 'Hostage Tape UK Review 2027',
-    seoDescription: '2027 UK guide: Hostage Tape 30-pack notes from the Amazon UK listing last checked on 30 November 2026. This page is not a wear test, and this site does not publish a star rating.',
+    seoTitle: 'Hostage Tape UK Notes 2027',
+    seoDescription: 'Hostage Tape 30-pack notes from the Amazon UK listing checked on 30 November 2026. Not a wear test, and no star rating.',
     featured: true,
     inStock: true,
   },
@@ -217,6 +218,7 @@ export const mouthTapeProducts: Product[] = [
     linkNote: 'ZzzTape is sold on its own site. We could not find this brand on Amazon UK, and this button has no affiliate code.',
     image: '/images/value-mouth-tape.jpg',
     imageAlt: 'Mouth tape strips. This photo is shared with the SayLess listing and may not show ZzzTape.',
+    seoDescription: 'ZzzTape listing note. Sold on the brand site, with no Amazon UK listing or dated GBP price on file. Not a wear test.',
     inStock: true,
     faqs: [
       {
@@ -249,6 +251,7 @@ export const mouthTapeProducts: Product[] = [
       "Not wear-tested by SleepBetterHub — comfort and elastic tension are manufacturer descriptions only"
     ],
     description: "Elastic cotton frame that surrounds the lips rather than sealing them shut. UK Amazon listing note covering Medium Sensitive Skin vs Beard pack stock.",
+    seoDescription: 'MyoTape listing note: an open frame around the lips, not a sealed strip. Medium pack stock checks. Not a wear test.',
     longDescription: "MyoTape for Sensitive Skin (Medium, 30-night pack, £14.99 on Amazon UK) stands out from solid strips like Dream Recovery, ZzzTape, and SayLess because of its geometry: instead of covering your lips directly, the soft cotton elastic frame wraps around the perimeter of the mouth to encourage lip closure while leaving the centre open so you can still speak or open your mouth if needed. Sold by OXYGENADVANTAGE and fulfilled by Amazon UK, it is one of the easiest UK-stocked options to compare, though stock fluctuates — on 19 December 2026 the Medium sensitive-skin pack was temporarily out of stock while the dedicated Beard pack (B0G54DFVX7) was £14.99 and in stock. Note that shopper comments flag poor hold on stubble with the standard sensitive-skin adhesive.",
     safetyNotes: [
       "Even with an open centre, MyoTape is only for adults who can breathe comfortably through their nose while awake.",
@@ -296,6 +299,7 @@ export const mouthTapeProducts: Product[] = [
       "Shared stock photo on this page; confirm strip dimensions and vent design on getsayless.com"
     ],
     description: "SayLess Night Lips mouth strips priced in USD ($26.95/30 listed) on the brand site. UK buyer note covering currency, shipping, and beard limits.",
+    seoDescription: 'SayLess listing note. The brand site prices the strips in US dollars. Check postage, currency and beard fit. Not a wear test.',
     longDescription: "SayLess Night Lips are everyday mouth strips sold exclusively through getsayless.com, priced in US dollars (listed from $26.95 for 30 strips) with no Amazon UK storefront and no affiliate link from this site. For UK readers, the main decision factor is landed cost and convenience: once currency conversion, overseas shipping, and potential return friction are added, the per-night price can sit above UK-stocked strips such as Hostage Tape or MyoTape. The listing is also aimed at clean-shaven or light-stubble everyday sleepers rather than full beards. As with every tape on this site, this is a desk research note, not a wear test.",
     safetyNotes: [
       "Skip mouth tape whenever nasal airflow is restricted by congestion, rhinitis, or a cold.",
@@ -368,6 +372,7 @@ export const allProducts: Product[] = [
     amazonAsin: 'B011LR52UI', // Mute nasal dilator, small 3-pack, Amazon UK
     linkNote: 'Mute small 3-pack. £19.99 and in stock on Amazon UK on 30 November 2026.',
     image: '/images/nasal-dilator.jpg',
+    seoDescription: 'Mute nasal dilator listing note. The maker says trials found higher nasal airflow. Not a wear test, and not a snoring treatment.',
     inStock: true,
     faqs: [
       {
@@ -390,7 +395,7 @@ export const allProducts: Product[] = [
     slug: 'oura-ring-4',
     name: 'Oura Ring 4',
     seoTitle: 'Oura Ring 4 UK 2027',
-    seoDescription: '2027 UK guide: Oura Ring 4 is the current model, succeeding Gen3. Specs from ouraring.com on 26 December 2026: titanium, 5-8 day battery, water resistant to 100m. Membership £5.99/month or £69.99/year. This page is not a wear test.',
+    seoDescription: 'Oura Ring 4 listing notes from ouraring.com on 26 December 2026. Specs are the maker’s. This page is not a wear test.',
     brand: 'Oura',
     category: 'gadgets',
     price: 'From £349 (check Oura site)',
@@ -459,7 +464,7 @@ export const allProducts: Product[] = [
     linkNote: 'Goes to Eight Sleep\'s UK site. This is not an affiliate link. On 26 December 2026 the site showed a Boxing Day sale with up to £700 off Pod + Base. Pod 6 remains the current model. Confirm the current price and trial terms before you buy.',
     image: '/images/eight-sleep-pod.jpg',
     seoTitle: 'Eight Sleep Pod 6 UK 2027',
-    seoDescription: '2027 UK guide: Eight Sleep Pod 6 Cover notes from the UK site. On 26 December 2026 the site showed a Boxing Day sale with up to £700 off. Pod 6 remains current. This site has not tested it.',
+    seoDescription: 'Eight Sleep Pod 6 Cover listing notes. On 26 December 2026 the UK site showed a Boxing Day sale. This site has not tested it.',
     featured: true,
     inStock: true,
   },
@@ -711,10 +716,10 @@ export const allProducts: Product[] = [
     ],
     affiliateLink: 'https://www.amazon.co.uk/dp/B006DDGCSC',
     amazonAsin: 'B006DDGCSC',
-    linkNote: 'Silentnight Impress 5cm, double (B006DDGCSC). On 5 December 2026 the buy box was £89.99, against a list price of £134.00, and the page said in stock. Sold by Branded_Bedding. The bullet says back or side sleeping. Confirm the title still says 5cm and Double.',
+    linkNote: 'Silentnight Impress 5cm, double (B006DDGCSC). On 5 December 2026 the buy box was £89.99, against a list price of £134.00, and the page said in stock. On 26 December 2026 the same listing said no featured offers available. The shop URL is unchanged. Confirm a buy box before you pay.',
     image: '/images/mattress.jpg',
     imageAlt: 'A made bed. This is not a photograph of the Silentnight mattress topper.',
-    inStock: true,
+    inStock: false,
     faqs: [
       {
         "q": "How do I choose between Silentnight Impress 2.5cm, 5cm, and 7cm?",
@@ -812,6 +817,7 @@ export const allProducts: Product[] = [
     linkNote: 'Silentnight Adjustable Memory Foam Pillow, 2 pack (B0DK78ZGZS, model 589963GE). On 30 November 2026 the buy box was £38.24, against a list price of £44.99, and the page said in stock. Sold by Branded_Bedding. The 1-pack listing (B0DJW5XZSR) was £23.18, against a list price of £25.00, and in stock on that day, sold by Amazon. This button still opens the 2-pack.',
     image: '/images/mattress.jpg',
     imageAlt: 'A made bed. This is not a photograph of the Silentnight pillow.',
+    seoDescription: 'Silentnight adjustable pillow 2-pack listing note. £38.24 on Amazon UK on 30 November 2026. This site has not slept on it.',
     inStock: true,
   },
   {
@@ -889,6 +895,7 @@ export const allProducts: Product[] = [
     linkNote: 'Slumberdown Memory Foam Plus, 2-pack, £27.11 and in stock on Amazon UK on 30 November 2026. The title says 38 × 64 cm and the description says L74, W48 cm.',
     image: '/images/mattress.jpg',
     imageAlt: 'A made bed. This is not a photograph of the Slumberdown pillows.',
+    seoDescription: 'Slumberdown memory foam pillow 2-pack listing note. The title and size field disagree. This site has not slept on it.',
     inStock: true,
   },
   {
@@ -1016,27 +1023,27 @@ export const allProducts: Product[] = [
     id: 'sm1',
     slug: 'manta-pro-sleep-mask',
     name: 'Manta Pro Sleep Mask',
-    seoTitle: 'Manta Pro Sleep Mask UK 2027',
-    seoDescription: '2027 UK guide: Manta Pro sleep mask listing notes, including the £55.20 Amazon UK price from 30 November 2026. This page is not a wear test, and this site does not publish a star rating.',
+    seoTitle: 'Manta Pro Sleep Mask',
+    seoDescription: 'Manta Pro sleep mask listing notes, including the £69.00 Amazon UK price from 26 December 2026. This page is not a wear test, and this site does not publish a star rating.',
     brand: 'Manta Sleep',
     category: 'sleep-masks',
-    price: '£55.20',
-    priceValue: 55.2,
+    price: '£69.00',
+    priceValue: 69,
     bestFor: ['Side Sleepers', 'Flat Cups', 'Blackout'],
     pros: [
       'The listing is written for side sleeping: a slim angled strap and C-shaped eye cups',
       'Manta says the cups sit flat against the temple so nothing sits between your head and the pillow',
       'Polyester, and the care field says machine wash',
-      'Sold by MantaSleep and dispatched by Amazon',
+      'Confirm the seller on the listing before you pay',
     ],
     cons: [
-      '£55.20 on 30 November 2026, the expensive one of the three',
+      '£69.00 on 26 December 2026, the expensive one of the three',
       'The colour field says “Blackone”, which is Amazon’s label, not a colour we have seen',
       'The safety line says not to use it if you cannot remove the mask yourself, and not for children without supervision',
       'We have not worn it',
     ],
-    description: 'Manta’s side-sleeper mask. £55.20 and in stock on Amazon UK on 30 November 2026. The listing’s point is cups that sit flat against the temple.',
-    longDescription: 'The Manta Pro (model PRO, ASIN B0C36K8SJJ) is titled as a light-blocking sleep mask for side sleepers. On 30 November 2026 the buy box was £55.20 and the page said in stock. MantaSleep sells it and Amazon dispatches it. The bullets say a slim angled strap and C-shaped eye cups are there so the mask is comfortable on your side, and that the cups block light. The product description says the cups sit flat against the temple so there is nothing between your head and the pillow. That is Manta’s claim. The material field says polyester. Care says machine wash. The age field says Adult. The colour field says “Blackone”. Amazon showed 4.1 out of 5 from 1,801 ratings, and the mask was number 70 in Sleep Masks. The safety line says: do not use it if the user has difficulty breathing or removing the mask themselves, and it is not suitable for children without supervision. We have not worn it.',
+    description: 'Manta’s side-sleeper mask. £69.00 and in stock on Amazon UK on 26 December 2026. The listing’s point is cups that sit flat against the temple.',
+    longDescription: 'The Manta Pro (model PRO, ASIN B0C36K8SJJ) is titled as a light-blocking sleep mask for side sleepers. On 26 December 2026 the buy box was £69.00 and the page said in stock. On 30 November 2026 the same listing had been £55.20. The bullets say a slim angled strap and C-shaped eye cups are there so the mask is comfortable on your side, and that the cups block light. The product description says the cups sit flat against the temple so there is nothing between your head and the pillow. That is Manta’s claim. The material field says polyester. Care says machine wash. The age field says Adult. The colour field says “Blackone”. Amazon showed 4.1 out of 5 from 1,897 ratings, and the page said 600-plus bought in the past month. The safety line says: do not use it if the user has difficulty breathing or removing the mask themselves, and it is not suitable for children without supervision. We have not worn it.',
     safetyNotes: [
       'Do not use a sleep mask if you cannot take it off yourself.',
       'Manta says this one is not suitable for children without supervision.',
@@ -1049,7 +1056,7 @@ export const allProducts: Product[] = [
     ],
     affiliateLink: 'https://www.amazon.co.uk/dp/B0C36K8SJJ',
     amazonAsin: 'B0C36K8SJJ',
-    linkNote: 'Manta Pro sleep mask, ASIN B0C36K8SJJ. £55.20 and in stock on Amazon UK on 30 November 2026. Sold by MantaSleep.',
+    linkNote: 'Manta Pro sleep mask, ASIN B0C36K8SJJ. £69.00 and in stock on Amazon UK on 26 December 2026. Confirm the seller on the listing.',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of the Manta sleep mask.',
     inStock: true,
@@ -1061,14 +1068,14 @@ export const allProducts: Product[] = [
     seoTitle: 'MyHalos 3D Sleep Mask UK 2027',
     brand: 'myhalos',
     category: 'sleep-masks',
-    price: '£9.99',
-    priceValue: 9.99,
+    price: '£13.99',
+    priceValue: 13.99,
     bestFor: ['3D Cups', 'Eyelashes', 'Best Seller'],
     pros: [
-      'Number 1 in Amazon UK Sleep Masks on 30 November 2026, at £9.99',
+      '£13.99 and in stock on Amazon UK on 26 December 2026, against an RRP of £17.49',
       'The bullets describe 3D cups and no pressure on the eyes',
       'The longer product title says side-sleeper friendly, and the page includes a storage pouch',
-      'Dispatched by Amazon. The seller was First Option Products',
+      'Confirm the seller and the colour menu on the listing before you pay',
     ],
     cons: [
       'The short title says cotton. The material field says memory foam. The page does not settle that.',
@@ -1076,8 +1083,8 @@ export const allProducts: Product[] = [
       'Hand wash only. The safety line says keep it away from fire.',
       'We have not worn it',
     ],
-    description: 'The Amazon UK sleep-mask bestseller on 30 November 2026. £9.99, grey, with 3D cups. The listing disagrees with itself about cotton and foam.',
-    longDescription: 'The MyHalos mask opened on grey (model HM-SL3P-MASK, ASIN B0F7HJ428M). On 30 November 2026 the buy box was £9.99, in stock, against a list price of £13.99. The page said 200+ bought in the past month. It was number 1 in Sleep Masks, with 4.6 out of 5 from 27,193 ratings. Those ratings are Amazon’s. First Option Products sells it and Amazon dispatches it. The short title says “Cotton 3D Sleep Mask”. The material field says memory foam. The longer title says soft cotton and side-sleeper friendly. The bullets talk about blackout, a flexible nose piece, no pressure on the eyes, memory foam, a travel pouch, and a 1-year warranty. They do not describe cups that sit flat on a pillow. Dimensions on the page: 27.38 × 13.16 × 1.88 cm, 60 g. Care is hand wash only. The safety line says hand wash only, keep away from fire, and do not use it if you have difficulty breathing or removing the mask yourself. The age field says Adult. We have not worn it.',
+    description: 'A grey 3D sleep mask at £13.99 on 26 December 2026. The listing disagrees with itself about cotton and foam.',
+    longDescription: 'The MyHalos mask opened on grey (model HM-SL3P-MASK, ASIN B0F7HJ428M). On 26 December 2026 the buy box was £13.99, in stock, against an RRP of £17.49. On 30 November 2026 it had been £9.99. The page said 700-plus bought in the past month, with 4.6 out of 5 from 28,311 ratings. Those ratings are Amazon’s. The short title says “Cotton 3D Sleep Mask”. The material field says memory foam. The longer title says soft cotton and side-sleeper friendly. The bullets talk about blackout, a flexible nose piece, no pressure on the eyes, memory foam, a travel pouch, and a 1-year warranty. They do not describe cups that sit flat on a pillow. Dimensions on the page: 27.38 × 13.16 × 1.88 cm, 60 g. Care is hand wash only. The safety line says hand wash only, keep away from fire, and do not use it if you have difficulty breathing or removing the mask yourself. The age field says Adult. We have not worn it.',
     safetyNotes: [
       'Do not use it if you cannot take the mask off yourself. That warning is on the listing.',
       'The page says hand wash only and keep it away from fire.',
@@ -1090,9 +1097,10 @@ export const allProducts: Product[] = [
     ],
     affiliateLink: 'https://www.amazon.co.uk/dp/B0F7HJ428M',
     amazonAsin: 'B0F7HJ428M',
-    linkNote: 'MyHalos 3D sleep mask, grey, ASIN B0F7HJ428M. £9.99 and in stock on Amazon UK on 30 November 2026. List price on the page was £13.99.',
+    linkNote: 'MyHalos 3D sleep mask, grey, ASIN B0F7HJ428M. £13.99 and in stock on Amazon UK on 26 December 2026. RRP on the page was £17.49.',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of the MyHalos sleep mask.',
+    seoDescription: 'MyHalos 3D sleep mask listing note. £9.99 on Amazon UK on 30 November 2026. The listing disagrees about cotton and foam. Not a wear test.',
     inStock: true,
   },
   {
@@ -1102,14 +1110,14 @@ export const allProducts: Product[] = [
     seoTitle: 'Umisleep Side Sleeper Mask UK 2027',
     brand: 'Umisleep',
     category: 'sleep-masks',
-    price: '£5.12',
-    priceValue: 5.12,
+    price: '£5.39',
+    priceValue: 5.39,
     bestFor: ['Side Sleepers', 'Low Price', '3D Cups'],
     pros: [
       'The title and the first bullet both say it is for side sleepers',
-      '£5.12 on 30 November 2026, in stock, against a list price of £7.99',
+      '£5.39 on 26 December 2026, in stock, against a list price of £7.99',
       'The bullets describe a curved shape, a nose seal, and 3D space for eyelashes',
-      'Dispatched by Amazon. The seller was PRDE',
+      'Confirm the seller on the listing before you pay',
     ],
     cons: [
       'The material field lists “100% Memory Foam” and “83% Nylon and 17% Spandex” on the same line',
@@ -1117,8 +1125,8 @@ export const allProducts: Product[] = [
       'Amazon’s Choice and a low price are not a measurement of how it feels at 3am',
       'We have not worn it',
     ],
-    description: 'A £5.12 mask whose Amazon title is written for side sleepers. In stock on 30 November 2026. The materials line lists two different fabrics.',
-    longDescription: 'The Umisleep mask (model YZ01, ASIN B09DXYX7BQ) is titled “Sleep Mask for Side Sleepers” and the colour on the page was black. On 30 November 2026 the buy box was £5.12, in stock, against a list price of £7.99. The page showed Amazon’s Choice and said 100+ bought in the past week. It was number 16 in Sleep Masks, with 4.5 out of 5 from 3,481 ratings. Those ratings are Amazon’s. PRDE sells it and Amazon dispatches it. The first bullet says a curved structure, designed for side sleepers, to avoid pressure on the face. Later bullets say it meets the bridge of the nose, the strap adjusts, and a 3D eye socket leaves room for eyelashes. The material field says “100% Memory Foam, 83% Nylon and 17% Spandex”, which is two compositions. Care is hand wash only. Closure is hook and loop. Dimensions: 22 × 1.2 × 10 cm, 38 g. The age field says Women, Men. The safety line says to check for material compatibility to avoid allergic reactions. We have not worn it.',
+    description: 'A £5.39 mask whose Amazon title is written for side sleepers. In stock on 26 December 2026. The materials line lists two different fabrics.',
+    longDescription: 'The Umisleep mask (model YZ01, ASIN B09DXYX7BQ) is titled “Sleep Mask for Side Sleepers” and the colour on the page was black. On 26 December 2026 the buy box was £5.39, in stock, against a list price of £7.99. On 30 November 2026 it had been £5.12. The page said 1,000-plus bought in the past month, with 4.5 out of 5 from 3,500 ratings. Those ratings are Amazon’s. The first bullet says a curved structure, designed for side sleepers, to avoid pressure on the face. Later bullets say it meets the bridge of the nose, the strap adjusts, and a 3D eye socket leaves room for eyelashes. The material field says “100% Memory Foam, 83% Nylon and 17% Spandex”, which is two compositions. Care is hand wash only. Closure is hook and loop. Dimensions: 22 × 1.2 × 10 cm, 38 g. The age field says Women, Men. The safety line says to check for material compatibility to avoid allergic reactions. We have not worn it.',
     safetyNotes: [
       'The only safety line on the listing is to check the material if you react to fabrics.',
       'The age field says women and men. It does not describe a child’s mask.',
@@ -1131,9 +1139,10 @@ export const allProducts: Product[] = [
     ],
     affiliateLink: 'https://www.amazon.co.uk/dp/B09DXYX7BQ',
     amazonAsin: 'B09DXYX7BQ',
-    linkNote: 'Umisleep side-sleeper mask, black, ASIN B09DXYX7BQ. £5.12 and in stock on Amazon UK on 30 November 2026. List price on the page was £7.99.',
+    linkNote: 'Umisleep side-sleeper mask, black, ASIN B09DXYX7BQ. £5.39 and in stock on Amazon UK on 26 December 2026. List price on the page was £7.99.',
     image: '/images/mattress.jpg',
     imageAlt: 'A made bed. This is not a photograph of the Umisleep sleep mask.',
+    seoDescription: 'Umisleep side-sleeper mask listing note. £5.12 on Amazon UK on 30 November 2026. The materials line lists two fabrics. Not a wear test.',
     inStock: true,
   },
   {
@@ -1290,6 +1299,7 @@ export const allProducts: Product[] = [
     linkNote: 'Goes to the Amazon UK listing for EVO Nutrition Magnesium Glycinate, 120 capsules (ASIN B0CJJS3Y85). The price shown here is from 30 November 2026: £7.60, against a list price of £8.95, in stock. Read the elemental magnesium on the label. This site has not tested it.',
     image: '/images/magnesium-supplement.jpg',
     seoTitle: 'EVO Magnesium Glycinate UK 2027',
+    seoDescription: 'EVO magnesium glycinate listing note. Check elemental magnesium on the label. Not a treatment for insomnia, and not a lab test.',
     inStock: true,
     faqs: [
       {
@@ -1336,7 +1346,7 @@ export const allProducts: Product[] = [
     linkNote: 'Goes to the Amazon UK listing for Time Health Apigenin 50mg, 120 capsules (ASIN B0C3J54NZJ). The price shown here is from 30 November 2026: £18.26, against a list price of £21.49, in stock. Read the milligrams on the label. This site has not tested it.',
     image: '/images/apigenin-supplement.jpg',
     seoTitle: 'Apigenin 50mg UK 2027',
-    seoDescription: '2027 UK guide: Time Health apigenin 50mg, 120 capsules, Amazon UK price from 30 November 2026. This is a listing note, not a lab review, and not a treatment for insomnia.',
+    seoDescription: 'Time Health apigenin 50mg listing note, Amazon UK price from 30 November 2026. Not a lab review, and not a treatment for insomnia.',
     inStock: true,
     directAnswers: [
       {
@@ -1391,7 +1401,7 @@ export const allProducts: Product[] = [
     image: '/images/magnesium-supplement.jpg',
     imageAlt: 'A supplement photo also used on the magnesium page. Not a confirmed photo of this L-theanine product.',
     seoTitle: 'L-Theanine 200mg UK 2027',
-    seoDescription: '2027 UK guide: Nature’s Best L-theanine 200mg, 60 capsules, Amazon UK price from 30 November 2026. This is a listing note, not a lab review, and not a treatment for insomnia.',
+    seoDescription: 'Nature’s Best L-theanine 200mg listing note, Amazon UK price from 30 November 2026. Not a lab review, and not a treatment for insomnia.',
     inStock: true,
     directAnswers: [
       {
@@ -1568,12 +1578,17 @@ export function getProductBySlug(slug: string): Product | undefined {
   return allProducts.find((p) => p.slug === slug);
 }
 
+/** Products whose own note page is still live (merged notes 301 to their buying guide). */
+export function getLiveProducts(): Product[] {
+  return allProducts.filter((p) => !isMergedProductSlug(p.slug));
+}
+
 export function getProductsByCategory(category: Product['category']): Product[] {
-  return allProducts.filter((p) => p.category === category);
+  return getLiveProducts().filter((p) => p.category === category);
 }
 
 export function getFeaturedProducts(): Product[] {
-  return allProducts.filter((p) => p.featured);
+  return getLiveProducts().filter((p) => p.featured);
 }
 
 export const bestForOptions = [

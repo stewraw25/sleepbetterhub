@@ -5,6 +5,18 @@ import { round11Posts } from './round11-posts';
 import { round12Posts } from './round12-posts';
 import { round13Posts } from './round13-posts';
 import { dec23Posts } from './dec23-posts';
+import { jan27SleepMaskGuides } from './jan27-sleep-mask-guides';
+import { dec28SleepMaskGuides } from './dec28-sleep-mask-guides';
+import { dec28bSleepMaskGuides } from './dec28b-sleep-mask-guides';
+import { dec28cSleepMaskGuides } from './dec28c-sleep-mask-guides';
+import { dec29SleepGuideGaps } from './dec29-sleep-guide-gaps';
+import { dec29bSleepGuideGaps } from './dec29b-sleep-guide-gaps';
+import { dec29cSleepGuideGaps } from './dec29c-sleep-guide-gaps';
+import { dec29dSleepGuideGaps } from './dec29d-sleep-guide-gaps';
+import { dec29eSleepGuideGaps } from './dec29e-sleep-guide-gaps';
+import { dec29fSleepGuideGaps } from './dec29f-sleep-guide-gaps';
+import { isMergedBlogSlug, isNoindexBlogSlug } from './consolidation';
+import { applyRecoveryPass } from './recovery-merges';
 
 export type BlogPost = {
   slug: string;
@@ -42,6 +54,7 @@ export function getPublishedPosts(): BlogPost[] {
   today.setHours(0, 0, 0, 0);
 
   return blogPosts
+    .filter((post) => !isMergedBlogSlug(post.slug) && !isNoindexBlogSlug(post.slug))
     .filter((post) => {
       const publishDate = new Date(post.date);
       publishDate.setHours(0, 0, 0, 0);
@@ -59,7 +72,7 @@ export function getAllPosts(): BlogPost[] {
   return [...blogPosts].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 }
 
-export const blogPosts: BlogPost[] = [
+const rawBlogPosts: BlogPost[] = [
 
   {
     slug: 'how-to-wash-a-sleep-mask',
@@ -75,17 +88,17 @@ The picture at the top is a dim bedroom. It is not a photograph of a sleep mask 
 
 Silk, foam, cotton, and gel masks are not the same job in the sink. A rule that works for one can spoil another. If the pack says hand wash only, do not put it in the machine to “be sure”. If it says machine wash, use the cycle and temperature the pack allows, not a hotter one.
 
-A damp mask should not go back on your face for the night. Let it dry fully. If the elastic has gone, or the fabric smells musty after a wash, replace it.
+A damp mask should not go back on your face for the night. Let it dry fully. If the elastic has gone, or the fabric smells musty after a wash, replace it. The longer replace checks are [when to replace a sleep mask](/blog/how-to-wash-a-sleep-mask).
 
-For how to choose a mask in the first place, start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). Fabric is a separate choice on the [silk sleep mask](/blog/silk-sleep-mask) page.
+For how to choose a mask in the first place, start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). Fabric is a separate choice on the [silk sleep mask](/blog/best-sleep-mask-uk) page. A stretched strap is a comfort problem as well as a wash problem: [sleep mask strap pressure](/blog/best-sleep-mask-uk).
 
 ## What three silk listings said on 30 November 2026
 
 These are the care fields on the pages that were opened that day, not a wash test, and not a ranking.
 
-- [Aosun silk sleep mask, black](https://www.amazon.co.uk/dp/B0C7GPGR19). The care field says hand wash only. The title says 22-momme 100% pure mulberry silk; the material field lists cotton and silk. Buy box £9.02, against a £12.99 list price. Sold by CAITLIN LOUISE LIMITED. In stock.
-- [OLESILK sleep mask, navy](https://www.amazon.co.uk/dp/B07QKSCMGS). The care field says hand wash only. The title says 100% natural mulberry silk. A bullet says “natural 19mm premium silk on both sides”; that is the listing’s wording. Buy box £12.74, against a £14.99 list price. Sold by MZT EU. In stock.
-- [Slip silk contour sleep mask, Lovely Lashes](https://www.amazon.co.uk/dp/B09CLHKX26). The care field says machine wash. The title says 100% pure mulberry 22 momme; the material field lists cotton, polyurethane, and silk. Buy box £51.00, against a £62.05 list price. Sold by Discovered Brands. In stock.
+- [Aosun silk sleep mask, black](https://www.amazon.co.uk/dp/B0C7GPGR19?tag=stewraw25-21). The care field says hand wash only. The title says 22-momme 100% pure mulberry silk; the material field lists cotton and silk. Buy box £9.02, against a £12.99 list price. Sold by CAITLIN LOUISE LIMITED. In stock.
+- [OLESILK sleep mask, navy](https://www.amazon.co.uk/dp/B07QKSCMGS?tag=stewraw25-21). The care field says hand wash only. The title says 100% natural mulberry silk. A bullet says “natural 19mm premium silk on both sides”; that is the listing’s wording. Buy box £12.74, against a £14.99 list price. Sold by MZT EU. In stock.
+- [Slip silk contour sleep mask, Lovely Lashes](https://www.amazon.co.uk/dp/B09CLHKX26?tag=stewraw25-21). The care field says machine wash. The title says 100% pure mulberry 22 momme; the material field lists cotton, polyurethane, and silk. Buy box £51.00, against a £62.05 list price. Sold by Discovered Brands. In stock.
 
 The pack that arrives can still differ from the listing. If they disagree, follow the pack, or ask the seller before you wash a dearer mask.
 
@@ -97,18 +110,19 @@ This site has not run laundry tests on foam, cotton, or gel masks either.
 - **Foam or moulded cups.** Many of these are wiped or hand washed. Do not assume a machine cycle is safe.
 - **A cooling or gel pack.** Some are not meant to go in the wash at all. Read that pack twice.
 
-The [contoured](/blog/contoured-sleep-mask), [weighted](/blog/weighted-sleep-mask), [cooling](/blog/cooling-sleep-mask), and [travel](/blog/best-sleep-mask-for-travel) guides are about shape and use, not about washing.
+The [contoured](/blog/best-sleep-mask-uk), [weighted](/blog/weighted-sleep-mask), [cooling](/blog/best-sleep-mask-uk), and [travel](/blog/best-sleep-mask-for-travel) guides are about shape and use, not about washing.
 
-If you wear [lash extensions](/blog/sleep-masks-for-lash-extensions), follow the technician’s aftercare as well as the mask label. This page is not beauty advice.
+If you wear [lash extensions](/blog/sleep-masks-for-lash-extensions), follow the technician’s aftercare as well as the mask label. This page is not beauty advice. A clean mask is also not a treatment for dry eyes: [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes).
 
 ## A simple habit
 
-Wash the mask often enough that the strap and the face fabric stay clean. Let it dry fully, then store it somewhere dry, not in a sealed damp pouch. Pack a spare if you travel, so you are not wearing a wet mask the same night you washed it.
+Wash the mask often enough that the strap and the face fabric stay clean. Let it dry fully, then store it somewhere dry, not in a sealed damp pouch. Pack a spare if you travel, so you are not wearing a wet mask the same night you washed it. If you also wear reusable earplugs, cleaning those is a separate pack job: [how to clean sleep earplugs](/blog/best-earplugs-uk).
 
 This page is not medical advice.`,
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask being washed.',
@@ -171,12 +185,13 @@ The [Lullaby Trust](https://www.lullabytrust.org.uk/baby-safety/baby-product-inf
 
 A bedroom that is comfortable at night can feel too warm after a summer night shift, or in a flat that holds heat. Darken the room first, then look at the temperature you actually have, then the tog. The [daytime sleep guide for shift workers](/blog/shift-worker-daytime-sleep) covers the order.
 
-If you are in the United States, the same Celsius range is about 60 to 65°F, which is the conversion The Sleep Charity prints. Shop links and curtain sizes on this site are still UK. See [sleep guides for US readers](/blog/sleep-guides-for-us-readers).
+If you are in the United States, the same Celsius range is about 60 to 65°F, which is the conversion The Sleep Charity prints. Shop links and curtain sizes on this site are still UK.
 
 If sleep problems last, or you snore with pauses, choking, or daytime sleepiness, speak to a GP. This page is not medical advice.`,
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a thermostat or a thermometer.',
@@ -227,7 +242,7 @@ This is not a work-roster plan, and it is not medical advice. It does not treat 
 4. **Noise.** Daytime is often louder than night. See [earplugs](/blog/best-earplugs-uk) and [white noise machines](/blog/white-noise-machines-uk).
 5. **Temperature.** A room that is fine at midnight can be warm at ten in the morning. The Sleep Charity advises about [16 to 18°C](/blog/best-bedroom-temperature-uk) for a typical adult bedroom.
 
-Caffeine late in a night shift can make it harder to sleep afterwards. That is the same everyday caution already used on the [sleep hygiene](/blog/sleep-hygiene-2027) and [bedtime routine](/blog/bedtime-routine-uk) pages, not a medical protocol.
+Caffeine late in a night shift can make it harder to sleep afterwards. That is the same everyday caution already used on the [sleep hygiene](/blog/bedtime-routine-uk) and [bedtime routine](/blog/bedtime-routine-uk) pages, not a medical protocol.
 
 ## What the HSE suggests for shift workers
 
@@ -246,14 +261,17 @@ The HSE page says driving to and from work can be risky, particularly after a lo
 
 ## Keep the wind-down, even in the morning
 
-A short, repeatable wind-down still helps when your “bedtime” is after breakfast. Dim the lights you can, avoid a bright phone in bed, and use the same order each time you get in. The [habits](/blog/building-sleep-habits-that-stick) page is about that kind of consistency, not about a perfect roster.
+A short, repeatable wind-down still helps when your “bedtime” is after breakfast. Dim the lights you can, avoid a bright phone in bed, and use the same order each time you get in. The [habits](/blog/bedtime-routine-uk) page is about that kind of consistency, not about a perfect roster.
 
 If you live with other people, agree the dark room and the noise plan in daylight, not at the bedroom door after a shift. [Sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores) is a different problem, but the same earplugs and sound-machine pages apply to leftover noise. A short nap on top of a normal night’s sleep is also a different situation: see [napping and sleep](/blog/napping-and-sleep).
+
+For daytime rest, if you would rather listen to something than block sound, see [sleep headphones for side sleepers and others](/blog/sleep-headphones-uk), and make sure you can still hear an alarm.
 
 If sleep problems last, or you snore with pauses, choking, or daytime sleepiness, speak to a GP. This page is not medical advice.`,
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-31',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a shift worker or a clocking-in room.',
@@ -307,9 +325,11 @@ Start with [how to choose earplugs in the UK](/blog/best-earplugs-uk). If you sl
 
 A [white noise machine](/blog/white-noise-machines-uk) is a different option on the same NHS list: it adds a steady sound to the room, rather than blocking sound at the ear. Some people use one, some use the other, and some use both. Keep the sound at a comfortable level. This site has not set a decibel limit.
 
+If you would rather play a sound at the ear than block noise, [sleep headphones and sleep buds](/blog/sleep-headphones-uk) compare headbands, masks with speakers and sleep buds. This site has not tested them against snoring.
+
 None of this treats the person who snores. A second room, for some nights, is sometimes the practical answer. That is a household choice, not medical advice.
 
-Do not put adult earplugs in a child’s ears because an adult snores. See [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights).
+Do not put adult earplugs in a child’s ears because an adult snores. See [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights). If the leftover problem is a lamp or a screen rather than snoring, see [sleep mask and a partner’s light](/blog/sleeping-with-a-partner-who-snores).
 
 ## For the person who snores
 
@@ -326,6 +346,7 @@ If the snorer breathes through the mouth and adhesive strips irritate their skin
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of earplugs or a couple sleeping.',
@@ -376,9 +397,9 @@ The job is the same as on the adult [blackout curtains and blinds](/blog/blackou
 
 These three Amazon UK curtain listings were opened on 30 November 2026. They are room products, not “children’s” ranges, and this site has not installed them.
 
-- [PONY DANCE grey blackout curtains](https://www.amazon.co.uk/dp/B01CNV25VU), two eyelet panels, each 117 cm wide by 137 cm drop (46 × 54 inch). Buy box £9.23, against a £12.98 list price. Sold by RYB HOME EU. In stock.
-- [Deconovo black thermal blackout curtains](https://www.amazon.co.uk/dp/B00VWMGLVM), two panels, each 117 cm wide by 138 cm drop (46 × 54 inch). Buy box £9.24, against a £12.97 list price. Sold by Deconovo-Home. In stock.
-- [PONY DANCE white double-layer eyelet curtains](https://www.amazon.co.uk/dp/B07QGF8P8Q), two panels, each 52 inches wide by 54 inches drop. Buy box £23.52, against a £30.95 list price. Sold by RYB HOME EU. In stock. The listing describes a full blackout lining; that is the maker’s claim.
+- [PONY DANCE grey blackout curtains](https://www.amazon.co.uk/dp/B01CNV25VU?tag=stewraw25-21), two eyelet panels, each 117 cm wide by 137 cm drop (46 × 54 inch). Buy box £9.23, against a £12.98 list price. Sold by RYB HOME EU. In stock.
+- [Deconovo black thermal blackout curtains](https://www.amazon.co.uk/dp/B00VWMGLVM?tag=stewraw25-21), two panels, each 117 cm wide by 138 cm drop (46 × 54 inch). Buy box £9.24, against a £12.97 list price. Sold by Deconovo-Home. In stock.
+- [PONY DANCE white double-layer eyelet curtains](https://www.amazon.co.uk/dp/B07QGF8P8Q?tag=stewraw25-21), two panels, each 52 inches wide by 54 inches drop. Buy box £23.52, against a £30.95 list price. Sold by RYB HOME EU. In stock. The listing describes a full blackout lining; that is the maker’s claim.
 
 Confirm the size and the fittings on the day you buy. A short pair that fitted an adult bedroom window may not cover a different child’s window.
 
@@ -386,24 +407,25 @@ Confirm the size and the fittings on the day you buy. A short pair that fitted a
 
 A low night light in the room can be enough for a child who does not want full dark. Some sound machines are also sold with a coloured light. That does not make them a nursery product you should put in a cot.
 
-Two of the machines checked on 30 November 2026 include a light in the title or the bullets: [Color Noise](https://www.amazon.co.uk/dp/B093P2D8SS) (£18.55, sold by Color Noise, in stock) and [Zello](https://www.amazon.co.uk/dp/B098XX32MB) (£29.98, sold by Zello Sleep, in stock). This site has not tested those lights, and it does not repeat baby-sleep claims from listings. Keep any machine at a distance, out of reach, with the cable tucked away. See [white noise machines](/blog/white-noise-machines-uk) for the adult choosing notes.
+Two of the machines checked on 30 November 2026 include a light in the title or the bullets: [Color Noise](https://www.amazon.co.uk/dp/B093P2D8SS?tag=stewraw25-21) (£18.55, sold by Color Noise, in stock) and [Zello](https://www.amazon.co.uk/dp/B098XX32MB?tag=stewraw25-21) (£29.98, sold by Zello Sleep, in stock). This site has not tested those lights, and it does not repeat baby-sleep claims from listings. Keep any machine at a distance, out of reach, with the cable tucked away. See [white noise machines](/blog/white-noise-machines-uk) for the adult choosing notes.
 
-Do not use an adult [sleep mask](/blog/best-sleep-mask-uk), [earplugs](/blog/best-earplugs-uk), or mouth tape on a baby or young child unless a clinician who knows the case has said otherwise.
+Do not use an adult [sleep mask](/blog/best-sleep-mask-uk), [earplugs](/blog/best-earplugs-uk), or mouth tape on a baby or young child unless a clinician who knows the case has said otherwise. The longer caution is [sleep masks and children](/blog/sleep-masks-and-children).
 
 If you are unsure about a baby’s sleep, use NHS Start for Life or speak to a health visitor, not a shop page. For an overview of teenage sleep, which is a different subject from a younger child’s room, see [sleep for teenagers](/blog/teen-sleep). This page is not medical advice.`,
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a child’s room or a night light.',
     seoTitle: 'Kids’ Blackout and Night Lights',
-    seoDescription: 'Blackout and night lights for a child’s bedroom, plus safety notes: no adult mask, tape or plugs on a baby, and keep cords out of reach. Not a sleep-training plan.',
+    seoDescription: 'Blackout and night lights for a child’s bedroom. No adult mask, tape or plugs on a baby. Keep cords out of reach. Not a sleep-training plan.',
     tags: ['children', 'blackout', 'night light', 'baby sleep', 'bedroom'],
     faqs: [
       {
         q: 'Can I put a sleep mask on a child?',
-        a: 'Do not use an adult sleep mask on a baby, and do not buy an adult mask for a child unless the listing says it is suitable and a clinician has not advised against it. Darken the window first.',
+        a: 'Do not use an adult sleep mask on a baby, and do not buy an adult mask for a child unless the listing says it is suitable and a clinician has not advised against it. Darken the window first. The longer caution is [sleep masks and children](/blog/sleep-masks-and-children).',
       },
       {
         q: 'Are blackout curtains safe in a child’s room?',
@@ -433,13 +455,13 @@ This is not beauty advice. Follow the lash technician’s aftercare for water, s
 
 ## Shape still comes first
 
-The [contoured sleep mask](/blog/contoured-sleep-mask) page explains the cups. The usual reason for that shape is pressure: a flat mask sits on the eyelids. Extensions sit on those same lids, so a cup that stands away from the eye is the typological match. A deep cup can still press the temple if you sleep on your side, so also read [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers) if that is how you lie.
+The [contoured sleep mask](/blog/best-sleep-mask-uk) page explains the cups. The usual reason for that shape is pressure: a flat mask sits on the eyelids. Extensions sit on those same lids, so a cup that stands away from the eye is the typological match. A deep cup can still press the temple if you sleep on your side, so also read [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers) if that is how you lie.
 
-Silk is a fabric choice, not a shape. A silk cover on a flat mask can still press the lash. See [silk sleep masks](/blog/silk-sleep-mask) only after the shape is right.
+Silk is a fabric choice, not a shape. A silk cover on a flat mask can still press the lash. See [silk sleep masks](/blog/best-sleep-mask-uk) only after the shape is right.
 
 ## One contour listing checked on 30 November 2026
 
-[Slip’s silk contour sleep mask, sold under the name Lovely Lashes](https://www.amazon.co.uk/dp/B09CLHKX26), was opened as an Amazon UK product page that day. “Lovely Lashes” is the product name on that page, not a result this site has checked.
+[Slip’s silk contour sleep mask, sold under the name Lovely Lashes](https://www.amazon.co.uk/dp/B09CLHKX26?tag=stewraw25-21), was opened as an Amazon UK product page that day. “Lovely Lashes” is the product name on that page, not a result this site has checked.
 
 The title says 100% pure mulberry 22 momme Slipsilk, with a contour shape. The material field lists cotton, polyurethane, and silk. The care field says machine wash. The age field says adult. Buy box £51.00, against a £62.05 list price. Sold by Discovered Brands. In stock.
 
@@ -457,6 +479,7 @@ This page is not medical advice, and it is not a lash-extension aftercare guide.
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask or lash extensions.',
@@ -500,7 +523,7 @@ For symptoms, and for when to get help, start with the [NHS page on migraine](ht
 
 Some people with migraine prefer a darker room, or a mask, during a quiet rest, because light bothers them. That can be a comfort choice. It is not a cure, and it is not a reason to skip clinical advice.
 
-A dark room still comes first. See [blackout curtains and blinds](/blog/blackout-curtains-uk). A mask is the portable extra step.
+A dark room still comes first. See [blackout curtains and blinds](/blog/blackout-curtains-uk). A mask is the portable extra step. Dry eyes are a separate subject: [sleep masks and dry eyes](/blog/sleep-masks-and-dry-eyes).
 
 ## What the NHS migraine page says about light and a dark room
 
@@ -512,21 +535,33 @@ The NHS page says to see a GP if attacks are severe, getting worse or lasting lo
 
 ## If you still want a mask for light
 
-Choose it the same way you would for any leftover light, not as a “migraine mask”. Start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). If a flat mask presses the eye, or you lie on your side, read [contoured sleep masks](/blog/contoured-sleep-mask) and [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers).
+Choose it the same way you would for any leftover light, not as a “migraine mask”. Start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). If a flat mask presses the eye, or you lie on your side, read [contoured sleep masks](/blog/best-sleep-mask-uk) and [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers).
 
 This site does not recommend a mask as a migraine product, and it does not name a winner for that use. Do not use a mask if you cannot take it off yourself.
 
-A cooler, quieter room can also be part of settling in a dark space. See [bedroom temperature in the UK](/blog/best-bedroom-temperature-uk) and the [sleep hygiene](/blog/sleep-hygiene-2027) checklist. Those pages are not migraine treatment either.
+A cooler, quieter room can also be part of settling in a dark space. See [bedroom temperature in the UK](/blog/best-bedroom-temperature-uk) and the [sleep hygiene](/blog/bedtime-routine-uk) checklist. Those pages are not migraine treatment either.
 
-This page is not medical advice.`,
+This page is not medical advice.
+## Mask pressure and fit if light bothers you
+
+If you want a mask for leftover light, comfort around the eyes matters as much as darkness. These are general fit points from the mask guides on this site, not advice about migraine.
+
+- **Pressure on the eyes.** A flat mask sits on the eyelids. A contoured (3D) cup leaves a gap over the eyes, which listings describe as room for eyelashes. See the contoured section of the [UK sleep mask guide](/blog/best-sleep-mask-uk).
+- **Pressure at the temple or on the side.** If you lie on your side, a deep cup can press the temple. The [side-sleeper mask guide](/blog/best-sleep-mask-for-side-sleepers) covers that check.
+- **The strap.** A tight strap adds pressure around the head. Check that the strap can be loosened and still hold the mask in place.
+- **Taking it off.** Do not use a mask if you cannot take it off yourself.
+
+A sleep mask is not a treatment for migraine. If light bothers you during an attack, the NHS migraine page’s self-help list starts with trying to sleep or lie down in a darkened room. Speak to a GP or pharmacist about migraine.
+`,
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask or a migraine treatment.',
-    seoTitle: 'Sleep Masks and Migraines',
-    seoDescription: 'A sleep mask is not a migraine treatment. What a mask can do (block light) and when to speak to a GP. Not a clinical test.',
+    seoTitle: 'Sleep Masks and Migraines: Light & Fit',
+    seoDescription: 'A sleep mask is not a migraine treatment. What the NHS migraine page says about light and a dark room, mask pressure and fit, and when to see a GP.',
     tags: ['sleep masks', 'migraine', 'light', 'blackout', 'caution'],
     faqs: [
       {
@@ -565,7 +600,7 @@ This page has no new shop buttons. Existing Amazon UK links on other pages go st
 
 The order of a sleep environment is the same: a dark, quiet, cool room first, then a mask, earplugs, or a sound machine if something is still getting in.
 
-- [How to choose a sleep mask](/blog/best-sleep-mask-uk) and [masks for side sleepers](/blog/best-sleep-mask-for-side-sleepers), plus the type pages for [contour](/blog/contoured-sleep-mask), [silk](/blog/silk-sleep-mask), [travel](/blog/best-sleep-mask-for-travel), and [washing a mask](/blog/how-to-wash-a-sleep-mask).
+- [How to choose a sleep mask](/blog/best-sleep-mask-uk) and [masks for side sleepers](/blog/best-sleep-mask-for-side-sleepers), plus the type pages for [contour](/blog/best-sleep-mask-uk), [silk](/blog/best-sleep-mask-uk), [travel](/blog/best-sleep-mask-for-travel), and [washing a mask](/blog/how-to-wash-a-sleep-mask).
 - [Is mouth tape safe](/blog/is-mouth-tape-safe) and [mouth tape vs nasal strips](/blog/mouth-tape-vs-nasal-strips-for-snoring). The safety notes do not change at the border.
 - [Earplugs](/blog/best-earplugs-uk), [white noise](/blog/white-noise-machines-uk), and [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores). If the snorer has pauses, choking, or strong daytime sleepiness, they should see a doctor.
 - [Daytime sleep for shift workers](/blog/shift-worker-daytime-sleep) and a [simple bedtime routine](/blog/bedtime-routine-uk). The UK sources are named on those pages; the practical order still holds.
@@ -586,6 +621,7 @@ The [quiz](/quiz) still points to a product type, not to a US shop. This page is
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a US or UK product.',
@@ -615,7 +651,7 @@ The [quiz](/quiz) still points to a product type, not to a US shop. This page is
   {
     slug: 'contoured-sleep-mask',
     title: 'Contoured Sleep Masks: How to Choose a 3D or Cupped Mask',
-    excerpt: 'A contoured or 3D sleep mask uses cups so the fabric does not sit on the eyelids. How that shape differs from a flat mask, when it helps a side sleeper, and how it relates to three UK listings last checked on 30 November 2026. This site has not worn them.',
+    excerpt: 'A contoured or 3D sleep mask uses cups so the fabric does not sit on the eyelids. How that shape differs from a flat mask, when it helps a side sleeper, and how it relates to three UK listings last checked on 26 December 2026. This site has not worn them.',
     content: `This page is about contoured (3D) sleep masks only. The general UK chooser is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). It is not a silk, cooling, travel, or side-sleeper guide.
 
 **Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices quoted from those pages were read on 30 November 2026 and will change. This site has not worn these masks.
@@ -645,11 +681,11 @@ Listings use a few repeated design words. They are descriptions, not scores.
 
 ## What the listings already on this site actually say
 
-These are the makers’ claims, and price facts from 30 November 2026, not a ranking.
+These are the makers’ claims, and price facts from 26 December 2026, not a ranking.
 
-- [Manta Pro](/reviews/manta-pro-sleep-mask) describes C-shaped cups that sit flat against the temple, and a slim angled strap, for side sleeping. The Amazon UK buy box that day was £55.20, and the mask was in stock.
-- [MyHalos](/reviews/myhalos-3d-sleep-mask) describes 3D cups and says the mask is side-sleeper friendly. The buy box that day was £9.99, against a £13.99 list price.
-- [Umisleep](/reviews/umisleep-side-sleeper-mask) describes 3D cups and says the mask is for side sleepers. The buy box that day was £5.12, against a £7.99 list price.
+- [Manta Pro](/reviews/manta-pro-sleep-mask) describes C-shaped cups that sit flat against the temple, and a slim angled strap, for side sleeping. The Amazon UK buy box that day was £69.00, and the mask was in stock.
+- [MyHalos](/reviews/myhalos-3d-sleep-mask) describes 3D cups and says the mask is side-sleeper friendly. The buy box that day was £13.99, against an RRP of £17.49.
+- [Umisleep](/reviews/umisleep-side-sleeper-mask) describes 3D cups and says the mask is for side sleepers. The buy box that day was £5.39, against a list price of £7.99.
 
 We have not worn them. Confirm the buy box before you pay.
 
@@ -660,15 +696,16 @@ We have not worn them. Confirm the buy box before you pay.
 3. Check the nose bridge. Light often leaks there, on a contour as much as on a flat mask.
 4. Do not use a mask if you cannot take it off yourself. Read the safety line on the listing, and do not buy an adult mask for a child unless the page says it is suitable.
 
-Silk, cooling fabrics, extra weight, and packing size are separate choices. See [silk sleep masks](/blog/silk-sleep-mask), [cooling sleep masks](/blog/cooling-sleep-mask), [weighted sleep masks](/blog/weighted-sleep-mask), and [sleep masks for travel](/blog/best-sleep-mask-for-travel). This page is not medical advice.`,
+Silk, cooling fabrics, extra weight, and packing size are separate choices. See [silk sleep masks](/blog/best-sleep-mask-uk), [cooling sleep masks](/blog/best-sleep-mask-uk), [weighted sleep masks](/blog/weighted-sleep-mask), and [sleep masks for travel](/blog/best-sleep-mask-for-travel). This page is not medical advice.`,
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a contoured sleep mask.',
     seoTitle: 'Contoured Sleep Masks: How to Choose',
-    seoDescription: 'How to choose a contoured or 3D sleep mask in the UK: what the cups are for, how they feel on your side, and three Amazon listings last checked on 30 November 2026. Not a wear test.',
+    seoDescription: 'How to choose a contoured or 3D sleep mask in the UK: what the cups are for, how they feel on your side, and three Amazon listings last checked on 26 December 2026. Not a wear test.',
     tags: ['sleep masks', 'contoured', '3D', 'eye mask', 'side sleepers'],
     faqs: [
       {
@@ -705,7 +742,7 @@ The picture at the top is a dim bedroom. It is not a photograph of a silk sleep 
 
 A silk sleep mask, sometimes sold as a silk eye mask for sleeping, is an ordinary sleep mask with silk, or a silk-like fabric, against the skin. People look at silk because they want something that feels smooth on the face, or that slides on a pillowcase rather than tugging at hair or skin. Silk does not decide whether the mask blocks light at the nose, or whether it digs into your temple. The shape still comes first.
 
-If the question is a cup pressing your eye or your temple, start with [contoured sleep masks](/blog/contoured-sleep-mask) and, if you sleep on your side, [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers). The general chooser is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk).
+If the question is a cup pressing your eye or your temple, start with [contoured sleep masks](/blog/best-sleep-mask-uk) and, if you sleep on your side, [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers). The general chooser is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk).
 
 ## What the published advice actually says
 
@@ -730,9 +767,9 @@ Read the material field, not only the title.
 
 These were in stock on that day. The titles and the material fields do not always match, so both are quoted.
 
-- [Aosun silk sleep mask, black](https://www.amazon.co.uk/dp/B0C7GPGR19). The title says 22-momme 100% pure mulberry silk. The material field lists cotton and silk, and a bullet mentions padding inside. The care field says hand wash only. The age field says adult. Buy box £9.02, against a £12.99 list price. Sold by CAITLIN LOUISE LIMITED. In stock.
-- [OLESILK sleep mask, navy](https://www.amazon.co.uk/dp/B07QKSCMGS). The title says 100% natural mulberry silk. The material field says silk. A bullet says “natural 19mm premium silk on both sides”; that is the listing’s wording. The care field says hand wash only. The age field says adult. Buy box £12.74, against a £14.99 list price. Sold by MZT EU. In stock.
-- [Slip silk contour sleep mask, Lovely Lashes](https://www.amazon.co.uk/dp/B09CLHKX26). The title says 100% pure mulberry 22 momme, with a contour shape. The material field lists cotton, polyurethane, and silk. The care field says machine wash. The age field says adult. Buy box £51.00, against a £62.05 list price. Sold by Discovered Brands. In stock. The contour shape is the reason this one also appears on the [lash extensions](/blog/sleep-masks-for-lash-extensions) page, not a lash test.
+- [Aosun silk sleep mask, black](https://www.amazon.co.uk/dp/B0C7GPGR19?tag=stewraw25-21). The title says 22-momme 100% pure mulberry silk. The material field lists cotton and silk, and a bullet mentions padding inside. The care field says hand wash only. The age field says adult. Buy box £9.02, against a £12.99 list price. Sold by CAITLIN LOUISE LIMITED. In stock.
+- [OLESILK sleep mask, navy](https://www.amazon.co.uk/dp/B07QKSCMGS?tag=stewraw25-21). The title says 100% natural mulberry silk. The material field says silk. A bullet says “natural 19mm premium silk on both sides”; that is the listing’s wording. The care field says hand wash only. The age field says adult. Buy box £12.74, against a £14.99 list price. Sold by MZT EU. In stock.
+- [Slip silk contour sleep mask, Lovely Lashes](https://www.amazon.co.uk/dp/B09CLHKX26?tag=stewraw25-21). The title says 100% pure mulberry 22 momme, with a contour shape. The material field lists cotton, polyurethane, and silk. The care field says machine wash. The age field says adult. Buy box £51.00, against a £62.05 list price. Sold by Discovered Brands. In stock. The contour shape is the reason this one also appears on the [lash extensions](/blog/sleep-masks-for-lash-extensions) page, not a lash test.
 
 If you buy one, still confirm the fibre, the shape, the care label in the pack, the return window, and the buy box on the day you pay. For washing, see [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask).
 
@@ -744,10 +781,11 @@ If you buy one, still confirm the fibre, the shape, the care label in the pack, 
 4. Check care. Some silk listings say hand wash only. A machine-wash note is only as good as the label in the pack.
 5. Do not use a mask if you cannot take it off yourself, and do not buy an adult mask for a child unless the page says it is suitable.
 
-For packing a mask, see [sleep masks for travel](/blog/best-sleep-mask-for-travel). For heat, see [cooling sleep masks](/blog/cooling-sleep-mask) and the [hot sleepers](/blog/hot-sleepers-temperature-solutions) guide. For care, see [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask). This page is not medical advice.`,
+For packing a mask, see [sleep masks for travel](/blog/best-sleep-mask-for-travel). For heat, see [cooling sleep masks](/blog/best-sleep-mask-uk) and the [hot sleepers](/blog/hot-sleepers-temperature-solutions) guide. For care, see [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask). This page is not medical advice.`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a silk sleep mask.',
@@ -791,7 +829,7 @@ A weighted sleep mask is a sleep mask, or eye mask, with extra weight in the fab
 
 It is not a treatment for insomnia, anxiety, migraine, or dark circles. If you have an eye condition, recent eye surgery, or a headache that worries you, speak to a GP or optician before you put weight over your eyes.
 
-For an ordinary mask without added weight, start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). If pressure on the eye or the temple is the problem, read [contoured sleep masks](/blog/contoured-sleep-mask) first. Extra weight can make pressure worse on your side.
+For an ordinary mask without added weight, start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). If pressure on the eye or the temple is the problem, read [contoured sleep masks](/blog/best-sleep-mask-uk) first. Extra weight can make pressure worse on your side.
 
 ## What the published advice actually says
 
@@ -817,17 +855,18 @@ A weighted blanket is a different product, with its own safety rules. See the [w
 1. Darken the room first. A [blackout](/blog/blackout-curtains-uk) change may be enough, without anything on your face.
 2. If you want a mask, start with shape, not weight, especially if you sleep on your side.
 3. If you still want a weighted mask, read the grams, the safety line, and the returns, and stop if it feels too heavy, or if your eyes hurt.
-4. If you are already anxious in bed, or awake for hours, a heavier mask is not the plan. The [sleep hygiene checklist](/blog/sleep-hygiene-2027) and [sleep anxiety](/blog/sleep-anxiety-remedies) pages point to routines and, where it is relevant, to a GP.
+4. If you are already anxious in bed, or awake for hours, a heavier mask is not the plan. The [sleep hygiene checklist](/blog/bedtime-routine-uk) and [sleep anxiety](/blog/sleep-anxiety-remedies) pages point to routines and, where it is relevant, to a GP.
 
 This page is not medical advice.`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a weighted sleep mask.',
     seoTitle: 'Weighted Sleep Masks: What to Know',
-    seoDescription: 'What a weighted sleep mask is, what listings claim, and the safety notes that matter before you try one. This site has not worn one, and a heavier mask is not a treatment.',
+    seoDescription: 'What a weighted sleep mask is, what listings claim, and the safety notes. This site has not worn one. A heavier mask is not a treatment.',
     tags: ['sleep masks', 'weighted', 'eye mask', 'safety'],
     faqs: [
       {
@@ -864,7 +903,7 @@ The picture at the top is a dim bedroom. It is not a photograph of a travel slee
 
 A sleep mask for travel is the same product as an eye mask for sleeping, sold in a smaller pouch or a slimmer cut so it packs in a bag. The job is the same as at home: to block light that is still getting in. On a plane that light may be the cabin. In a hotel it may be a thin curtain, a bright hallway, or a standby LED. A mask is not a treatment for jet lag, anxiety, or insomnia.
 
-The general chooser is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). If you sleep sitting up, or you end up on your side against a window, the pressure notes on [contoured sleep masks](/blog/contoured-sleep-mask) and [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers) still apply.
+The general chooser is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). A short [sleep mask selector](/sleep-mask-selector) points to the matching guide. If you sleep sitting up, or you end up on your side against a window, the pressure notes on [contoured sleep masks](/blog/best-sleep-mask-uk) and [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers) still apply. In a hotel you often cannot change the curtains: [sleep mask vs blackout curtains](/blog/blackout-curtains-uk).
 
 ## What the published advice actually says
 
@@ -880,22 +919,23 @@ The NHS also publishes separate advice on [jet lag](https://www.nhs.uk/condition
 - **Pack size.** A flat mask usually packs smaller than a deep 3D cup. A cup can still be the right choice if a flat mask presses your eye when you lean on a window.
 - **A pouch or strap that stays clean.** Bags and tray tables are not a bedside table. A pouch is a practical detail, not a quality score.
 - **Light at the nose.** Travel lighting is often from the side. The nose bridge is still the usual leak.
-- **Noise and light together.** If the problem is also engine noise or a hotel corridor, [earplugs](/blog/best-earplugs-uk) and, at home, [white noise](/blog/white-noise-machines-uk) are separate choices. The NHS list puts earplugs first when noise is the problem.
+- **Noise and light together.** If the problem is also engine noise or a hotel corridor, [earplugs](/blog/best-earplugs-uk) and, at home, [white noise](/blog/white-noise-machines-uk) are separate choices. The NHS list puts earplugs first when noise is the problem. See [sleep mask with earplugs or headphones](/blog/sleep-headphones-uk).
 - **Safety.** Do not use a mask if you cannot take it off yourself. On a plane, you still need to be able to remove it quickly. Do not buy an adult mask for a child unless the listing says it is suitable.
 
 ## About the listings already on this site
 
-Manta Pro, MyHalos, and Umisleep, last checked on Amazon UK on 30 November 2026, are written about on this site as home masks, with prices of £55.20, £9.99, and £5.12 that day. This page does not re-label them as travel masks. A cheaper, slimmer mask may pack more easily than the Manta, but that is a packing guess, not a wear test. Confirm the current buy box if you follow those links.
+Manta Pro, MyHalos, and Umisleep, last checked on Amazon UK on 26 December 2026, are written about on this site as home masks, with prices of £69.00, £13.99, and £5.39 that day. This page does not re-label them as travel masks. A cheaper, slimmer mask may pack more easily than the Manta, but that is a packing guess, not a wear test. Confirm the current buy box if you follow those links.
 
-For hotel heat, see [cooling sleep masks](/blog/cooling-sleep-mask) and [hot sleepers](/blog/hot-sleepers-temperature-solutions). For a wider travel routine, see [sleep habits that stick](/blog/building-sleep-habits-that-stick). This page is not medical advice.`,
+For hotel heat, see [cooling sleep masks](/blog/best-sleep-mask-uk) and [hot sleepers](/blog/hot-sleepers-temperature-solutions). For a wider travel routine, see [sleep habits that stick](/blog/bedtime-routine-uk). This page is not medical advice.`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a travel sleep mask or a plane cabin.',
     seoTitle: 'Sleep Masks for Travel: How to Choose',
-    seoDescription: 'How to choose a travel sleep mask or eye mask for planes and hotels: pack size, light at the nose, and why a mask is not a treatment for jet lag. Not a wear test.',
+    seoDescription: 'How to choose a travel sleep mask for planes and hotels: pack size, light at the nose, and why a mask is not a jet-lag treatment. Not a wear test.',
     tags: ['sleep masks', 'travel', 'eye mask', 'hotels'],
     faqs: [
       {
@@ -947,7 +987,7 @@ Neither page recommends a gel eye mask as the way to cool a bedroom.
 
 - **A gel pack.** Some packs can be chilled. Read whether the maker says that is safe around the eyes, how long to chill it, and whether you should wrap it. Do not put a frozen pack directly on the skin unless the instructions say so.
 - **Beads, pearls, or a “cool” knit.** These often feel cooler at first touch. That is not the same as keeping a bedroom cool all night.
-- **Silk or satin.** A smooth fabric can feel less sticky. That is a fabric choice, covered on the [silk sleep mask](/blog/silk-sleep-mask) page, not proof of cooling.
+- **Silk or satin.** A smooth fabric can feel less sticky. That is a fabric choice, covered on the [silk sleep mask](/blog/best-sleep-mask-uk) page, not proof of cooling.
 
 The three Amazon UK masks already on this site were not chosen as cooling masks. This page does not add a new gel-mask listing, because a current Amazon UK cooling-mask page has not been checked for this article.
 
@@ -962,6 +1002,7 @@ For shift work in a warm, bright room, a mask may still help with the light. Hea
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a cooling sleep mask.',
@@ -1040,15 +1081,20 @@ They are discussed in detail, with the 30 November 2026 prices, on the [side-sle
 - Earplugs reduce sound. They do not make you ignore a smoke alarm you cannot hear. If you live alone, think about how you would still be woken by an alarm.
 - Do not buy an adult pair for a child unless the listing says it is suitable, and do not use sleep plugs on a baby.
 
-This page is not medical advice. If noise is not the main problem, and you are still awake for hours, start with the [sleep hygiene checklist](/blog/sleep-hygiene-2027) and, if needed, a GP.`,
+This page is not medical advice. If noise is not the main problem, and you are still awake for hours, start with the [sleep hygiene checklist](/blog/bedtime-routine-uk) and, if needed, a GP.
+## Which earplug guide should you read?
+
+This page is the general guide to earplugs for sleeping: foam, reusable and putty shapes, what the NHS and The Sleep Charity say, and the safety notes that apply to every shape. If you sleep on your side and the pillow presses the ear, the [side-sleeper earplug guide](/blog/best-earplugs-for-side-sleepers) covers pillow pressure, low-profile shapes and a side-sleeper checklist. If you would rather play a steady sound than block noise, see [sleep headphones and sleep buds](/blog/sleep-headphones-uk) or [white noise machines](/blog/white-noise-machines-uk). If you also wear a sleep mask, see [sleep mask with earplugs or headphones](/blog/sleep-headphones-uk). To clean reusable plugs, see [how to clean sleep earplugs](/blog/best-earplugs-uk).
+`,
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of earplugs.',
-    seoTitle: 'Best Earplugs for Sleep (UK Guide)',
-    seoDescription: 'How to choose earplugs for sleep in the UK: foam, reusable and putty shapes, NHS and Sleep Charity advice, and when a side-sleeper design matters. Not a wear test.',
+    seoTitle: 'Best Earplugs for Sleeping (UK Guide)',
+    seoDescription: 'Best earplugs for sleeping in the UK: foam, reusable and putty shapes, NHS and Sleep Charity advice, and safety notes. Side sleepers have their own guide.',
     tags: ['earplugs', 'noise', 'sleep', 'UK buying guide'],
     faqs: [
       {
@@ -1085,6 +1131,10 @@ A white noise machine is a small speaker that plays a steady sound — often a h
 
 A steady sound is not a treatment for insomnia, tinnitus, or a baby’s sleep. If you are awake for hours, or a baby is not feeding or settling as you expect, speak to a GP or, for a baby, to a health visitor. Do not put a speaker in a cot, and do not place a machine where a child can pull it down.
 
+## What is the best cheap white noise machine in the UK?
+
+There is not one best cheap white noise machine. On 26 December 2026 the lowest of the three buy boxes on this page was the Color Noise machine at £19.53, against an RRP of £26.99. The Hotmoon Cocoon 2 replacement listing was £29.99, and the Zello machine was £29.98. Those are price facts from that day, not a sound test. Confirm the buy box before you pay.
+
 ## What the published advice actually says
 
 This is not a sound test we ran.
@@ -1092,11 +1142,11 @@ This is not a sound test we ran.
 - [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may sleep more easily in a room that is quiet, dark and cool. If noise is the problem, earplugs are the first item on that list. The same list also names background sound: rainfall, gentle music, or white noise.
 - [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) says most people need a quiet bedroom, and that loud, sudden, or repetitive noise interrupts sleep. They also say some people sleep better with a steady sound, such as white noise, than with silence. Their practical order still starts with the building: double glazing, and rugs or carpet, before you add a gadget.
 
-So a machine is an option after you have thought about the room, not a replacement for a quieter building. If the leftover noise is what wakes you, [earplugs](/blog/best-earplugs-uk) are the other option on the same NHS list. If you sleep on your side, see [earplugs for side sleepers](/blog/best-earplugs-for-side-sleepers).
+So a machine is an option after you have thought about the room, not a replacement for a quieter building. If the leftover noise is what wakes you, [earplugs](/blog/best-earplugs-uk) are the other option on the same NHS list. If you sleep on your side, see [earplugs for side sleepers](/blog/best-earplugs-for-side-sleepers). If a snorer is the noise, see [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores).
 
 ## Machine, app, or fan
 
-- **A dedicated machine.** Usually sits on a bedside table, often with a physical volume knob and a few built-in sounds. It does not need you to leave a phone in the room. This site has not tested any model. Three current UK listings, with prices read on 30 November 2026, are in the section below.
+- **A dedicated machine.** Usually sits on a bedside table, often with a physical volume knob and a few built-in sounds. It does not need you to leave a phone in the room. This site has not tested any model. Three current UK listings, with prices read on 26 December 2026, are in the section below.
 - **A phone app.** Convenient, and easy to over-use. A bright screen at night works against the same NHS advice that says to keep the phone quiet and face down. If you use an app, set the sound first, then turn the screen off, and keep the phone out of easy reach if you can.
 - **A fan or existing household sound.** Some people already have a steady sound in the room. That can be enough. A fan also moves air, which is a temperature choice, not proof that “white noise” is what helped.
 
@@ -1106,32 +1156,63 @@ None of these treats the person who snores. If the snoring comes with pauses, ch
 
 This site has not taken a decibel reading in a bedroom. A cautious rule, which is not a lab limit from this page, is that the sound should be only as loud as you need to soften sudden noises, and not so loud that you have to raise your voice next to the machine. Keep it at some distance from the ear, not under a pillow, and not in a cot. If you already have tinnitus, or you find the hiss irritating, stop and speak to a clinician rather than turning it up.
 
-## Listings checked on 30 November 2026
+## Listings checked on 26 December 2026
 
 The shop links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices will change. Confirm the buy box before you pay. This site has not tested these machines, and it does not repeat baby-sleep or “award” claims from a title as our own.
 
 {{listing-table:white-noise}}
 
-- [Hotmoon Cocoon 2 white noise machine](https://www.amazon.co.uk/dp/B0CJCBHNCJ). The title says 40 sounds, dual-speaker, mains power. The power field says corded electric. Buy box £24.22, against a £29.99 list price. Sold by DragonSmar-EU. In stock.
-- [Color Noise sound machine](https://www.amazon.co.uk/dp/B093P2D8SS). The title says 25 soothing sounds and a 10-colour night light. The power field says corded electric. Buy box £18.55, against a £24.99 list price. Sold by Color Noise. In stock.
-- [Zello sound machine](https://www.amazon.co.uk/dp/B098XX32MB). The listing describes 30 sounds, a 7-colour night light, and a rechargeable, battery-powered unit. The Amazon title includes the words “Award Winning”; that is the seller’s wording, not a prize this site has checked. Buy box £29.98. Sold by Zello Sleep. In stock.
+- [Hotmoon Cocoon 2 white noise machine](https://www.amazon.co.uk/dp/B0CJCBHNCJ?tag=stewraw25-21). The title says 40 sounds, dual-speaker, mains power. The power field says corded electric. Buy box £24.22, against a £29.99 list price. Sold by DragonSmar-EU. In stock.
+- [Color Noise sound machine](https://www.amazon.co.uk/dp/B093P2D8SS?tag=stewraw25-21). The title says 25 soothing sounds and a 10-colour night light. The power field says corded electric. Buy box £18.55, against a £24.99 list price. Sold by Color Noise. In stock.
+- [Zello sound machine](https://www.amazon.co.uk/dp/B098XX32MB?tag=stewraw25-21). The listing describes 30 sounds, a 7-colour night light, and a rechargeable, battery-powered unit. The Amazon title includes the words “Award Winning”; that is the seller’s wording, not a prize this site has checked. Buy box £29.98. Sold by Zello Sleep. In stock.
 
-Do not put a speaker in a cot, and do not place a machine where a child can pull it down. There is a longer note on [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights). If the noise is a person snoring, see [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores).
+- [Hotmoon Cocoon 2 white noise machine](https://www.amazon.co.uk/dp/B0G2XBCTQT?tag=stewraw25-21). The title says 40 sounds, dual-speaker, and plug in. Buy box £29.99. In stock.
+- [Color Noise sound machine](https://www.amazon.co.uk/dp/B093P2D8SS?tag=stewraw25-21). The title says 25 soothing sounds and a 10-colour night light. Buy box £19.53, against an RRP of £26.99. In stock. This was the cheapest of the three that day.
+- [Zello sound machine](https://www.amazon.co.uk/dp/B098XX32MB?tag=stewraw25-21). The listing describes 30 sounds, a 7-colour night light, and a rechargeable unit. The Amazon title includes the words “Award Winning”; that is the seller’s wording, not a prize this site has checked. Buy box £29.98. In stock.
 
-For leftover light, see [blackout curtains and blinds](/blog/blackout-curtains-uk) and the [UK sleep mask guide](/blog/best-sleep-mask-uk). For a gradual wake-up light on a dark morning, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). For a wider routine, see the [sleep hygiene checklist](/blog/sleep-hygiene-2027). This page is not medical advice.`,
+For leftover light, see [blackout curtains and blinds](/blog/blackout-curtains-uk) and the [UK sleep mask guide](/blog/best-sleep-mask-uk). For a gradual wake-up light on a dark morning, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). For a wider routine, see the [sleep hygiene checklist](/blog/bedtime-routine-uk). This page is not medical advice.
+## How to choose a white noise machine
+
+These checks come from the listings and the published advice above. They are buying checks, not a sound test.
+
+1. **Power.** The Hotmoon and Color Noise listings say corded electric. The Zello listing describes a rechargeable, battery-powered unit. A corded machine needs a socket near the bed.
+2. **Sounds.** The listings name 40, 25 and 30 sounds. More sounds is not the same as better sleep. Pick the kind of steady sound you find easy to ignore.
+3. **Light.** The Color Noise and Zello titles mention a colour night light. A light in the bedroom works against the dark room the NHS and The Sleep Charity describe, so check whether it can be turned off.
+4. **Volume control.** Check that you can set a low volume. See the loudness section above.
+5. **Timer.** A timer lets the sound stop later in the night if you prefer. Check the listing if that matters to you.
+
+## Machine, app or fan: a quick comparison
+
+| Option | Needs a phone in the room? | Light in the room? | Notes |
+|---|---|---|---|
+| Dedicated machine | No | Only if it has a night light that is left on | Often has a physical volume knob; needs power or charging |
+| Phone app | Yes | Yes, unless the screen is turned off | Set the sound first, then turn the screen off |
+| Fan or existing household sound | No | No | Also moves air, which is a temperature choice |
+| [Sleep headphones](/blog/sleep-headphones-uk) | Usually, for Bluetooth | No | Plays sound at the ear rather than in the room |
+| [Earplugs](/blog/best-earplugs-uk) | No | No | Reduces sound instead of adding a steady sound |
+
+## Babies and children
+
+Do not put a speaker in a cot, and do not place a machine where a child can pull it down. Keep any sound at a distance from the baby and only as loud as needed. This site has not tested a machine in a nursery. For a baby who is not feeding or settling as you expect, speak to a health visitor or GP. There is a longer note on [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights).
+`,
     category: 'Guides',
-    readTime: '7 min',
+    readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a white noise machine.',
-    seoTitle: 'White Noise Machines: A UK Guide',
-    seoDescription: 'When a white noise machine, an app, or a fan might help, according to NHS and Sleep Charity advice, and how loud is too loud. This site has not tested a machine.',
+    seoTitle: 'Best White Noise Machines UK: How to Choose',
+    seoDescription: 'How to choose a white noise machine in the UK: machine vs app vs fan, how loud is too loud, and baby-room caution, from NHS and Sleep Charity advice.',
     tags: ['white noise', 'earplugs', 'sleep environment', 'noise'],
     faqs: [
       {
+        q: 'What is the best cheap white noise machine in the UK?',
+        a: 'There is not one winner on this page. On 26 December 2026 the lowest of the three Amazon UK buy boxes was the Color Noise machine at £19.53. Hotmoon Cocoon 2 was £29.99 on the replacement listing, and Zello was £29.98. This site has not tested a machine. Confirm the buy box before you pay.',
+      },
+      {
         q: 'Do white noise machines help you sleep?',
-        a: 'They can make sudden noises less noticeable, and both NHS Every Mind Matters and The Sleep Charity mention a steady background sound as an option. This site has not tested a machine and does not say white noise treats insomnia. Three Amazon UK listings were opened on 30 November 2026, with buy-box prices of £24.22, £18.55 and £29.98 that day. This page does not name a winner.',
+        a: 'They can make sudden noises less noticeable, and both NHS Every Mind Matters and The Sleep Charity mention a steady background sound as an option. This site has not tested a machine and does not say white noise treats insomnia. This page does not name a winner.',
       },
       {
         q: 'Is a white noise app as good as a machine?',
@@ -1172,15 +1253,15 @@ A darker room is not a treatment for insomnia. If you are still awake for hours,
 3. **A blackout lining, or a proper blackout curtain.** “Blackout” on a pack should mean the lining is made to stop light, not only that the fabric is dark in colour. A pale curtain can still be a blackout curtain if the lining does the work. Look for the lining description, and for whether the pack mentions a light-blocking rating or only a colour.
 4. **A blackout blind.** The Sleep Charity names a blackout blind alongside lined curtains. A roller or a cassette-style blind can sit closer to the glass than a curtain. You still need to deal with the edges, where streetlight often leaks.
 5. **Film, shutters, or a travel blind.** These are options when you cannot change the rail, including in some rentals or hotel rooms. For a hotel, a [travel sleep mask](/blog/best-sleep-mask-for-travel) is often the extra step you can actually pack.
-6. **An eye mask.** Use one if light is still a problem after the window is dealt with. Start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). Side sleepers should also read the [side-sleeper mask guide](/blog/best-sleep-mask-for-side-sleepers). The [sleep masks category page](/categories/sleep-masks) compares the three mask listings by shape, material and care.
+6. **An eye mask.** Use one if light is still a problem after the window is dealt with. Start with [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). Side sleepers should also read the [side-sleeper mask guide](/blog/best-sleep-mask-for-side-sleepers). The comparison of the two jobs is on [sleep mask vs blackout curtains](/blog/blackout-curtains-uk). The [sleep masks category page](/blog/best-sleep-mask-uk) compares the three mask listings by shape, material and care.
 
 **Affiliate disclosure for the three listings below.** The shop links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those product pages on 30 November 2026 and will change. Confirm the size, the fittings, and the buy box before you pay. This site has not installed these curtains.
 
 {{listing-table:blackout}}
 
-- [PONY DANCE grey blackout curtains](https://www.amazon.co.uk/dp/B01CNV25VU), two eyelet panels, each 117 cm wide by 137 cm drop (46 × 54 inch). Buy box £9.23, against a £12.98 list price. Sold by RYB HOME EU. In stock.
-- [Deconovo black thermal blackout curtains](https://www.amazon.co.uk/dp/B00VWMGLVM), two panels, each 117 cm wide by 138 cm drop (46 × 54 inch). The page describes the opacity as blackout. Buy box £9.24, against a £12.97 list price. Sold by Deconovo-Home. In stock.
-- [PONY DANCE white double-layer eyelet curtains](https://www.amazon.co.uk/dp/B07QGF8P8Q), two panels, each 52 inches wide by 54 inches drop. Buy box £23.52, against a £30.95 list price. Sold by RYB HOME EU. In stock. The listing describes a full blackout lining; that is the maker’s claim, not a light test this site ran.
+- [PONY DANCE grey blackout curtains](https://www.amazon.co.uk/dp/B01CNV25VU?tag=stewraw25-21), two eyelet panels, each 117 cm wide by 137 cm drop (46 × 54 inch). Buy box £9.23, against a £12.98 list price. Sold by RYB HOME EU. In stock.
+- [Deconovo black thermal blackout curtains](https://www.amazon.co.uk/dp/B00VWMGLVM?tag=stewraw25-21), two panels, each 117 cm wide by 138 cm drop (46 × 54 inch). The page describes the opacity as blackout. Buy box £9.24, against a £12.97 list price. Sold by Deconovo-Home. In stock.
+- [PONY DANCE white double-layer eyelet curtains](https://www.amazon.co.uk/dp/B07QGF8P8Q?tag=stewraw25-21), two panels, each 52 inches wide by 54 inches drop. Buy box £23.52, against a £30.95 list price. Sold by RYB HOME EU. In stock. The listing describes a full blackout lining; that is the maker’s claim, not a light test this site ran.
 
 Confirm measurements, including the recess and the overlap, before you buy. A short curtain that leaves a band of glass uncovered will not do what the pack promises.
 
@@ -1190,15 +1271,35 @@ The Sleep Charity names shift workers who are trying to sleep in daylight as a r
 
 In a child’s room, darkening the window is still about the curtains or the blind. Do not use an adult sleep mask on a baby, and do not buy an adult mask for a child unless the listing says it is suitable. If you are unsure about a baby’s sleep, use NHS Start for Life or speak to a health visitor, not a shop page. There is a longer guide to [children’s bedrooms, blackout and night lights](/blog/kids-blackout-and-night-lights).
 
-For noise that remains after the room is dark, see [earplugs](/blog/best-earplugs-uk) and [white noise machines](/blog/white-noise-machines-uk). For a wake-up light after a dark winter night, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). This page is not medical advice.`,
+For noise that remains after the room is dark, see [earplugs](/blog/best-earplugs-uk) and [white noise machines](/blog/white-noise-machines-uk). For a wake-up light after a dark winter night, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). If a partner’s lamp or screen is still on after the curtains are closed, see [sleep mask and a partner’s light](/blog/sleeping-with-a-partner-who-snores). This page is not medical advice.
+## Lining types: blackout, dim-out and thermal
+
+- **Blackout lining.** Made to stop light. A pale curtain can still be a blackout curtain if the lining does the work.
+- **Dim-out.** Usually means the fabric only reduces light rather than stopping it.
+- **Thermal lining.** Sold for keeping warmth in or draughts out. A thermal curtain is not automatically a blackout curtain, so read the lining description. The Deconovo listing above describes its opacity as blackout and is titled thermal.
+- **Double layer.** The PONY DANCE white double-layer listing describes a full blackout lining. That is the maker’s claim, not a light test this site ran.
+
+## Made-to-measure or ready-made?
+
+The three Amazon UK listings on this page are ready-made panels in set sizes, for example 117 × 137 cm. Ready-made curtains are quick to buy, but a panel that is too short, too narrow, or leaves gaps at the edges will let light in. Made-to-measure curtains or blinds are cut to the window, which can help with an awkward recess or a wide bay, usually at a higher price and with a wait. Whichever you choose, measure the width and drop, including the overlap past the frame, and check how the curtain will be hung. This site has not fitted either type.
+
+## Fitting checks
+
+1. Measure the window width and drop, and allow for overlap at the sides and top.
+2. Check the rail, pole or blind fitting suits the wall or recess.
+3. Look at the edges and the middle gap once hung, where streetlight often leaks.
+4. Keep cords and chains out of reach of children, and follow the maker’s child-safety fittings.
+5. In a rental, check with the landlord before drilling.
+`,
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a particular curtain or blind.',
-    seoTitle: 'Blackout Curtains and Blinds (UK)',
-    seoDescription: 'How to darken a UK bedroom: lined curtains and blackout blinds first, then an eye mask, following Sleep Charity and NHS advice. This site has not tested a curtain.',
+    seoTitle: 'Blackout Curtains & Blinds UK: Buying Guide',
+    seoDescription: 'How to darken a UK bedroom: blackout vs dim-out vs thermal linings, made-to-measure vs ready-made, fitting checks, then an eye mask. Not a curtain test.',
     tags: ['blackout', 'curtains', 'blinds', 'sleep mask', 'sleep environment'],
     faqs: [
       {
@@ -1233,7 +1334,7 @@ The picture at the top is a dim bedroom. It is not a photograph of a mouth-tape 
 
 Mouth tape is only worth considering if you can already breathe through your nose while you are awake. It does not treat sleep apnoea, insomnia, or a blocked nose. It is not automatically safe, and it is not automatically unsafe. The useful question is whether it is appropriate for you, and that is a question for you and, where needed, a clinician, not for a shop button.
 
-The comparison of strip types, beards, CPAP, and application is on the [mouth tape hub](/mouth-tape). The longer list of claims and cautions is [mouth taping: benefits and risks](/blog/mouth-taping-benefits-risks). This page is the safety note, written so it can be read on its own.
+The comparison of strip types, beards, CPAP, and application is on the [mouth tape hub](/mouth-tape). The list of claims and cautions is in the benefits and risks section further down this page. This page is the safety note, written so it can be read on its own.
 
 ## Who should not use mouth tape
 
@@ -1250,7 +1351,7 @@ Take a strip off at once if you feel anxious, blocked, or short of breath. Start
 
 This is not a trial we ran.
 
-If the aim is quieter snoring because your mouth falls open, the [mouth tape vs nasal strips](/blog/mouth-tape-vs-nasal-strips-for-snoring) guide follows NHS advice: a blocked nose is a reason to look at a [nasal strip or dilator](/categories/nasal) first, and a chin strap or a vestibular shield is what the NHS lists if your mouth falls open. Mouth tape has limited published evidence. It is not the NHS’s standard recommendation for snoring.
+If the aim is quieter snoring because your mouth falls open, the [mouth tape vs nasal strips](/blog/mouth-tape-vs-nasal-strips-for-snoring) guide follows NHS advice: a blocked nose is a reason to look at a [nasal strip or dilator](/blog/mouth-tape-vs-nasal-strips-for-snoring) first, and a chin strap or a vestibular shield is what the NHS lists if your mouth falls open. Mouth tape has limited published evidence. It is not the NHS’s standard recommendation for snoring.
 
 [The Sleep Foundation’s mouth-taping page](https://www.sleepfoundation.org/snoring/mouth-taping-for-sleep), opened on 30 November 2026 (it said it was updated 23 March 2026), says the purported benefits of mouth taping are mostly anecdotal, as few studies have backed them up. It also says mouth taping should not be used by people with untreated sleep apnoea (the page uses the American spelling), chronic nasal congestion, or difficulty breathing through the nose. This site is not repeating a treatment claim. Those cautions match the ones already on this page.
 
@@ -1266,18 +1367,43 @@ Some listings, including Hostage Tape and SomniFix, say they are PAP-friendly or
 4. Keep a way to take it off quickly, and do not use it if you cannot remove it yourself.
 5. Do not combine tape with alcohol, or with a night when you are already congested.
 
-Common mistakes — including taping over a blocked nose, and using a strip that is wider than the design you wanted — are on [mouth taping mistakes](/blog/mouth-taping-mistakes-2027). For a step-by-step way to choose a design, see the [2027 buying guide](/blog/best-mouth-tape-2027). This page is not medical advice.
+Common mistakes — including taping over a blocked nose, and using a strip that is wider than the design you wanted — are listed further down this page. For a step-by-step way to choose a design, see the [2027 buying guide](/mouth-tape). This page is not medical advice.
 
-The longer look at claimed benefits and the risks is [mouth taping: benefits and risks](/blog/mouth-taping-benefits-risks). If your nose is the problem, the steps that start there are in [how to stop mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night).
+The claimed benefits and the risks are set out further down this page. If your nose is the problem, the steps that start there are in [how to stop mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night).
+
+## Benefits people claim, and the risks to weigh
+
+These are claims other sites and listings often repeat about mouth taping. This site has not checked any of them:
+
+- Less snoring
+- Changes in sleep stages, or in a tracker score
+- Less dry mouth in the morning
+- Changes in blood pressure or heart-rate variability
+- An effect on mild positional apnoea
+
+A buyer’s note elsewhere on the internet may cite a small study. This site has not reviewed that evidence as a reason to use tape, and it will not summarise a trial it has not read carefully. The Sleep Foundation page cited above says the purported benefits of mouth taping are mostly anecdotal, as few studies have backed them up.
+
+Alongside the list at the top of this page, do not use mouth tape if you have a respiratory condition such as COPD or severe asthma, or if you are under the influence of alcohol or a sedative, unless a clinician who knows your case has said otherwise. Possible problems people report include skin irritation or an allergic reaction to the adhesive, anxiety or panic (especially on a first try), a strip that comes partly off, and feeling short of breath. This site has not measured how often those problems happen.
+
+## Common mouth taping mistakes
+
+1. **Using a strip when you cannot breathe through your nose.** A cold, a blocked nose, or a night when you already feel short of breath is a reason not to add a strip. Fix the nose first, or speak to a pharmacist or GP if congestion keeps coming back. Notes on [mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night) start with the nose.
+2. **Treating tape as a treatment.** A strip can hold the lips together. It does not treat sleep apnoea, insomnia, anxiety, or a blocked nose. If you already use a CPAP mask, ask the sleep clinic or CPAP provider that looks after it before you add a strip: see [mouth tape with CPAP](/blog/mouth-tape-with-cpap).
+3. **Adding a second strip, or using any adhesive you have to hand.** A poor fit is a reason to stop and read the pack, not a reason to add another strip or to reach for ordinary medical tape. The [mouth tape hub](/mouth-tape) compares the shapes.
+4. **Expecting the first night to settle everything.** This site has not measured how long it takes to get used to tape, and it does not set a schedule. If you and a clinician have agreed that a strip is reasonable, follow the pack. If you wake anxious, take it off.
+5. **Ignoring the rest of the night.** Tape does not change alcohol, a blocked nose, or an inconsistent schedule. The [NHS insomnia page](https://www.nhs.uk/conditions/insomnia/) lists alcohol, caffeine or nicotine, and a room that is too hot or cold, among common causes of insomnia. The [bedtime routine guide](/blog/bedtime-routine-uk) covers schedule, light, and the room.
+
+If you sleep on your side, or you have a beard, a listing may mention those things. That is the seller’s label, not a hold test. Brand-direct strips such as [ZzzTape](/reviews/zzztape) and [SayLess](/reviews/sayless) are sold from their own sites rather than Amazon UK, so check delivery, returns and the design notes on those pages before ordering.
 `,
     category: 'Mouth Taping',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a mouth-tape product.',
     seoTitle: 'Is Mouth Tape Safe? What to Check',
-    seoDescription: 'A cautious UK guide to mouth-tape safety: who should avoid it, what the NHS lists for an open mouth, and why tape is not a treatment for sleep apnoea. Not a product test.',
+    seoDescription: 'Mouth-tape safety: who should avoid it, what the NHS lists for an open mouth, and why tape is not a sleep-apnoea treatment. Not a product test.',
     tags: ['mouth tape', 'safety', 'CPAP', 'sleep apnoea', 'snoring'],
     faqs: [
       {
@@ -1306,7 +1432,7 @@ The longer look at claimed benefits and the risks is [mouth taping: benefits and
     slug: 'bedtime-routine-uk',
     title: 'A Simple UK Bedtime Routine, Without a Product Stack',
     excerpt: 'A practical bedtime routine based on NHS Every Mind Matters and Sleep Charity advice: a regular time, a darker cooler room, and a wind-down. A routine is not a treatment for insomnia, and this site has not tested one.',
-    content: `This page is a short, repeatable bedtime routine. It is not the longer [sleep hygiene checklist](/blog/sleep-hygiene-2027), and it is not a promise that you will fall asleep in a set number of minutes — that question is on [how to fall asleep](/blog/how-to-fall-asleep-fast-naturally).
+    content: `This page is a short, repeatable bedtime routine. It now includes the longer sleep hygiene checklist further down, and it is not a promise that you will fall asleep in a set number of minutes — that question is on [how to fall asleep](/blog/how-to-fall-asleep-fast-naturally).
 
 This page has no shop buttons at the top. Links further down go to other guides on this site. Some of those pages have Amazon UK buttons that go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission).
 
@@ -1314,7 +1440,7 @@ The picture at the top is a dim bedroom. It is not a photograph of a particular 
 
 A bedtime routine is a regular sequence you follow before sleep: a similar time, a darker and cooler room, and a wind-down that does not start with the bright phone in bed. It is not a treatment for insomnia, anxiety, or depression. If you have been awake for hours most nights, or you are exhausted in the day, the NHS insomnia pages and a GP are the next step. A separate page on [sleep myths](/blog/sleep-myths-debunked-2027) looks at claims this site will not make. A new mask, a new supplement, or a stricter routine is not a substitute for that.
 
-This page sits beside the longer [sleep hygiene checklist](/blog/sleep-hygiene-2027), [how to fall asleep faster](/blog/how-to-fall-asleep-fast-naturally), and [sleep habits that stick](/blog/building-sleep-habits-that-stick). It is the short version you can actually run tonight.
+The longer sleep hygiene checklist and the notes on sleep habits that stick are further down this page. For falling asleep, see [how to fall asleep faster](/blog/how-to-fall-asleep-fast-naturally). It is the short version you can actually run tonight.
 
 ## What the published advice actually says
 
@@ -1341,15 +1467,42 @@ Caffeine late in the day, alcohol as a way to fall asleep, and a heavy meal righ
 
 If sleep problems last, if you snore with pauses, choking, or daytime sleepiness, or if low mood or anxiety is part of the picture, speak to a GP. The [sleep anxiety](/blog/sleep-anxiety-remedies) page notes when people are referred for CBT-I, which is a structured treatment, not a product. Mouth tape is not part of a standard bedtime routine; if that is why you are here, start with [is mouth tape safe](/blog/is-mouth-tape-safe).
 
-This page is not medical advice.`,
+This page is not medical advice.
+## Sleep hygiene checklist
+
+The [NHS insomnia page](https://www.nhs.uk/conditions/insomnia/) (last reviewed 19 March 2024) says insomnia usually gets better by changing your sleeping habits, and gives a short self-help list. In the NHS’s own order:
+
+| Do | Don’t |
+|---|---|
+| Only go to bed when you are sleepy | Smoke or drink alcohol, tea or coffee at least 6 hours before going to bed |
+| Wake up and get out of bed at the same time every day | Eat a big meal late at night |
+| Relax at least 1 hour before bed, for example with a bath or a book | Exercise at least 4 hours before bed |
+| Make sure your bedroom is dark and quiet, using curtains, blinds, an eye mask or earplugs if needed | Watch television or use devices such as smartphones right before going to bed |
+| Exercise regularly during the day | Nap during the day |
+| Make sure your mattress, pillows and covers are comfortable | Drive when you feel sleepy |
+| – | Sleep in after a bad night’s sleep; stick to your regular sleeping hours instead |
+
+That list is written for people with insomnia. It is the NHS’s list, not a ranking this site made. Other NHS pages do not all give the same cut-off for caffeine and alcohol, which is why the longer attributed note is on [caffeine and sleep](/blog/caffeine-and-sleep).
+
+## Making a sleep routine stick
+
+- **Keep the wind-down short.** NHS Every Mind Matters says a calm bedtime routine can help you prepare for sleep, and to try not to use phones, tablets or computers for an hour before bed. A short, repeatable wind-down is more useful than a complicated one you drop after two nights.
+- **Make the room easier.** Fully closed curtains, clocks out of view, and an eye mask or earplugs only if light or noise is still a problem. The [categories page](/categories) points to the temperature, duvet tog, blackout curtain and white-noise guides.
+- **Travel and a new bed.** Darken the room as far as the curtains allow, keep the get-up time as close as you can to home, and repeat the same short wind-down. The [NHS jet lag page](https://www.nhs.uk/conditions/jet-lag/) is the source this site follows for travel days; see also [jet lag](/blog/jet-lag-uk).
+- **Shift work.** Keep the bedroom as dark and quiet as you can after a night shift. See [daytime sleep for shift workers](/blog/shift-worker-daytime-sleep).
+- **Children in the house.** Keep the adults’ get-up time as steady as you reasonably can. This site does not offer sleep training, and adult masks or earplugs should not be used on a child.
+
+A mask, earplugs, mouth tape, a supplement or a new gadget does not make a habit stick, and none of them is a treatment for insomnia.
+`,
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a particular bedtime routine.',
     seoTitle: 'A Simple UK Bedtime Routine',
-    seoDescription: 'A practical UK bedtime routine from NHS and Sleep Charity advice: a regular time, a darker cooler room, and a wind-down. Not a treatment for insomnia, and not a product test.',
+    seoDescription: 'A UK bedtime routine from NHS and Sleep Charity advice: a regular time, a darker cooler room, and a wind-down. Not an insomnia treatment.',
     tags: ['bedtime routine', 'sleep hygiene', 'sleep environment', 'UK'],
     faqs: [
       {
@@ -1378,7 +1531,7 @@ This page is not medical advice.`,
     slug: 'best-earplugs-for-side-sleepers',
     title: 'Best Earplugs for Side Sleepers',
     excerpt: 'On your side, the pillow presses the ear. NHS and The Sleep Charity say when earplugs are worth trying. Three Amazon UK plugs were in stock on 30 November 2026.',
-    content: `This page is about sleep earplugs when one ear is on the pillow. The general chooser, including smoke-alarm and children’s notes, is [how to choose earplugs](/blog/best-earplugs-uk).
+    content: `This page is about sleep earplugs when one ear is on the pillow. The general chooser, including smoke-alarm and children’s notes, is [how to choose earplugs](/blog/best-earplugs-uk). If you also wear a sleep mask, see [sleep mask with earplugs or headphones](/blog/sleep-headphones-uk). To clean reusable plugs, see [how to clean sleep earplugs](/blog/best-earplugs-uk).
 
 **Affiliate disclosure.** The three earplug links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not worn these plugs. The star counts below are Amazon’s, not scores we gave them.
 
@@ -1407,7 +1560,7 @@ Listings use a few repeated design words. They are descriptions, not scores.
 - **A low-profile reusable plug** is meant to sit in the canal without a long stem. Loop’s bullet says that, inserted correctly, Quiet 2 should not stick out, and that it is for side-sleepers. Alpine’s title and first bullet say the oval SleepDeep plugs are designed for side sleepers.
 - **Mouldable putty** is pressed over the opening. Mack’s warning says “cover only” and “do not force plug into ear canal.” Nothing is supposed to sit inside the canal for the pillow to drive deeper.
 
-A plug will not hold your neck up, and it will not darken the room. Do the pillow check and the curtain check as well. The longer habit list is the [sleep hygiene checklist](/blog/sleep-hygiene-2027).
+A plug will not hold your neck up, and it will not darken the room. Do the pillow check and the curtain check as well. The longer habit list is the [sleep hygiene checklist](/blog/bedtime-routine-uk).
 
 ## Three Amazon UK listings, checked 30 November 2026
 
@@ -1443,15 +1596,39 @@ Buy this if canal plugs hurt and you will follow the cover-only line. Do not buy
 6. Check that you can still hear a smoke alarm. Alpine says you should. The other two listings do not make that promise. We have not measured any of them.
 7. Do not use these for a baby. Loop warns about choking under 3. Mack’s wants supervision under 15. Alpine’s bullets did not state an age.
 
-The notes on these three are on the [earplugs page](/categories/earplugs). This page is not medical advice.`,
+The notes on these three are on the [earplugs page](/blog/best-earplugs-uk). This page is not medical advice.
+## Pillow pressure: why a low-profile shape matters on your side
+
+On your side, the pillow pushes against the ear that is down. A plug with a stem that sticks out of the ear gives the pillow something to press, which can push the plug further in or make the ear sore. A low-profile plug sits closer to the ear, and a putty that covers the opening does not go into the canal at all. That is why this page focuses on flush and cover-only shapes, while the general guide, [how to choose earplugs for sleep in the UK](/blog/best-earplugs-uk), covers foam, reusable and putty shapes for every sleeping position.
+
+| Listing | Shape | What the listing says about sticking out or the canal | Buy box, 30 Nov 2026 |
+|---|---|---|---|
+| [Loop Quiet 2](/reviews/loop-quiet-2) | Reusable silicone tips | One bullet says that, inserted correctly, the plugs should not stick out; another names comfort “even for side-sleepers” | £15.95 |
+| [Alpine SleepDeep](/reviews/alpine-sleepdeep) | Oval plug, three sizes | The title includes “Side Sleeping”; the bullets say body heat moulds the plug | £12.99 |
+| [Mack’s Pillow Soft](/reviews/macks-pillow-soft) | Silicone putty | The safety text says cover only, and do not force it into the ear canal | £7.95 |
+
+These are the makers’ descriptions, not a wear test.
+
+## Side-sleeper earplug checklist
+
+1. Deal with the noise you can deal with first: close the window if it is safe, and look at the building if the noise comes from outside.
+2. Choose a low-profile or cover-only shape if a stem has hurt before.
+3. Lie on your usual side with the plug in for a minute. Pain at the canal means that shape is wrong for you.
+4. Turn onto your other side and check again, because side sleepers often swap sides.
+5. Check the pillow is not pushing the plug. Pillow height is covered in [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers).
+6. Check you can still hear a smoke alarm.
+7. If plugs are uncomfortable, a steady sound is the other option on the NHS list: see [white noise machines](/blog/white-noise-machines-uk) or [sleep headphones](/blog/sleep-headphones-uk).
+8. Clean reusable plugs as the pack says: [how to clean sleep earplugs](/blog/best-earplugs-uk).
+`,
     category: 'Guides',
     readTime: '10 min',
     date: '2026-11-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of earplugs.',
     seoTitle: 'Best Earplugs for Side Sleepers (UK)',
-    seoDescription: 'How to choose earplugs for side sleeping in the UK, using NHS and Sleep Charity advice, with three Amazon prices from 30 November 2026.',
+    seoDescription: 'Earplugs for side sleepers: low-profile and cover-only shapes, pillow pressure, and a side-sleeper checklist, with three Amazon UK prices. Not a wear test.',
     tags: ['earplugs', 'side sleepers', 'noise', 'snoring', 'buying guide'],
     faqs: [
       {
@@ -1479,34 +1656,77 @@ The notes on these three are on the [earplugs page](/categories/earplugs). This 
   {
     slug: 'best-sleep-mask-uk',
     title: 'How to Choose a Sleep Mask in the UK',
-    excerpt: 'A general UK guide to sleep masks: when an eye mask is worth having, how shapes differ, and three Amazon listings last checked on 30 November 2026. This site has not worn them.',
-    content: `This is the general UK chooser for sleep masks: start with the room, then the shape. Separate pages cover [side sleepers](/blog/best-sleep-mask-for-side-sleepers), [contoured masks](/blog/contoured-sleep-mask), [silk](/blog/silk-sleep-mask), [travel](/blog/best-sleep-mask-for-travel) and [cooling masks](/blog/cooling-sleep-mask).
+    excerpt: 'Darken the room first, then choose a sleep-mask shape for the way you lie. NHS Every Mind Matters lists an eye mask only after curtains, a silent phone, and clocks out of view. This site has not worn the listings.',
+    content: `This is the general UK chooser for sleep masks: start with the room, then the shape. A short [sleep mask selector](/sleep-mask-selector) points to the matching guide. The grouped list below is the hub. Contoured, silk and cooling masks are covered in sections further down this page.
+
+## Find the matching guide
+
+The same five groups appear in the grouped list near the top of this page, with one link on each line. Open the group that matches the problem.
+
+**Start here.**
+- [Sleep mask selector](/sleep-mask-selector)
+- [Mask vs blackout curtains](/blog/blackout-curtains-uk)
+- [Blackout curtains and blinds](/blog/blackout-curtains-uk)
+
+**Fit and sleeping position.**
+- [Side sleepers](/blog/best-sleep-mask-for-side-sleepers)
+- [Back sleepers](/blog/best-sleep-mask-uk)
+- [Stomach sleepers](/blog/best-sleep-mask-uk)
+- [Light leaks at the nose](/blog/best-sleep-mask-uk)
+- [Strap pressure](/blog/best-sleep-mask-uk)
+- [A mask that slips off](/blog/best-sleep-mask-uk)
+- [Glasses](/blog/best-sleep-mask-uk)
+- [Lash extensions](/blog/sleep-masks-for-lash-extensions)
+
+**Rooms, light and noise.**
+- [Shift work and summer light](/blog/shift-worker-daytime-sleep)
+- [Sunrise alarm](/blog/sunrise-alarm-clocks-uk)
+- [A partner’s light](/blog/sleeping-with-a-partner-who-snores)
+- [Shared rooms and halls](/blog/best-sleep-mask-for-travel)
+- [Travel](/blog/best-sleep-mask-for-travel)
+- [Mask with earplugs or headphones](/blog/sleep-headphones-uk)
+
+**Care and replacement.**
+- [How to wash a sleep mask](/blog/how-to-wash-a-sleep-mask)
+- [Washing silk and foam](/blog/how-to-wash-a-sleep-mask)
+- [When to replace a mask](/blog/how-to-wash-a-sleep-mask)
+- [Silk vs foam](/blog/best-sleep-mask-uk)
+- [Sleeping face mask vs sleep mask](/blog/best-sleep-mask-uk)
+- [Weighted masks](/blog/weighted-sleep-mask)
+
+**Eye, ear and health cautions.**
+- [Children](/blog/sleep-masks-and-children)
+- [Contact lenses](/blog/sleep-masks-and-dry-eyes)
+- [Hearing aids](/blog/best-earplugs-uk)
+- [Dry eyes](/blog/sleep-masks-and-dry-eyes)
+- [Conjunctivitis](/blog/sleep-masks-and-dry-eyes)
+- [A stye](/blog/sleep-masks-and-dry-eyes)
+- [Cataract surgery](/blog/sleep-masks-and-dry-eyes)
+- [A blocked nose](/blog/how-to-stop-mouth-breathing-at-night)
+- [CPAP](/blog/sleep-masks-with-cpap)
+- [Migraines](/blog/sleep-masks-and-migraines)
 
 **Affiliate disclosure.** The three mask links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. Confirm the buy box before you pay. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
 
-If you are reading this in the United States, the choosing advice still applies, but shop buttons and prices on this site are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over, including Fahrenheit figures.
+If you are reading this in the United States, the choosing advice still applies, but shop buttons and prices on this site are Amazon UK, in pounds. This site has not checked Amazon.com prices.
 
-If you want a sleep mask in the UK — the same product is often sold as an eye mask for sleeping — start with the room and the way you lie, not with a silk claim. A mask is what you add when curtains, a blind, and a covered clock still leave the room too bright. It is not a treatment for insomnia, snoring, or a stiff neck.
-
-## What is the best sleep mask?
-
-There is not one best sleep mask. Start with the room, then the way you lie. A flat mask can press the eye on the pillow, and a deep cup can press the temple. Darken the room first, then choose a shape. This site has not worn the listings on this page, and it does not rank a winner.
+If you want the best sleep mask in the UK, start with curtains, a covered clock, and the way you lie. A mask is what you add when the room is still too bright. It is not a treatment for insomnia, snoring, migraine, or a stiff neck.
 
 ## What is the best sleep mask in the UK?
 
-There is not one best sleep mask in the UK. NHS Every Mind Matters lists an eye mask only after curtains are closed, the phone is silent, and clocks are out of view. Then pick a shape. A flat mask can press the eye on the pillow; a deep cup can press the temple. This site has not worn them.
+There is not one best sleep mask in the UK. NHS Every Mind Matters lists an eye mask only after curtains are closed, the phone is silent, and clocks are out of view. Then pick a shape. A flat mask can press the eye on the pillow. A deep cup can press the temple. This site has not worn the listings on this page, and it does not rank a winner.
 
-## What is the best eye mask for sleeping?
+Shops use “sleep mask”, “eye mask”, “sleeping mask”, and sometimes “eye cover” for the same kind of product. [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) uses “eye mask”. Compare the shape and the care line, not the name in the title.
 
-There is not one best eye mask for sleeping. Shops use “sleep mask”, “eye mask”, “sleeping mask”, and sometimes “eye cover” for the same kind of product. Start with the room, then the shape. [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) lists an eye mask only after curtains, a silent phone, and clocks out of view. This site has not worn the listings and does not rank a winner.
+Side sleepers have a separate, longer page: [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers). Use that if a cup digs into the temple, or light leaks in beside the nose when one eye is on the pillow. If light sensitivity is part of a migraine, read [sleep masks and migraines](/blog/sleep-masks-and-migraines) as well. That page is not a treatment guide. If the room is still bright, [blackout curtains and blinds](/blog/blackout-curtains-uk) come first.
 
-Side sleepers have a separate, longer page: [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers). Use that if the question is a cup digging into the temple, or light leaking in beside the nose when one eye is on the pillow. This page is the general chooser. For one type at a time, see [contoured sleep masks](/blog/contoured-sleep-mask), [silk sleep masks](/blog/silk-sleep-mask), [weighted sleep masks](/blog/weighted-sleep-mask), [sleep masks for travel](/blog/best-sleep-mask-for-travel), and [cooling sleep masks](/blog/cooling-sleep-mask). There is also a separate page on [sleep masks and migraines](/blog/sleep-masks-and-migraines); it is not a treatment guide. If the room is still bright, [blackout curtains and blinds](/blog/blackout-curtains-uk) come first.
+Side sleepers have a separate, longer page: [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers). Use that if the question is a cup digging into the temple, or light leaking in beside the nose when one eye is on the pillow. This page is the general chooser. For one type at a time, see the contoured, silk and cooling sections further down this page, plus [weighted sleep masks](/blog/weighted-sleep-mask) and [sleep masks for travel](/blog/best-sleep-mask-for-travel). There is also a separate page on [sleep masks and migraines](/blog/sleep-masks-and-migraines); it is not a treatment guide. If the room is still bright, [blackout curtains and blinds](/blog/blackout-curtains-uk) come first.
 
 ## What the published advice actually says
 
 This is not a light test we ran.
 
-- [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may sleep more easily in a room that is quiet, dark and cool. The list starts with [earplugs](/blog/best-earplugs-for-side-sleepers) if noise is the problem, the phone on silent, curtains fully closed, clocks out of view, and the phone face down. An eye mask is the next line: wear one if light is still a problem.
+- [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may sleep more easily in a room that is quiet, dark and cool. The list starts with [earplugs](/blog/best-earplugs-uk) if noise is the problem, the phone on silent, curtains fully closed, clocks out of view, and the phone face down. An eye mask is the next line: wear one if light is still a problem. If you sleep on your side, the plug shape is on [best earplugs for side sleepers](/blog/best-earplugs-for-side-sleepers).
 - [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) says light and dark tell the body when to wake and when to sleep. Even while you are asleep, light can be detected through the eyelids, so the room needs to be dark to stay asleep. They say you ideally should not be able to see the other side of the bedroom. Curtains that are well lined, and a blackout blind, come first. An eye mask is the extra step, and they name shift workers who are trying to sleep in daylight. A TV standby light or an alarm-clock glow is enough to matter, so cover those or turn them off.
 
 Neither page ranks a brand. If the problem is snoring with pauses, choking, or sleepiness that gets in the way of the day, that belongs with a GP, not a strap.
@@ -1516,10 +1736,10 @@ Neither page ranks a brand. If the problem is snoring with pauses, choking, or s
 Listings use a few repeated design words. They are descriptions, not scores.
 
 - **A flat mask** sits close to the eyelids. It can work if you sleep on your back and do not mind pressure on the eyes. On your side, that same flat panel is pressed into the eye that is on the pillow.
-- **A 3D or contoured cup** leaves a space over the eye, which the listing usually describes as room for eyelashes or “no pressure on the eyes”. A deeper cup can still press the temple when you lie on your side.
+- **A 3D or contoured cup** leaves a space over the eye, which the listing usually describes as room for eyelashes or “no pressure on the eyes”. A deeper cup can still press the temple when you lie on your side. See [contoured sleep masks](/blog/contoured-sleep-mask).
 - **A side-sleeper design** is written for that temple problem. The [Manta Pro](/reviews/manta-pro-sleep-mask) listing describes C-shaped cups that sit flat against the temple so nothing sits between your head and the pillow. That is Manta’s claim. This site has not worn it.
 
-A mask will also make your face a little warmer. If you already throw the covers off, the [what tog duvet](/blog/what-tog-duvet) guide is the other half of that. A stiff neck is a pillow-height problem: [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers).
+A mask will also make your face a little warmer. If you already throw the covers off, the [what tog duvet](/blog/what-tog-duvet) guide is the other half of that. A stiff neck is a pillow-height problem: [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers). Silk is a fabric choice, not a darkness score: [silk sleep mask](/blog/silk-sleep-mask).
 
 ## Three Amazon UK listings, last checked 30 November 2026
 
@@ -1529,64 +1749,140 @@ The same three masks appear in the side-sleeper guide. They are used here becaus
 
 ### Manta Pro
 
-The [Manta Pro](/reviews/manta-pro-sleep-mask) (ASIN B0C36K8SJJ, model PRO) is titled as a sleep mask for side sleepers. On 30 November 2026 the buy box was £55.20 and the page said in stock. MantaSleep sells it and Amazon dispatches it. The bullets say a slim angled strap and C-shaped eye cups. The description says those cups sit flat against the temple. The material field says polyester. Care says machine wash. The age field says Adult. Amazon showed 4.1 out of 5 from 1,801 ratings; those ratings are Amazon’s. The safety line says not to use it if you have difficulty breathing or removing the mask yourself, and that it is not suitable for children without supervision. [Shop the Manta Pro](/go/manta-pro-sleep-mask).
+The [Manta Pro](/reviews/manta-pro-sleep-mask) (ASIN B0C36K8SJJ, model PRO) is titled as a sleep mask for side sleepers. On 26 December 2026 the buy box was £69.00 and the page said in stock. On 30 November 2026 the same listing had been £55.20. The bullets say a slim angled strap and C-shaped eye cups. The description says those cups sit flat against the temple. The material field says polyester. Care says machine wash. The age field says Adult. Amazon showed 4.1 out of 5 from 1,897 ratings, and the page said 600-plus bought in the past month. Those ratings are Amazon’s. The safety line says not to use it if you have difficulty breathing or removing the mask yourself, and that it is not suitable for children without supervision. [Shop the Manta Pro](/go/manta-pro-sleep-mask).
+
+**Pros, from the listing.** Written for side sleeping. Cups the maker says sit flat against the temple. Machine wash on the care field.
+
+**Cons.** £69.00 on 26 December 2026, well above the other two. This site has not checked whether the cups stay flat on your face. Not for a child without supervision.
+
+Buy this if a normal cup leaves a lump under your temple and you will pay for that claim. Skip it if you only want to find out whether any mask helps.
 
 ### MyHalos 3D
 
-The [MyHalos 3D mask](/reviews/myhalos-3d-sleep-mask) (ASIN B0F7HJ428M, model HM-SL3P-MASK) opened on grey. On 30 November 2026 the buy box was £9.99, in stock, against a list price of £13.99. First Option Products sells it and Amazon dispatches it. The short title says cotton. The material field says memory foam. The bullets describe 3D cups, a flexible nose piece, and no pressure on the eyes. “Side sleeper” appears in the longer title, not in those bullets. Care is hand wash only. The safety line says keep it away from fire, and not to use it if you cannot remove it yourself. Amazon showed 4.6 out of 5 from 27,193 ratings; those ratings are Amazon’s. [Shop the MyHalos 3D mask](/go/myhalos-3d-sleep-mask).
+The [MyHalos 3D mask](/reviews/myhalos-3d-sleep-mask) (ASIN B0F7HJ428M, model HM-SL3P-MASK) opened on grey. On 26 December 2026 the buy box was £13.99, in stock, against an RRP of £17.49. On 30 November 2026 it had been £9.99. The short title says cotton. The material field says memory foam. The bullets describe 3D cups, a flexible nose piece, and no pressure on the eyes. “Side sleeper” appears in the longer title, not in those bullets. Care is hand wash only. The safety line says keep it away from fire, and not to use it if you cannot remove it yourself. Amazon showed 4.6 out of 5 from 28,311 ratings, and the page said 700-plus bought in the past month. Those ratings are Amazon’s. [Shop the MyHalos 3D mask](/go/myhalos-3d-sleep-mask).
+
+**Pros, from the listing.** 3D cups. A mid price. A large Amazon rating count, which is Amazon’s figure, not ours.
+
+**Cons.** The title and the material field disagree. The bullets do not describe a flat side-sleep strap. Hand wash only.
+
+Buy this if you want the cups off your eyelids and you will return it if the cup hurts your temple. Do not buy it because of the rating count.
 
 ### Umisleep
 
-The [Umisleep mask](/reviews/umisleep-side-sleeper-mask) (ASIN B09DXYX7BQ, model YZ01) is titled “Sleep Mask for Side Sleepers”, colour black. On 30 November 2026 the buy box was £5.12, in stock, against a list price of £7.99. PRDE sells it and Amazon dispatches it. The first bullet says a curved structure, designed for side sleepers, to avoid pressure on the face. Later bullets mention a nose seal and 3D space for eyelashes. The material field lists two compositions on the same line. Care is hand wash only. The safety line is about checking the material if you react to fabrics. Amazon showed 4.5 out of 5 from 3,481 ratings; those ratings are Amazon’s. [Shop the Umisleep mask](/go/umisleep-side-sleeper-mask).
+The [Umisleep mask](/reviews/umisleep-side-sleeper-mask) (ASIN B09DXYX7BQ, model YZ01) is titled “Sleep Mask for Side Sleepers”, colour black. On 26 December 2026 the buy box was £5.39, in stock, against a list price of £7.99. On 30 November 2026 it had been £5.12. The first bullet says a curved structure, designed for side sleepers, to avoid pressure on the face. Later bullets mention a nose seal and 3D space for eyelashes. The material field lists two compositions on the same line. Care is hand wash only. The safety line is about checking the material if you react to fabrics. Amazon showed 4.5 out of 5 from 3,500 ratings, and the page said 1,000-plus bought in the past month. Those ratings are Amazon’s. [Shop the Umisleep mask](/go/umisleep-side-sleeper-mask).
+
+**Pros, from the listing.** Lowest of the three buy boxes that day. Title and first bullet written for side sleepers.
+
+**Cons.** The materials line does not agree with itself. Hand wash only. A low price is not a darkness score.
+
+Buy this if you want to find out whether any contoured mask helps, without spending £14 or £69. Skip it if you need the listing to say one material and mean it.
 
 ## A simple way to choose
 
 1. Make the room as dark as you reasonably can first: curtains, a blind, phones face down, clock glow covered. The NHS and Sleep Charity lists above start there.
 2. If you sleep on your side, or you already know a flat mask presses your eye, read the [side-sleeper guide](/blog/best-sleep-mask-for-side-sleepers) and try the on-your-side check described there before you pay.
-3. If you sleep on your back and want a low price while you find out whether a mask helps at all, the Umisleep or MyHalos listings were the cheaper two on 30 November 2026. That is a price fact from that day, not a quality score.
-4. If the listing’s point is cups that sit flat against the temple, that is the Manta Pro page. It was also the expensive one of the three.
-5. Do not use a mask if you cannot take it off yourself. Read the safety line on the listing, and do not buy an adult mask for a child unless the page says it is suitable.
+3. If you sleep on your back and want a low price while you find out whether a mask helps at all, Umisleep was £5.39 on 26 December 2026. That is a price fact from that day, not a quality score.
+4. If you want 3D cups off the eyelids, MyHalos was £13.99 that day. Read the cotton and foam lines before you trust the title.
+5. If the listing’s point is cups that sit flat against the temple, that is the Manta Pro page. It was £69.00 that day.
+6. Do not use a mask if you cannot take it off yourself. Read the safety line on the listing, and do not buy an adult mask for a child unless the page says it is suitable.
 
 ## Buying a sleep mask in the UK: what to check on the listing
-
-A general chooser also has to deal with how UK listings are written. These checks come from the three Amazon UK pages recorded on this site, and they apply to most masks you will see.
 
 - **Search words.** Shops list the same product as a sleep mask, an eye mask, a sleeping mask or an eye cover. Compare the shape and the care line rather than the name in the title.
 - **Material fields.** The MyHalos short title says cotton while its material field says memory foam, and the Umisleep materials line lists two compositions. If you react to a fabric, read the material field and the label, not the title.
 - **Care.** Manta Pro’s care field says machine wash. MyHalos and Umisleep both say hand wash only. A mask worn every night needs washing, so check the [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask) guide before you buy.
-- **Warranty and returns.** The MyHalos bullets mention a 1-year warranty. Keep the order confirmation, and check the seller’s returns terms on the listing before you pay, because a mask that presses on your face may only show that once you lie down.
-- **Price spread.** On 30 November 2026 the three listings ran from £5.12 (Umisleep) to £9.99 (MyHalos) to £55.20 (Manta Pro). Price is not a darkness score. This site has not measured light blocking on any of them.
+- **Price spread.** On 26 December 2026 the three listings ran from £5.39 (Umisleep) to £13.99 (MyHalos) to £69.00 (Manta Pro). Price is not a darkness score. This site has not measured light blocking on any of them.
 - **Safety lines.** Manta and MyHalos say not to use the mask if you cannot remove it yourself, and Manta says it is not suitable for children without supervision.
 
-If you are buying for travel, the packing and hygiene questions are different again: see [sleep masks for travel](/blog/best-sleep-mask-for-travel).
+If you are buying for travel, the packing and hygiene questions are different again: see [sleep masks for travel](/blog/best-sleep-mask-for-travel). If leftover noise is the other problem, see [white noise machines](/blog/white-noise-machines-uk) and [earplugs](/blog/best-earplugs-uk).
 
-The product notes, and the same three shop buttons, are also on the [sleep masks category page](/categories/sleep-masks). If mornings are dark and you want a gradual light rather than a sudden beep, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). This page is not medical advice.`,
+If mornings are dark and you want a gradual light rather than a sudden beep, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). If you share halls, a dormitory or a house, see [sleep masks for shared rooms and halls](/blog/best-sleep-mask-for-travel). This page is not medical advice.
+## Which shape for which sleeper?
+
+The shape matters more than the fabric or the price. This table sums up the shape notes on this page. They are descriptions of how each design is built, not results of a test this site ran.
+
+| How you usually sleep | Shape to look at first | What to watch for |
+|---|---|---|
+| On your back | A flat mask, or a contoured (3D) cup | A flat mask sits on the eyelids. A cup leaves a gap, which listings describe as room for eyelashes. |
+| On your side | A contoured cup, ideally one whose edge sits flat at the temple | A flat mask can press the eye that is on the pillow. A deep cup can press the temple instead. The longer side-sleeper checks are in the [side-sleeper mask guide](/blog/best-sleep-mask-for-side-sleepers). |
+| On your front | A low-profile mask, checked face down on the pillow | The mask is pressed between your face and the pillow, so bulk matters more than on your back. |
+| Light is the main problem, whatever your position | Any shape, after the room is darkened | Check the nose bridge, where light often leaks on a contour as much as on a flat mask. |
+
+## Contoured (3D or cupped) sleep masks
+
+A contoured sleep mask, also sold as a 3D or cupped eye mask, is shaped so the fabric stands away from the eyelids. The usual reason to want that shape is pressure: a flat mask can press the eye that is on the pillow, or leave a mark on the eyelid. A cup can solve that, or it can press the temple instead.
+
+Listings use the contour words in slightly different ways:
+
+- **Contoured, 3D, or cupped.** Two cups, or a moulded shell, leave a gap over the eyes. The listing claim is usually that eyelashes and eyelids are not squashed. The trade-off is bulk at the temple, which is what a side sleeper feels against the pillow.
+- **Cups that sit flat against the temple.** This is a narrower claim than “3D”. The idea is that the cup’s edge turns toward the temple so less of the mask sits between your head and the pillow. The [Manta Pro](/reviews/manta-pro-sleep-mask) listing describes C-shaped cups that sit flat against the temple. That is Manta’s claim.
+
+To check a contour before you rely on it, lie on your usual side for a minute with the mask on, at home within the return window. Notice the eye that is down and the temple that is on the pillow, then check the nose bridge for light leaks.
+
+## Silk sleep masks
+
+Silk is the fabric against the skin. It does not decide whether a mask blocks light at the nose, or whether it digs into your temple, so choose the shape first and the fabric second. Read the material field, not only the title:
+
+- **Silk.** Some listings mean mulberry silk. Others use “silk” more loosely. If the fibre matters to you, the material field and the percentage should say so.
+- **Satin or silk-like.** These are often polyester with a smooth face. They can feel similar on the skin. They are not the same fibre.
+- **Cotton, polyester, foam, or a mix.** On 30 November 2026, Manta’s material field said polyester. MyHalos used cotton in a short title and memory foam in the material field. Umisleep’s material field listed two fabrics.
+
+Three Amazon UK silk listings were opened on 30 November 2026. The titles and the material fields do not always match, so both are quoted. These are listing notes, not a wear test.
+
+| Listing | What the title says | What the material field says | Care field | Buy box, 30 Nov 2026 |
+|---|---|---|---|---|
+| [Aosun silk sleep mask, black](https://www.amazon.co.uk/dp/B0C7GPGR19?tag=stewraw25-21) | 22-momme 100% pure mulberry silk | Cotton and silk; a bullet mentions padding inside | Hand wash only | £9.02 (list price £12.99) |
+| [OLESILK sleep mask, navy](https://www.amazon.co.uk/dp/B07QKSCMGS?tag=stewraw25-21) | 100% natural mulberry silk | Silk | Hand wash only | £12.74 (list price £14.99) |
+| [Slip silk contour sleep mask, Lovely Lashes](https://www.amazon.co.uk/dp/B09CLHKX26?tag=stewraw25-21) | 100% pure mulberry 22 momme, contour shape | Cotton, polyurethane, and silk | Machine wash | £51.00 (list price £62.05) |
+
+The Slip listing’s contour shape is why it also comes up on the [sleep masks for lash extensions](/blog/sleep-masks-for-lash-extensions) page. That is a shape note, not a lash test. Some silk listings claim a benefit for wrinkles. That is the maker’s wording, and a mask is not a skin treatment. If you have a skin condition, or you react to some fabrics, a pharmacist or GP is the right person to ask, not a shop title. For washing, see [how to wash a sleep mask](/blog/how-to-wash-a-sleep-mask).
+
+## Cooling and gel sleep masks
+
+“Cooling” on a listing usually means one of three things:
+
+- **A gel pack.** Some packs can be chilled. Read whether the maker says that is safe around the eyes, how long to chill it, and whether you should wrap it. Do not put a frozen pack directly on the skin unless the instructions say so.
+- **Beads, pearls, or a “cool” knit.** These often feel cooler at first touch. That is not the same as keeping a bedroom cool all night.
+- **Silk or satin.** A smooth fabric can feel less sticky. That is a fabric choice, not proof of cooling.
+
+If you wake hot, the room and the duvet come before a mask. Read the room temperature after the heating has gone off, not at 6pm; The Sleep Charity’s range is about 16 to 18°C. Then look at the tog: 4.5 tog is the usual light shop weight and 13.5 is the usual winter weight ([what tog duvet do I need](/blog/what-tog-duvet)). A cooling mask can only change what sits on your face, so it is an optional extra. The three Amazon UK masks compared above were not chosen as cooling masks, and this page does not add a gel-mask listing, because a current Amazon UK cooling-mask page has not been checked for this guide. If night sweats are new, severe, or you are unwell, speak to a GP.
+
+## Sleep mask or blackout curtains?
+
+They do different jobs. Curtains and blinds darken the whole room, which is where both the NHS and The Sleep Charity start. A mask only covers your eyes, so it helps with light that is still getting in, for example on summer mornings, in a hotel, or for [shift workers sleeping in daylight](/blog/shift-worker-daytime-sleep). If the room is still bright, start with [blackout curtains and blinds](/blog/blackout-curtains-uk), then add a mask if you need one.
+
+This site has not worn, measured, or light-tested any mask on this page. Until a real hands-on check is done and dated, these are listing notes and published advice, not a wear test.
+`,
     category: 'Guides',
-    readTime: '8 min',
+    readTime: '10 min',
     date: '2026-11-24',
-    updated: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sleep mask.',
-    seoTitle: 'Best Sleep Masks UK: Blackout & Comfort',
-    seoDescription: 'Best sleep masks for UK buyers: how to pick a blackout, comfortable mask for side sleepers, with three Amazon UK eye mask picks compared. Not a wear test.',
+    seoTitle: 'How to Choose a Sleep Mask in the UK',
+    seoDescription: 'Best sleep masks for UK buyers: flat, contoured, silk and cooling masks compared by shape and sleeper, with three Amazon UK eye masks. Not a wear test.',
     tags: ['sleep masks', 'eye mask', 'blackout', 'side sleepers', 'UK buying guide'],
     faqs: [
       {
-        q: 'What is the best sleep mask?',
-        a: 'There is not one best sleep mask. Start with the room, then the way you lie. A flat mask can press the eye on the pillow, and a deep cup can press the temple. Darken the room first, then choose a shape. This site has not worn the listings on this page, and it does not rank a winner.',
+        q: 'What is the best sleep mask in the UK?',
+        a: 'There is not one best sleep mask in the UK. NHS Every Mind Matters lists an eye mask only after curtains are closed, the phone is silent, and clocks are out of view. Then pick a shape. On 26 December 2026 three Amazon UK listings were in stock: Umisleep at £5.39, MyHalos 3D at £13.99, and Manta Pro at £69.00. This site has not worn them and does not rank a winner.',
       },
       {
-        q: 'What is the best sleep mask in the UK?',
-        a: 'There is not one best sleep mask in the UK. NHS Every Mind Matters lists an eye mask only after curtains are closed, the phone is silent, and clocks are out of view. Then pick a shape. A flat mask can press the eye on the pillow; a deep cup can press the temple. This site has not worn them.',
+        q: 'What is the best sleep mask?',
+        a: 'There is not one best sleep mask. Start with the room, then the way you lie. A flat mask can press the eye on the pillow, and a deep cup can press the temple. Darken the room first, then choose a shape. This site has not worn the listings on this page.',
       },
       {
         q: 'Is a sleep mask the same as an eye mask for sleeping?',
-        a: 'Yes. Shops use both names for a cover worn over the eyes at night. “Sleep mask” and “sleeping mask” are the usual product names. “Eye mask” is the phrase NHS Every Mind Matters and The Sleep Charity use. “Eye cover” is another search phrase for the same product. This page is about that product, not a face-cream mask.',
+        a: 'Yes. Shops use both names for a cover worn over the eyes at night. “Sleep mask” and “sleeping mask” are the usual product names. “Eye mask” is the phrase NHS Every Mind Matters and The Sleep Charity use. This page is about that product, not a face-cream mask.',
       },
       {
         q: 'What is the best eye mask for sleeping?',
-        a: 'There is not one best eye mask for sleeping. Start with the room, then the shape. NHS Every Mind Matters lists an eye mask only after curtains, a silent phone, and clocks out of view. This site has not worn the listings and does not rank a winner.',
+        a: 'There is not one best eye mask for sleeping. Start with the room, then the shape. NHS Every Mind Matters lists an eye mask only after curtains, a silent phone, and clocks out of view. On 26 December 2026 the three UK listings on this page ran from £5.39 to £69.00. This site has not worn them.',
+      },
+      {
+        q: 'Which sleep mask should a side sleeper buy?',
+        a: 'Lie on your side for a minute before you pay. If a cup digs into the temple, read the side-sleeper guide. Manta Pro is the listing that claims cups sit flat against the temple; it was £69.00 on 26 December 2026. Umisleep’s title is written for side sleepers and was £5.39 that day. This site has not worn either mask.',
       },
       {
         q: 'Will a sleep mask or eye mask help me sleep?',
@@ -1594,39 +1890,35 @@ The product notes, and the same three shop buttons, are also on the [sleep masks
       },
       {
         q: 'Do I need a silk sleep mask?',
-        a: 'Silk is the fabric against the skin. It does not decide whether the mask blocks light at the nose, or whether it digs into your temple. Choose the shape first, then the fabric if skin or hair is the reason you are looking at silk. There is a separate silk sleep mask guide on this site.',
+        a: 'Silk is the fabric against the skin. It does not decide whether the mask blocks light at the nose, or whether it digs into your temple. Choose the shape first, then the fabric if skin or hair is the reason you are looking at silk. The silk section on this page is about fabric, not wrinkles.',
       },
       {
         q: 'Are these sleep masks safe for children?',
         a: 'Do not use these listings for a child. Manta says its mask is not suitable for children without supervision, and both Manta and MyHalos say not to use a mask if the person cannot remove it themselves. Baby sleep is a different subject.',
       },
-    
       {
-        q: 'Is a sleep mask good for wrinkles?',
-        a: 'This site does not make that claim. Some silk listings do. Those are the makers’ wording, not a test we ran, and a mask is not a skin treatment. Shape still comes first. The silk sleep mask page on this site is about fabric, not wrinkles.',
+        q: 'Can a sleep mask help a migraine?',
+        a: 'This site does not make that claim. Light sensitivity can be part of a migraine, and a dark room is a comfort step some people use. See the sleep masks and migraines page, and speak to a GP or pharmacist about treatment. A mask is not a migraine medicine.',
       },
-      {
-        q: 'Do I need a 2026 sleep mask?',
-        a: 'No. This guide is about the room and the shape, not a model year. A mask from a previous year is still chosen the same way: darken the room first, then pick a shape that is comfortable when you lie in your usual position.',
-      },],
+    ],
   },
   {
     slug: 'best-sleep-mask-for-side-sleepers',
     title: 'Best Sleep Mask for Side Sleepers',
-    excerpt: 'On your side, one eye is against the pillow. NHS and The Sleep Charity say when an eye mask is worth having. Three Amazon UK masks were in stock on 30 November 2026.',
+    excerpt: 'On your side, one eye is against the pillow. NHS and The Sleep Charity say when an eye mask is worth having. Three Amazon UK masks were in stock on 26 December 2026.',
     content: `This page is about sleep masks when one side of your face is on the pillow. The general UK chooser, which starts with the room, is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk).
 
 **Affiliate disclosure.** The three mask links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not worn these masks. The star counts below are Amazon’s, not scores we gave them.
 
-If you are reading this in the United States, the choosing advice still applies, but shop buttons and prices on this site are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over, including Fahrenheit figures.
+If you are reading this in the United States, the choosing advice still applies, but shop buttons and prices on this site are Amazon UK, in pounds. This site has not checked Amazon.com prices.
 
-This page is for side sleepers. The general chooser, including back sleepers, is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). If you are looking for the best sleep mask for side sleepers, start with the eye that is on the pillow, not with a silk claim. A flat mask presses that eye. A deep cup can press the temple instead, and then the mask is the thing keeping you awake. Light also leaks in beside the nose when the mask does not meet the bridge.
+This page is for side sleepers. The general chooser, including back sleepers, is [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). A short [sleep mask selector](/sleep-mask-selector) points to the matching guide. If the strap presses, see [sleep mask strap pressure](/blog/best-sleep-mask-uk). If light leaks at the nose, see [sleep mask light leaks](/blog/best-sleep-mask-uk). If you are looking for the best sleep mask for side sleepers, start with the eye that is on the pillow, not with a silk claim. A flat mask presses that eye. A deep cup can press the temple instead, and then the mask is the thing keeping you awake. Light also leaks in beside the nose when the mask does not meet the bridge.
 
 ## What is the best sleep mask for side sleepers?
 
 There is not one best sleep mask for side sleepers. If you sleep on your side, the mask has to block light at the nose without pressing the eye or the temple that is against the pillow. Darken the room first, then lie on your side for a minute before you decide. This site has not worn the listings here.
 
-## What is the best sleep mask?
+## Which sleep mask suits side sleeping?
 
 There is not one best sleep mask for every sleeper. The side-sleeper problem is the eye that is on the pillow. The general chooser for back sleepers as well is the [UK sleep mask guide](/blog/best-sleep-mask-uk). This site has not worn the listings here and does not rank a winner.
 
@@ -1654,13 +1946,13 @@ Same job, three shapes. The notes are the listing’s own words.
 
 ### If the mask itself is what hurts: Manta Pro
 
-The [Manta Pro](/reviews/manta-pro-sleep-mask) (ASIN B0C36K8SJJ, model PRO) is titled as a sleep mask for side sleepers. On 30 November 2026 the buy box was £55.20 and the page said in stock. MantaSleep sells it and Amazon dispatches it. The bullets say a slim angled strap and C-shaped eye cups. The description says those cups sit flat against the temple, so there is nothing between your head and the pillow. That is the reason to pay this much, if it is true on your face. We have not checked it. The material field says polyester. Care says machine wash. The age field says Adult. The colour field says “Blackone”. Amazon showed 4.1 out of 5 from 1,801 ratings, and it was number 70 in Sleep Masks. The safety line says not to use it if you have difficulty breathing or removing the mask yourself, and that it is not suitable for children without supervision. [Shop the Manta Pro](/go/manta-pro-sleep-mask).
+The [Manta Pro](/reviews/manta-pro-sleep-mask) (ASIN B0C36K8SJJ, model PRO) is titled as a sleep mask for side sleepers. On 26 December 2026 the buy box was £69.00 and the page said in stock. On 30 November 2026 it had been £55.20. The bullets say a slim angled strap and C-shaped eye cups. The description says those cups sit flat against the temple, so there is nothing between your head and the pillow. That is the reason to pay this much, if it is true on your face. We have not checked it. The material field says polyester. Care says machine wash. The age field says Adult. The colour field says “Blackone”. Amazon showed 4.1 out of 5 from 1,897 ratings, and the page said 600-plus bought in the past month. The safety line says not to use it if you have difficulty breathing or removing the mask yourself, and that it is not suitable for children without supervision. [Shop the Manta Pro](/go/manta-pro-sleep-mask).
 
 Buy this if a normal cup leaves a lump under your temple. Do not buy it for a child, and do not buy it if you cannot get a mask off on your own.
 
 ### If you want cups off the eyes, at the price people are actually paying: MyHalos
 
-The [MyHalos 3D mask](/reviews/myhalos-3d-sleep-mask) (ASIN B0F7HJ428M, model HM-SL3P-MASK) opened on grey. On 30 November 2026 the buy box was £9.99, in stock, against a list price of £13.99. The page said 200+ bought in the past month. It was number 1 in Sleep Masks. Amazon showed 4.6 out of 5 from 27,193 ratings. First Option Products sells it and Amazon dispatches it.
+The [MyHalos 3D mask](/reviews/myhalos-3d-sleep-mask) (ASIN B0F7HJ428M, model HM-SL3P-MASK) opened on grey. On 26 December 2026 the buy box was £13.99, in stock, against an RRP of £17.49. On 30 November 2026 it had been £9.99. The page said 700-plus bought in the past month. Amazon showed 4.6 out of 5 from 28,311 ratings. Confirm the seller on the listing.
 
 Read the title twice. The short title says cotton. The material field says memory foam. The longer title says soft cotton and “side sleeper friendly”. The five bullets talk about blackout, a flexible nose piece, no pressure on the eyes, memory foam, a pouch, and a 1-year warranty. They do not describe a strap that sits flat on a pillow. “Side sleeper” is in the longer title, not in the instructions. Dimensions on the page: 27.38 × 13.16 × 1.88 cm, 60 g. Care is hand wash only. The safety line says hand wash only, keep it away from fire, and do not use it if you cannot breathe or take the mask off yourself. The age field says Adult. [Shop the MyHalos mask](/go/myhalos-3d-sleep-mask).
 
@@ -1668,7 +1960,7 @@ Buy this if you want the cups off your eyelids and you will return it if the cup
 
 ### If the budget is about £5: Umisleep
 
-The [Umisleep mask](/reviews/umisleep-side-sleeper-mask) (ASIN B09DXYX7BQ, model YZ01) is titled for side sleepers, and the colour on the page was black. On 30 November 2026 the buy box was £5.12, in stock, against a list price of £7.99. The page showed Amazon’s Choice and said 100+ bought in the past week. It was number 16 in Sleep Masks. Amazon showed 4.5 out of 5 from 3,481 ratings. PRDE sells it and Amazon dispatches it.
+The [Umisleep mask](/reviews/umisleep-side-sleeper-mask) (ASIN B09DXYX7BQ, model YZ01) is titled for side sleepers, and the colour on the page was black. On 26 December 2026 the buy box was £5.39, in stock, against a list price of £7.99. On 30 November 2026 it had been £5.12. The page said 1,000-plus bought in the past month. Amazon showed 4.5 out of 5 from 3,500 ratings. Confirm the seller on the listing.
 
 The first bullet says a curved structure, designed for side sleepers, to avoid pressure on the face. Later bullets say it meets the nose, the strap adjusts, and a 3D socket leaves room for eyelashes. The material field says “100% Memory Foam, 83% Nylon and 17% Spandex”. That is two fabrics on one line. Care is hand wash only. The age field says Women, Men. The only safety line is to check the material if you react to fabrics. Dimensions: 22 × 1.2 × 10 cm, 38 g. [Shop the Umisleep mask](/go/umisleep-side-sleeper-mask).
 
@@ -1680,15 +1972,15 @@ A silk cover is a fabric question. It does not stop a flat mask pressing the eye
 
 Manta and MyHalos both say not to use the mask if you cannot remove it yourself. Manta adds that it is not for children without supervision. Umisleep’s age field says women and men. Do not put an adult mask on a baby, and do not use one for a child who cannot pull it off.
 
-A dark room is also not a cure. The NHS page above is sleep hygiene. If you are awake for hours, anxious in bed, or exhausted in the day, the eye mask is the small step after the curtains. It is not the whole plan. The [sleep hygiene checklist](/blog/sleep-hygiene-2027) is the longer list.
+A dark room is also not a cure. The NHS page above is sleep hygiene. If you are awake for hours, anxious in bed, or exhausted in the day, the eye mask is the small step after the curtains. It is not the whole plan. The [sleep hygiene checklist](/blog/bedtime-routine-uk) is the longer list.
 
 ## A sensible order
 
 1. Close the curtains and cover standby lights. Both sources above start there.
 2. If the room is still bright, try a mask on your side for a minute before you pay.
-3. If a cup digs into the temple, look at the Manta, which is the one that claims the cups sit flat. It was £55.20.
-4. If you mainly want the fabric off your eyelids, the MyHalos was the number 1 sleep mask that day, at £9.99. Read the cotton and foam lines before you trust the title.
-5. If £5 is the ceiling, the Umisleep title and first bullet say side sleepers. The materials line does not agree with itself.
+3. If a cup digs into the temple, look at the Manta, which is the one that claims the cups sit flat. It was £69.00 on 26 December 2026.
+4. If you mainly want the fabric off your eyelids, the MyHalos was £13.99 that day. Read the cotton and foam lines before you trust the title.
+5. If about £5 is the ceiling, the Umisleep title and first bullet say side sleepers. It was £5.39 that day. The materials line does not agree with itself.
 6. Shift work in daylight is the case The Sleep Charity names for an eye mask. Keep using it only if you can take it off, and only after the room is as dark as the curtains allow.
 
 ## Straps, nose bridges and pillows: the side-sleeping details
@@ -1704,16 +1996,27 @@ Once you have tried the on-your-side check above, the small design details decid
 
 None of this is a wear test. It is a list of things to check on your own face before and after you buy.
 
-The notes on these three are on the [sleep masks page](/categories/sleep-masks). For a wake-up light on a dark morning, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). This page is not medical advice.`,
+The notes on these three are on the [sleep masks page](/blog/best-sleep-mask-uk). For a wake-up light on a dark morning, see [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). This page is not medical advice.
+## Side-sleeper mask checklist
+
+1. Darken the room first with curtains or a blind, then decide whether a mask is still needed.
+2. Lie on your usual side for a minute with the mask on. Notice the eye that is down and the temple on the pillow.
+3. Check the nose bridge on each side for light leaks.
+4. Check the strap does not make a ridge under the side of your head.
+5. Check pillow height, because a pillow that is too low or too high can shift the mask.
+6. Make sure you can take the mask off yourself.
+
+For the general chooser across all sleeping positions, including contoured, silk and cooling masks, see [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk).
+`,
     category: 'Guides',
     readTime: '11 min',
     date: '2026-11-21',
-    updated: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom with a made bed. Not a photo of a sleep mask.',
     seoTitle: 'Best Sleep Mask for Side Sleepers (UK)',
-    seoDescription: 'How to choose a sleep mask or eye mask for side sleeping in the UK, using NHS and Sleep Charity advice, with three Amazon prices from 30 November 2026.',
+    seoDescription: 'How to choose a sleep mask or eye mask for side sleeping in the UK, using NHS and Sleep Charity advice, with three Amazon prices from 26 December 2026.',
     tags: ['sleep mask', 'side sleepers', 'eye mask', 'blackout', 'buying guide'],
     faqs: [
       {
@@ -1722,7 +2025,7 @@ The notes on these three are on the [sleep masks page](/categories/sleep-masks).
       },
 
       {
-        q: 'What is the best sleep mask?',
+        q: 'Which sleep mask suits side sleeping?',
         a: 'There is not one best sleep mask for every sleeper. If you sleep on your side, the mask has to block light at the nose without pressing the eye or the temple that is against the pillow. Darken the room first, then lie on your side for a minute before you decide. This site has not worn the listings here.',
       },
       {
@@ -1735,7 +2038,7 @@ The notes on these three are on the [sleep masks page](/categories/sleep-masks).
       },
       {
         q: 'Do side sleepers need a contoured sleep mask?',
-        a: 'Often they look at one, because a flat mask can press the eye that is on the pillow. The listing notes for that shape are on [contoured sleep masks](/blog/contoured-sleep-mask). This page is about sleeping on your side more generally. Lie on your side for a minute before you decide. This site has not worn the listings.',
+        a: 'Often they look at one, because a flat mask can press the eye that is on the pillow. The listing notes for that shape are on [contoured sleep masks](/blog/best-sleep-mask-uk). This page is about sleeping on your side more generally. Lie on your side for a minute before you decide. This site has not worn the listings.',
       },
       {
         q: 'Is a silk sleep mask better for side sleeping?',
@@ -1791,19 +2094,19 @@ Same brand, three togs, double size, so the tog is the thing that changes. The n
 
 ### Warm room or you overheat: Silentnight 4.5 tog
 
-The [Summer Breeze](/reviews/silentnight-45-tog-duvet) (ASIN B00TQWMVV4, model 609722GE) is 4.5 tog. On 30 November 2026 the title still said Double, and the buy box was £20.99, in stock, against a list price of £24.99. Silentnight says the filling is lightweight, the cover lets moisture out, and 4.5 tog is for summer and for people who overheat. The material fields say microfibre and hollowfibre. Care says machine wash, with no temperature. The bullets say it does not include contents likely to cause allergies. That is not an Allergy UK certificate. Amazon showed 4.6 out of 5 from 12,204 ratings. [Shop the 4.5 tog double](/go/silentnight-45-tog-duvet).
+The Summer Breeze (ASIN B00TQWMVV4, model 609722GE) is 4.5 tog. On 30 November 2026 the title still said Double, and the buy box was £20.99, in stock, against a list price of £24.99. Silentnight says the filling is lightweight, the cover lets moisture out, and 4.5 tog is for summer and for people who overheat. The material fields say microfibre and hollowfibre. Care says machine wash, with no temperature. The bullets say it does not include contents likely to cause allergies. That is not an Allergy UK certificate. Amazon showed 4.6 out of 5 from 12,204 ratings. [Shop the 4.5 tog double](/go/silentnight-45-tog-duvet).
 
 Buy this if you already know a winter duvet is too much. Do not buy it in a cold, unheated room and then add a second heavy duvet on top without thinking: Which? is talking about a designed pair, not a random stack. The age field on this listing includes “Kid”. This page is about adult duvets.
 
 ### Room stays comfortable: Silentnight 10.5 tog
 
-The [Deep Sleep 10.5 tog](/reviews/silentnight-105-tog-duvet) (ASIN B075X1QXK6, model 444736GE) is titled as a 200 × 200 cm double. On 30 November 2026 the buy box was £26.59 and in stock, sold by Amazon. On 5 December 2026 the same page had no featured offer. On 12 December 2026 a buy box was back at £17.99, with only 8 left, sold by NEEHAM LTD. On 19 December 2026 the buy box was £23.99, in stock, sold by Branded_Bedding. The £26.59 figure is the 30 November reading. The bullets say 10.5 tog is for all year, it is made in the UK, and there is a 5-year guarantee. The details table on the same page says a two-year warranty. The product description says machine washable at 40°C. The seasons field says Spring. The warmth field says Heavyweight. Those fields do not match the bullet. On 5 December 2026 Amazon showed 4.7 out of 5 from 9,190 ratings. [Shop the 10.5 tog double](/go/silentnight-105-tog-duvet).
+The Deep Sleep 10.5 tog (ASIN B075X1QXK6, model 444736GE) is titled as a 200 × 200 cm double. On 30 November 2026 the buy box was £26.59 and in stock, sold by Amazon. On 5 December 2026 the same page had no featured offer. On 12 December 2026 a buy box was back at £17.99, with only 8 left, sold by NEEHAM LTD. On 19 December 2026 the buy box was £23.99, in stock, sold by Branded_Bedding. The £26.59 figure is the 30 November reading. The bullets say 10.5 tog is for all year, it is made in the UK, and there is a 5-year guarantee. The details table on the same page says a two-year warranty. The product description says machine washable at 40°C. The seasons field says Spring. The warmth field says Heavyweight. Those fields do not match the bullet. On 5 December 2026 Amazon showed 4.7 out of 5 from 9,190 ratings. [Shop the 10.5 tog double](/go/silentnight-105-tog-duvet).
 
 Buy this if the thermometer sits around 16 to 18°C and you are not the cold one in the bed. If you wake cold in January, the 13.5 is the closer match to Which?’s “most people” winter line. If you wake hot, go to the 4.5.
 
 ### Heating goes off, or you feel the cold: Silentnight 13.5 tog
 
-The [Deep Sleep 13.5 tog](/reviews/silentnight-135-tog-duvet) (ASIN B01N12TK0A, model 444767GE) was in stock at £25.98 on 30 November 2026, and the title still said Double. The bullet says 13.5 tog is for winter. The seasons field also says Winter, which is more consistent than the 10.5 page. The warmth field says Heavyweight. The bullets again say a 5-year guarantee, and the details table again says two years. The product description says machine washable at 40°C. Made in the UK, hollowfibre, on the listing. Amazon showed 4.7 out of 5 from 2,690 ratings. [Shop the 13.5 tog double](/go/silentnight-135-tog-duvet).
+The Deep Sleep 13.5 tog (ASIN B01N12TK0A, model 444767GE) was in stock at £25.98 on 30 November 2026, and the title still said Double. The bullet says 13.5 tog is for winter. The seasons field also says Winter, which is more consistent than the 10.5 page. The warmth field says Heavyweight. The bullets again say a 5-year guarantee, and the details table again says two years. The product description says machine washable at 40°C. Made in the UK, hollowfibre, on the listing. Amazon showed 4.7 out of 5 from 2,690 ratings. [Shop the 13.5 tog double](/go/silentnight-135-tog-duvet).
 
 Buy this for a British winter in a room that cools down, or if you are the person who steals the duvet. Skip it if your bedroom stays at the top of The Sleep Charity’s range and you already overheat. A 13.5 in an 18°C room is a lot of insulation.
 
@@ -1829,17 +2132,32 @@ The [Lullaby Trust](https://www.lullabytrust.org.uk/baby-safety/baby-product-inf
 
 The mattress underneath is a separate purchase. Notes on that, and on these three duvets, are on the [mattresses and bedding page](/categories/mattresses). This page is not medical advice.
 
-Under the sheet, a protector is a separate purchase from the duvet. The three Silentnight protectors on this site differ in what their listings say about water: the [waterproof protector](/reviews/silentnight-waterproof-protector), the [Supersoft protector](/reviews/silentnight-supersoft-protector), and the [anti-allergy protector](/reviews/silentnight-anti-allergy-protector).
+Under the sheet, a protector is a separate purchase from the duvet. The three Silentnight protectors on this site differ in what their listings say about water: the [waterproof protector](/blog/best-mattress-protector-uk), the [Supersoft protector](/blog/best-mattress-protector-uk), and the [anti-allergy protector](/blog/best-mattress-protector-uk).
+
+## Silentnight 4.5, 10.5 and 13.5 tog doubles compared
+
+The three Silentnight double duvets on this page are the same brand and size, so the tog is the main difference. The figures are what each listing said, with the check dates shown. This site has not slept under them.
+
+| | Silentnight Summer Breeze 4.5 tog | Silentnight Deep Sleep 10.5 tog | Silentnight Deep Sleep 13.5 tog |
+|---|---|---|---|
+| Listing’s own season wording | 4.5 tog is for summer and for people who overheat | Bullet says all year; seasons field says Spring; warmth field says Heavyweight | Bullet and seasons field say winter; warmth field says Heavyweight |
+| Filling and cover | Microfibre and hollowfibre; cover lets moisture out | Hollowfibre, made in the UK | Hollowfibre, made in the UK |
+| Washing | Machine wash, no temperature given | Machine washable at 40°C | Machine washable at 40°C |
+| Guarantee | Not recorded on this page | Bullets say 5 years; details table says two years | Bullets say 5 years; details table says two years |
+| Buy box | £20.99 on 30 Nov 2026 | £26.59 on 30 Nov 2026; £23.99 on 19 Dec 2026 | £25.98 on 30 Nov 2026 |
+| Start here if | You throw the duvet off, or the room stays warm | The room stays around 16 to 18°C and you are not a cold sleeper | The heating goes off and you wake cold |
+
+Prices change often: the 10.5 tog listing had no featured offer on 5 December 2026 and was back at £17.99 on 12 December 2026. Confirm the buy box and the size menu before you pay.
 `,
     category: 'Guides',
     readTime: '12 min',
     date: '2026-11-14',
-    updated: '2026-12-12',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom with a made bed. Not a photo of a specific duvet.',
-    seoTitle: 'What Tog Duvet Do I Need? (UK)',
-    seoDescription: 'What tog duvet to buy for a UK winter bedroom, including 16 to 18°C rooms: 4.5, 10.5 or 13.5, from Which? and The Sleep Charity, plus three Silentnight prices checked on 30 November 2026.',
+    seoTitle: 'What Tog Duvet Do I Need? UK Tog Guide',
+    seoDescription: 'What tog duvet do you need for a UK winter bedroom? 4.5, 10.5 or 13.5 tog, from Which? and The Sleep Charity, with three Silentnight doubles compared.',
     tags: ['duvets', 'tog', 'hot sleepers', 'bedding', 'winter'],
     faqs: [
       {
@@ -1940,7 +2258,7 @@ Stomach sleeping will not be rescued by a side-sleeper pillow. The NHS leaflets 
 
 ## What we would not buy for this job
 
-The [Eight Sleep pillow cover](/reviews/eight-sleep-pillow-cover) is about £999 and only works with an Eight Sleep Pod. It changes temperature. It does not set the height of your neck. Skip it unless you already own the Pod.
+The [Eight Sleep pillow cover](/reviews/eight-sleep-pod-6) is about £999 and only works with an Eight Sleep Pod. It changes temperature. It does not set the height of your neck. Skip it unless you already own the Pod.
 
 Light is a different problem from pillow height. If the room is still bright after the curtains are closed, the buying notes are in [best sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers). A mask will not hold your neck up. Noise is a third problem. If a plug hurts the ear that is on the pillow, the buying notes are in [best earplugs for side sleepers](/blog/best-earplugs-for-side-sleepers).
 
@@ -1979,12 +2297,14 @@ The photo test above gives one of a few results. This table says what each resul
 4. If you already know you need a firmer shape that will not collapse, buy the Ultragel and return it if the photo test fails. Amazon’s page was offering free returns when we looked.
 5. Keep the old pillow until the new one has survived a week. A lot of “best pillow” disappointment is a height miss, and you can often send it back.
 
+If the pressure comes from something worn over or in your ear rather than from the pillow, compare [sleep headphones and earbuds for sleeping on your side](/blog/sleep-headphones-uk).
+
 This page is not medical advice.`,
     category: 'Guides',
     readTime: '12 min',
     date: '2026-11-07',
+    updated: '2026-12-31',
     author: 'SleepBetterHub Editorial Team',
-    updated: '2026-11-28',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom with a made bed. Not a photo of a specific pillow.',
     seoTitle: 'Best Pillow for Side Sleepers (UK)',
@@ -2023,7 +2343,7 @@ This page is not medical advice.`,
     excerpt: 'If your mouth falls open at night, the NHS lists a chin strap or a vestibular shield, not mouth tape. Nasal strips are for a blocked or narrow nose. Here is how those options compare, including the cautions from Which? and a 2025 review of mouth tape.',
     content: `**Affiliate disclosure.** Some links below go to Amazon with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Brand-site links are marked on the product page when they are not commissioned. Prices were checked in November 2026 and will move. This page is not medical advice.
 
-If your mouth falls open while you sleep, the [NHS snoring page](https://www.nhs.uk/symptoms/snoring/) lists a chin strap to hold your mouth closed, or a vestibular shield, which is a device you wear in your mouth to encourage you to breathe through your nose. If the problem is a blocked or narrow airway in the nose, it lists nasal strips or dilators, or a decongestant or nasal spray. Mouth tape is not on that table. A longer note on [nasal breathing](/blog/nasal-breathing-global-benefits) sits on this site; it is not a treatment plan.
+If your mouth falls open while you sleep, the [NHS snoring page](https://www.nhs.uk/symptoms/snoring/) lists a chin strap to hold your mouth closed, or a vestibular shield, which is a device you wear in your mouth to encourage you to breathe through your nose. If the problem is a blocked or narrow airway in the nose, it lists nasal strips or dilators, or a decongestant or nasal spray. Mouth tape is not on that table. A longer note on [nasal breathing](/blog/how-to-stop-mouth-breathing-at-night) sits on this site; it is not a treatment plan.
 
 A 2025 systematic review of mouth taping (Rhee and colleagues, 10 studies and 213 people) found limited evidence of benefit and raised a risk of harm if the nose is blocked. [Which?](https://www.which.co.uk/reviews/anti-snoring-devices/article/best-anti-snoring-devices-aFe7y5S0IyKU) did not test mouth tape, because of those safety concerns. If you still want to try tape, treat it as a secondary option only after the NHS matches, and only if your nose is already clear.
 
@@ -2104,21 +2424,25 @@ Dream Recovery and SayLess are real brands, but they sell from their own sites r
 4. Only add tape if you can breathe through your nose comfortably while awake, you have tried it in the day, and none of the “do not use” points apply.
 5. If the tape comes off, or you wake anxious, stop. A stronger adhesive is not the fix for a blocked nose.
 
-The longer version of the breathing work is our [30-day plan to stop mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night). The product grid is on the [mouth tape hub](/mouth-tape) and the [nasal strips page](/categories/nasal). If you are the person trying to sleep next to the snoring, that is a different question: [best earplugs for side sleepers](/blog/best-earplugs-for-side-sleepers). Plugs do not treat the snorer. If you are unsure tape is even appropriate, use the [two-minute quiz](/quiz) before you buy.
+The longer version of the breathing work is our [30-day plan to stop mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night). The product grid is on the [mouth tape hub](/mouth-tape), and the nasal strip and dilator notes are further down this page. If you are the person trying to sleep next to the snoring, that is a different question: [best earplugs for side sleepers](/blog/best-earplugs-for-side-sleepers). Plugs do not treat the snorer. If you are unsure tape is even appropriate, use the [two-minute quiz](/quiz) before you buy.
 
 ## When to skip these products and see a GP
 
 See a doctor before you buy a strip, a dilator, a chin strap or tape if snoring comes with pauses, choking, morning headaches, or sleepiness that gets in the way of the day. These products do not hold the throat open, and they are not a sleep study.
 
-This page is not medical advice.`,
+This page is not medical advice.
+## Nasal strips and dilators: the listing notes
+
+If the nose is the narrow point, the NHS snoring page lists nasal strips or dilators. The two nasal products with listing notes on this site are [Breathe Right Clear strips](/reviews/breathe-right-clear), an external strip, and the [reusable nasal dilator](/reviews/nasal-dilator-pro), an internal option. Those notes restate what the listings say. They are not a test, and a nasal strip or dilator is not a treatment for sleep apnoea.
+`,
     category: 'Guides',
     readTime: '12 min',
     date: '2026-11-02',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
-    updated: '2026-11-28',
     image: '/images/nasal-product.jpg',
     seoTitle: 'Mouth Tape vs Nasal Strips for Snoring',
-    seoDescription: 'If your mouth falls open, the NHS lists a chin strap or a vestibular shield. Nasal strips are for a blocked nose. Mouth tape has limited evidence and safety cautions.',
+    seoDescription: 'If your mouth falls open, the NHS lists a chin strap or vestibular shield. Nasal strips are for a blocked nose. Mouth tape has safety cautions.',
     tags: ['snoring', 'mouth tape', 'nasal strips', 'buyer guide'],
     faqs: [
       {
@@ -2153,7 +2477,7 @@ This page is not medical advice.`,
 
 This is the buying guide: how the designs differ, and which UK listings were in stock. The comparison table, plus longer notes on types, beards, CPAP, snoring, and how to apply a strip, are on the [mouth tape hub](/mouth-tape).
 
-If you are reading this in the United States, the choosing advice still applies, but shop buttons and prices on this site are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over, including Fahrenheit figures.
+If you are reading this in the United States, the choosing advice still applies, but shop buttons and prices on this site are Amazon UK, in pounds. This site has not checked Amazon.com prices.
 
 An earlier version of this page described an eight-week test with 12 people. This site did not run that test. What follows is how the strips are designed, and which shops were actually selling them in November 2026.
 
@@ -2170,17 +2494,17 @@ Mouth tape is only worth buying if you can already breathe through your nose whi
 
 ## A simple way to choose
 
-1. Blocked nose, a cold, or you cannot nose-breathe while awake: do not tape. Use a [nasal strip or dilator](/categories/nasal), or see a GP if snoring comes with pauses.
+1. Blocked nose, a cold, or you cannot nose-breathe while awake: do not tape. Use a [nasal strip or dilator](/blog/mouth-tape-vs-nasal-strips-for-snoring), or see a GP if snoring comes with pauses.
 2. Beard or stubble, and the nose is clear: Hostage Tape’s bullets still say facial hair, but on 30 November 2026 the title said “for Women” and the colour was Rose. Read both.
 3. You want to be able to open your mouth, or you want a gentler adhesive: MyoTape’s around-the-lips shape is the closer match. The Amazon button is the sensitive-skin, medium pack, which was in stock on 30 November 2026. Kids packs are a different product; do not buy this one for a child.
 4. You want a vent and will buy from the brand: SomniFix, knowing that click is not commissioned.
 
-The longer breathing plan is [how to stop mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night). If the problem is falling asleep rather than an open mouth, start with [how to fall asleep fast](/blog/how-to-fall-asleep-fast-naturally) and the [sleep hygiene checklist](/blog/sleep-hygiene-2027). This page is not medical advice.` ,
+The longer breathing plan is [how to stop mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night). If the problem is falling asleep rather than an open mouth, start with [how to fall asleep fast](/blog/how-to-fall-asleep-fast-naturally) and the [sleep hygiene checklist](/blog/bedtime-routine-uk). This page is not medical advice.` ,
     category: 'Mouth Taping',
     readTime: '7 min',
     date: '2026-01-12',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
-    updated: '2026-11-24',
     image: '/images/dream-recovery-tape.jpg',
     seoTitle: 'Mouth Tape for Beards, Skin and Hold',
     seoDescription: 'How to choose mouth tape in the UK without a fake lab score. Beard hold, a lip-surround strip, a vent, and which listings were in stock in November 2026.',
@@ -2246,7 +2570,7 @@ This site has not measured how often those problems happen.
 
 ## How to read a listing
 
-A listing that says “beard-friendly,” “for sensitive skin,” or “for side sleepers” is describing the product the seller is advertising. It is not a wear test by this site, and it is not a clinical claim we have checked. The [mouth tape hub](/mouth-tape) collects those listing notes with dated prices, and the [mouth tape buying guide](/blog/best-mouth-tape-2027) explains the shapes (solid strip, vented strip, strip around the lips) without ranking a winner. The [side sleeper](/blog/mouth-tape-side-sleepers) and [mistakes](/blog/mouth-taping-mistakes-2027) pages explain why a design might be listed that way, not whether it worked for a panel.
+A listing that says “beard-friendly,” “for sensitive skin,” or “for side sleepers” is describing the product the seller is advertising. It is not a wear test by this site, and it is not a clinical claim we have checked. The [mouth tape hub](/mouth-tape) collects those listing notes with dated prices, and the [mouth tape buying guide](/mouth-tape) explains the shapes (solid strip, vented strip, strip around the lips) without ranking a winner. The [side sleeper](/mouth-tape) and [mistakes](/blog/is-mouth-tape-safe) pages explain why a design might be listed that way, not whether it worked for a panel.
 
 If you want help starting with the nose rather than with tape, use [mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night). That page is not a 30-day plan.
 
@@ -2283,19 +2607,19 @@ Mouth tape claims usually arrive as a confident sentence on a listing, an advert
 
 - Read [is mouth tape safe](/blog/is-mouth-tape-safe) and check that none of the groups who should avoid tape applies to you.
 - Confirm you can breathe comfortably through your nose while awake, including on the day you plan to try it.
-- Decide which shape you are comfortable with: a solid strip, a vented strip, or an open-centre frame such as [MyoTape](/reviews/mytape). The [mouth tape buying guide](/blog/best-mouth-tape-2027) explains the shapes.
+- Decide which shape you are comfortable with: a solid strip, a vented strip, or an open-centre frame such as [MyoTape](/reviews/mytape). The [mouth tape buying guide](/mouth-tape) explains the shapes.
 - Check where the strip is sold. Some brands, such as [ZzzTape](/reviews/zzztape) and [SayLess](/reviews/sayless), sell from their own sites rather than Amazon UK, so check delivery, returns and the landed price in pounds.
 - Read the adhesive and material notes if your skin reacts to plasters, and plan a daytime patch test as the safety notes suggest.
 - If you use CPAP, ask your sleep clinic or provider first; see [mouth tape with CPAP](/blog/mouth-tape-with-cpap).
 - Have a plan for taking the strip off quickly, and stop if you feel anxious, blocked or short of breath.
 
-Common errors, such as taping over a blocked nose or choosing a strip for a beard without checking the listing, are covered on [mouth taping mistakes](/blog/mouth-taping-mistakes-2027).
+Common errors, such as taping over a blocked nose or choosing a strip for a beard without checking the listing, are covered on [mouth taping mistakes](/blog/is-mouth-tape-safe).
 ` ,
     category: 'Science & Safety',
     readTime: '4 min',
     date: '2026-01-08',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
-    updated: '2026-11-30',
     image: '/images/somnifix-tape.jpg',
     seoTitle: 'Mouth Taping: Benefits and Risks',
     seoDescription: 'What mouth taping is used for, who should avoid it, and the limits of what this site has checked. Not a lab test and not medical advice.',
@@ -2331,7 +2655,7 @@ Common errors, such as taping over a blocked nose or choosing a strip for a bear
     slug: 'how-to-stop-mouth-breathing-at-night',
     title: 'Mouth Breathing at Night: What to Check First',
     excerpt: 'What to check if you mouth-breathe at night, starting with the nose. Tape is not a treatment plan. This site has not diagnosed anyone.',
-    content: `Mouth breathing at night can have more than one cause, including a blocked nose, allergies, or habit. This site has not diagnosed anyone, and this page is not a 30-day treatment plan. It is a practical first-checks note, not the wider claims page, which is [nasal breathing claims](/blog/nasal-breathing-global-benefits).
+    content: `Mouth breathing at night can have more than one cause, including a blocked nose, allergies, or habit. This site has not diagnosed anyone, and this page is not a 30-day treatment plan. It is a practical first-checks note. The wider claims about nasal breathing are covered further down this page.
 
 If your nose is blocked while you are awake, do not start with tape. Speak to a pharmacist or a GP if congestion keeps coming back. Snoring with pauses, choking, or daytime sleepiness belongs with a GP, not with a shop button.
 
@@ -2341,13 +2665,13 @@ The [NHS snoring page](https://www.nhs.uk/symptoms/snoring/) lists everyday chan
 
 The NHS snoring page’s own list says to sleep on your side, and suggests taping or stitching a tennis ball to the back of your sleepwear, or a special pillow or bed wedge, to help you stay there. That is NHS snoring advice, not an endorsement of mouth tape, and not a reason to start a strip.
 
-If you want a product that opens the nose, start with [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring). Those notes are not a test. There is also a [nasal category](/categories/nasal) of listing notes on this site, and a longer note on [nasal breathing at night](/blog/nasal-breathing-global-benefits).
+If you want a product that opens the nose, start with [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring). Those notes are not a test. The listing notes for nasal strips and dilators are in [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring).
 
 A dry or heated room can make a nose feel more blocked. [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may find it easier to sleep in a room that is quiet, dark and cool, and [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) puts an ideal bedroom at around 16-18°C. Those are comfort notes for the room, not a treatment for mouth breathing.
 
 ## If you are still considering tape
 
-Mouth tape is only worth considering if you can already breathe through your nose while you are awake. It does not treat sleep apnoea, insomnia, or a blocked nose. Start with [is mouth tape safe](/blog/is-mouth-tape-safe). The claims people repeat, and the risks, are on [mouth taping: benefits and risks](/blog/mouth-taping-benefits-risks). Common setup problems are on [mouth taping mistakes](/blog/mouth-taping-mistakes-2027). If you sleep on your side, the [side sleeper tape notes](/blog/mouth-tape-side-sleepers) explain why a listing might mention that position. None of those pages is a wear test.
+Mouth tape is only worth considering if you can already breathe through your nose while you are awake. It does not treat sleep apnoea, insomnia, or a blocked nose. Start with [is mouth tape safe](/blog/is-mouth-tape-safe). The claims people repeat, and the risks, are on [mouth taping: benefits and risks](/blog/is-mouth-tape-safe). Common setup problems are on [mouth taping mistakes](/blog/is-mouth-tape-safe). If you sleep on your side, the [side sleeper tape notes](/mouth-tape) explain why a listing might mention that position. None of those pages is a wear test.
 
 If you and a clinician have agreed to try a strip, follow the pack, start with part of a night, and take it off if you feel anxious, blocked, or short of breath. This site has not measured how long it takes to get used to tape, and it does not say you will wake with your mouth closed after a set number of weeks.
 
@@ -2410,12 +2734,28 @@ Take the note with you if you speak to a pharmacist or GP. If the note shows pau
 ## If your child breathes through their mouth at night
 
 This page and the listings on this site are for adults. Children are not small adults for this purpose: do not put adult mouth tape on a child, and do not buy a strip sized for adults to try on them. If a child regularly breathes through their mouth, snores, or seems very sleepy in the day, speak to a GP or health visitor rather than trying a product. The room advice for children is also different in places, and the [kids’ blackout and night lights](/blog/kids-blackout-and-night-lights) guide covers the bedroom side.
+
+## Claims about nasal breathing you will see elsewhere
+
+These lines are often repeated online. This site has not checked them, and it does not rank nasal breathing as a treatment:
+
+- A change in oxygen or carbon dioxide
+- Less snoring
+- Less dry mouth in the morning
+- A nitric-oxide or circulation effect
+- Fewer brief awakenings
+
+## Why the mouth might fall open
+
+A blocked or narrow nose is the usual first thing to check. Allergies, a cold, or a structural problem such as a deviated septum can all make the nose harder to use. Enlarged tonsils or adenoids can be an issue, including in children, but this site does not diagnose children and does not recommend adult mouth tape for them. Climate, heating, and dry indoor air can make a nose feel more blocked. That is a comfort note, not a finding about a country or a season, and it is not a reason to start tape.
+
+This page does not tell you to tape your mouth to “force” nasal breathing, and it does not tell you to follow a daytime breathing exercise or a myofunctional video. This site has not tested those.
 ` ,
     category: 'Guides',
     readTime: '4 min',
     date: '2026-01-05',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
-    updated: '2026-11-30',
     image: '/images/nasal-dilator.jpg',
     seoTitle: 'Mouth Breathing at Night',
     seoDescription: 'Steps people try when they want to breathe through the nose at night, including nasal hygiene and when not to use tape. Not a reader trial.',
@@ -2458,7 +2798,7 @@ The evening sequence — phones, lights, and what to do if you are still awake �
 ## What the published advice actually says
 
 - [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) says you may sleep more easily in a room that is quiet, dark and cool. The practical list includes a regular sleep schedule, winding down, earplugs if noise is the problem, a silent phone, curtains fully closed, clocks out of view, an eye mask if light is still a problem, and, if you want it, a steady background sound.
-- [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) advises a typical adult bedroom at about 16 to 18°C, and says the room needs to be dark enough that you ideally should not see the other side of it. There is a longer [bedroom temperature](/blog/best-bedroom-temperature-uk) guide, and a [bedroom environment hub](/guides/bedroom-environment) that collects these pages.
+- [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) advises a typical adult bedroom at about 16 to 18°C, and says the room needs to be dark enough that you ideally should not see the other side of it. There is a longer [bedroom temperature](/blog/best-bedroom-temperature-uk) guide, and a [bedroom environment hub](/categories) that collects these pages.
 
 This site has not measured which habit helps more, and it does not rank gadgets.
 
@@ -2538,7 +2878,7 @@ A tracker can record a night. It does not tell you what to buy. See [what a slee
 
 A long checklist can be hard to keep. A practical way to use it is to pick the one item that most obviously applies to your nights, change only that, and keep the rest as it is for a couple of weeks. For example, if the main problem is a lie-in at weekends, start with the same get-up time every day. If the main problem is a bright phone in bed, start with putting it out of reach.
 
-Keep the comparison simple: notice whether you feel more alert in the day, rather than chasing a tracker score. This site has not measured how long any habit takes to make a difference, and it does not promise one. The [habits that stick](/blog/building-sleep-habits-that-stick) guide looks at keeping a change going once you have started it.
+Keep the comparison simple: notice whether you feel more alert in the day, rather than chasing a tracker score. This site has not measured how long any habit takes to make a difference, and it does not promise one. The [habits that stick](/blog/bedtime-routine-uk) guide looks at keeping a change going once you have started it.
 
 ## Shift work, teenagers and other exceptions
 
@@ -2563,8 +2903,8 @@ This page is not medical advice.` ,
     category: 'Sleep Optimization',
     readTime: '7 min',
     date: '2026-01-02',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
-    updated: '2026-11-30',
     image: '/images/mattress.jpg',
     seoTitle: 'Sleep Hygiene Checklist',
     seoDescription: 'A checklist of sleep habits often discussed for insomnia, and when to speak to a GP. This site has not ranked them in a lab.',
@@ -2659,7 +2999,7 @@ Speak to your GP if adjusting your schedule and bedroom environment has not help
 
 The season changes which lever matters most. In December and January, much of the UK is still dark when people get up for work, so the morning daylight signal in step 1 is harder to get. On a dark morning, turning on bright indoor lights and sitting near a window is a practical substitute until it is light outside. A sunrise alarm clock is a wake-up aid, not a way to fall asleep, but the [sunrise alarm clocks UK](/blog/sunrise-alarm-clocks-uk) guide explains how those listings describe their gradual light.
 
-In June and July the problem is the opposite: it can still be light late in the evening and bright again well before a normal wake time. That is when blackout linings, or a contoured mask if the curtains cannot be changed, do the most work. The clocks change adds a one-off shift on top of the seasons, and [clocks go forward 2027](/blog/clocks-go-forward-sleep-2027) sets out a gradual way to move bedtime and wake time. In January, [getting your sleep back on track](/blog/january-sleep-routine-uk) covers the return to a work routine.
+In June and July the problem is the opposite: it can still be light late in the evening and bright again well before a normal wake time. That is when blackout linings, or a contoured mask if the curtains cannot be changed, do the most work. The clocks change adds a one-off shift on top of the seasons, and [clocks go forward 2027](/blog/clocks-go-forward-sleep-2027) sets out a gradual way to move bedtime and wake time. In January, [getting your sleep back on track](/blog/bedtime-routine-uk) covers the return to a work routine.
 
 ## 7. A bedtime checklist for nights when you cannot drop off
 
@@ -2677,8 +3017,8 @@ If your mind starts racing as soon as the lights go off, the problem is less abo
     category: 'Insomnia & Anxiety',
     readTime: '5 min',
     date: '2026-02-10',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
-    updated: '2026-11-30',
     image: '/images/eight-sleep-pod.jpg',
     imageAlt: 'A bed with a white cover. Not a photo of a sleep technique.',
     seoTitle: 'How to Fall Asleep Faster',
@@ -2772,8 +3112,8 @@ For persistent insomnia tied to anxious thoughts, the first-line evidence-based 
     category: 'Insomnia & Anxiety',
     readTime: '5 min',
     date: '2026-02-12',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
-    updated: '2026-11-30',
     image: '/images/apigenin-supplement.jpg',
     seoTitle: 'Sleep Anxiety Remedies',
     seoDescription: 'Notes on sleep anxiety and orthosomnia: routines, when to ask about CBT-I, and tools that are not a treatment.',
@@ -2823,7 +3163,7 @@ If you are considering one of these products, treat it as a single listing, not 
 
 The [NHS insomnia page](https://www.nhs.uk/conditions/insomnia/), last reviewed on 19 March 2024, says to see a GP if changing your sleeping habits has not helped, you have had trouble sleeping for months, or insomnia is affecting your daily life. It also says GPs now rarely prescribe sleeping pills. A supplement bought online is not a substitute for that advice, and it is not a sleeping pill this site is recommending.
 
-[NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) starts with a regular routine, a calmer hour before bed, and a quieter, darker, cooler room. Start there, or with the [sleep hygiene](/blog/sleep-hygiene-2027) and [bedtime routine](/blog/bedtime-routine-uk) guides on this site, rather than with a shopping list.
+[NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) starts with a regular routine, a calmer hour before bed, and a quieter, darker, cooler room. Start there, or with the [sleep hygiene](/blog/bedtime-routine-uk) and [bedtime routine](/blog/bedtime-routine-uk) guides on this site, rather than with a shopping list.
 
 ## What is often repeated, and what this page will not claim
 
@@ -2869,8 +3209,8 @@ Keep the three product pages in this order if you are only reading: the label, t
     category: 'Supplements',
     readTime: '6 min',
     date: '2026-07-02',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
-    updated: '2026-11-30',
     image: '/images/magnesium-supplement.jpg',
     seoTitle: 'Magnesium, Theanine, Apigenin',
     seoDescription: 'Notes on magnesium, L-theanine, and apigenin as they are sold. Not a dose chart from this site, and not a lab test.',
@@ -2934,27 +3274,27 @@ These are the makers’ and sellers’ labels, with dated shop notes. They are n
 
 ## Practical notes that do not need a lab
 
-- Only tape if you can breathe through your nose while awake. A [nasal strip](/categories/nasal) comes first if you cannot. The NHS snoring page is the source this site follows for that step.
+- Only tape if you can breathe through your nose while awake. A [nasal strip](/blog/mouth-tape-vs-nasal-strips-for-snoring) comes first if you cannot. The NHS snoring page is the source this site follows for that step.
 - Start with part of the night if you and a clinician have agreed a strip is reasonable. If you wake anxious, take it off. This site has not measured how long it takes to get used to tape.
 - CPAP users should ask the sleep clinic or CPAP provider that looks after the mask before adding tape. See [mouth tape with CPAP](/blog/mouth-tape-with-cpap). A listing tagged for CPAP or for side sleepers is still the maker’s claim.
 - Side sleeping does not make the safety rules milder. Do not use tape if you have untreated sleep apnoea, unless a clinician who knows your case has said otherwise.
 
-Safety notes and the product grid are on the [mouth tape hub](/mouth-tape). The [mouth tape buying guide](/blog/best-mouth-tape-2027) compares the shapes without ranking a winner. If you want help starting with the nose rather than with tape, use [mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night). That page is not a 30-day plan.
+Safety notes and the product grid are on the [mouth tape hub](/mouth-tape). The [mouth tape buying guide](/mouth-tape) compares the shapes without ranking a winner. If you want help starting with the nose rather than with tape, use [mouth breathing at night](/blog/how-to-stop-mouth-breathing-at-night). That page is not a 30-day plan.
 
 This page is not medical advice.
 
 
-A poor hold on your side is also not a reason to add a second strip. That is one of the [mouth taping mistakes](/blog/mouth-taping-mistakes-2027) this site already flags. Follow the pack, and take the strip off if it peels into a shape that makes it harder to breathe or harder to remove.
+A poor hold on your side is also not a reason to add a second strip. That is one of the [mouth taping mistakes](/blog/is-mouth-tape-safe) this site already flags. Follow the pack, and take the strip off if it peels into a shape that makes it harder to breathe or harder to remove.
 
 
 If you only remember one thing from this page: side sleeping is a snoring tip on the NHS page, and a pillow problem for a strip of tape. It is not a reason to start tape, and it is not a reason to trust a “for side sleepers” label as a test.
 
-For the claims made about mouth taping and the risks to weigh first, read [mouth taping: benefits and risks](/blog/mouth-taping-benefits-risks). Brand-direct strips sold outside Amazon UK, such as [SayLess](/reviews/sayless), have their own listing notes.
+For the claims made about mouth taping and the risks to weigh first, read [mouth taping: benefits and risks](/blog/is-mouth-tape-safe). Brand-direct strips sold outside Amazon UK, such as [SayLess](/reviews/sayless), have their own listing notes.
 `, 
     category: 'Mouth Taping',
     readTime: '4 min',
     date: '2026-07-06',
-    updated: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/mytape.jpg',
     seoTitle: 'Mouth Tape for Side Sleepers',
@@ -3016,7 +3356,7 @@ The same NHS page says to see a GP if your breathing stops and starts while you 
 
 Some people become more anxious about the score than about the night. That pattern is sometimes called orthosomnia. This site does not diagnose it. If the app is making you more worried, it is reasonable to put the device away and go back to the room and the schedule. That is also covered on the [sleep anxiety](/blog/sleep-anxiety-remedies) page.
 
-This site does not tell you to “fix” a low HRV number with a supplement, or to treat a low deep-sleep reading with a cooling mattress or magnesium. Those leaps are not something this site has measured. If you are looking at a supplement, speak to a GP or pharmacist first. The [Eight Sleep](/reviews/eight-sleep-pod-6) and [Oura Ring](/reviews/oura-ring-gen3) pages on this site are product notes, not a clinical reading, and not a ranking.
+This site does not tell you to “fix” a low HRV number with a supplement, or to treat a low deep-sleep reading with a cooling mattress or magnesium. Those leaps are not something this site has measured. If you are looking at a supplement, speak to a GP or pharmacist first. The [Eight Sleep](/reviews/eight-sleep-pod-6) and [Oura Ring](/reviews/oura-ring-4) pages on this site are product notes, not a clinical reading, and not a ranking.
 
 ## How to use a tracker more carefully, if you keep it
 
@@ -3025,7 +3365,7 @@ This site does not tell you to “fix” a low HRV number with a supplement, or 
 - If you changed several things at once, the app cannot tell you which one mattered.
 - A tracker is not a reason to stay in bed longer to “catch up” after a short night. The NHS insomnia page says not to sleep in after a bad night — stick to your usual hours.
 
-The [sleep hygiene](/blog/sleep-hygiene-2027) guide and the [bedroom environment](/guides/bedroom-environment) hub cover the room and the routine without a score attached.
+The [sleep hygiene](/blog/bedtime-routine-uk) guide and the [bedroom environment](/categories) hub cover the room and the routine without a score attached.
 
 This page is not medical advice. If you feel unwell, or you are exhausted in the day, speak to a GP rather than chasing the number.
 
@@ -3035,8 +3375,8 @@ The NHS insomnia page, last reviewed on 19 March 2024, says you probably do not 
     category: 'Sleep Optimization',
     readTime: '4 min',
     date: '2026-07-10',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
-    updated: '2026-11-30',
     image: '/images/gadget-tracker.jpg',
     seoTitle: 'How to Read a Sleep Tracker',
     seoDescription: 'What sleep-tracker numbers are called, including readiness, stages, and HRV. This site does not say which number to chase.',
@@ -3082,13 +3422,13 @@ A strip can hold the lips together. It does not treat sleep apnoea, insomnia, an
 
 If snoring comes with pauses, choking, or daytime sleepiness, speak to a GP. Tape will not diagnose that and will not treat it. If you already use a CPAP mask, ask the sleep clinic or CPAP provider that looks after it before you add a strip. The [mouth tape with CPAP](/blog/mouth-tape-with-cpap) page has the longer caution note.
 
-The claims people repeat, and the risks, are on [mouth taping: benefits and risks](/blog/mouth-taping-benefits-risks).
+The claims people repeat, and the risks, are on [mouth taping: benefits and risks](/blog/is-mouth-tape-safe).
 
 ## 3. Adding a second strip, or using any adhesive you have to hand
 
 A poor fit is a reason to stop and read the pack, not a reason to add another strip or to reach for ordinary medical tape. Different designs sit over the lips, around them, or have a vent. This site has not tested which shape holds, and it does not rank a winner.
 
-The [mouth tape hub](/mouth-tape) is the comparison of listings on this site, and the [mouth tape buying guide](/blog/best-mouth-tape-2027) explains the shapes. Those notes are dated buying notes, not a wear test. Take the strip off at once if you feel anxious, blocked, or short of breath, and do not use it if you cannot take it off yourself.
+The [mouth tape hub](/mouth-tape) is the comparison of listings on this site, and the [mouth tape buying guide](/mouth-tape) explains the shapes. Those notes are dated buying notes, not a wear test. Take the strip off at once if you feel anxious, blocked, or short of breath, and do not use it if you cannot take it off yourself.
 
 ## 4. Expecting the first night to settle everything
 
@@ -3100,7 +3440,7 @@ If you and a clinician have agreed that a strip is reasonable, follow the pack. 
 
 Tape does not change alcohol, a blocked nose, or an inconsistent schedule. The [NHS insomnia page](https://www.nhs.uk/conditions/insomnia/) lists alcohol, caffeine or nicotine, and a room that is too hot or cold, among common causes of insomnia. [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) also says alcohol can have disruptive effects on sleep.
 
-If you are already drowsy or congested, do not add a strip. The [sleep hygiene](/blog/sleep-hygiene-2027) guide covers schedule, light, and the room. This site has not compared tape on its own with tape plus those habits.
+If you are already drowsy or congested, do not add a strip. The [sleep hygiene](/blog/bedtime-routine-uk) guide covers schedule, light, and the room. This site has not compared tape on its own with tape plus those habits.
 
 ## A short safety reminder
 
@@ -3109,14 +3449,14 @@ Do not use mouth tape on a child unless a product is expressly made for that. Th
 If you have untreated sleep apnoea or another breathing disorder, do not add tape unless a clinician who knows your case has said otherwise. This page is not medical advice.
 
 
-If you sleep on your side, or you have a beard, a listing may mention those things. That is the seller’s label, not a hold test. The [side sleeper](/blog/mouth-tape-side-sleepers) notes explain the pillow problem; they do not name a winner. [How we research](/about#how-we-research) is the short version of that rule for the whole site.
+If you sleep on your side, or you have a beard, a listing may mention those things. That is the seller’s label, not a hold test. The [side sleeper](/mouth-tape) notes explain the pillow problem; they do not name a winner. [How we research](/about#how-we-research) is the short version of that rule for the whole site.
 
 Brand-direct strips such as [ZzzTape](/reviews/zzztape) and [SayLess](/reviews/sayless) are sold from their own sites rather than Amazon UK, so check delivery, returns and the design notes on those pages before ordering.
 `, 
     category: 'Mouth Taping',
     readTime: '4 min',
     date: '2026-07-14',
-    updated: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hostage-tape.jpg',
     seoTitle: 'Mouth Taping Mistakes',
@@ -3170,7 +3510,7 @@ The [NHS snoring page](https://www.nhs.uk/symptoms/snoring/) lists everyday chan
 ## Tools listed on this site, not a ranking
 
 - A saline rinse or spray, as a pharmacist might advise. This page does not name a brand or set a schedule.
-- External nasal strips, and reusable internal dilators. There is a [nasal category](/categories/nasal) on this site, including [Breathe Right Clear strips](/reviews/breathe-right-clear) and a [reusable nasal dilator](/reviews/nasal-dilator-pro). The notes there are listing notes, not a test.
+- External nasal strips, and reusable internal dilators. There is a [nasal category](/blog/mouth-tape-vs-nasal-strips-for-snoring) on this site, including [Breathe Right Clear strips](/reviews/breathe-right-clear) and a [reusable nasal dilator](/reviews/nasal-dilator-pro). The notes there are listing notes, not a test.
 - Mouth tape, only if you can already breathe through your nose while you are awake. Start with [is mouth tape safe](/blog/is-mouth-tape-safe).
 
 If you are choosing between a strip and tape because of snoring, use [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring). Those notes are not a wear test.
@@ -3195,13 +3535,13 @@ This page is not medical advice.
 The same NHS Every Mind Matters and Sleep Charity bedroom notes used elsewhere on this site still apply here: a quieter, darker, cooler room is a comfort starting point, not a treatment for a blocked nose. [How we research](/about#how-we-research) explains that this site has not tested the tools it lists. If you only remember one thing from this page, make it this: clear, comfortable nasal breathing while you are awake comes before any strip over the lips.
 
 
-Product availability is different from country to country. That is why this page talks about types of tool — a rinse, a nasal strip, a dilator, a strip over the lips — rather than telling every reader to buy one UK listing. The [guides for US readers](/blog/sleep-guides-for-us-readers) map the same idea to different shops. The safety rule does not change with the shop: do not close the mouth if the nose is blocked.
+Product availability is different from country to country. That is why this page talks about types of tool — a rinse, a nasal strip, a dilator, a strip over the lips — rather than telling every reader to buy one UK listing. The safety rule does not change with the shop: do not close the mouth if the nose is blocked.
 `, 
     category: 'Guides',
     readTime: '4 min',
     date: '2026-07-18',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
-    updated: '2026-11-30',
     image: '/images/nasal-product.jpg',
     seoTitle: 'Nasal Breathing for Sleep',
     seoDescription: 'Notes on nasal breathing at night and the strips and tape listed on this site. Not a research review and not a measured result.',
@@ -3235,7 +3575,7 @@ Product availability is different from country to country. That is why this page
 
 Those are the figures and phrases this site uses. An earlier version of this page also mentioned a 15-19°C range. That range is not what The Sleep Charity says, and it is not used here.
 
-There is a longer [bedroom temperature](/blog/best-bedroom-temperature-uk) guide, and a [bedroom environment](/guides/bedroom-environment) hub that points to bedding and blackout pages as well.
+There is a longer [bedroom temperature](/blog/best-bedroom-temperature-uk) guide, and a [bedroom environment](/categories) hub that points to bedding and blackout pages as well.
 
 ## Start with the room and the bedding
 
@@ -3256,13 +3596,13 @@ The Sleep Charity’s sleep-environment page has a short list of simple steps fo
 
 Those are the Charity’s suggestions, not a test this site ran. Only open a window if it is safe to do so, as NHS Every Mind Matters puts it, and keep the fan, its plug and its cable well away from any ice tray or spilt water, and out of children’s reach.
 
-Then look at the duvet. A thick tog in a warm room works against you. The [what tog duvet do I need](/blog/what-tog-duvet) guide sets out the usual shop weights. A [4.5 tog](/reviews/silentnight-45-tog-duvet) is the light Silentnight option checked on this site in November 2026. A [13.5 tog](/reviews/silentnight-135-tog-duvet) is a winter weight. Breathable sheets (cotton percale is a common shop label) are a comfort choice. This site has not tested bamboo or eucalyptus claims, and it does not rank a fabric winner.
+Then look at the duvet. A thick tog in a warm room works against you. The [what tog duvet do I need](/blog/what-tog-duvet) guide sets out the usual shop weights. A [4.5 tog](/blog/what-tog-duvet) is the light Silentnight option checked on this site in November 2026. A [13.5 tog](/blog/what-tog-duvet) is a winter weight. Breathable sheets (cotton percale is a common shop label) are a comfort choice. This site has not tested bamboo or eucalyptus claims, and it does not rank a fabric winner.
 
 A pillow that does not collapse can also matter for comfort if you sleep on your side, but it will not cool a hot room. The gel-foam option is in the [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers) guide. Silentnight’s “cooler than memory foam” line is their claim, not a test this site ran. Which? says memory foam can feel warmer as you lie on it, so a thick foam topper is not a cooling plan. See [best mattress topper UK](/blog/best-mattress-topper-uk).
 
 ## Gadgets, and what this site has not tested
 
-The [Eight Sleep Pod 6](/reviews/eight-sleep-pod-6) page is a product note for a temperature-controlled mattress cover, not a wear test, and not “strong user data” this site collected. A [cooling sleep mask](/blog/cooling-sleep-mask) only changes what sits on your face. Neither is a treatment for night sweats.
+The [Eight Sleep Pod 6](/reviews/eight-sleep-pod-6) page is a product note for a temperature-controlled mattress cover, not a wear test, and not “strong user data” this site collected. A [cooling sleep mask](/blog/best-sleep-mask-uk) only changes what sits on your face. Neither is a treatment for night sweats.
 
 This page does not tell you to take a timed shower as a proven cooling protocol, and it does not tell you to use mouth tape to feel cooler. Mouth tape is not a temperature tool. If you are considering a strip for another reason, start with [is mouth tape safe](/blog/is-mouth-tape-safe).
 
@@ -3277,14 +3617,14 @@ A glass of water by the bed is a comfort choice. It is not a protocol, and this 
 Start with the room and the tog before you look at a cooling gadget. This page is not medical advice.
 
 
-The NHS insomnia page also says to make sure your mattress, pillows and covers are comfortable. That is ordinary advice, not a reason to buy a cooling system first. If you already have a thick winter duvet on a mild night, changing the tog is the cheaper experiment. The [bedroom environment](/guides/bedroom-environment) hub collects the bedding, blackout, and white-noise guides in one place, because a hot room is often only part of what is waking you. The [mattresses and bedding category](/categories/mattresses) lists the duvet, topper, protector and pillow notes side by side.
+The NHS insomnia page also says to make sure your mattress, pillows and covers are comfortable. That is ordinary advice, not a reason to buy a cooling system first. If you already have a thick winter duvet on a mild night, changing the tog is the cheaper experiment. The [bedroom environment](/categories) hub collects the bedding, blackout, and white-noise guides in one place, because a hot room is often only part of what is waking you. The [mattresses and bedding category](/categories/mattresses) lists the duvet, topper, protector and pillow notes side by side.
 
-If you already own an Eight Sleep Pod and are looking at add-ons, the [Eight Sleep Blanket notes](/reviews/eight-sleep-blanket) explain that the blanket is a passive top layer rather than a separately cooled one.
+If you already own an Eight Sleep Pod and are looking at add-ons, the [Eight Sleep Blanket notes](/reviews/eight-sleep-pod-6) explain that the blanket is a passive top layer rather than a separately cooled one.
 `, 
     category: 'Sleep Optimization',
     readTime: '4 min',
     date: '2026-07-22',
-    updated: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/sleep-gadget.jpg',
     seoTitle: 'Guide for Hot Sleepers',
@@ -3349,11 +3689,11 @@ Lying still and getting more frustrated is the habit that page is trying to inte
 
 ## “A tracker will tell you if you slept well”
 
-A wrist or ring tracker reports the labels its software gives to the night. It is not a sleep-clinic study, and it is not a diagnosis. This site does not say which score to chase. There is a separate page on [what a sleep tracker is actually telling you](/blog/sleep-trackers-what-they-mean). The ring listed on this site has its own [Oura Ring Gen3 listing notes](/reviews/oura-ring-gen3), which explain that the shop button opens the sizing kit rather than a ring. If the numbers are making you more anxious, that is also covered on the [sleep anxiety](/blog/sleep-anxiety-remedies) page.
+A wrist or ring tracker reports the labels its software gives to the night. It is not a sleep-clinic study, and it is not a diagnosis. This site does not say which score to chase. There is a separate page on [what a sleep tracker is actually telling you](/blog/sleep-trackers-what-they-mean). The ring listed on this site has its own [Oura Ring Gen3 listing notes](/reviews/oura-ring-4), which explain that the shop button opens the sizing kit rather than a ring. If the numbers are making you more anxious, that is also covered on the [sleep anxiety](/blog/sleep-anxiety-remedies) page.
 
 ## “A supplement or mouth tape will replace a routine”
 
-Neither is a treatment for insomnia or anxiety. Start with the room and the schedule, as set out on [sleep hygiene](/blog/sleep-hygiene-2027) and [a simple bedtime routine](/blog/bedtime-routine-uk). If you are considering a strip for another reason, start with [is mouth tape safe](/blog/is-mouth-tape-safe). If you are looking at a supplement, speak to a GP or pharmacist first; the listing notes on this site are not a dose chart.
+Neither is a treatment for insomnia or anxiety. Start with the room and the schedule, as set out on [sleep hygiene](/blog/bedtime-routine-uk) and [a simple bedtime routine](/blog/bedtime-routine-uk). If you are considering a strip for another reason, start with [is mouth tape safe](/blog/is-mouth-tape-safe). If you are looking at a supplement, speak to a GP or pharmacist first; the listing notes on this site are not a dose chart.
 
 ## When to speak to a GP
 
@@ -3364,8 +3704,8 @@ This page is not medical advice, and it is not a new set of rules to memorise. I
     category: 'Sleep Optimization',
     readTime: '4 min',
     date: '2026-07-29',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
-    updated: '2026-11-30',
     image: '/images/value-mouth-tape.jpg',
     seoTitle: 'Sleep Myths Worth Ignoring',
     seoDescription: 'Common sleep advice this site treats as oversimplified, and what to check instead. Not a new set of lab results.',
@@ -3403,7 +3743,7 @@ If you only change one thing, a regular get-up time is the one those pages keep 
 
 Every Mind Matters says a calm bedtime routine can help you prepare for sleep, and to try not to use phones, tablets or computers for an hour before bed because of blue light. The insomnia page says to relax at least one hour before bed, for example with a bath or a book, and not to use devices right before bed.
 
-This site does not claim a 60-minute ritual is a proven protocol. A short, repeatable wind-down is more useful than a complicated one you drop after two nights. There is a UK evening sequence on [a simple bedtime routine](/blog/bedtime-routine-uk) and a wider list on [sleep hygiene](/blog/sleep-hygiene-2027).
+This site does not claim a 60-minute ritual is a proven protocol. A short, repeatable wind-down is more useful than a complicated one you drop after two nights. There is a UK evening sequence on [a simple bedtime routine](/blog/bedtime-routine-uk) and a wider list on [sleep hygiene](/blog/bedtime-routine-uk).
 
 ## Make the room easier to sleep in
 
@@ -3411,7 +3751,7 @@ Every Mind Matters says you may find it easier to sleep in a room that is quiet,
 
 [The Sleep Charity](https://thesleepcharity.org.uk/adults/sleep-environment/) puts an ideal bedroom temperature at around 16-18°C (60-65°F). It also says even small amounts of light from an alarm clock or a TV standby button can affect sleep, and to have an eye mask to hand to further block out light, especially if you are a shift worker trying to sleep in daylight hours. Darken the room first; a mask is for light that is still getting in.
 
-The [bedroom environment](/guides/bedroom-environment) hub points to the temperature, duvet tog, blackout curtain, and white-noise guides on this site. A mask or a pair of earplugs can block leftover light or reduce noise. They do not make a routine stick, and an adult mask or adult earplugs should not be used on a baby.
+The [bedroom environment](/categories) hub points to the temperature, duvet tog, blackout curtain, and white-noise guides on this site. A mask or a pair of earplugs can block leftover light or reduce noise. They do not make a routine stick, and an adult mask or adult earplugs should not be used on a baby.
 
 ## Travel, jet lag, and a new bed
 
@@ -3419,7 +3759,7 @@ A hotel room is still a room: darken it as far as the curtains allow, keep the g
 
 The [NHS jet lag page](https://www.nhs.uk/conditions/jet-lag/) is the source this site follows for travel days. It is already linked from the [travel sleep mask](/blog/best-sleep-mask-for-travel) guide. This page does not add a light-box schedule, a supplement plan, or a claim that a mask on the plane will reset your body clock. If you want a compact mask for a bag, use the travel guide, and treat it as a packing note.
 
-There is also a short map for [readers shopping from the US](/blog/sleep-guides-for-us-readers). The habit advice on this page is the same; the shops are not.
+The habit advice on this page is the same; the shops are not.
 
 ## Shift work and daytime sleep
 
@@ -3444,7 +3784,7 @@ If the habit that keeps breaking is lying awake with racing thoughts, the [sleep
     category: 'Sleep Optimization',
     readTime: '5 min',
     date: '2026-08-05',
-    updated: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     seoTitle: 'Sleep Habits That Stick',
@@ -3476,4 +3816,16 @@ If the habit that keeps breaking is lying awake with racing thoughts, the [sleep
   ...round12Posts,
   ...round13Posts,
   ...dec23Posts,
+  ...jan27SleepMaskGuides,
+  ...dec28SleepMaskGuides,
+  ...dec28bSleepMaskGuides,
+  ...dec28cSleepMaskGuides,
+  ...dec29SleepGuideGaps,
+  ...dec29bSleepGuideGaps,
+  ...dec29cSleepGuideGaps,
+  ...dec29dSleepGuideGaps,
+  ...dec29eSleepGuideGaps,
+  ...dec29fSleepGuideGaps,
 ];
+
+export const blogPosts: BlogPost[] = applyRecoveryPass(rawBlogPosts);

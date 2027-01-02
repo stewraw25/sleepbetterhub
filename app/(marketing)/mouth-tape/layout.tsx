@@ -47,7 +47,7 @@ const FAQS = [
   },
   {
     q: 'What is the best mouth tape for side sleepers?',
-    a: 'Dream Recovery is listed for side sleepers and sensitive skin. That is a label, not a hold test. This site has not tested whether it stays on. There is a separate mouth-tape guide for side sleepers on this site.',
+    a: 'Dream Recovery is listed for side sleepers and sensitive skin. That is a label, not a hold test. This site has not tested whether it stays on. The side-sleeper notes are further down this page.',
   },
 ];
 
@@ -71,8 +71,7 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
             />
             <h1 className="mt-6 text-4xl md:text-5xl font-semibold tracking-tighter">Best mouth tape in the UK: types, CPAP, beards, and safety</h1>
             <p className="mt-3 text-lg text-muted-foreground">
-              There is not one best mouth tape for sleeping. The useful choice is the shape — a strip over the lips, a strip around them, or a vented strip — plus whether the listing is tagged for a beard or a CPAP mask, and whether you can already breathe through your nose while you are awake. This hub compares those types and the safety notes that apply before anyone tries a tape. It does not rank a winner, and this site has not tested the products. For a step-by-step way to choose a design, read the{' '}
-              <Link href="/blog/best-mouth-tape-2027" className="text-primary underline underline-offset-2">2027 buying guide</Link>.
+              There is not one best mouth tape for sleeping. The useful choice is the shape — a strip over the lips, a strip around them, or a vented strip — plus whether the listing is tagged for a beard or a CPAP mask, and whether you can already breathe through your nose while you are awake. This hub compares those types and the safety notes that apply before anyone tries a tape. It does not rank a winner, and this site has not tested the products. The step-by-step way to choose a design is in the sections below.
             </p>
             <EvaluationNote className="mt-4" />
           </div>
@@ -107,7 +106,7 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
           <h2 className="text-2xl font-semibold tracking-tight">What is the best mouth tape?</h2>
           <p className="mt-3 text-muted-foreground">
             There is not one best mouth tape. Choose by shape: a strip over the lips, a strip around the lips, or a vented strip. Then check whether the listing mentions a beard or a CPAP mask, and whether you can breathe through your nose while awake. This site does not rank a winner and has not tested the products. Before buying, the{' '}
-            <Link href="/blog/mouth-taping-benefits-risks" className="text-primary underline underline-offset-2">mouth taping benefits and risks</Link> guide explains how to weigh the claims sellers make.
+            <Link href="/blog/is-mouth-tape-safe" className="text-primary underline underline-offset-2">mouth taping benefits and risks</Link> guide explains how to weigh the claims sellers make.
           </p>
         </section>
 
@@ -156,14 +155,53 @@ export default function MouthTapeLayout({ children }: { children: React.ReactNod
         </section>
 
         <section>
+          <h2 className="text-2xl font-semibold tracking-tight">How to choose: beards, skin and hold</h2>
+          <p className="mt-3 text-muted-foreground">
+            Start with the nose. Mouth tape is only worth buying if you can already breathe through your nose while you are awake, and it does not treat sleep apnoea. Then choose by situation. These are listing labels and dated shop notes, not a hold test.
+          </p>
+          <ol className="mt-3 list-decimal pl-5 space-y-2 text-muted-foreground">
+            <li><strong className="text-foreground">Blocked nose, a cold, or you cannot nose-breathe while awake:</strong> do not tape. Look at a <Link href="/blog/mouth-tape-vs-nasal-strips-for-snoring" className="text-primary underline underline-offset-2">nasal strip or dilator</Link>, or see a GP if snoring comes with pauses.</li>
+            <li><strong className="text-foreground">Beard or stubble, and the nose is clear:</strong> Hostage Tape’s bullets still say facial hair, but on 30 November 2026 the title said “for Women” and the colour was Rose. Read both.</li>
+            <li><strong className="text-foreground">You want to be able to open your mouth, or you want a gentler adhesive:</strong> MyoTape’s around-the-lips shape is the closer match. The Amazon button is the sensitive-skin, medium pack. Kids packs are a different product; do not buy this one for a child.</li>
+            <li><strong className="text-foreground">You want a vent and will buy from the brand:</strong> SomniFix, knowing that click is not commissioned.</li>
+            <li><strong className="text-foreground">Sensitive or reactive skin:</strong> check the adhesive and material on the listing, and test a small piece on your skin during the day before trying it overnight, following the pack.</li>
+          </ol>
+          <p className="mt-3 text-muted-foreground">
+            If the aim is quieter snoring, read <Link href="/blog/mouth-tape-vs-nasal-strips-for-snoring" className="text-primary underline underline-offset-2">mouth tape vs nasal strips for snoring</Link> before you pick a brand. The longer breathing plan is <Link href="/blog/how-to-stop-mouth-breathing-at-night" className="text-primary underline underline-offset-2">how to stop mouth breathing at night</Link>.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-2xl font-semibold tracking-tight">Mouth tape for side sleepers</h2>
+          <p className="mt-3 text-muted-foreground">
+            Side sleeping is one of the everyday changes the <a href="https://www.nhs.uk/symptoms/snoring/" className="text-primary underline underline-offset-2">NHS snoring page</a> lists for snoring. That is general snoring advice, not an endorsement of mouth tape. It is also the position that rubs a strip against the pillow: the pillow presses one cheek, and a strip can peel at the edge that is on the pillow.
+          </p>
+          <ul className="mt-3 list-disc pl-5 space-y-2 text-muted-foreground">
+            <li>A strip that only sticks to the middle of the lips has less pillow contact than a wide one. A strip that surrounds the mouth, such as <Link href="/reviews/mytape" className="text-primary underline underline-offset-2">MyoTape</Link>, is a different shape again. None of that is a promise it will still be on in the morning.</li>
+            <li><Link href="/reviews/dream-recovery" className="text-primary underline underline-offset-2">Dream Recovery</Link> is listed for side sleepers. That is a label, not a wear test.</li>
+            <li>If the pillow is so low that your cheek is crushed into the mattress, the tape is the wrong thing to fix first. See <Link href="/blog/best-pillow-for-side-sleepers" className="text-primary underline underline-offset-2">best pillow for side sleepers</Link>.</li>
+            <li>A poor hold on your side is not a reason to add a second strip. Follow the pack, and take the strip off if it peels into a shape that makes it harder to breathe or harder to remove.</li>
+            <li>Side sleeping does not make the safety rules milder. The safety notes are on <Link href="/blog/is-mouth-tape-safe" className="text-primary underline underline-offset-2">is mouth tape safe?</Link>.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 className="text-2xl font-semibold tracking-tight">Mouth tape guides on this site</h2>
+          <ul className="mt-3 list-disc pl-5 space-y-2 text-muted-foreground">
+            <li><Link href="/blog/mouth-tape-with-cpap" className="text-primary underline underline-offset-2">Mouth tape with CPAP</Link>: what to ask the clinic that looks after your mask before adding a strip.</li>
+            <li><Link href="/blog/is-mouth-tape-safe" className="text-primary underline underline-offset-2">Is mouth tape safe?</Link>: who should avoid mouth tape, the benefits people claim, the risks, and common mistakes.</li>
+            <li><Link href="/blog/mouth-tape-vs-nasal-strips-for-snoring" className="text-primary underline underline-offset-2">Mouth tape vs nasal strips for snoring</Link>: which option matches the cause, including nasal strips and dilators.</li>
+            <li><Link href="/blog/how-to-stop-mouth-breathing-at-night" className="text-primary underline underline-offset-2">Mouth breathing at night</Link>: what to check first, starting with the nose.</li>
+          </ul>
+        </section>
+
+        <section>
           <h2 className="text-2xl font-semibold tracking-tight">How to use a strip</h2>
           <p className="mt-3 text-muted-foreground">
             Follow the instructions in the pack. The listings and brand pages usually say: clean and dry the skin, place the strip as the design intends (over the lips, around them, or with a vent centred), and press the edges. Only try it if you can nose-breathe while awake. Start with part of a night, and take it off if you feel anxious, blocked, or short of breath. Do not use a strip on a child unless the product is made for that, and this hub is about adult listings.
           </p>
           <p className="mt-3 text-muted-foreground">
-            The comparison table and filters are below. The{' '}
-            <Link href="/blog/best-mouth-tape-2027" className="text-primary underline underline-offset-2">buying guide</Link>
-            {' '}walks through the same designs in a shorter choose-by-situation order.
+            The comparison table and filters are below, and the choosing steps by situation are in the sections that follow.
           </p>
         </section>
       </div>

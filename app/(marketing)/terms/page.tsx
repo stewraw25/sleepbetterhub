@@ -33,7 +33,7 @@ export default function TermsPage() {
 
         <h2>Affiliate links</h2>
         <p>
-          Shop buttons go straight to Amazon UK with no affiliate tag. The Amazon UK Associates account this site used before was closed on 30 November 2026, so clicks do not earn a commission. You should not pay more because you clicked through. Some buttons go to a brand site with no affiliate code, and the page says so. A purchase is a contract with Amazon or that brand, not with this site.
+          Shop buttons go to Amazon UK with this site’s affiliate tag. If you buy through one of those links, this site may earn a commission. You should not pay more because you clicked through. Some buttons go to a brand site with no affiliate code, and the page says so. A purchase is a contract with Amazon or that brand, not with this site.
         </p>
 
         <h2>What the pages do not claim</h2>
@@ -46,7 +46,7 @@ export default function TermsPage() {
           External sites, including Amazon, are responsible for their own content, prices, and privacy notices. Pages on this site can be updated or removed. The <Link href="/privacy">privacy</Link> and <Link href="/cookies">cookie</Link> pages describe the email form and the theme setting.
         </p>
         <p>
-          Questions: <ContactEmail className="underline" />.
+          Questions: <Link href="/contact" className="underline">Jobber request form</Link> or <ContactEmail className="underline" />.
         </p>
       </div>
     </div>

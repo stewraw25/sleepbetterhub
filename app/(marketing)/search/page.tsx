@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { pageMeta } from '@/lib/seo';
 import { searchGuides, searchProducts } from '@/lib/search';
+import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { getInternalAffiliateLink, productShopLabel, SPONSORED_REL } from '@/lib/affiliates';
 
 export const metadata: Metadata = {
@@ -25,7 +26,8 @@ export default async function SearchPage({
 
   return (
     <div className="container max-w-3xl py-12">
-      <h1 className="text-4xl font-semibold tracking-tighter">Search</h1>
+      <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Search', path: '/search' }]} />
+      <h1 className="mt-6 text-4xl font-semibold tracking-tighter">Search</h1>
       <p className="mt-3 text-muted-foreground">
         Searches the product notes and the published guides. It does not rank by a star score.
       </p>

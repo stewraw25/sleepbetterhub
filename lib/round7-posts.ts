@@ -9,7 +9,7 @@ export const round7Posts: BlogPost[] = [
       'Some mouth-tape makers say a strip can be used with a CPAP mask. Those are the makers’ claims, not a test. Talk to your sleep clinic or CPAP provider before you add a strip. Mouth tape is not a treatment for sleep apnoea.',
     content: `This page is not medical advice, and this site has not used mouth tape with a CPAP mask. It is a caution note for people who already have a prescribed mask and are wondering about a strip. Shop buttons, if you follow them, go to product pages already on this site. They are not a recommendation to add tape to a mask.
 
-If you are reading this in the United States, the same cautions apply. Shop buttons and prices on this site are Amazon UK or a UK brand site, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over.
+If you are reading this in the United States, the same cautions apply. Shop buttons and prices on this site are Amazon UK or a UK brand site, in pounds. This site has not checked Amazon.com prices.
 
 ## Talk to the clinic that looks after your mask
 
@@ -42,16 +42,38 @@ Amazon UK’s SomniFix listing (B076CQ1NR8) was re-opened later on 30 November 2
 
 This page does not promise better sleep, fewer leaks, or a replacement for a prescribed machine.
 
-This guide sits with the [mouth-tape hub](/mouth-tape). Related: [is mouth tape safe](/blog/is-mouth-tape-safe), [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring), and [mouth taping: benefits and risks](/blog/mouth-taping-benefits-risks).`,
+This guide sits with the [mouth-tape hub](/mouth-tape). Related: [is mouth tape safe](/blog/is-mouth-tape-safe), [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring), and [mouth taping: benefits and risks](/blog/is-mouth-tape-safe). An eye mask is a different product from a CPAP mask: [sleep masks with CPAP](/blog/sleep-masks-with-cpap).
+## Questions to ask your sleep clinic or CPAP provider
+
+Only the clinic that looks after your mask can answer these for you. Taking the questions with you is easier than relying on a listing.
+
+1. Is a strip appropriate with the mask I have been given, whether it is a nasal mask or a full-face mask?
+2. Could a strip affect how the mask seals, or how air moves if my nose blocks overnight?
+3. The mask feels uncomfortable or leaks. What should be adjusted before anything is added?
+4. I wake with a dry mouth. What does the clinic suggest?
+5. Are there skin or allergy reasons I should avoid an adhesive on my face?
+
+The NHS sleep apnoea page says to tell your doctor if you find the machine uncomfortable or hard to use, and to try to keep using it.
+
+## What the listings on this site say about CPAP
+
+| Listing | Shape | CPAP wording on the listing | Status recorded |
+|---|---|---|---|
+| [Hostage Tape](/reviews/hostage-tape) | Strip over the lips | Bullets say PAP-friendly | Amazon UK title said “for Women” on 30 Nov 2026 |
+| [SomniFix](/reviews/somnifix) | Vented strip with a small hole in the centre | The brand’s UK page says it is designed to work with a CPAP mask and that a vented strip can help reduce mouth leaks | Amazon UK listing unavailable on 30 Nov 2026; shop button goes to the brand site |
+
+Those are the makers’ claims. This site has not used either product with a CPAP mask and does not rank a best mouth tape for CPAP. For strip types, beards and the safety notes, see the [mouth tape hub](/mouth-tape).
+`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a CPAP mask or mouth tape.',
-    seoTitle: 'Mouth Tape and CPAP: What to Know',
+    seoTitle: 'Mouth Tape for CPAP: What to Ask First',
     seoDescription:
-      'Some makers say a mouth strip can be used with a CPAP mask. Those are their claims, not a test. Ask your sleep clinic first. This is not a treatment guide.',
+      'Best mouth tape for CPAP? Some makers say a strip works with a CPAP mask. Those are their claims. Questions to ask your sleep clinic first.',
     tags: ['mouth tape', 'CPAP', 'sleep apnoea', 'safety'],
     faqs: [
       {
@@ -74,7 +96,7 @@ This guide sits with the [mouth-tape hub](/mouth-tape). Related: [is mouth tape 
   },
   {
     slug: 'sleep-headphones-uk',
-    title: 'Sleep Headphones and Sleep Buds: A UK Guide',
+    title: 'Sleep Headphones and Sleep Earbuds: A UK Guide',
     excerpt:
       'How sleep headbands, mask headphones and sleep buds differ, and three Amazon UK listings rechecked on 30 November 2026. This site has not worn them, and they are not a treatment for insomnia or tinnitus.',
     content: `**Affiliate disclosure.** The product links below go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not worn these headphones. This site does not publish star ratings for them.
@@ -85,7 +107,19 @@ Sleep headphones are a way to play a sound at the ear without a bulky over-ear c
 
 They are not a treatment for insomnia, tinnitus, or a partner’s snoring. If noise is the problem, [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) lists [earplugs](/blog/best-earplugs-uk) first, and also mentions a steady background sound. A [white noise machine](/blog/white-noise-machines-uk) or an app can make that sound without anything in the ear. If you already have tinnitus, or ear pain, speak to a clinician before you add a speaker next to the ear.
 
-## Headband, mask, or buds
+## Which sleep headphones should you choose in the UK?
+
+Start with what you are trying to do. Sleep headphones, sleeping earbuds and sleep earphones are names for devices that play audio in bed; they do not all block outside noise.
+
+| What you want at bedtime | Where to start |
+| --- | --- |
+| Listen to audio without putting anything inside your ear | Consider a headband with flat speakers |
+| Listen to audio and cover your eyes with one product | Consider a sleep mask with speakers |
+| Listen to audio with nothing wrapped around your head | Consider in-ear sleep earbuds, if you are comfortable wearing them |
+| Reduce noise rather than play any sound | Consider [earplugs](/blog/best-earplugs-uk) |
+| Play a steady sound without wearing anything | Consider a [white noise machine](/blog/white-noise-machines-uk) |
+
+This is a guide to the different designs, based on published information. It is not a wear test.
 
 - **A sleep headband.** Fabric sits around the head, with thin speakers over the ears. It can work for a side sleeper if the speakers are flat enough that they do not press a sore spot. It will not block light.
 - **A mask with speakers.** This is a sleep mask and a headphone in one. If light is also the problem, start with the room: [blackout curtains](/blog/blackout-curtains-uk) come first, then a [sleep mask](/blog/best-sleep-mask-uk). A combined product is a convenience, not a better mask.
@@ -93,28 +127,76 @@ They are not a treatment for insomnia, tinnitus, or a partner’s snoring. If no
 
 A bright phone screen at the ear works against the same NHS advice that says to keep phones quiet and out of the way before bed. If you use Bluetooth, set the sound first, then put the phone down.
 
-## Three listings checked on 30 November 2026
+## Three listings checked on 26 December 2026
 
-These are Amazon UK product pages. The notes are what the page itself said. They are not a wear test.
+These are Amazon UK product pages. The notes are what the page itself said. They are not a wear test. The LC-dolida shop button was moved to the in-stock replacement listing on that date.
 
-- [MUSICOZY sleep headphones headband](https://www.amazon.co.uk/dp/B0CLGTSMCF). A fabric headband. Buy box £18.51, against a £21.99 list price. Sold by LANZHUO. In stock.
-- [LC-dolida sleep mask headphones](https://www.amazon.co.uk/dp/B07T6FNLQV). A 3D sleep mask with speakers. The title says Bluetooth 5.4 and up to 15 hours of play. Buy box £17.77, against a £25.99 list price. Sold by SZHEYE-UK. In stock.
-- [Soundcore Sleep A20 by Anker](https://www.amazon.co.uk/dp/B0CRGR2TS5). In-ear sleep buds. The title says a small design for side sleepers, 80 hours of playtime, Bluetooth 5.3, and a personal alarm. Those are the maker’s claims. Buy box £72.00, against a £119.99 list price. Sold by AnkerDirect UK. In stock.
+- [MUSICOZY sleep headphones headband](https://www.amazon.co.uk/dp/B0CLGTSMCF?tag=stewraw25-21). A fabric headband. Buy box £18.49. In stock. Confirm the seller on the listing.
+- [LC-dolida sleep mask headphones](https://www.amazon.co.uk/dp/B0DRYK8RV9?tag=stewraw25-21). A widened sleep mask with speakers. The previous listing, ASIN B07T6FNLQV, was currently unavailable on 26 December 2026 and Amazon pointed to a newer version. This replacement title says Bluetooth 5.4 and 16-plus hours of play. Buy box £27.54, against an RRP of £35.99. In stock. Confirm the seller on the listing.
+- [Soundcore Sleep A20 by Anker](https://www.amazon.co.uk/dp/B0CRGR2TS5?tag=stewraw25-21). In-ear sleep buds. The title says a small design for side sleepers, 80 hours of playtime, Bluetooth 5.3, and a personal alarm. Those are the maker’s claims. Buy box £75.00. In stock. Confirm the seller on the listing.
 
 Confirm the buy box, the seller, and the fit before you pay. This site has not compared battery life or comfort on a side-sleeper pillow.
 
 If the problem is a snorer in the same room, see [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores). Headphones will not treat the snoring.
 
-This guide sits with the [sleep gadgets](/categories/gadgets) notes. Related: [white noise machines](/blog/white-noise-machines-uk), [how to choose earplugs](/blog/best-earplugs-uk), and [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk).`,
+This guide sits with the [sleep gadgets](/blog/sleep-trackers-what-they-mean) notes. Related: [white noise machines](/blog/white-noise-machines-uk), [how to choose earplugs](/blog/best-earplugs-uk), and [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). If you also wear a sleep mask, the end of this guide explains how to use one with earplugs or headphones.
+
+## Sleep headband vs headphones mask vs sleep earbuds
+
+The three shapes do different jobs. This table uses only what the listings on this page said on 30 November 2026, plus ordinary design points. It is not a comfort or battery test.
+
+| | Sleep headband | Sleep mask with speakers | Sleep buds |
+|---|---|---|---|
+| Listing on this page | MUSICOZY sleep headphones headband | LC-dolida sleep mask headphones | Soundcore Sleep A20 by Anker |
+| Where the sound comes from | Thin speakers inside a fabric band over the ears | Speakers inside the eye cups of a 3D sleep mask | Small in-ear buds |
+| Blocks light? | No | Yes, because it is also a mask | No |
+| What sits on the pillow on your side | The band and its speaker, over the ear | The mask, its strap and the speaker in the cup | The bud in the ear, which the A20 title says is a small design for side sleepers (the maker’s claim) |
+| Listing claims recorded | Fabric headband | Bluetooth 5.4, up to 15 hours of play | 80 hours of playtime, Bluetooth 5.3, personal alarm |
+| Buy box, 30 Nov 2026 | £18.51 (list price £21.99) | £17.77 (list price £25.99) | £72.00 (list price £119.99) |
+
+The play-time figures are the makers’ claims. This site has not measured battery life on any of them.
+
+## Sleep headphones and earbuds for side sleepers
+
+On your side, one ear is on the pillow, so anything bulky over or in that ear can be pressed into it. A flatter speaker in a soft band is the usual reason people look at a headband. A mask with speakers adds the mask’s own strap and cups. A bud sits in the ear itself, so the question is how far it sticks out. Lie on your usual side for a few minutes before the return window closes, and stop if the ear or the side of your head hurts. If light is also a problem, a separate [sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers) can be paired with a headband or buds.
+
+## Sleep headphones battery, charging and washing
+
+- **Battery.** Check the listing for play time and whether the case recharges the buds. The LC-dolida title says up to 15 hours of play and the Soundcore A20 title says 80 hours of playtime. Those are maker claims, and play time is not the same as how many nights you get between charges.
+- **Charging.** A rechargeable band or bud needs charging. Keep the cable and charger away from the bed if you can, and follow the maker’s charging instructions.
+- **Washing.** A fabric band may have a removable, washable cover, or it may not. Read the care label before washing anything with electronics inside, and never wash the speaker module unless the maker says it is safe.
+
+## Bluetooth sleep headphones or playing sound without Bluetooth?
+
+All three listings above are Bluetooth products: the LC-dolida title says Bluetooth 5.4 and the A20 title says Bluetooth 5.3. Bluetooth means a phone or tablet is the source of the sound. If you use it, set the sound and a sleep timer first, then put the phone face down or out of reach, which follows the NHS advice to keep phones quiet and out of the way before bed. If you would rather not have a phone in the room at all, a [white noise machine](/blog/white-noise-machines-uk) plays a steady sound without one, and [earplugs](/blog/best-earplugs-uk) reduce noise without playing anything.
+
+## Is it safe to sleep with headphones or earbuds?
+
+Keep the volume low and use a sleep timer so the audio does not have to run all night. The [World Health Organization](https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening) explains that loud or prolonged listening can damage hearing and cause ringing in the ears. If your ears ring, feel painful or your hearing seems muffled, stop using the headphones and seek medical advice.
+
+Before relying on a personal alarm built into sleep earbuds, check that you can still hear your normal alarm and a smoke alarm from your bed. If you cannot, do not rely on that setup. Keep a separate alarm that you know will wake you.
+
+## What to check before buying sleep headphones in the UK
+
+- Check which plug or charging cable is supplied, and whether replacement ear tips or speaker modules are available.
+- Read the returns policy and the seller's conditions, especially for earbuds that go inside the ear, before opening the packaging.
+- Check whether the speaker positions in a headband can be adjusted, and whether the earbuds come with different sizes of tip.
+- Look for the meaning of any battery figure: some descriptions combine the time from the earbuds with extra charges from the case. If the listing is unclear, ask the seller.
+- Do not assume that "noise masking" means the device blocks sound. Check the manufacturer's description of what it does.
+
+## Sleep headphones or earplugs for noise?
+
+Earplugs reduce the sound that reaches the ear. Sleep headphones play a sound. NHS Every Mind Matters lists earplugs first if noise is the problem, and also mentions a steady background sound. If the noise is a partner snoring, see [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores). If you sleep on your side and want plugs, see [earplugs for side sleepers](/blog/best-earplugs-for-side-sleepers). This site has not tested which option is more comfortable.
+`,
     category: 'Guides',
-    readTime: '6 min',
+    readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-31',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of sleep headphones.',
-    seoTitle: 'Sleep Headphones and Sleep Buds',
-    seoDescription:
-      'How sleep headbands, mask headphones and sleep buds differ, with dated Amazon UK prices. This site has not worn them, and they are not a treatment.',
+    seoTitle: "Sleep Headphones UK: Earbuds & Headbands",
+    seoDescription: "Sleep headphones UK guide: compare sleep earbuds, headbands and headphone masks for side sleepers, with battery, safety and buying checks. Not a wear test.",
     tags: ['sleep headphones', 'sleep buds', 'noise', 'gadgets'],
     faqs: [
       {
@@ -129,24 +211,40 @@ This guide sits with the [sleep gadgets](/categories/gadgets) notes. Related: [w
         q: 'Will sleep headphones help tinnitus or insomnia?',
         a: 'This site does not make those claims. If you have tinnitus, ear pain, or you are awake for hours most nights, speak to a clinician. A gadget is not a treatment.',
       },
+      {
+        q: "Is it safe to sleep in headphones every night?",
+        a: "Prolonged or loud listening can damage hearing, according to the World Health Organization. Keep the volume low, use a timer, and stop if you notice pain, muffled hearing or ringing. This is research based on published advice, not a wear test.",
+      },
+      {
+        q: "What are the best headphones to sleep in if you sleep on your side?",
+        a: "Look for a flat speaker in a headband or an earbud that does not stick out far, and check the returns conditions in case either presses against your ear. This site has not worn the products to compare their comfort.",
+      },
+      {
+        q: "Do sleep earbuds block out a snoring partner?",
+        a: "Do not assume they will. Sleep earbuds mainly play sound, while earplugs are designed to reduce the sound reaching the ear. This site has not measured how much noise any of the listed products block.",
+      },
+      {
+        q: "Can I charge sleep headphones while wearing them?",
+        a: "Follow the manufacturer's instructions for the specific product. A simpler approach is to charge headphones before bed and keep the cable and charger away from the bed while you sleep.",
+      },
     ],
   },
   {
     slug: 'sunrise-alarm-clocks-uk',
     title: 'Best Sunrise Alarm Clock UK',
     excerpt:
-      'How to choose a sunrise alarm clock, wake-up light or sunrise lamp in the UK, including the searches for a SAD alarm clock. Three Amazon UK listings were in stock on 19 December 2026. This site has not tested them, and they are not a SAD treatment.',
+      'How to choose a sunrise alarm clock, wake-up light or sunrise lamp in the UK, including the searches for a SAD alarm clock. Three Amazon UK listings were in stock on 26 December 2026. This site has not tested them, and they are not a SAD treatment.',
     content: `This is the UK buying guide for a sunrise alarm clock, also sold as a wake-up light, a daylight alarm clock, a dawn simulator, or a sunrise lamp. It is written for dark winter mornings. It is not a ranking, and it is not a treatment for seasonal affective disorder.
 
 The picture at the top is a dim bedroom. It is not a photograph of a sunrise alarm.
 
 **Affiliate disclosure.** The shop links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 19 December 2026 and will change. We have not used these clocks. This site does not publish star ratings for them.
 
-If you are reading this in the United States, the choosing notes still apply, but the shop buttons and prices are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over.
+If you are reading this in the United States, the choosing notes still apply, but the shop buttons and prices are Amazon UK, in pounds. This site has not checked Amazon.com prices.
 
 A sunrise alarm is a bedside lamp that brightens slowly before the alarm time. Some models also dim at bedtime, play a sound, or include a radio. The idea the makers describe is a gentler start than a sudden beep in a dark room. This site has not tested whether that helps anyone wake.
 
-If the room is still bright at night, start with [blackout curtains](/blog/blackout-curtains-uk) or a [sleep mask](/blog/best-sleep-mask-uk), not with a new alarm. For a regular get-up time, the [bedtime routine](/blog/bedtime-routine-uk) and [habits](/blog/building-sleep-habits-that-stick) guides follow NHS advice on keeping a similar schedule. Dark mornings after a night shift are a different problem: that is [daytime sleep for shift workers](/blog/shift-worker-daytime-sleep). For more on how much sleep matters, see [how much sleep do I need](/blog/how-much-sleep-do-i-need).
+If the room is still bright at night, start with [blackout curtains](/blog/blackout-curtains-uk) or a [sleep mask](/blog/best-sleep-mask-uk), not with a new alarm. If you already wear a sleep mask, the wake-up light cannot reach your eyes while the mask is on: [sleep mask and sunrise alarm](/blog/sunrise-alarm-clocks-uk). For a regular get-up time, the [bedtime routine](/blog/bedtime-routine-uk) and [habits](/blog/bedtime-routine-uk) guides follow NHS advice on keeping a similar schedule. Dark mornings after a night shift are a different problem: that is [daytime sleep for shift workers](/blog/shift-worker-daytime-sleep). For more on how much sleep matters, see [how much sleep do I need](/blog/how-much-sleep-do-i-need).
 
 ## Sunrise alarm clock vs sunrise lamp vs SAD light box
 
@@ -195,19 +293,7 @@ These are buying checks, not a lab test.
 
 This site has not measured brightness, colour, or sound quality.
 
-## Quick comparison table
-
-These are the three listings checked for this guide. Specs are from the Amazon UK pages on 19 December 2026 — if a spec is not stated on the listing, it says "not stated" here.
-
-| Model | Price (19 Dec 2026) | Sunrise duration | Sounds | Sunset dim | Power |
-| --- | --- | --- | --- | --- | --- |
-| [Lumie Sunrise Alarm](https://www.amazon.co.uk/dp/B07GB2MMK5) | £29.99 | 30 min | 5 natural sounds + beep | 30 min | Mains |
-| [Famgoods sunrise alarm clock](https://www.amazon.co.uk/dp/B0HDS2QFQX) | £35.99 | 10–60 min | 30 nature sounds | Yes (timer) | Mains |
-| [Lumie Bodyclock Glow 150](https://www.amazon.co.uk/dp/B07HWGS78Y) | £84.79 | 20, 30 or 45 min | 10 sounds incl. white noise | 20, 30 or 45 min | Mains |
-
-Maximum brightness is not stated in lux on these listings. This site has not measured the light output.
-
-## UK listings, checked 19 December 2026
+## UK comparison, checked 26 December 2026
 
 These are Amazon UK product pages. The notes are what the page itself said. Confirm the buy box, the seller, and the features you actually want before you pay.
 
@@ -219,55 +305,75 @@ The Dekala sunrise alarm clock that this page listed on 30 November 2026 (ASIN B
 
 These are “best for” notes from the listing text, not a test this site ran.
 
-### If you want the cheaper Lumie already on this site: Lumie Sunrise Alarm
+### If you want the Lumie already on this site: Lumie Sunrise Alarm
 
-The [Lumie Sunrise Alarm](https://www.amazon.co.uk/dp/B07GB2MMK5) is titled as a sunrise wake-up alarm with a sunset sleep feature, sounds and mood lighting, in white. On 19 December 2026 the buy box was £29.99, against a £49.99 list price, and the page said in stock. The bullets say a smooth sunrise starts 30 minutes before the alarm time, that you can add a beep or one of 5 natural sounds, that snooze allows an extra 5 minutes, and that there is a 30-minute dimming sunset. The display can be high, low or off at night. The bullets also say 10 light levels for use as a dimmable bedside light, and a 3-year warranty from Lumie. Amazon showed 4.2 out of 5 from 3,467 ratings, and the page said 20K+ bought in the past month. Those figures are Amazon’s.
+The [Lumie Sunrise Alarm](https://www.amazon.co.uk/dp/B07GB2MMK5?tag=stewraw25-21) is titled as a sunrise wake-up alarm with a sunset sleep feature, sounds and mood lighting, in white. On 26 December 2026 the buy box was £35.99, against a £49.99 list price, sold by Amazon, and the page said in stock with only 2 left. On 19 December 2026 the same listing had been £29.99. The bullets say a smooth sunrise starts 30 minutes before the alarm time, that you can add a beep or one of 5 natural sounds, that snooze allows an extra 5 minutes, and that there is a 30-minute dimming sunset. The display can be high, low or off at night. The bullets also say 10 light levels for use as a dimmable bedside light, and a 3-year warranty from Lumie. Those feature lines are Lumie’s. This site has not used the clock.
 
-**Pros, from the listing.** A named UK brand, a 30-minute sunrise, a sunset dim, a display that can be turned off, and the lowest of the three buy boxes that day.
+**Pros, from the listing.** A named UK brand, a 30-minute sunrise, a sunset dim, and a display that can be turned off.
 
-**Cons.** The sunrise length on the bullets is 30 minutes, not a 20/30/45 choice. This site has not checked how bright the finished light is. Some shopper comments on the page talk about fiddly buttons; that is not a test we ran.
+**Cons.** The buy box had risen since 19 December, and only 2 were left that day. The sunrise length on the bullets is 30 minutes, not a 20/30/45 choice. This site has not checked how bright the finished light is.
 
-Buy this if you want the cheaper Lumie wake-up light and a 30-minute sunrise is enough. Skip it if you specifically wanted a longer or shorter sunrise on the listing.
+Buy this if you want the Lumie wake-up light and a 30-minute sunrise is enough. Skip it if you specifically wanted a longer or shorter sunrise on the listing.
 
 ### If you want dual alarms and a sleep-sound timer: Famgoods sunrise alarm clock
 
-The [Famgoods sunrise alarm clock](https://www.amazon.co.uk/dp/B0HDS2QFQX) is titled as a wake-up light with white noise. On 19 December 2026 the buy box was £35.99 and the page said in stock, sold by BLR GROUP LTD. On 30 November 2026 the same listing had been £26.34, against a £30.99 list price. The title now mentions weekday/weekend dual alarms, 30 nature sounds, snooze, a 10–480 minute sleep timer, 18 mood lights, and Bluetooth. The bullets say the sunrise can start 10–60 minutes before the alarm, that there are two alarms with Daily, Weekdays and Weekends options, and that the clock needs a power outlet and does not support battery operation. One bullet says Bluetooth can play music or bedtime stories from a phone. Amazon showed 4.9 out of 5 from 36 ratings, and the page said 1K+ bought in the past month.
+The [Famgoods sunrise alarm clock](https://www.amazon.co.uk/dp/B0HDS2QFQX?tag=stewraw25-21) is titled as a wake-up light with white noise. On 26 December 2026 the buy box was £34.99 and the page said in stock with only 1 left, sold by BLR GROUP LTD. On 19 December 2026 the same listing had been £35.99. The title mentions weekday/weekend dual alarms, 30 nature sounds, snooze, a 10–480 minute sleep timer, 18 mood lights, and Bluetooth. The bullets say the sunrise can start 10–60 minutes before the alarm, that there are two alarms with Daily, Weekdays and Weekends options, and that the clock needs a power outlet and does not support battery operation. One bullet says Bluetooth can play music or bedtime stories from a phone.
 
-**Pros, from the listing.** Dual alarms, a named weekday/weekend split, a sleep-sound timer, and a sunrise window the bullets put at 10–60 minutes.
+**Pros, from the listing.** Dual alarms, a named weekday/weekend split, a sleep-sound timer, a sunrise window the bullets put at 10–60 minutes, and the lowest of the three buy boxes on 26 December 2026.
 
-**Cons.** The buy box had risen since 30 November. The rating count is small. Bluetooth brings the phone back into the routine. The “gradually improving your sleep cycle” line is the seller’s wording.
+**Cons.** Only 1 was left that day. The rating count on 19 December was small. Bluetooth brings the phone back into the routine. The “gradually improving your sleep cycle” line is the seller’s wording.
 
-Buy this if the listing’s dual alarm and sleep timer are the features you came for. Skip it if you wanted the cheaper Lumie, or if you do not want Bluetooth on the bedside table.
+Buy this if the listing’s dual alarm and sleep timer are the features you came for. Skip it if you wanted a Lumie, or if you do not want Bluetooth on the bedside table.
 
 ### If you want a choice of sunrise length: Lumie Bodyclock Glow 150
 
-The [Lumie Bodyclock Glow 150](https://www.amazon.co.uk/dp/B07HWGS78Y) is titled as a wake-up light alarm clock with 10 sounds and a sleep sunset, in white. On 19 December 2026 the buy box was £84.79, against a £119.00 list price, and the page said in stock. The bullets say you can choose a 20, 30 or 45-minute sunrise and the final light intensity, add a wake sound, and use tap-control snooze. They also say you can choose a 20, 30 or 45-minute sunset, with fade-to-off or fade-to nightlight, a light-sensitive auto-dimming display, and 10 sleep/wake sounds including white noise. Amazon showed 4.4 out of 5 from 1,328 ratings, and the page said 5K+ bought in the past month.
+The [Lumie Bodyclock Glow 150](https://www.amazon.co.uk/dp/B07HWGS78Y?tag=stewraw25-21) is titled as a wake-up light alarm clock with 10 sounds and a sleep sunset, in white. On 26 December 2026 the buy box was £118.96 and the page said in stock with only 13 left. On 19 December 2026 the same listing had been £84.79. The bullets say you can choose a 20, 30 or 45-minute sunrise and the final light intensity, add a wake sound, and use tap-control snooze. They also say you can choose a 20, 30 or 45-minute sunset, with fade-to-off or fade-to nightlight, a light-sensitive auto-dimming display, and 10 sleep/wake sounds including white noise.
 
 **Pros, from the listing.** A choice of sunrise and sunset length, an auto-dimming display, and a named white-noise sound among the 10.
 
-**Cons.** It costs more than the Lumie Sunrise Alarm. The listing also says “Proven to help treat sad/winter blues, certified medical device (class I)”. That is Lumie’s claim. It is not an NHS treatment recommendation, and this site has not tested it.
+**Cons.** It costs more than the Lumie Sunrise Alarm, and the buy box had risen sharply since 19 December. The listing also says “Proven to help treat sad/winter blues, certified medical device (class I)”. That is Lumie’s claim. It is not an NHS treatment recommendation, and this site has not tested it.
 
 Buy this if you want the listing that actually offers 20, 30 or 45 minutes. Skip it if the cheaper 30-minute Lumie already covers the job.
 
-A related Lumie, the Bodyclock Spark 100 (ASIN B07CN5P1RJ), was also in stock on 19 December 2026 at £71.00, against a £99.00 list price. Its bullets name a 30-minute sunrise and a 30-minute sunset, and they do not list the Glow 150’s 10 sounds. It is not one of the three shop rows above.
+A related Lumie, the Bodyclock Spark 100 (ASIN B07CN5P1RJ), was in stock on 19 December 2026 at £71.00, against a £99.00 list price. It was not rechecked on 26 December 2026. Its bullets name a 30-minute sunrise and a 30-minute sunset, and they do not list the Glow 150’s 10 sounds. It is not one of the three shop rows above.
 
 ## A simple way to choose
 
 1. If low mood in winter is the reason you are shopping, use the NHS SAD page and speak to a GP. A sunrise alarm is not light therapy.
 2. Darken the room at night first. Curtains, then a mask if light still gets in.
 3. Keep a regular get-up time. The habits guide follows NHS advice on that.
-4. If you want the cheaper Lumie with a 30-minute sunrise, that is the Lumie Sunrise Alarm at £29.99 on 19 December 2026.
-5. If you want dual alarms and a sleep-sound timer, that is the Famgoods listing at £35.99 that day, sold by BLR GROUP LTD. Check the price: it had moved since 30 November.
-6. If you want 20, 30 or 45 minutes on the listing, that is the Bodyclock Glow 150 at £84.79 that day.
+4. If you want the Lumie with a 30-minute sunrise, that is the Lumie Sunrise Alarm at £35.99 on 26 December 2026, sold by Amazon, with only 2 left.
+5. If you want dual alarms and a sleep-sound timer, that is the Famgoods listing at £34.99 that day, sold by BLR GROUP LTD, with only 1 left. It was also the lowest of the three buy boxes.
+6. If you want 20, 30 or 45 minutes on the listing, that is the Bodyclock Glow 150 at £118.96 that day, with only 13 left.
 7. Confirm the buy box, the seller, and whether the display can be dimmed, before you pay.
 
-Some clocks also play a steady sound. That is not a second treatment. Keep volume comfortable, and do not put a speaker in a cot. For leftover noise, see [white noise machines](/blog/white-noise-machines-uk) and [sleep headphones](/blog/sleep-headphones-uk). For the wider bedroom, see the [bedroom environment](/guides/bedroom-environment) hub and [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).
+Some clocks also play a steady sound. That is not a second treatment. Keep volume comfortable, and do not put a speaker in a cot. For leftover noise, see [white noise machines](/blog/white-noise-machines-uk) and [sleep headphones](/blog/sleep-headphones-uk). For leftover light at night, see the [best sleep mask UK guide](/blog/best-sleep-mask-uk) and [blackout curtains](/blog/blackout-curtains-uk). For the wider bedroom, see the [bedroom environment](/guides/bedroom-environment) hub and [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).
 
-This guide sits with the [sleep gadgets](/categories/gadgets) notes. It is not medical advice.`,
+This guide sits with the [sleep gadgets](/blog/sleep-trackers-what-they-mean) notes. It is not medical advice.
+## Sunrise alarm clocks compared: what each listing states
+
+None of the three listings recorded on this page states a brightness in lux, so this table does not give a lux figure. It compares only what each listing said on 19 December 2026. This site has not measured brightness.
+
+| Listing | Sunrise length stated | Sounds stated | Alarms | Power | Display at night | Buy box, 19 Dec 2026 |
+|---|---|---|---|---|---|---|
+| Lumie Sunrise Alarm | 30 minutes | Beep or one of 5 natural sounds | One, with 5-minute snooze | Not stated on the notes recorded here | High, low or off | £29.99 |
+| Famgoods sunrise alarm clock | 10–60 minutes before the alarm | 30 nature sounds, sleep-sound timer | Two, with Daily, Weekdays and Weekends options | Needs a power outlet; no battery operation | Not stated on the notes recorded here | £35.99 |
+| Lumie Bodyclock Glow 150 | 20, 30 or 45 minutes | 10 sleep/wake sounds, including white noise | One, with tap-control snooze | Not stated on the notes recorded here | Light-sensitive auto-dimming | £84.79 |
+
+The Famgoods title also mentions Bluetooth, which can play music from a phone. A radio or app is not named on the notes recorded for the two Lumie listings.
+
+## Sunrise alarm clock or sunrise lamp?
+
+Shops use “sunrise lamp”, “wake-up light”, “light alarm clock” and “sunrise alarm clock” for a bedside light that brightens before a set alarm time. A sunrise lamp in that sense is the same kind of product as a sunrise alarm clock. A SAD lamp or light box is different: the NHS SAD page describes it as a bright light used for light therapy, says 10,000 lux is the standard brightness if you buy one, and says to speak to a GP before trying light therapy. Check whether a listing is a wake-up light with an alarm, or a light-therapy lamp, and do not treat a wake-up light as SAD treatment.
+
+## Dark UK winter mornings
+
+In winter, many UK mornings are dark at the time people get up. A sunrise alarm is a gradual light before the alarm, which is the job the makers describe. This site has not tested whether it makes waking easier. The NHS self-care list for SAD includes getting as much natural daylight as you can and going to bed and waking at the same time every day. Keeping a regular get-up time matters whichever clock you use. For the rest of the bedroom, see [blackout curtains and blinds](/blog/blackout-curtains-uk) for night-time darkness and [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).
+`,
     category: 'Guides',
     readTime: '11 min',
     date: '2026-11-30',
-    updated: '2026-12-28',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sunrise alarm clock.',
@@ -278,7 +384,7 @@ This guide sits with the [sleep gadgets](/categories/gadgets) notes. It is not m
     faqs: [
       {
         q: 'What is the best sunrise alarm clock in the UK?',
-        a: 'There is not one winner on this page. On 19 December 2026 three Amazon UK listings were in stock: the Lumie Sunrise Alarm at £29.99 with a 30-minute sunrise; the Famgoods wake-up light at £35.99 with dual alarms and a 10–60 minute sunrise; and the Lumie Bodyclock Glow 150 at £84.79 with a choice of 20, 30 or 45 minutes. This site has not used them. Confirm the buy box before you pay.',
+        a: 'There is not one winner on this page. On 26 December 2026 three Amazon UK listings were in stock: the Lumie Sunrise Alarm at £35.99, sold by Amazon, whose bullets name a 30-minute sunrise; the Famgoods wake-up light at £34.99, sold by BLR GROUP LTD, whose title names dual alarms; and the Lumie Bodyclock Glow 150 at £118.96, whose bullets offer a 20, 30 or 45-minute sunrise. This site has not used them. Confirm the buy box before you pay.',
       },
       {
         q: 'Do sunrise alarm clocks help with SAD?',
@@ -299,6 +405,10 @@ This guide sits with the [sleep gadgets](/categories/gadgets) notes. It is not m
       {
         q: 'Do sunrise alarm clocks help you wake more gently?',
         a: 'That is the idea the makers describe. This site has not tested it and does not rank a model. A regular get-up time still matters; the habits guide follows NHS advice on that.',
+      },
+      {
+        q: 'Can I wear a sleep mask and use a sunrise alarm?',
+        a: 'A sleep mask blocks light. If the mask is still on, the wake-up light cannot reach your eyes. Use a sound alarm, or take the mask off before the light comes up. See the sleep mask and sunrise alarm guide on this site.',
       },
     ],
   },
@@ -331,23 +441,24 @@ Do not put a weighted blanket on a baby. For a baby’s sleep space, use [NHS St
 
 These are Amazon UK product pages for Silentnight adult blankets. The notes are what the page itself said. One other Silentnight “Restore Cooling” listing (B0CWHHLZM5) was also opened that day; the buy box was sold by Amazon Resale, so this guide does not use it as a new-item price.
 
-- [Silentnight Wellbeing Collection weighted blanket, 6.8 kg, natural plush](https://www.amazon.co.uk/dp/B0HDTVHD4M). An adult 6.8 kg blanket. Buy box £50.99, against a £59.99 list price. Sold by Branded_Bedding. In stock.
-- [Silentnight Wellbeing Collection weighted blanket, supersoft grey, 9 kg](https://www.amazon.co.uk/dp/B08LZPVCDS). An adult 9 kg blanket. Buy box £41.33, against a £56.99 list price. Sold by Branded_Bedding. In stock.
+- [Silentnight Wellbeing Collection weighted blanket, 6.8 kg, natural plush](https://www.amazon.co.uk/dp/B0HDTVHD4M?tag=stewraw25-21). An adult 6.8 kg blanket. Buy box £50.99, against a £59.99 list price. Sold by Branded_Bedding. In stock.
+- [Silentnight Wellbeing Collection weighted blanket, supersoft grey, 9 kg](https://www.amazon.co.uk/dp/B08LZPVCDS?tag=stewraw25-21). An adult 9 kg blanket. Buy box £41.33, against a £56.99 list price. Sold by Branded_Bedding. In stock.
 
 Confirm the weight, the size, and the maker’s instructions against the person who will use it, before you pay. The 10% figure above is the usual manufacturer instruction reported on the RHCG page, not a measurement from this site. A 9 kg blanket will be too heavy for some adults. This site has not weighed the listings or felt the fabric.
 
 If the room is simply cold, a suitable tog and a safe room temperature are the first job, not a heavier blanket.
 
-This guide sits with the [bedroom environment](/guides/bedroom-environment) notes. Related: [what tog duvet do I need](/blog/what-tog-duvet), [hot water bottle vs electric blanket](/blog/hot-water-bottle-vs-electric-blanket), and [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).`,
+This guide sits with the [bedroom environment](/categories) notes. Related: [what tog duvet do I need](/blog/what-tog-duvet), [hot water bottle vs electric blanket](/blog/hot-water-bottle-vs-electric-blanket), and [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a weighted blanket.',
     seoTitle: 'Weighted Blankets: A UK Guide',
     seoDescription:
-      'Safety notes from a published NHS children’s page, and two dated Silentnight adult listings. This site has not tested weighted blankets and does not call them a treatment.',
+      'Weighted blankets: NHS children’s safety notes and two dated Silentnight listings. This site has not tested them and does not call them a treatment.',
     tags: ['weighted blanket', 'bedding', 'bedroom', 'safety'],
     faqs: [
       {
@@ -387,8 +498,8 @@ Cost in pence = (watts ÷ 1,000) × hours × 26.32. That assumes the blanket dra
 
 Two Amazon UK single underblankets with a wattage in the title were in stock on 30 November 2026:
 
-- [Status single electric underblanket, 40W](https://www.amazon.co.uk/dp/B00EO2VR5C), three heat settings. Buy box £14.99, against a £15.49 list price. In stock. At 40W and 26.32p/kWh, one hour is about 1.1p, 30 minutes is about 0.5p, and eight hours at that wattage is about 8.4p.
-- [Russell Hobbs single fitted underblanket, 60W](https://www.amazon.co.uk/dp/B07V8N3JQH), three heat settings, 70 × 150 cm. Buy box £24.11, against a £25.99 list price. In stock. At 60W and 26.32p/kWh, one hour is about 1.6p, 30 minutes is about 0.8p, and eight hours at that wattage is about 12.6p.
+- [Status single electric underblanket, 40W](https://www.amazon.co.uk/dp/B00EO2VR5C?tag=stewraw25-21), three heat settings. Buy box £14.99, against a £15.49 list price. In stock. At 40W and 26.32p/kWh, one hour is about 1.1p, 30 minutes is about 0.5p, and eight hours at that wattage is about 8.4p.
+- [Russell Hobbs single fitted underblanket, 60W](https://www.amazon.co.uk/dp/B07V8N3JQH?tag=stewraw25-21), three heat settings, 70 × 150 cm. Buy box £24.11, against a £25.99 list price. In stock. At 60W and 26.32p/kWh, one hour is about 1.6p, 30 minutes is about 0.8p, and eight hours at that wattage is about 12.6p.
 
 ## A kettle fill, using Energy Saving Trust’s kWh figure
 
@@ -408,21 +519,22 @@ For a hot water bottle, follow the instructions in the pack. One 2-litre listing
 
 Two 2-litre bottles were in stock on Amazon UK on 30 November 2026:
 
-- [Vagabond 2L buttermilk ribbed hot water bottle](https://www.amazon.co.uk/dp/B01N3ACYWP). The bullets say it is manufactured to exceed BS 1970:2012 and has a two-year manufacturer’s guarantee. Buy box £7.68. In stock.
-- [Revitale luxury 2L hot water bottle with soft plush cover, slate grey](https://www.amazon.co.uk/dp/B078RQHZPB). Buy box £9.95, against a £11.99 list price. Sold by General Healthcare. In stock.
+- [Vagabond 2L buttermilk ribbed hot water bottle](https://www.amazon.co.uk/dp/B01N3ACYWP?tag=stewraw25-21). The bullets say it is manufactured to exceed BS 1970:2012 and has a two-year manufacturer’s guarantee. Buy box £7.68. In stock.
+- [Revitale luxury 2L hot water bottle with soft plush cover, slate grey](https://www.amazon.co.uk/dp/B078RQHZPB?tag=stewraw25-21). Buy box £9.95, against a £11.99 list price. Sold by General Healthcare. In stock.
 
 Confirm the buy box before you pay. If the room is simply the wrong temperature all night, see [bedroom temperature](/blog/best-bedroom-temperature-uk) and [what tog duvet do I need](/blog/what-tog-duvet), rather than leaving an electric blanket on for hours as a substitute for a suitable duvet.
 
-This guide sits with the [bedroom environment](/guides/bedroom-environment) notes. Related: [what tog duvet do I need](/blog/what-tog-duvet), [weighted blankets](/blog/weighted-blankets-uk), and [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).`,
+This guide sits with the [bedroom environment](/categories) notes. Related: [what tog duvet do I need](/blog/what-tog-duvet), [weighted blankets](/blog/weighted-blankets-uk), and [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).`,
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a hot water bottle or an electric blanket.',
     seoTitle: 'Hot Water Bottle vs Electric Blanket',
     seoDescription:
-      'UK running costs worked from Ofgem’s 26.32p cap and Energy Saving Trust’s 0.2 kWh kettle figure, plus Electrical Safety First advice. This site has not metered the appliances.',
+      'UK running costs from Ofgem’s 26.32p cap and Energy Saving Trust’s kettle figure, plus Electrical Safety First advice. Not a meter test.',
     tags: ['electric blanket', 'hot water bottle', 'running costs', 'bedroom'],
     faqs: [
       {

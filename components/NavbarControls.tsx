@@ -91,7 +91,7 @@ export function NavbarControls() {
 
       <button
         type="button"
-        className={cn(iconBtn, 'md:hidden')}
+        className={cn(iconBtn, 'h-11 w-11 md:hidden')}
         aria-label={menuOpen ? 'Close menu' : 'Open menu'}
         aria-expanded={menuOpen}
         aria-controls={menuId}
@@ -111,7 +111,7 @@ export function NavbarControls() {
                 key={link.href}
                 href={link.href}
                 prefetch={false}
-                className="text-lg font-medium"
+                className="inline-flex min-h-11 items-center text-lg font-medium"
                 onClick={() => setMenuOpen(false)}
               >
                 {link.label}

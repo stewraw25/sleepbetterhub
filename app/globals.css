@@ -218,13 +218,19 @@ input:focus-visible, textarea:focus-visible {
 /* Wave 9 (22 Dec 2026): on phones the chat button is smaller and tucked into the
    corner. Sideways-scrolling tables get end clearance so the last column can be
    scrolled clear of it, and the page end gets bottom clearance so the last lines
-   of an article can scroll above it. Desktop is unchanged. */
+   of an article can scroll above it. Desktop is unchanged.
+   28 Dec 2026: main containers also keep end clearance so body text and caution
+   boxes wrap before the chat button at 360–430px. */
 @media (max-width: 639px) {
   html {
     scroll-padding-bottom: 4rem;
   }
   footer {
     padding-bottom: 4rem;
+  }
+  main .container,
+  footer .container {
+    padding-inline-end: 3.75rem;
   }
   main .overflow-x-auto > table {
     margin-inline-end: 3.75rem;
@@ -247,18 +253,6 @@ input:focus-visible, textarea:focus-visible {
   }
 }
 
-/* Homepage hero background video (preview): poster + video sit behind the hero copy.
-   The overlay is a soft dark navy, stronger on the left where the text sits on desktop. */
-.hero-video-overlay {
-  background: linear-gradient(to bottom, rgb(8 18 30 / 0.74), rgb(8 18 30 / 0.68));
-}
-@media (min-width: 1024px) {
-  .hero-video-overlay {
-    background: linear-gradient(to right, rgb(8 18 30 / 0.80) 0%, rgb(8 18 30 / 0.70) 55%, rgb(8 18 30 / 0.55) 100%);
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .hero-video-bg video {
-    display: none;
-  }
+#main-content:focus {
+  outline: none;
 }

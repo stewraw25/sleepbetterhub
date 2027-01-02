@@ -12,6 +12,7 @@ export const metadata: Metadata = pageMeta({
   title: 'Best Sleep Supplements UK 2027',
   description: 'Magnesium glycinate, L-theanine, and apigenin notes, with links to specific Amazon UK listings checked on 30 November 2026.',
   path: '/categories/supplements',
+  robots: { index: false, follow: true },
 });
 
 export default function SupplementsCategory() {
@@ -36,7 +37,7 @@ export default function SupplementsCategory() {
         <AffiliateDisclosure />
       </div>
       <p className="mt-4 text-sm">
-        <Link href="/blog/sleep-supplements-stack-2026" className="text-primary underline underline-offset-2">Notes on magnesium, L-theanine, and apigenin as they are sold</Link>
+        <Link href="/blog/sleep-supplements-stack-2027" className="text-primary underline underline-offset-2">Notes on magnesium, L-theanine, and apigenin as they are sold</Link>
         {" · "}
         <Link href="/reviews/magnesium-glycinate-sleep" className="text-primary underline underline-offset-2">EVO magnesium glycinate listing notes</Link>
       </p>

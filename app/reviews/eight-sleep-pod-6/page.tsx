@@ -13,8 +13,8 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { EvaluationNote } from '@/components/EvaluationNote';
 
 export const metadata = pageMeta({
-  title: 'Eight Sleep Pod 6 UK Review 2027',
-  description: 'Eight Sleep Pod 6 Cover UK review for 2027: temperature-controlled mattress cover, pricing, membership, and what this site has not tested.',
+  title: 'Eight Sleep Pod 6 UK Notes 2027',
+  description: 'Eight Sleep Pod 6 Cover listing notes for UK buyers: temperature range, membership, and what this site has not tested.',
   path: '/reviews/eight-sleep-pod-6',
 });
 
@@ -33,11 +33,11 @@ export default function EightSleepPod6Review() {
         <Breadcrumbs
           items={[
             { name: 'Home', path: '/' },
-            { name: 'Sleep Trackers & Gadgets', path: '/categories/gadgets' },
+            { name: 'Sleep Trackers & Gadgets', path: '/blog/sleep-trackers-what-they-mean' },
             { name: 'Eight Sleep Pod 6', path: '/reviews/eight-sleep-pod-6' },
           ]}
         />
-        <Link href="/categories/gadgets" className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground mt-4 mb-6">
+        <Link href="/blog/sleep-trackers-what-they-mean" className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground mt-4 mb-6">
           <ArrowLeft className="h-4 w-4" /> Back to Sleep Tech
         </Link>
 
@@ -219,11 +219,6 @@ export default function EightSleepPod6Review() {
               <p>
                 The useful question is the one on this page: do you want a cover that heats and cools, at the price Eight Sleep is charging, after you have read what the membership includes.
               </p>
-              <p className="text-sm">
-                <Link href="/guides/eight-sleep-f1" className="text-primary hover:underline">
-                  Read more: Eight Sleep and Formula 1 — What is the Connection? →
-                </Link>
-              </p>
 
               {/* PROS */}
               <h2>What the listing supports</h2>
@@ -339,13 +334,7 @@ export default function EightSleepPod6Review() {
               </div>
 
               <div>
-                <Link href="/guides/eight-sleep-f1" className="text-sm underline text-primary">Eight Sleep & F1: What is the Connection? →</Link>
-              </div>
-              <div>
                 <Link href="/blog/hot-sleepers-temperature-solutions" className="text-sm underline text-primary">More solutions for hot sleepers →</Link>
-              </div>
-              <div>
-                <Link href="/reviews/eight-sleep-blanket" className="text-sm underline text-primary">Eight Sleep Blanket: passive top layer or heated? →</Link>
               </div>
             </div>
           </div>
@@ -356,11 +345,51 @@ export default function EightSleepPod6Review() {
           <div className="flex items-center justify-between mb-6">
             <div>
               <h3 className="font-semibold text-xl tracking-tight">Eight Sleep Accessories</h3>
-              <p className="text-sm text-muted-foreground mt-1">Base, blanket, and pillow cover. <Link href="/categories/bedding" className="text-primary underline underline-offset-2">All three notes</Link>.</p>
+              <p className="text-sm text-muted-foreground mt-1">Base, blanket, and pillow cover. Each one needs a Pod. The shop buttons go to Eight Sleep and have no affiliate code.</p>
             </div>
             <Badge variant="outline">UK Shop</Badge>
           </div>
           
+          <div className="mb-6 overflow-x-auto rounded-xl border" role="region" aria-label="Eight Sleep accessories table, scroll sideways to see all columns" tabIndex={0}>
+            <table className="w-full min-w-[32rem] border-collapse text-left text-sm leading-relaxed">
+              <thead>
+                <tr className="border-b bg-muted/40">
+                  <th scope="col" className="px-4 py-2.5 font-semibold">Accessory</th>
+                  <th scope="col" className="px-4 py-2.5 font-semibold">UK price on the Pod 6 page, 30 Nov 2026</th>
+                  <th scope="col" className="px-4 py-2.5 font-semibold">What it is, and what to check</th>
+                </tr>
+              </thead>
+              <tbody className="text-muted-foreground">
+                <tr className="border-b align-top">
+                  <th scope="row" className="px-4 py-3 text-left font-medium text-foreground">Eight Sleep Base</th>
+                  <td className="px-4 py-3">£1,399, was £1,699</td>
+                  <td className="px-4 py-3">A bed foundation made to sit under Pod 4, 5 and 6 covers, with cable routing and clearance for the bedside Hub. It does not cool on its own. You do not need it to use a Pod 6 Cover: the Cover fits over an existing mattress on most sturdy standard bed frames. Check UK bed-size dimensions and delivery access.</td>
+                </tr>
+                <tr className="border-b align-top">
+                  <th scope="row" className="px-4 py-3 text-left font-medium text-foreground">Eight Sleep Blanket</th>
+                  <td className="px-4 py-3">£599, was £799</td>
+                  <td className="px-4 py-3">A top layer designed to pair with a Pod cover. Eight Sleep’s UK page described it as a hydro-powered duvet insert on 30 November 2026, while an earlier note on this site described it as a passive layer. Check the current product page for how it works, the size, and washing.</td>
+                </tr>
+                <tr className="align-top">
+                  <th scope="row" className="px-4 py-3 text-left font-medium text-foreground">Eight Sleep Pillow Cover</th>
+                  <td className="px-4 py-3">See Eight Sleep’s UK site</td>
+                  <td className="px-4 py-3">An add-on within the Pod system for temperature control around the head and neck. It is not a standalone pillow. Check Pod-generation and Hub compatibility, any membership requirement, and pillow size: a standard UK pillow is 50 × 75 cm.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div className="mb-6 text-sm text-muted-foreground space-y-2">
+            <p className="font-medium text-foreground">Checks before adding an Eight Sleep accessory</p>
+            <ul className="list-disc pl-5 space-y-1">
+              <li>Total cost with the Autopilot membership: confirm the annual subscription tier on Eight Sleep’s UK checkout and check which features stop working if you cancel.</li>
+              <li>UK Double, King and Super King dimensions differ from US Queen and King; verify exact centimetres on the size chart before paying.</li>
+              <li>Bedside Hub footprint and maintenance: check where the water tower sits next to the bed, how often water or priming cartridges are replaced, and the UK warranty terms.</li>
+              <li>Trial and return conditions: read the exact UK return window and whether return shipping or restocking rules apply.</li>
+              <li>Fix the cheap basics first: The Sleep Charity recommends a bedroom around 16–18°C. Many hot sleepers get a bigger improvement from stepping down a <Link href="/blog/what-tog-duvet" className="text-primary underline underline-offset-2">duvet tog</Link> or reading the <Link href="/blog/hot-sleepers-temperature-solutions" className="text-primary underline underline-offset-2">hot sleepers guide</Link> than from buying active sleep tech.</li>
+            </ul>
+            <p>This site has not verified claims that Formula 1 teams or professional athletes use Eight Sleep. Do not treat that story as a reason to buy. This site has not slept on the Pod 6 or its accessories.</p>
+          </div>
+
           <div className="grid sm:grid-cols-3 gap-4">
             {/* Base */}
             <div className="rounded-xl border bg-background p-4">
@@ -421,9 +450,9 @@ export default function EightSleepPod6Review() {
 
         {/* RELATED */}
         <div className="mt-10">
-          <h3 className="font-semibold text-xl mb-4 tracking-tight">Related Reviews</h3>
+          <h3 className="font-semibold text-xl mb-4 tracking-tight">Related listing notes</h3>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            <Link href="/reviews/oura-ring-gen3" className="block rounded-xl border p-4 hover:bg-muted/40 transition">
+            <Link href="/reviews/oura-ring-4" className="block rounded-xl border p-4 hover:bg-muted/40 transition">
               <div className="font-medium">Oura Ring Gen3</div>
               <div className="text-sm text-muted-foreground">Sleep-tracking ring.</div>
             </Link>
@@ -431,9 +460,9 @@ export default function EightSleepPod6Review() {
               <div className="font-medium">Hot Sleepers Guide</div>
               <div className="text-sm text-muted-foreground">Temperature solutions for better sleep</div>
             </Link>
-            <Link href="/guides/eight-sleep-f1" className="block rounded-xl border p-4 hover:bg-muted/40 transition">
-              <div className="font-medium">Eight Sleep & F1</div>
-              <div className="text-sm text-muted-foreground">What this site has not verified</div>
+            <Link href="/blog/best-bedroom-temperature-uk" className="block rounded-xl border p-4 hover:bg-muted/40 transition">
+              <div className="font-medium">Bedroom Temperature (UK)</div>
+              <div className="text-sm text-muted-foreground">The Sleep Charity’s 16–18°C guide</div>
             </Link>
           </div>
         </div>

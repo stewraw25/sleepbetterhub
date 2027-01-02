@@ -2,13 +2,52 @@
 
 Weekly log for Sleep Better Hub (https://sleepmask.tech). Newest week first.
 
+## Week of 26 December 2026
+
+Search Console for https://sleepmask.tech/ (28 November–26 December 2026) showed impressions and almost no clicks. `/blog/best-sleep-mask-uk` was the top page: 350 impressions, 0 clicks, average position 20.5. Queries included “best sleep mask”, “best sleep mask uk” and “best eye mask for sleeping”. The H1 was “How to Choose a Sleep Mask in the UK”, the title did not lead with the UK buyer query, and the Amazon prices were still the 30 November 2026 readings. Google last crawled that URL on 24 November 2026, before the 30 November refresh.
+
+This week refreshes that URL. H1: “Best Sleep Mask UK”. Title: “Best Sleep Mask UK: 3 Picks Compared”. Last reviewed 26 December 2026. The page now has a listing table, a decision table, honest pros and cons, FAQPage schema from the existing blog template, internal links to the side-sleeper, migraine, contour, silk, travel, curtain and earplug guides, and Amazon UK shop buttons through `/go/`. No Product, Offer, Review or AggregateRating schema.
+
+Three Amazon UK mask listings, read on 26 December 2026, each tagged `stewraw25-21`:
+
+| Listing | ASIN | Buy box |
+| --- | --- | --- |
+| Umisleep side sleeper mask | B09DXYX7BQ | £5.39, list £7.99, in stock |
+| MyHalos 3D sleep mask | B0F7HJ428M | £13.99, RRP £17.49, in stock |
+| Manta Pro sleep mask | B0C36K8SJJ | £69.00, in stock |
+
+`/blog/white-noise-machines-uk` had 151 impressions, average position 15.0, and ranked position 7.3 for “best cheap white noise machine”. Title is now “Best Cheap White Noise Machine UK”. Color Noise was £19.53, RRP £26.99, in stock. Zello was £29.98, in stock. Hotmoon Cocoon 2 `B0CJCBHNCJ` was currently unavailable and Amazon pointed to a newer version. The shop button now opens `B0G2XBCTQT` at £29.99, in stock.
+
+`/blog/sunrise-alarm-clocks-uk` had 171 impressions, average position 17.3. Title is now “Best Sunrise Alarm Clock & Lamp UK”. Google last crawled that URL on 1 December 2026, before the 19 December refresh. Prices moved:
+
+| Listing | ASIN | Buy box on 26 December 2026 |
+| --- | --- | --- |
+| Famgoods sunrise alarm clock | B0HDS2QFQX | £34.99, only 1 left, sold by BLR GROUP LTD |
+| Lumie Sunrise Alarm | B07GB2MMK5 | £35.99, list £49.99, only 2 left, sold by Amazon |
+| Lumie Bodyclock Glow 150 | B07HWGS78Y | £118.96, only 13 left |
+
+Amazon link check the same day: every live `amazon.co.uk/dp/` URL in the repo carried `tag=stewraw25-21`. None pointed at amazon.com. `/go/[slug]` still runs destinations through `withAmazonTag`. README examples stay placeholders.
+
+Other shop destinations that were no longer buyable as previously described:
+
+- LC-dolida sleep mask headphones `B07T6FNLQV` was currently unavailable, with a newer version available. The sleep-headphones button now opens `B0DRYK8RV9` at £27.54, RRP £35.99, in stock.
+- Silentnight Impress 5cm double `B006DDGCSC` said no featured offers available. The shop URL is unchanged and the product is marked out of stock.
+- MyoTape sensitive-skin medium `B0G54CZM1F` was still £14.99 and temporarily out of stock. The button stays on that ASIN.
+- Loop Quiet 2 `B0D3V4V1KD` opened, showed a “price higher than typical” warning, and the fetch did not show a buy-box price. The URL and tag are unchanged.
+
+MUSICOZY `B0CLGTSMCF` was £18.49 and in stock. Soundcore Sleep A20 `B0CRGR2TS5` was £75.00 and in stock.
+
+The Associates account is still recorded as closed on 30 November 2026. Tagged links stay. This week does not claim commission. Nothing was deployed.
+
+PR #60 was open and unmerged. This week did not edit the five new guides or the other files that pull request changes, apart from non-overlapping sections of `lib/blog.ts`.
+
 ## Week of 19 December 2026
 
 Search Console for https://sleepmask.tech/ (20 November–18 December 2026) showed near-Page-1 pages with impressions and 0 clicks. `/blog/sunrise-alarm-clocks-uk` had 171 impressions, average position 17.3, including “sunrise alarm clock”, “sad alarm clock” and “sunrise lamp”. Mid-December is peak UK winter darkness. The page was last dated 30 November 2026, had no comparison table, and was not on the homepage popular-guides line. This week refreshes that URL. The mattress-protector guide from 12 December stays on the site.
 
 The refreshed guide targets “best sunrise alarm clock UK”, “SAD alarm clock” and “sunrise lamp”, keeps the NHS SAD distinction (page last reviewed 17 December 2025, opened 19 December 2026), and does not claim a wake-up light treats SAD. Title: “Best Sunrise Alarm Clock UK”. Last reviewed 19 December 2026. Article, FAQ and BreadcrumbList schema stay on the existing blog template. No Product, Offer, Review or AggregateRating schema.
 
-Three Amazon UK listings, read on 19 December 2026, each tagged `stewraw25-21`:
+Three Amazon UK listings, read on 19 December 2026, each tagged `[closed Amazon UK tag]`:
 
 | Listing | ASIN | Buy box |
 | --- | --- | --- |
@@ -18,7 +57,7 @@ Three Amazon UK listings, read on 19 December 2026, each tagged `stewraw25-21`:
 
 Dekala `B0FCFRJG3K`, listed on 30 November, was currently unavailable on 19 December and is no longer a shop button. Lumie Bodyclock Spark 100 `B07CN5P1RJ` was in stock at £71.00 and is mentioned, not tabled.
 
-Amazon link check the same day: every live `amazon.co.uk/dp/` URL in the repo carried `tag=stewraw25-21`. None pointed at amazon.com. `/go/[slug]` still runs destinations through `withAmazonTag`. Two shop destinations were no longer buyable as previously described:
+Amazon link check the same day: every live `amazon.co.uk/dp/` URL in the repo carried `tag=[closed Amazon UK tag]`. None pointed at amazon.com. `/go/[slug]` still runs destinations through `withAmazonTag`. Two shop destinations were no longer buyable as previously described:
 
 - Oura Ring Gen3: previous ASIN `B0CSRFCBJH` opened Heritage silver size 9 and said currently unavailable. The shop button now opens the Gen3 sizing kit `B0CSRF8JG7` at £4.23, in stock. The button label says it is the sizing kit, not the ring.
 - MyoTape sensitive-skin medium `B0G54CZM1F` was still £14.99 and temporarily out of stock. The beard pack `B0G54DFVX7` was £14.99 and in stock. The site button still opens the medium pack.
@@ -33,7 +72,7 @@ Search phrase: “best mattress protector UK”. Google UK suggest for “best m
 
 New guide: `/blog/best-mattress-protector-uk`. Sources opened on 12 December 2026: Which?’s mattress-cleaning guide (page dated 1 June 2026) and bedding-wash guide (page dated 12 March 2026), and Cambridge University Hospitals’ dust-mite leaflet (approved 12 March 2024). No Best Buy claim. No Product, Offer, Review, or AggregateRating schema. Article and FAQ schema come from the existing blog template. The hospital leaflet is for people who already have a dust-mite diagnosis, and it asks for a cover that completely encloses the mattress. None of the three listings is a zip-around encasement.
 
-Three Silentnight doubles, read on Amazon UK on 12 December 2026, each tagged `stewraw25-21`:
+Three Silentnight doubles, read on Amazon UK on 12 December 2026, each tagged `[closed Amazon UK tag]`:
 
 | Listing | ASIN | Buy box |
 | --- | --- | --- |
@@ -41,7 +80,7 @@ Three Silentnight doubles, read on Amazon UK on 12 December 2026, each tagged `s
 | Supersoft quilted | B076H4XGH9 | £18.99, in stock, sold by Branded_Bedding. Title says waterproof. Special-feature field says Water-Resistant. |
 | Anti-allergy, straps | B076HGVP88 | £14.99, in stock, sold by Amazon. Water-resistance field says Water Repellent. Wash line says 40°C. |
 
-Amazon link check the same day: every real `amazon.co.uk` URL in the repo already carried `tag=stewraw25-21`. None pointed at amazon.com. A plain fetch from this machine was blocked (503 or a captcha). The product pages were opened with a browser-style fetch instead. Brand sites (Dream Recovery, SomniFix, ZzzTape, SayLess, four Eight Sleep URLs) returned HTTP 200 and still have no affiliate code.
+Amazon link check the same day: every real `amazon.co.uk` URL in the repo already carried `tag=[closed Amazon UK tag]`. None pointed at amazon.com. A plain fetch from this machine was blocked (503 or a captcha). The product pages were opened with a browser-style fetch instead. Brand sites (Dream Recovery, SomniFix, ZzzTape, SayLess, four Eight Sleep URLs) returned HTTP 200 and still have no affiliate code.
 
 Two shop buttons needed a correction. The others still resolved to the product they name. Older dated prices were left as dated readings.
 
@@ -58,7 +97,7 @@ Search phrase: “best mattress topper UK”, with the related autocomplete “b
 
 New guide: `/blog/best-mattress-topper-uk`. Which? (page dated 13 October 2026, last checked July 2026, opened 5 December 2026), The Sleep Charity sleep-environment page, and the NHS back-pain page (last reviewed 5 March 2026). No Best Buy claim, because Which? scores are behind a login. No Product, Offer, Review, or AggregateRating schema. Article and FAQ schema come from the existing blog template.
 
-Three Silentnight double listings, read on Amazon UK on 5 December 2026, sold by Branded_Bedding, each tagged `stewraw25-21`:
+Three Silentnight double listings, read on Amazon UK on 5 December 2026, sold by Branded_Bedding, each tagged `[closed Amazon UK tag]`:
 
 | Listing | ASIN | Buy box |
 | --- | --- | --- |
@@ -68,7 +107,7 @@ Three Silentnight double listings, read on Amazon UK on 5 December 2026, sold by
 
 TEMPUR EASE (B0DYL16MFF) was still £339.99 that day, only 8 left, no crossed-out price. One bullet says washable at 60°C and a heading says up to 40°C. It is still the topper, not the TEMPUR Adapt mattress.
 
-Amazon link check the same day: every `amazon.co.uk` URL already in the repo carried `tag=stewraw25-21`. None pointed at amazon.com. `/go/[slug]` still runs destinations through `withAmazonTag`. Brand sites stay untagged because there is no brand affiliate code on file. No untagged Amazon link was found, so none was rewritten for the tag.
+Amazon link check the same day: every `amazon.co.uk` URL already in the repo carried `tag=[closed Amazon UK tag]`. None pointed at amazon.com. `/go/[slug]` still runs destinations through `withAmazonTag`. Brand sites stay untagged because there is no brand affiliate code on file. No untagged Amazon link was found, so none was rewritten for the tag.
 
 Two listings were no longer buyable. The buttons stay on the same ASINs.
 
@@ -246,14 +285,14 @@ No Google Search Console export, property file, or API credentials are in the re
 
 - New guide: `/blog/best-earplugs-for-side-sleepers`. It uses NHS Every Mind Matters (earplugs if noise is the problem; steady sound is the other option) and The Sleep Charity’s noise notes (glazing and soft floors first, foam plugs for what still gets in, white noise for some people). Three in-stock Amazon UK plugs. No editorial star scores. The photos are bedroom pictures. The guide says that in the text, and the alt text says it too.
 - Prices on that guide, read on 28 November 2026: Loop Quiet 2 white £15.95 against a £19.95 list price (B0D3V4V1KD, sold by Loop Earplugs UK, number 1 in Ear Plugs). Alpine SleepDeep 3-size pack £12.99 against a £16.95 list price (B0GMQV4K1C, sold by Alpine Hearing Protection). The Alpine bullets say 27 dB SNR and a later line says 27 dB NRR. Mack’s Pillow Soft £7.95 (B003LZQGN6, sold by Ana Wiz Ltd). The title says 6 pairs and the net content field says 12 pair. One bullet is still in German. The warning says cover the ear and do not push the putty into the canal.
-- Meta descriptions are cut on a word boundary. Any Amazon destination from `/go/` keeps the tag `stewraw25-21` on amazon.co.uk, including an override that forgot it.
+- Meta descriptions are cut on a word boundary. Any Amazon destination from `/go/` keeps the tag `[closed Amazon UK tag]` on amazon.co.uk, including an override that forgot it.
 - The earplug guide is linked from the mask guides, the pillow guide, the snoring guide, the hygiene checklist, the homepage, the footer, and the new earplugs category.
 
 ### Affiliate links checked on 28 November 2026
 
-Tag on every Amazon URL: `stewraw25-21`. A plain fetch from this VM was blocked by Amazon’s captcha. The pages below were read with a browser-style fetch of the amazon.co.uk HTML. The site does not add `creatorsDisableRedirect`. Brand sites that are not Amazon returned HTTP 200 and still have no affiliate code.
+Tag on every Amazon URL: `[closed Amazon UK tag]`. A plain fetch from this VM was blocked by Amazon’s captcha. The pages below were read with a browser-style fetch of the amazon.co.uk HTML. The site does not add `creatorsDisableRedirect`. Brand sites that are not Amazon returned HTTP 200 and still have no affiliate code.
 
-Every current Amazon button was already `https://www.amazon.co.uk/dp/{ASIN}` with `tag=stewraw25-21`. None were missing the tag, on amazon.com, or pointing at a dead page. Prices below are the 28 November buy box. Older pages still date their own earlier reading, so those sentences were left as a dated check rather than rewritten as if they were taken today.
+Every current Amazon button was already `https://www.amazon.co.uk/dp/{ASIN}` with `tag=[closed Amazon UK tag]`. None were missing the tag, on amazon.com, or pointing at a dead page. Prices below are the 28 November buy box. Older pages still date their own earlier reading, so those sentences were left as a dated check rather than rewritten as if they were taken today.
 
 | Destination | Result |
 | --- | --- |
@@ -307,7 +346,7 @@ No Google Search Console export, property file, or API credentials are in the re
 
 ### Affiliate links checked on 21 November 2026
 
-Tag on every Amazon URL: `stewraw25-21`. A normal fetch from this VM was blocked. Pages below were read with a browser-style fetch of the amazon.co.uk HTML, using `creatorsDisableRedirect=true` only as a check. The site does not add that parameter. Brand sites that are not Amazon returned HTTP 200 and still have no affiliate code.
+Tag on every Amazon URL: `[closed Amazon UK tag]`. A normal fetch from this VM was blocked. Pages below were read with a browser-style fetch of the amazon.co.uk HTML, using `creatorsDisableRedirect=true` only as a check. The site does not add that parameter. Brand sites that are not Amazon returned HTTP 200 and still have no affiliate code.
 
 | Destination | Result |
 | --- | --- |
@@ -363,7 +402,7 @@ No Google Search Console export, property file, or API credentials are in the re
 
 ### Affiliate links checked on 14 November 2026
 
-Tag on every Amazon URL: `stewraw25-21`. From this VM, a normal UK product URL 302s to amazon.com because the machine is not in the UK. Adding `creatorsDisableRedirect=true` (a check parameter, not something the site adds) returned the amazon.co.uk HTML. Titles below are from those UK pages. Where the buy box was a spinner and the price was not in the HTML, the old price was left alone rather than guessed.
+Tag on every Amazon URL: `[closed Amazon UK tag]`. From this VM, a normal UK product URL 302s to amazon.com because the machine is not in the UK. Adding `creatorsDisableRedirect=true` (a check parameter, not something the site adds) returned the amazon.co.uk HTML. Titles below are from those UK pages. Where the buy box was a spinner and the price was not in the HTML, the old price was left alone rather than guessed.
 
 | Destination | Result |
 | --- | --- |
@@ -410,7 +449,7 @@ No Google Search Console export, property file, or API credentials are in the re
 
 ### Affiliate links checked on 7 November 2026
 
-Tag on every Amazon URL: `stewraw25-21`. Nine previous Amazon destinations, the SomniFix ASIN the button already avoids, and three new pillow ASINs.
+Tag on every Amazon URL: `[closed Amazon UK tag]`. Nine previous Amazon destinations, the SomniFix ASIN the button already avoids, and three new pillow ASINs.
 
 | Destination | Result |
 | --- | --- |
@@ -449,7 +488,7 @@ Tag on every Amazon URL: `stewraw25-21`. Nine previous Amazon destinations, the 
 
 ### Affiliate links
 
-The only Associates tag in the project is `stewraw25-21`. It is a UK tag (the `-21` ending). It does not earn on amazon.com. The redirect now builds Amazon links on `www.amazon.co.uk` with that tag, and shop buttons use `rel="sponsored nofollow"`.
+The only Associates tag in the project is `[closed Amazon UK tag]`. It is a UK tag (the `-21` ending). It does not earn on amazon.com. The redirect now builds Amazon links on `www.amazon.co.uk` with that tag, and shop buttons use `rel="sponsored nofollow"`.
 
 Checked in November 2026:
 

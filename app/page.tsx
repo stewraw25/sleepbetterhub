@@ -6,7 +6,7 @@ import { pageMeta } from '@/lib/seo';
 import { SPONSORED_REL } from '@/lib/affiliates';
 
 export const metadata: Metadata = pageMeta({
-  title: 'SleepBetterHub | UK Sleep Mask & Mouth Tape Reviews 2027',
+  title: 'SleepBetterHub | UK Sleep Mask and Mouth Tape Guides',
   description: 'Research-based UK guides on sleep masks, mouth tape, nasal strips, pillows, and earplugs for 2027. Prices from live listings. Not a wear test.',
   path: '/',
   absoluteTitle: true,
@@ -25,7 +25,7 @@ import { faqJsonLd } from '@/lib/schema';
 const homepageFaqs = [
   {
     q: "What is the best sleep mask for side sleepers in 2027?",
-    a: "Side sleepers need a contoured mask that doesn't press on the eyes when lying on a pillow. Look for masks with deep eye cups or a 3D moulded design. This site's sleep mask category page compares UK listings by shape, material, and stated features—not from a wear test."
+    a: "Side sleepers need a contoured mask that doesn't press on the eyes when lying on a pillow. Look for masks with deep eye cups or a 3D moulded design. The UK sleep mask chooser compares listings by shape, material, and stated features. This site has not worn the masks."
   },
   {
     q: "Is mouth tape safe to use while sleeping?",
@@ -41,7 +41,7 @@ const homepageFaqs = [
   },
   {
     q: "Are the reviews on this site paid or sponsored?",
-    a: "Shop links may earn a commission, but no brand pays for placement or wording. The legacy Amazon UK Associates account was closed on 30 November 2026, so many Amazon clicks currently earn nothing. Each page discloses how the shop link works."
+    a: "No brand pays for placement or wording. Amazon UK links include this site’s affiliate tag, and this site may earn a commission if you buy through one of those links. Shop buttons go to the listing, and each page says that."
   }
 ];
 
@@ -88,7 +88,7 @@ export default function Home() {
               </p>
 
               <div className="flex flex-col sm:flex-row gap-3">
-                <Link href="/categories/sleep-masks" prefetch={false} className={cn(buttonVariants({ size: 'lg' }), 'group h-12 px-6 text-base')}>
+                <Link href="/blog/best-sleep-mask-uk" prefetch={false} className={cn(buttonVariants({ size: 'lg' }), 'group h-12 px-6 text-base')}>
                   Sleep Mask Buying Guide <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-0.5 transition" />
                 </Link>
                 <Link href="/mouth-tape" prefetch={false} className={cn(buttonVariants({ size: 'lg', variant: 'outline' }), 'h-12 px-6 text-base border-white/60 bg-white/10 text-white hover:bg-white/20 hover:text-white dark:border-white/60 dark:bg-white/10 dark:hover:bg-white/20')}>
@@ -235,7 +235,7 @@ export default function Home() {
                 </div>
               </div>
               
-              <Link href="/categories/sleep-masks" className={cn(buttonVariants({ size: 'lg' }))}>
+              <Link href="/blog/best-sleep-mask-uk" className={cn(buttonVariants({ size: 'lg' }))}>
                 Sleep Mask Buying Guide →
               </Link>
             </div>
@@ -268,9 +268,9 @@ export default function Home() {
             </div>
 
             <div className="md:col-span-7 order-1 md:order-2">
-              <div className="uppercase tracking-[2px] text-xs text-primary mb-3 font-medium">FEATURED REVIEW</div>
+              <div className="uppercase tracking-[2px] text-xs text-primary mb-3 font-medium">FEATURED LISTING NOTE</div>
               <h2 className="text-3xl md:text-4xl font-semibold tracking-tighter mb-4 leading-tight">
-                Eight Sleep Pod<br />UK Review 2027
+                Eight Sleep Pod<br />UK listing note
               </h2>
               <p className="max-w-lg text-muted-foreground mb-4">
                 Eight Sleep&apos;s temperature-controlled cover. The product note repeats a stated range of 12°C to 43°C and dual-zone control. 
@@ -281,7 +281,7 @@ export default function Home() {
               </p>
               <div className="flex flex-wrap gap-3">
                 <Link href="/reviews/eight-sleep-pod-6" className={cn(buttonVariants({ size: 'lg' }))}>
-                  Read Full Review
+                  Read the listing note
                 </Link>
                 <a href="/go/eight-sleep-pod-6" target="_blank" rel={SPONSORED_REL} className={cn(buttonVariants({ size: 'lg', variant: 'outline' }))}>
                   Shop Eight Sleep UK
@@ -289,7 +289,7 @@ export default function Home() {
               </div>
               <p className="mt-3 text-xs text-muted-foreground">
                 Link to Eight Sleep. No affiliate code is attached yet.{' '}
-                <Link href="/guides/eight-sleep-f1" className="underline hover:text-foreground">Eight Sleep and Formula 1 notes →</Link>
+                <Link href="/reviews/eight-sleep-pod-6" className="underline hover:text-foreground">Eight Sleep and Formula 1 notes →</Link>
               </p>
             </div>
           </div>
@@ -380,7 +380,7 @@ export default function Home() {
       <section className="section bg-primary text-primary-foreground">
         <div className="container text-center">
           <div className="max-w-xl mx-auto">
-            <div className="uppercase text-xs tracking-[3px] mb-3 text-primary-foreground/80">TWO-MINUTE QUIZ</div>
+            <div className="uppercase text-xs tracking-[3px] mb-3 text-primary-foreground">TWO-MINUTE QUIZ</div>
             <h2 className="text-3xl md:text-4xl font-semibold tracking-tighter mb-4">Not sure where to start?</h2>
             <p className="text-primary-foreground/90 text-lg mb-8">
               Answer a few questions about your sleep, breathing, and lifestyle. 
@@ -389,8 +389,103 @@ export default function Home() {
             <Link href="/quiz" prefetch={false} className={cn(buttonVariants({ size: 'lg', variant: 'secondary' }), 'px-10 h-12 text-base')}>
               Start the Free Sleep Quiz →
             </Link>
-            <p className="text-xs mt-4 text-primary-foreground/70">Takes about two minutes. No email required.</p>
+            <p className="text-xs mt-4 text-primary-foreground">Takes about two minutes. No email required.</p>
           </div>
+        </div>
+      </section>
+
+      {/* START HERE: MAIN GUIDES */}
+      <section className="section border-t">
+        <div className="container">
+          <div className="text-xs uppercase tracking-widest text-primary mb-1">START HERE</div>
+          <h2 className="text-3xl font-semibold tracking-tight mb-2">Popular UK sleep guides</h2>
+          <p className="text-muted-foreground mb-6 max-w-3xl">Research-based buying guides and explainers. This site has not tested the products, and none of these pages is medical advice.</p>
+          <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              <li>
+                <Link href="/blog/best-sleep-mask-uk" className="block h-full rounded-xl border bg-card p-4 card-hover">
+                  <span className="font-medium text-primary">Best sleep masks UK</span>
+                  <span className="mt-1 block text-sm text-muted-foreground">Flat, contoured, silk and cooling masks, by shape and sleeper</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/blog/sleep-headphones-uk" className="block h-full rounded-xl border bg-card p-4 card-hover">
+                  <span className="font-medium text-primary">Sleep headphones and sleep buds</span>
+                  <span className="mt-1 block text-sm text-muted-foreground">Headband vs mask with speakers vs buds</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/blog/sunrise-alarm-clocks-uk" className="block h-full rounded-xl border bg-card p-4 card-hover">
+                  <span className="font-medium text-primary">Sunrise alarm clocks UK</span>
+                  <span className="mt-1 block text-sm text-muted-foreground">Sunrise length, sounds and alarms compared</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/mouth-tape" className="block h-full rounded-xl border bg-card p-4 card-hover">
+                  <span className="font-medium text-primary">Best mouth tape UK</span>
+                  <span className="mt-1 block text-sm text-muted-foreground">Strip types, beards, side sleepers, CPAP and safety</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/blog/white-noise-machines-uk" className="block h-full rounded-xl border bg-card p-4 card-hover">
+                  <span className="font-medium text-primary">White noise machines</span>
+                  <span className="mt-1 block text-sm text-muted-foreground">Machine vs app vs fan, and how loud is too loud</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/blog/best-earplugs-uk" className="block h-full rounded-xl border bg-card p-4 card-hover">
+                  <span className="font-medium text-primary">Best earplugs for sleeping</span>
+                  <span className="mt-1 block text-sm text-muted-foreground">Foam, reusable and putty shapes</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/blog/best-sleep-mask-for-side-sleepers" className="block h-full rounded-xl border bg-card p-4 card-hover">
+                  <span className="font-medium text-primary">Sleep mask for side sleepers</span>
+                  <span className="mt-1 block text-sm text-muted-foreground">Pillow pressure, straps and nose bridge</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/blog/best-earplugs-for-side-sleepers" className="block h-full rounded-xl border bg-card p-4 card-hover">
+                  <span className="font-medium text-primary">Earplugs for side sleepers</span>
+                  <span className="mt-1 block text-sm text-muted-foreground">Low-profile fit and a side-sleeper checklist</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/blog/how-much-sleep-do-i-need" className="block h-full rounded-xl border bg-card p-4 card-hover">
+                  <span className="font-medium text-primary">How much sleep do I need?</span>
+                  <span className="mt-1 block text-sm text-muted-foreground">NHS and Sleep Foundation figures by age</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/blog/what-tog-duvet" className="block h-full rounded-xl border bg-card p-4 card-hover">
+                  <span className="font-medium text-primary">What tog duvet do I need?</span>
+                  <span className="mt-1 block text-sm text-muted-foreground">4.5, 10.5 and 13.5 tog compared</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/blog/sleep-masks-and-migraines" className="block h-full rounded-xl border bg-card p-4 card-hover">
+                  <span className="font-medium text-primary">Sleep masks and migraines</span>
+                  <span className="mt-1 block text-sm text-muted-foreground">Light, a dark room, and mask fit</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/blog/mouth-tape-with-cpap" className="block h-full rounded-xl border bg-card p-4 card-hover">
+                  <span className="font-medium text-primary">Mouth tape with CPAP</span>
+                  <span className="mt-1 block text-sm text-muted-foreground">What to ask your sleep clinic first</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/reviews/eight-sleep-pod-6" className="block h-full rounded-xl border bg-card p-4 card-hover">
+                  <span className="font-medium text-primary">Eight Sleep Pod 6</span>
+                  <span className="mt-1 block text-sm text-muted-foreground">UK prices, membership and accessories</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/blog/blackout-curtains-uk" className="block h-full rounded-xl border bg-card p-4 card-hover">
+                  <span className="font-medium text-primary">Blackout curtains and blinds</span>
+                  <span className="mt-1 block text-sm text-muted-foreground">Linings, made-to-measure vs ready-made</span>
+                </Link>
+              </li>
+          </ul>
         </div>
       </section>
 
@@ -423,7 +518,7 @@ export default function Home() {
           </div>
 
           <div className="mt-6 text-sm text-muted-foreground">
-            Popular guides: <Link href="/blog/best-sleep-mask-uk" className="text-primary hover:underline">best sleep mask UK</Link> · <Link href="/blog/best-sleep-mask-for-side-sleepers" className="text-primary hover:underline">best sleep mask for side sleepers</Link> · <Link href="/blog/best-earplugs-for-side-sleepers" className="text-primary hover:underline">best earplugs for side sleepers</Link> · <Link href="/blog/what-tog-duvet" className="text-primary hover:underline">what tog duvet do I need</Link> · <Link href="/blog/best-pillow-for-side-sleepers" className="text-primary hover:underline">best pillow for side sleepers</Link> · <Link href="/mouth-tape" prefetch={false} className="text-primary hover:underline">best mouth tape 2027</Link>
+            Popular guides: <Link href="/blog/best-sleep-mask-uk" className="text-primary hover:underline">best sleep mask UK</Link> · <Link href="/blog/best-sleep-mask-for-side-sleepers" className="text-primary hover:underline">best sleep mask for side sleepers</Link> · <Link href="/blog/best-earplugs-for-side-sleepers" className="text-primary hover:underline">best earplugs for side sleepers</Link> · <Link href="/blog/what-tog-duvet" className="text-primary hover:underline">what tog duvet do I need</Link> · <Link href="/blog/best-pillow-for-side-sleepers" className="text-primary hover:underline">best pillow for side sleepers</Link> · <Link href="/mouth-tape" prefetch={false} className="text-primary hover:underline">best mouth tape UK</Link>
           </div>
         </div>
       </section>

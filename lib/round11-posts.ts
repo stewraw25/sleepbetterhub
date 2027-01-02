@@ -13,7 +13,7 @@ The picture at the top is a made bed. It is not a photograph of any topper on th
 
 **Affiliate disclosure.** The shop links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 5 December 2026 and will change. We have not slept on these toppers. The star counts below are Amazon’s, not scores we gave them.
 
-If you are reading this in the United States, the choosing notes still apply, but the shop buttons and prices are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over.
+If you are reading this in the United States, the choosing notes still apply, but the shop buttons and prices are Amazon UK, in pounds. This site has not checked Amazon.com prices.
 
 Pillow height is a different job. If your head is tipped, start with [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers). How warm the bed is belongs with [what tog duvet do I need](/blog/what-tog-duvet) and the [bedroom temperature](/blog/best-bedroom-temperature-uk) guide.
 
@@ -59,25 +59,25 @@ The age field on each page says Adult. Each set of bullets says the topper does 
 
 ### If the listing is written for front or back sleeping: Silentnight Impress 2.5cm
 
-The [Silentnight Impress 2.5cm](/reviews/silentnight-impress-25-topper) (ASIN B00E9ZCYRE, model 357906GP) is titled as a double, 2.5cm thick. On 5 December 2026 the buy box was £64.99 and the page said in stock. No separate list price was shown in the product summary. Branded_Bedding sells it. The bullet says 2.5cm is ideal for people who mostly sleep on their front or back. The description says the cover is machine washable at 40°C. The care field says machine wash. The details table lists the item weight as 3.53 pounds. The bullets do not mention straps. Some shopper comments on the page talk about straps. Amazon showed 4.3 out of 5 from 1,073 ratings. Near the stars the page said 100-plus bought in the past month. The product summary said 50-plus bought in the past week. The style menu also lists Deep and Extra Deep. Confirm the title still says 2.5cm before you pay. [Shop the 2.5cm double](/go/silentnight-impress-25-topper).
+The Silentnight Impress 2.5cm (ASIN B00E9ZCYRE, model 357906GP) is titled as a double, 2.5cm thick. On 5 December 2026 the buy box was £64.99 and the page said in stock. No separate list price was shown in the product summary. Branded_Bedding sells it. The bullet says 2.5cm is ideal for people who mostly sleep on their front or back. The description says the cover is machine washable at 40°C. The care field says machine wash. The details table lists the item weight as 3.53 pounds. The bullets do not mention straps. Some shopper comments on the page talk about straps. Amazon showed 4.3 out of 5 from 1,073 ratings. Near the stars the page said 100-plus bought in the past month. The product summary said 50-plus bought in the past week. The style menu also lists Deep and Extra Deep. Confirm the title still says 2.5cm before you pay. [Shop the 2.5cm double](/go/silentnight-impress-25-topper).
 
 Buy this if you want the thinnest of the three and you mostly sleep on your front or back, which is what the bullet says. Skip it if you wanted the listing to say side sleeper.
 
 ### If the listing itself names side sleeping: Silentnight Impress 5cm
 
-The [Silentnight Impress 5cm](/reviews/silentnight-impress-5-topper) (ASIN B006DDGCSC, model 201057) is titled as a double, 5cm deep. On 5 December 2026 the buy box was £89.99, in stock, against a list price of £134.00. The summary said 33% savings. Branded_Bedding sells it. The bullet says the 5cm depth is suitable for people who mostly sleep on their back or side. Further bullets say elasticated straps and a machine-washable cover. The care field says machine wash and does not give a temperature. The description we read did not give one either. Amazon showed 4.5 out of 5 from 2,335 ratings, and the page said 100-plus bought in the past month. The size menu includes other bed sizes, and the style menu lists Deep, Extra Deep and Standard. Confirm the title still says 5cm and Double. [Shop the 5cm double](/go/silentnight-impress-5-topper).
+The Silentnight Impress 5cm (ASIN B006DDGCSC, model 201057) is titled as a double, 5cm deep. On 5 December 2026 the buy box was £89.99, in stock, against a list price of £134.00. The summary said 33% savings. Branded_Bedding sells it. The bullet says the 5cm depth is suitable for people who mostly sleep on their back or side. Further bullets say elasticated straps and a machine-washable cover. The care field says machine wash and does not give a temperature. The description we read did not give one either. Amazon showed 4.5 out of 5 from 2,335 ratings, and the page said 100-plus bought in the past month. The size menu includes other bed sizes, and the style menu lists Deep, Extra Deep and Standard. Confirm the title still says 5cm and Double. [Shop the 5cm double](/go/silentnight-impress-5-topper).
 
 Buy this if you want the depth whose own bullet names side sleeping. The “for back and neck pain” words in the title are Silentnight’s. They are not an NHS treatment.
 
 ### If you want the thickest title, and you will read the clash: Silentnight Impress 7cm
 
-The [Silentnight Impress 7cm](/reviews/silentnight-impress-7-topper) (ASIN B07BDYHY2M, model 488808GE) is titled as a 7cm extra-thick double. On 5 December 2026 the buy box was £112.99, in stock, against a list price of £118.99. The summary said 5% savings. Branded_Bedding sells it. The item-type name says “Impress 7 cm.” The product description says 7cm. The special-feature field says 7cm deep. One bullet still says “5CM DEEP” and “the 5cm depth of our medium topper,” and that it is ideal for people who mostly sleep on their back or side. Those cannot all be the depth in the bag. The details table lists the item weight as 3 kilograms, and a two-year warranty against defects in materials and workmanship. The 2.5cm table lists 3.53 pounds, which is about 1.6 kilograms. A thicker double printing a weight in that range is a reason to read the page, not a measurement this site made. Care says machine wash. The description we read did not give a temperature. Amazon showed 4.5 out of 5 from 1,042 ratings. Near the stars the page said 300-plus bought in the past month. The product summary said 50-plus bought in the past week. [Shop the 7cm double](/go/silentnight-impress-7-topper).
+The Silentnight Impress 7cm (ASIN B07BDYHY2M, model 488808GE) is titled as a 7cm extra-thick double. On 5 December 2026 the buy box was £112.99, in stock, against a list price of £118.99. The summary said 5% savings. Branded_Bedding sells it. The item-type name says “Impress 7 cm.” The product description says 7cm. The special-feature field says 7cm deep. One bullet still says “5CM DEEP” and “the 5cm depth of our medium topper,” and that it is ideal for people who mostly sleep on their back or side. Those cannot all be the depth in the bag. The details table lists the item weight as 3 kilograms, and a two-year warranty against defects in materials and workmanship. The 2.5cm table lists 3.53 pounds, which is about 1.6 kilograms. A thicker double printing a weight in that range is a reason to read the page, not a measurement this site made. Care says machine wash. The description we read did not give a temperature. Amazon showed 4.5 out of 5 from 1,042 ratings. Near the stars the page said 300-plus bought in the past month. The product summary said 50-plus bought in the past week. [Shop the 7cm double](/go/silentnight-impress-7-topper).
 
 Buy this only if you have checked the title, the bullet and the description and you still know which depth you are paying for. Do not buy it because a bullet says it treats neck pain.
 
 ## The thin TEMPUR topper already on this site
 
-The [TEMPUR EASE](/reviews/tempur-pedic-adapt) (ASIN B0DYL16MFF, model 83200459) is a different product: 3cm, double 135×190cm, sold by Amazon. On 5 December 2026 the buy box was still £339.99. The page said only 8 left in stock (more on the way). A crossed-out price was not shown. The bullet says to add it to a sleep surface that is already in good condition. One bullet says the cover is washable at 60°C. A heading on the same page says the covers are washable up to 40°C. The care field says machine washable cover and does not pick a temperature. Amazon showed 4.5 out of 5 from 22 ratings. [Shop the TEMPUR EASE topper](/go/tempur-pedic-adapt).
+The TEMPUR EASE (ASIN B0DYL16MFF, model 83200459) is a different product: 3cm, double 135×190cm, sold by Amazon. On 5 December 2026 the buy box was still £339.99. The page said only 8 left in stock (more on the way). A crossed-out price was not shown. The bullet says to add it to a sleep surface that is already in good condition. One bullet says the cover is washable at 60°C. A heading on the same page says the covers are washable up to 40°C. The care field says machine washable cover and does not pick a temperature. Amazon showed 4.5 out of 5 from 22 ratings. [Shop the TEMPUR EASE topper](/go/tempur-pedic-adapt).
 
 That is the dear one, and it is a topper, not the TEMPUR Adapt mattress. At this price, Which?’s point about comparing a topper with the cost of a mattress is worth reading before you pay.
 
@@ -118,11 +118,22 @@ If you sleep on your side, check the pillow as well, because a topper does not s
 6. If the room already runs hot, remember Which?’s line that memory foam can feel warmer. Sort the tog and the room before you add a thick foam layer.
 7. Wash only what the pack allows. The 2.5cm description says 40°C. The 5cm and 7cm pages we read did not give a temperature. The TEMPUR page says both 60°C and 40°C.
 
-The notes sit on the [mattresses page](/categories/mattresses). This page is not medical advice.`,
+The notes sit on the [mattresses page](/categories/mattresses). This page is not medical advice.
+## The four toppers on this page compared
+
+| Topper | Depth | What the listing says about sleeping position | Buy box, 5 Dec 2026 |
+|---|---|---|---|
+| Silentnight Impress 2.5cm | 2.5cm | The bullet says 2.5cm is ideal for people who mostly sleep on their front or back | £64.99 |
+| Silentnight Impress 5cm | 5cm | The bullet says the 5cm depth is suitable for people who mostly sleep on their back or side | £89.99 (list price £134.00) |
+| Silentnight Impress 7cm | Titled 7cm | The title says 7cm, but one bullet still says “5CM DEEP” | £112.99 (list price £118.99) |
+| TEMPUR EASE | 3cm | The bullet says to add it to a sleep surface that is already in good condition | £339.99 |
+
+A thicker topper needs deeper fitted sheets. Check the pocket depth of your sheets against the mattress plus the topper before you buy. This site has not tested any of these toppers.
+`,
     category: 'Guides',
     readTime: '11 min',
     date: '2026-12-05',
-    updated: '2026-12-12',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/mattress.jpg',
     imageAlt: 'A made bed. This is not a photograph of a mattress topper.',
