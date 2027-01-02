@@ -69,13 +69,13 @@ Since you specifically want **Amazon-style affiliate links** and to earn the com
    - Go to: https://affiliate-program.amazon.co.uk/
    - Sign in with your Amazon account (or create one).
    - Apply to the program. Approval usually takes a few days (you need a website with content - this site qualifies once you have some reviews live).
-   - Once approved, go to your dashboard and copy your **Associate Tag** (it looks like `stewraw25-21`).
+   - Once approved, go to your dashboard and copy your **Associate Tag** (it looks like `[closed Amazon UK tag]`).
 
 2. **Add your Associate Tag to the project**
    - Open `sleepbetterhub/.env.local`
    - Set this line:
      ```env
-     NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG=stewraw25-21
+     NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG=[closed Amazon UK tag]
      ```
    - Save the file.
 
@@ -95,7 +95,7 @@ Since you specifically want **Amazon-style affiliate links** and to earn the com
    ```
 
    The system will automatically generate proper Amazon links like:
-   `https://www.amazon.co.uk/dp/B00ABCDEF1?tag=stewraw25-21&linkCode=ogi&th=1`
+   `https://www.amazon.co.uk/dp/B00ABCDEF1?tag=[closed Amazon UK tag]&linkCode=ogi&th=1`
 
 4. **How the links work on the site**
    - All "Buy" buttons now point to `/go/[slug]`
@@ -131,7 +131,7 @@ Since you specifically want **Amazon-style affiliate links** and to earn the com
 
    Example for Amazon:
    ```ts
-   affiliateLink: 'https://www.amazon.co.uk/dp/B08P7Z5Q2T?tag=stewraw25-21&linkCode=ogi', // example real ASIN (SomniFix)
+   affiliateLink: 'https://www.amazon.co.uk/dp/B08P7Z5Q2T?tag=[closed Amazon UK tag]&linkCode=ogi', // example real ASIN (SomniFix)
    ```
 
    Example for a direct program:
@@ -147,7 +147,7 @@ Since you specifically want **Amazon-style affiliate links** and to earn the com
 
      ```env
      # Amazon example (most products)
-     NEXT_PUBLIC_AFF_DREAM_RECOVERY=https://www.amazon.co.uk/dp/B0CXXXX?tag=stewraw25-21
+     NEXT_PUBLIC_AFF_DREAM_RECOVERY=https://www.amazon.co.uk/dp/B0CXXXX?tag=[closed Amazon UK tag]
 
      # Direct brand examples
      NEXT_PUBLIC_AFF_SOMNIFIX=https://somnifix.com/discount/sleepbetterhub
@@ -225,7 +225,7 @@ NEXT_PUBLIC_AFF_APIGENIN=https://example.com/affiliate/apigenin?ref=sleepbetterh
 
 ### Pro Tips
 
-- **Amazon Associates**: Always include your tag. You can use the "Get Link" tool on Amazon or construct manually with `?tag=stewraw25-21`.
+- **Amazon Associates**: Always include your tag. You can use the "Get Link" tool on Amazon or construct manually with `?tag=[closed Amazon UK tag]`.
 - **Direct programs** often let you create custom discount/affiliate links (e.g. `?ref=sleepbetterhub` or `?affiliate=SBH`).
 - Add UTM parameters in the `/go/[slug]/route.ts` file for consistent tracking in Google Analytics / affiliate dashboards.
 - For even more control later, you can add a simple click counter or store redirects in a database.
@@ -478,7 +478,7 @@ components/
 ### Quick Deploy Steps (10-15 minutes)
 
 1. **Commit & push to GitHub (one-time)**
-   - The local repo is already committed with the full site (including your `stewraw25-21` Amazon wiring).
+   - The local repo is already committed with the full site (including your `[closed Amazon UK tag]` Amazon wiring).
    - Create a new repository on GitHub (public or private, name it `sleepbetterhub` or similar).
    - In your terminal (in the `sleepbetterhub` folder):
      ```bash
@@ -500,7 +500,7 @@ components/
 
      **Required for your Amazon commissions to work live:**
      ```
-     NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG=stewraw25-21
+     NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG=[closed Amazon UK tag]
      ```
 
      **Optional right now (email/newsletter — you said leave for now):**
@@ -520,7 +520,7 @@ components/
    - Browse the site (it should feel identical to local).
    - **Test affiliate links** (the most important for £££):
      - Click "Buy" on any product card (homepage trending, /mouth-tape, reviews, or quiz results).
-     - It goes through `/go/somnifix` etc. and should land on `amazon.co.uk/... ?tag=stewraw25-21&...&ref=sleepbetterhub`
+     - It goes through `/go/somnifix` etc. and should land on `amazon.co.uk/... ?tag=[closed Amazon UK tag]&...&ref=sleepbetterhub`
      - Do this for a few (SomniFix, Hostage Tape, Breathe Right are pre-wired with real ASINs).
    - Check mobile (Vercel gives a nice preview).
    - Submit the newsletter form — it will show success (uses dev fallback or sends welcome if you added the Resend key).
@@ -539,11 +539,11 @@ components/
    - Submit your sitemap (`https://sleepmask.tech/sitemap.xml`) to Google Search Console.
 
 ### Production Checklist (current state)
-- [x] Amazon Associates UK tag `stewraw25-21` wired + real ASINs for top products (see "Amazon Associates (UK) Setup")
+- [x] Amazon Associates UK tag `[closed Amazon UK tag]` wired + real ASINs for top products (see "Amazon Associates (UK) Setup")
 - [x] All affiliate CTAs use clean internal `/go/[slug]` (easy to track or change later)
 - [x] `npm run build` clean (verified)
 - [x] SEO basics done (metadata, JSON-LD schemas, sitemap, OG images, keyword targeting from Trends research)
-- [ ] Add `NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG=stewraw25-21` in Vercel (critical for earnings)
+- [ ] Add `NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG=[closed Amazon UK tag]` in Vercel (critical for earnings)
 - [ ] (Optional now) Set up Resend audience + full keys if you want real email signups + weekly digest
 - [ ] Update `metadataBase` + add custom domain
 - [ ] Test all /go/ links on the live domain

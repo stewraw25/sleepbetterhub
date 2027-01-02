@@ -10,8 +10,8 @@ import { JsonLd } from '@/components/JsonLd';
 import { faqJsonLd } from '@/lib/schema';
 
 export const metadata: Metadata = pageMeta({
-  title: 'Sleep Masks',
-  description: 'UK sleep masks checked on Amazon UK, with a general chooser and a side-sleeper guide, plus what NHS and The Sleep Charity actually say.',
+  title: 'Best Sleep Masks UK 2027',
+  description: 'UK sleep mask buying guide for 2027: contoured, silk, and side-sleeper masks compared from Amazon UK listings. Research-based notes, not a wear test.',
   path: '/categories/sleep-masks',
 });
 
@@ -80,17 +80,115 @@ export default function SleepMasksCategory() {
           <li>Do not use a mask if you cannot take it off yourself, and do not put an adult mask on a baby.</li>
         </ul>
         <p>
-          Related problems have their own guides: <Link href="/blog/sleep-masks-and-migraines" className="text-primary underline underline-offset-2">sleep masks and migraines</Link>, <Link href="/blog/sleep-masks-for-lash-extensions" className="text-primary underline underline-offset-2">lash extensions</Link>, <Link href="/blog/weighted-sleep-mask" className="text-primary underline underline-offset-2">weighted masks</Link>, and <Link href="/blog/cooling-sleep-mask" className="text-primary underline underline-offset-2">cooling masks</Link>. If you are shopping for a child, read the age and supervision lines on each listing first.
+          Related problems have their own guides: <Link href="/blog/sleep-masks-and-migraines" className="text-primary underline underline-offset-2">sleep masks and migraines</Link>, <Link href="/blog/sleep-masks-for-lash-extensions" className="text-primary underline underline-offset-2">lash extensions</Link>, <Link href="/blog/weighted-sleep-mask" className="text-primary underline underline-offset-2">weighted masks</Link>, and <Link href="/blog/cooling-sleep-mask" className="text-primary underline underline-offset-2">cooling masks</Link>. If you are shopping for a child, read the age and supervision lines on each listing first, and see <Link href="/blog/sleep-masks-and-children" className="text-primary underline underline-offset-2">sleep masks and children</Link>.
+          Caution notes also cover <Link href="/blog/sleep-masks-and-dry-eyes" className="text-primary underline underline-offset-2">contact lenses</Link>, <Link href="/blog/best-earplugs-uk" className="text-primary underline underline-offset-2">hearing aids</Link>, <Link href="/blog/sleep-masks-and-dry-eyes" className="text-primary underline underline-offset-2">dry eyes</Link>, and <Link href="/blog/sleep-masks-with-cpap" className="text-primary underline underline-offset-2">CPAP</Link>.
+          If the strap or seal has gone, see <Link href="/blog/how-to-wash-a-sleep-mask" className="text-primary underline underline-offset-2">when to replace a sleep mask</Link>.
+          If you have a blocked nose, see <Link href="/blog/how-to-stop-mouth-breathing-at-night" className="text-primary underline underline-offset-2">sleep masks and a blocked nose</Link>.
+          If a partner’s lamp or screen is still on, see <Link href="/blog/sleeping-with-a-partner-who-snores" className="text-primary underline underline-offset-2">sleep mask and a partner’s light</Link>.
+          If your eyes are red, sticky or gritty, see <Link href="/blog/sleep-masks-and-dry-eyes" className="text-primary underline underline-offset-2">sleep masks and conjunctivitis</Link>.
+          If you have had cataract surgery, see <Link href="/blog/sleep-masks-and-dry-eyes" className="text-primary underline underline-offset-2">sleep masks after cataract surgery</Link>.
+          If you have a stye, see <Link href="/blog/sleep-masks-and-dry-eyes" className="text-primary underline underline-offset-2">sleep masks and a stye</Link>.
+          If you sleep in halls or a shared house, see <Link href="/blog/best-sleep-mask-for-travel" className="text-primary underline underline-offset-2">sleep masks for shared rooms and halls</Link>.
         </p>
       </section>
 
       <section className="mt-10 mb-8 max-w-3xl">
         <h2 className="text-2xl font-semibold tracking-tight mb-3">Match the problem to the kind of mask</h2>
         <p className="text-sm mb-4">
-          Most mask questions are really about one of four things: light that is left after the curtains, pressure on the face when you lie on your side, a mask you have to take on a plane or train, or a fabric that has to be washed often.
-          The table routes each one to the page on this site that goes into it. It is a reading guide, not a ranking.
+          Most mask questions are about leftover light, pressure on the face, travel, washing, a worn strap, a blocked nose, or a partner’s lamp.
+          The list routes each one to the page on this site that goes into it. It is a reading guide, not a ranking.
         </p>
-        <div className="overflow-x-auto rounded-xl border">
+        <ul className="space-y-3 md:hidden">
+          <li className="rounded-xl border bg-card p-4">
+            <p className="font-medium">Light still gets in after the curtains are closed</p>
+            <p className="mt-2 text-sm text-muted-foreground">
+              <Link href="/blog/blackout-curtains-uk" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">Blackout curtains UK</Link> first, then the{' '}
+              <Link href="/blog/best-sleep-mask-uk" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">UK sleep mask guide</Link>
+            </p>
+            <p className="mt-1 text-sm text-muted-foreground">Whether the mask is described as blocking light at the nose bridge, and how the strap adjusts.</p>
+          </li>
+          <li className="rounded-xl border bg-card p-4">
+            <p className="font-medium">A cup or pad presses on the temple or eye when you lie on your side</p>
+            <p className="mt-2 text-sm text-muted-foreground">
+              <Link href="/blog/best-sleep-mask-for-side-sleepers" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">Best sleep mask for side sleepers</Link> and{' '}
+              <Link href="/blog/contoured-sleep-mask" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">contoured masks</Link>
+            </p>
+            <p className="mt-1 text-sm text-muted-foreground">Cup depth and shape. Manta describes C-shaped cups that sit flat against the temple; the other two listings describe 3D or curved cups.</p>
+          </li>
+          <li className="rounded-xl border bg-card p-4">
+            <p className="font-medium">You want a mask for flights, trains or hotel rooms</p>
+            <p className="mt-2 text-sm">
+              <Link href="/blog/best-sleep-mask-for-travel" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">Best sleep mask for travel</Link>
+            </p>
+            <p className="mt-1 text-sm text-muted-foreground">Whether the mask packs flat, and whether the strap has a bulky buckle that would press against a headrest.</p>
+          </li>
+          <li className="rounded-xl border bg-card p-4">
+            <p className="font-medium">You wear eye make-up or lash extensions</p>
+            <p className="mt-2 text-sm">
+              <Link href="/blog/sleep-masks-for-lash-extensions" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">Sleep masks for lash extensions</Link>
+            </p>
+            <p className="mt-1 text-sm text-muted-foreground">Whether the cups leave space over the lashes, as the lash guide explains.</p>
+          </li>
+          <li className="rounded-xl border bg-card p-4">
+            <p className="font-medium">Light headaches or migraines, or you want a cooler or heavier feel</p>
+            <p className="mt-2 text-sm text-muted-foreground">
+              <Link href="/blog/sleep-masks-and-migraines" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">Sleep masks and migraines</Link>,{' '}
+              <Link href="/blog/cooling-sleep-mask" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">cooling masks</Link> and{' '}
+              <Link href="/blog/weighted-sleep-mask" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">weighted masks</Link>
+            </p>
+            <p className="mt-1 text-sm text-muted-foreground">Strap tension and weight. A mask is not a migraine treatment; speak to a GP or pharmacist about frequent migraines.</p>
+          </li>
+          <li className="rounded-xl border bg-card p-4">
+            <p className="font-medium">You prefer silk against the skin</p>
+            <p className="mt-2 text-sm">
+              <Link href="/blog/silk-sleep-mask" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">Silk sleep mask</Link>
+            </p>
+            <p className="mt-1 text-sm text-muted-foreground">Whether the listing says silk or “silk-like”, and the care line, which is often hand wash.</p>
+          </li>
+          <li className="rounded-xl border bg-card p-4">
+            <p className="font-medium">The strap, seal or foam has worn out</p>
+            <p className="mt-2 text-sm">
+              <Link href="/blog/how-to-wash-a-sleep-mask" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">When to replace a sleep mask</Link>
+            </p>
+            <p className="mt-1 text-sm text-muted-foreground">There is no NHS replace-by date. Replace the mask when it no longer blocks leftover light without a tight strap.</p>
+          </li>
+          <li className="rounded-xl border bg-card p-4">
+            <p className="font-medium">A blocked nose, hay fever or a cold</p>
+            <p className="mt-2 text-sm">
+              <Link href="/blog/how-to-stop-mouth-breathing-at-night" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">Sleep masks and a blocked nose</Link>
+            </p>
+            <p className="mt-1 text-sm text-muted-foreground">A sleep mask is not a hay-fever or cold treatment. Loosen the strap if the nose feels sore.</p>
+          </li>
+          <li className="rounded-xl border bg-card p-4">
+            <p className="font-medium">A partner still has a lamp, TV or phone on</p>
+            <p className="mt-2 text-sm">
+              <Link href="/blog/sleeping-with-a-partner-who-snores" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">Sleep mask and a partner’s light</Link>
+            </p>
+            <p className="mt-1 text-sm text-muted-foreground">Darken lamps and screens first. A mask is the extra step for leftover light.</p>
+          </li>
+          <li className="rounded-xl border bg-card p-4">
+            <p className="font-medium">Red, sticky or gritty eyes</p>
+            <p className="mt-2 text-sm">
+              <Link href="/blog/sleep-masks-and-dry-eyes" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">Sleep masks and conjunctivitis</Link>
+            </p>
+            <p className="mt-1 text-sm text-muted-foreground">A sleep mask is not a conjunctivitis treatment. Follow the NHS page for the eyes themselves.</p>
+          </li>
+          <li className="rounded-xl border bg-card p-4">
+            <p className="font-medium">After cataract surgery</p>
+            <p className="mt-2 text-sm">
+              <Link href="/blog/sleep-masks-and-dry-eyes" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">Sleep masks after cataract surgery</Link>
+            </p>
+            <p className="mt-1 text-sm text-muted-foreground">A sleep mask is not the plastic eye shield. Follow the hospital that treated you.</p>
+          </li>
+          <li className="rounded-xl border bg-card p-4">
+            <p className="font-medium">A stye or a painful eyelid lump</p>
+            <p className="mt-2 text-sm">
+              <Link href="/blog/sleep-masks-and-dry-eyes" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">Sleep masks and a stye</Link>
+            </p>
+            <p className="mt-1 text-sm text-muted-foreground">A mask is not a stye treatment and is not the warm flannel compress.</p>
+          </li>
+        </ul>
+        <div className="hidden overflow-x-auto rounded-xl border md:block">
           <table className="w-full text-left text-sm">
             <thead className="border-b bg-muted/40 text-xs uppercase tracking-wider text-muted-foreground">
               <tr>
@@ -145,6 +243,48 @@ export default function SleepMasksCategory() {
                   <Link href="/blog/silk-sleep-mask" className="text-primary underline underline-offset-2">Silk sleep mask</Link>
                 </td>
                 <td className="py-3 px-4 text-muted-foreground">Whether the listing says silk or “silk-like”, and the care line, which is often hand wash.</td>
+              </tr>
+              <tr>
+                <td className="py-3 px-4 font-medium">The strap, seal or foam has worn out</td>
+                <td className="py-3 px-4 text-muted-foreground">
+                  <Link href="/blog/how-to-wash-a-sleep-mask" className="text-primary underline underline-offset-2">When to replace a sleep mask</Link>
+                </td>
+                <td className="py-3 px-4 text-muted-foreground">There is no NHS replace-by date. Replace the mask when it no longer blocks leftover light without a tight strap.</td>
+              </tr>
+              <tr>
+                <td className="py-3 px-4 font-medium">A blocked nose, hay fever or a cold</td>
+                <td className="py-3 px-4 text-muted-foreground">
+                  <Link href="/blog/how-to-stop-mouth-breathing-at-night" className="text-primary underline underline-offset-2">Sleep masks and a blocked nose</Link>
+                </td>
+                <td className="py-3 px-4 text-muted-foreground">A sleep mask is not a hay-fever or cold treatment. Loosen the strap if the nose feels sore.</td>
+              </tr>
+              <tr>
+                <td className="py-3 px-4 font-medium">A partner still has a lamp, TV or phone on</td>
+                <td className="py-3 px-4 text-muted-foreground">
+                  <Link href="/blog/sleeping-with-a-partner-who-snores" className="text-primary underline underline-offset-2">Sleep mask and a partner’s light</Link>
+                </td>
+                <td className="py-3 px-4 text-muted-foreground">Darken lamps and screens first. A mask is the extra step for leftover light.</td>
+              </tr>
+              <tr>
+                <td className="py-3 px-4 font-medium">Red, sticky or gritty eyes</td>
+                <td className="py-3 px-4 text-muted-foreground">
+                  <Link href="/blog/sleep-masks-and-dry-eyes" className="text-primary underline underline-offset-2">Sleep masks and conjunctivitis</Link>
+                </td>
+                <td className="py-3 px-4 text-muted-foreground">A sleep mask is not a conjunctivitis treatment. Follow the NHS page for the eyes themselves.</td>
+              </tr>
+              <tr>
+                <td className="py-3 px-4 font-medium">After cataract surgery</td>
+                <td className="py-3 px-4 text-muted-foreground">
+                  <Link href="/blog/sleep-masks-and-dry-eyes" className="text-primary underline underline-offset-2">Sleep masks after cataract surgery</Link>
+                </td>
+                <td className="py-3 px-4 text-muted-foreground">A sleep mask is not the plastic eye shield. Follow the hospital that treated you.</td>
+              </tr>
+              <tr>
+                <td className="py-3 px-4 font-medium">A stye or a painful eyelid lump</td>
+                <td className="py-3 px-4 text-muted-foreground">
+                  <Link href="/blog/sleep-masks-and-dry-eyes" className="text-primary underline underline-offset-2">Sleep masks and a stye</Link>
+                </td>
+                <td className="py-3 px-4 text-muted-foreground">A mask is not a stye treatment and is not the warm flannel compress.</td>
               </tr>
             </tbody>
           </table>

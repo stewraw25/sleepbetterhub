@@ -32,18 +32,37 @@ If snoring comes with pauses, choking, or daytime sleepiness, that belongs with 
 
 ## What this site already covers
 
-A regular time, a darker, quieter, cooler room, and a short wind-down are the starting points already set out on [a simple UK bedtime routine](/blog/bedtime-routine-uk) and the [sleep hygiene checklist](/blog/sleep-hygiene-2026). Caffeine and tea or coffee later in the day have their own note: [caffeine and sleep](/blog/caffeine-and-sleep). None of those pages, and not this one, is a treatment for insomnia. For teenagers, the hour figures are different and not all the same: see [sleep for teenagers](/blog/teen-sleep).
+A regular time, a darker, quieter, cooler room, and a short wind-down are the starting points already set out on [a simple UK bedtime routine](/blog/bedtime-routine-uk). Caffeine and tea or coffee later in the day have their own note: [caffeine and sleep](/blog/caffeine-and-sleep). On a dark winter morning, some people add a [sunrise alarm clock](/blog/sunrise-alarm-clocks-uk) as a wake-up aid, though it is not a treatment for sleep problems. None of those pages, and not this one, is a treatment for insomnia. For teenagers, the hour figures are different and not all the same: see [sleep for teenagers](/blog/teen-sleep).
 
-This is not medical advice. If sleep problems last, speak to a GP.`,
+This is not medical advice. If sleep problems last, speak to a GP.
+## How much sleep do you need by age?
+
+The figures below are the ones published by the sources named in each column. They are general ranges, not a personal target, and this site has not measured anyone’s sleep.
+
+| Age group | Sleep Foundation chart | NHS figures already cited on this site |
+|---|---|---|
+| Infant, 4–12 months | 12–16 hours, including naps | – |
+| Toddler, 1–2 years | 11–14 hours, including naps | – |
+| Preschool, 3–5 years | 10–13 hours, including naps | – |
+| School age, 6–12 years | 9–12 hours | – |
+| Teenager, 13–18 years | 8–10 hours | NHS Healthier Together says most teenagers need 8 to 10 hours; Evelina London says most need 9 to 9.5 hours, with a normal range of 7 to 11 hours |
+| Adult, 18 years and older | 7 hours or more | NHS Every Mind Matters and the NHS insomnia page say most healthy adults need around 7 to 9 hours |
+| Older adult | Not listed separately in the chart | NHS Every Mind Matters says your age, health and daily routine can all affect how much sleep you need |
+
+The Sleep Foundation column is from [its page on how much sleep we need](https://www.sleepfoundation.org/how-sleep-works/how-much-sleep-do-we-really-need), which says the chart is endorsed by the American Academy of Sleep Medicine, the Sleep Research Society and the American Academy of Pediatrics. The same page says there is no specific recommendation for newborns because there is limited research. The teenage NHS figures are set out, with their sources, on [sleep for teenagers](/blog/teen-sleep). If you are asking how much sleep a 19 year old needs, 19 falls in the adult row: the NHS adult figure is around 7 to 9 hours, and the Sleep Foundation says 7 hours or more for adults.
+
+For babies, safe-sleep advice is separate from hours. See [NHS Start for Life](https://www.nhs.uk/best-start-in-life/baby/baby-basics/newborn-and-baby-sleeping-advice-for-parents/safe-sleep-advice-for-babies/) or speak to a health visitor.
+`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sleep study or a measured night of sleep.',
-    seoTitle: 'How Much Sleep Do I Need?',
+    seoTitle: 'How Much Sleep Do I Need? By Age (UK)',
     seoDescription:
-      'NHS Every Mind Matters says most healthy adults need around 7 to 9 hours a night. How you feel in the day is a useful check. Not a treatment guide, and not a personal target.',
+      'How much sleep do you need by age? NHS figures for adults and teenagers, plus the Sleep Foundation age chart, and how to tell if you get enough.',
     tags: ['how much sleep', 'sleep hours', 'NHS', 'sleep hygiene'],
     faqs: [
       {
@@ -100,24 +119,25 @@ A simple two-week check, which is a self-observation and not a medical test:
 1. Write down every caffeinated drink or tablet and the time you had it.
 2. Note roughly when you fell asleep and whether you woke in the night.
 3. For the second week, move your last caffeine earlier in the day, inside the range the NHS pages describe, and keep the same notes.
-4. Compare the two weeks. If nothing changes, caffeine may not be your main issue, and the [sleep hygiene checklist](/blog/sleep-hygiene-2026) covers the other basics.
+4. Compare the two weeks. If nothing changes, caffeine may not be your main issue, and the [sleep hygiene checklist](/blog/bedtime-routine-uk) covers the other basics.
 
 Cutting down gradually is the approach The Sleep Charity recommends, as reported on the NHS tiredness page, because stopping suddenly can lead to insomnia and headaches. Decaf tea or coffee, or the warm milky drink or herbal tea suggested on Every Mind Matters, can replace an evening cup without changing the routine itself. If you take medicines that contain caffeine, ask a pharmacist before changing how you use them.
 
 ## What this is not
 
-This is not a treatment for insomnia, and it is not a caffeine “detox” plan. If sleep problems last, or you are worried about medicines that contain caffeine, speak to a GP or a pharmacist. Ordinary starting points already on this site are [how much sleep do I need](/blog/how-much-sleep-do-i-need), [a simple UK bedtime routine](/blog/bedtime-routine-uk), and the [sleep hygiene checklist](/blog/sleep-hygiene-2026). Alcohol has its own attributed note: [alcohol and sleep](/blog/alcohol-and-sleep).
+This is not a treatment for insomnia, and it is not a caffeine “detox” plan. If sleep problems last, or you are worried about medicines that contain caffeine, speak to a GP or a pharmacist. Ordinary starting points already on this site are [how much sleep do I need](/blog/how-much-sleep-do-i-need), [a simple UK bedtime routine](/blog/bedtime-routine-uk), and the [sleep hygiene checklist](/blog/bedtime-routine-uk). Alcohol has its own attributed note: [alcohol and sleep](/blog/alcohol-and-sleep).
 
 This is not medical advice.`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of tea, coffee, or a timed last cup.',
     seoTitle: 'Caffeine and Sleep: NHS Advice',
     seoDescription:
-      'NHS pages agree caffeine can make it harder to sleep, but they do not all give the same cut-off. This guide attributes those figures and does not invent a third rule.',
+      'NHS pages agree caffeine can make sleep harder, but they do not all give the same cut-off. This guide does not invent a third rule.',
     tags: ['caffeine', 'coffee', 'tea', 'alcohol', 'sleep hygiene'],
     faqs: [
       {
@@ -175,16 +195,19 @@ The NHS list includes an eye mask and earplugs if they help you sleep on the fli
 
 If the problem at home is an ordinary late caffeine or a room that is still bright, see [caffeine and sleep](/blog/caffeine-and-sleep) and [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk). For a short, cautious bedtime routine, see [a simple UK bedtime routine](/blog/bedtime-routine-uk). The NHS jet lag page also says not to sleep during the day after you arrive; that is a different situation from an ordinary nap, which is on [napping and sleep](/blog/napping-and-sleep).
 
+If you want to listen to quiet audio on a flight or in a hotel, our guide to [sleep headphones and sleep earbuds in the UK](/blog/sleep-headphones-uk) compares headbands, masks with speakers and earbuds.
+
 This is not medical advice. If you are unwell after a flight, or sleep problems last once you are home, speak to a GP.`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
+    updated: '2026-12-31',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a cabin or a timed flight.',
     seoTitle: 'Jet Lag: What the NHS Says',
     seoDescription:
-      'The NHS says jet lag usually improves in a few days, medicines are not usually needed, and melatonin is not recommended on the NHS for jet lag. A mask is not a treatment.',
+      'The NHS says jet lag usually improves in a few days. Melatonin is not recommended on the NHS for jet lag. A mask is not a treatment.',
     tags: ['jet lag', 'travel', 'NHS', 'melatonin'],
     faqs: [
       {

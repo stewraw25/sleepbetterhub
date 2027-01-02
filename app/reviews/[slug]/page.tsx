@@ -10,7 +10,7 @@ import { Separator } from '@/components/ui/separator';
 import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
 import { SafetyAlert } from '@/components/SafetyAlert';
 import { SupplementCaution } from '@/components/SupplementCaution';
-import { getProductBySlug, allProducts, categoryLabels } from '@/lib/products';
+import { getProductBySlug, getLiveProducts, categoryLabels } from '@/lib/products';
 import { reviewPriceNote, reviewAudience } from '@/lib/review-notes';
 import { buyerNotes } from '@/lib/buyer-notes';
 import { getInternalAffiliateLink, productShopLabel, SPONSORED_REL } from '@/lib/affiliates';
@@ -20,6 +20,7 @@ import { UsReaderNote, US_READER_NOTE_SLUGS } from '@/components/UsReaderNote';
 import { EvaluationNote } from '@/components/EvaluationNote';
 import { JsonLd } from '@/components/JsonLd';
 import { faqJsonLd } from '@/lib/schema';
+import { isMergedProductSlug } from '@/lib/consolidation';
 
 /** Renders [label](/path) links inside buyer-note paragraphs. */
 function renderNoteInline(text: string): React.ReactNode[] {
@@ -46,31 +47,34 @@ interface Props {
 }
 
 export async function generateStaticParams() {
-  return allProducts.map((product) => ({
+  return getLiveProducts().map((product) => ({
     slug: product.slug,
   }));
 }
 
 const categoryMeta: Record<string, { label: string; backLink: string; backText: string }> = {
   'mouth-tape': { label: 'Mouth Tape', backLink: '/mouth-tape', backText: 'Back to Mouth Tape Hub' },
-  'nasal': { label: 'Nasal Product', backLink: '/categories/nasal', backText: 'Back to Nasal Products' },
-  'gadgets': { label: 'Sleep Tech', backLink: '/categories/gadgets', backText: 'Back to Sleep Tech' },
+  'nasal': { label: 'Nasal Product', backLink: '/blog/mouth-tape-vs-nasal-strips-for-snoring', backText: 'Back to Nasal Products' },
+  'gadgets': { label: 'Sleep Tech', backLink: '/blog/sleep-trackers-what-they-mean', backText: 'Back to Sleep Tech' },
   'mattresses': { label: 'Mattress', backLink: '/categories/mattresses', backText: 'Back to Mattresses' },
-  'supplements': { label: 'Supplement', backLink: '/categories/supplements', backText: 'Back to Supplements' },
-  'bedding': { label: 'Eight Sleep accessory', backLink: '/categories/bedding', backText: 'Back to Eight Sleep accessories' },
-  'sleep-masks': { label: 'Sleep Mask', backLink: '/categories/sleep-masks', backText: 'Back to Sleep Masks' },
-  'earplugs': { label: 'Earplugs', backLink: '/categories/earplugs', backText: 'Back to Earplugs' },
+  'supplements': { label: 'Supplement', backLink: '/blog/sleep-supplements-stack-2027', backText: 'Back to Supplements' },
+  'bedding': { label: 'Eight Sleep accessory', backLink: '/reviews/eight-sleep-pod-6', backText: 'Back to Eight Sleep accessories' },
+  'sleep-masks': { label: 'Sleep Mask', backLink: '/blog/best-sleep-mask-uk', backText: 'Back to Sleep Masks' },
+  'earplugs': { label: 'Earplugs', backLink: '/blog/best-earplugs-uk', backText: 'Back to Earplugs' },
 };
 
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const product = getProductBySlug(slug);
-  if (!product) return { title: 'Review Not Found' };
+  if (!product || isMergedProductSlug(slug)) return { title: 'Listing note not found' };
 
-  const description = product.seoDescription || `${product.name}. ${product.description}`;
+  const mytape = product.slug === 'mytape';
+  const description = mytape
+    ? 'MyoTape listing note: the shop button opens the standard medium 30-night pack while the sensitive-skin medium pack is out of stock. Not a wear test.'
+    : product.seoDescription || `${product.name}. ${product.description}`;
 
   return pageMeta({
-    title: product.seoTitle || product.name,
+    title: mytape ? 'MyoTape Medium 30 Nights' : product.seoTitle || product.name,
     description,
     path: `/reviews/${product.slug}`,
   });
@@ -80,26 +84,55 @@ export default async function ProductReviewPage({ params }: Props) {
   const { slug } = await params;
   const product = getProductBySlug(slug);
 
-  if (!product) {
+  // Merged notes are 301-redirected in next.config.ts; never serve them as a page.
+  if (!product || isMergedProductSlug(slug)) {
     notFound();
   }
 
-  const priceNote = reviewPriceNote(product);
-  const audience = reviewAudience(product);
+  const displayName = product.slug === 'mytape' ? 'MyoTape Medium, 30 nights' : product.name;
+  const displayDescription = product.slug === 'mytape'
+    ? 'MyoTape is an elastic frame that sits around the lips rather than sealing them. On 2 January 2027 the sensitive-skin medium pack (B0G54CZM1F) said temporarily out of stock, so the shop button opens the standard medium 30-night pack (B0G548W3WP). That page showed £14.99 and only 5 left. It is a different listing from the sensitive-skin pack. A bullet on the standard pack mentions children. Do not buy mouth tape for a child. This site has not tested the hold.'
+    : product.longDescription;
+  const priceNote = product.slug === 'mytape'
+    ? 'On 2 January 2027 the sensitive-skin medium pack (B0G54CZM1F) said temporarily out of stock. The shop button opens the standard medium 30-night pack (B0G548W3WP), which showed £14.99 and only 5 left that day. Confirm the current buy box, and that this is the pack you want, before you pay.'
+    : reviewPriceNote(product);
+  const audience = product.slug === 'mytape'
+    ? {
+        whoItsFor: [
+          'Adults who dislike a full-seal strip across the lips and want an elastic frame that surrounds the mouth instead.',
+          'UK Amazon shoppers who can use the standard medium 30-night pack while the sensitive-skin medium pack is out of stock.',
+        ],
+        whoShouldSkip: [
+          'Anyone who specifically wants the sensitive-skin medium pack. That listing said temporarily out of stock on 2 January 2027, and the shop button does not open it.',
+          'Sleepers with beards or coarse stubble. Check the separate beard pack (B0G54DFVX7) yourself.',
+          'Anyone buying for a child. A bullet on the standard medium listing mentions children. Do not buy mouth tape for a child.',
+          'Anyone who cannot nose-breathe comfortably while awake, or who uses CPAP without clinic advice.',
+        ],
+      }
+    : reviewAudience(product);
 
   // Walk forward through the same category so every product note is linked
   // from its neighbours. Taking the first three of the category left the
   // later notes with no links in from related products.
-  const peers = allProducts.filter((p) => p.category === product.category);
+  const peers = getLiveProducts().filter((p) => p.category === product.category);
   const peerIndex = peers.findIndex((p) => p.id === product.id);
   const related = Array.from({ length: Math.min(3, peers.length - 1) }, (_, i) =>
     peers[(peerIndex + i + 1) % peers.length],
   );
 
   const catInfo = categoryMeta[product.category] || { backLink: '/categories', backText: 'Back to Categories' };
-  const categoryPath = product.category === 'mouth-tape'
-    ? '/mouth-tape'
-    : `/categories/${product.category}`;
+  // Breadcrumb hub: merged or noindexed category hubs point at the kept page for that topic.
+  const categoryHubPaths: Record<string, string> = {
+    'mouth-tape': '/mouth-tape',
+    nasal: '/blog/mouth-tape-vs-nasal-strips-for-snoring',
+    gadgets: '/blog/sleep-trackers-what-they-mean',
+    mattresses: '/categories/mattresses',
+    supplements: '/blog/sleep-supplements-stack-2027',
+    bedding: '/reviews/eight-sleep-pod-6',
+    'sleep-masks': '/blog/best-sleep-mask-uk',
+    earplugs: '/blog/best-earplugs-uk',
+  };
+  const categoryPath = categoryHubPaths[product.category] ?? '/categories';
 
   return (
     <div className="bg-background">
@@ -108,7 +141,7 @@ export default async function ProductReviewPage({ params }: Props) {
           items={[
             { name: 'Home', path: '/' },
             { name: categoryLabels[product.category], path: categoryPath },
-            { name: product.name, path: `/reviews/${product.slug}` },
+            { name: displayName, path: `/reviews/${product.slug}` },
           ]}
         />
         <Link href={catInfo.backLink} className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground mt-4 mb-6">
@@ -121,7 +154,7 @@ export default async function ProductReviewPage({ params }: Props) {
             <div className="flex items-start gap-4">
               <div>
                 <Badge variant="secondary" className="mb-2">{product.brand}</Badge>
-                <h1 className="text-4xl md:text-5xl font-semibold tracking-tighter leading-none">{product.name}</h1>
+                <h1 className="text-4xl md:text-5xl font-semibold tracking-tighter leading-none">{displayName}</h1>
                 <div className="mt-3 flex items-center gap-3 text-muted-foreground">
                   <div>Listing notes, not a scored review (<Link href="/how-we-research" className="underline underline-offset-2 hover:text-foreground">how we research</Link>)</div>
                   <div>• {product.price}</div>
@@ -130,7 +163,7 @@ export default async function ProductReviewPage({ params }: Props) {
             </div>
 
             <div className="mt-3 flex flex-wrap gap-2">
-              {product.bestFor.map((tag) => (
+              {(product.slug === 'mytape' ? ['Standard medium pack', 'Around the lips'] : product.bestFor).map((tag) => (
                 <Badge key={tag} variant="outline">{tag}</Badge>
               ))}
             </div>
@@ -138,11 +171,11 @@ export default async function ProductReviewPage({ params }: Props) {
             <EvaluationNote className="mt-3 max-w-prose" />
 
             <div className="mt-6 rounded-3xl overflow-hidden border bg-card aspect-[16/9] md:aspect-[16/8.5] relative">
-              <Image src={product.image} alt={product.imageAlt || `${product.name} by ${product.brand}`} fill sizes="(max-width: 1024px) 100vw, 800px" className="object-cover" priority />
+              <Image src={product.image} alt={product.imageAlt || `${displayName} by ${product.brand}`} fill sizes="(max-width: 1024px) 100vw, 800px" className="object-cover" priority />
             </div>
 
             <div className="prose review-prose mt-8 max-w-none">
-              <p className="text-lg text-foreground">{product.longDescription}</p>
+              <p className="text-lg text-foreground">{displayDescription}</p>
               <section className="not-prose my-8">
                 <h2 className="text-2xl font-semibold tracking-tight">Who it&apos;s for / who should skip it</h2>
                 <div className="grid sm:grid-cols-2 gap-4 mt-4">
@@ -218,17 +251,33 @@ export default async function ProductReviewPage({ params }: Props) {
                 </p>
               )}
 
-              {buyerNotes[product.slug] && (
+              {(product.slug === 'mytape' || buyerNotes[product.slug]) && (
                 <section className="my-8">
-                  <h2>{buyerNotes[product.slug].heading}</h2>
-                  {buyerNotes[product.slug].paragraphs.map((para) => (
+                  <h2>{product.slug === 'mytape' ? 'MyoTape: which pack the shop button opens' : buyerNotes[product.slug].heading}</h2>
+                  {(product.slug === 'mytape'
+                    ? [
+                        'On 2 January 2027 the sensitive-skin medium pack (B0G54CZM1F) said temporarily out of stock, and the sensitive-skin large pack (B0G54CPQXQ) said the same. The shop button on this page opens the standard medium 30-night pack (B0G548W3WP). That page showed £14.99, only 5 left, and £4.49 delivery. It is a different listing from the sensitive-skin pack: the manufacturer reference is MT-STD-M-001, and a bullet mentions children. Do not buy mouth tape for a child.',
+                        'The beard pack (B0G54DFVX7) was £14.99 and in stock on 2 January 2027. The button does not switch to it. If you have facial hair, open that listing yourself and read the title before you pay. A bullet on the beard pack also mentions children. This site has not tested hold on skin or on a beard.',
+                        'If you specifically want the sensitive-skin medium pack, wait until that listing is buyable again, or compare another shape on the [mouth tape hub](/mouth-tape). Do not assume a different size or version is the same product.',
+                      ]
+                    : buyerNotes[product.slug].paragraphs
+                  ).map((para) => (
                     <p key={para}>{renderNoteInline(para)}</p>
                   ))}
-                  {buyerNotes[product.slug].checks && (
+                  {(product.slug === 'mytape' || buyerNotes[product.slug].checks) && (
                     <>
-                      <h3>{buyerNotes[product.slug].checksHeading ?? 'Before you buy'}</h3>
+                      <h3>{product.slug === 'mytape' ? 'Before you order MyoTape' : (buyerNotes[product.slug].checksHeading ?? 'Before you buy')}</h3>
                       <ul>
-                        {buyerNotes[product.slug].checks!.map((c) => (
+                        {(product.slug === 'mytape'
+                          ? [
+                              'Confirm the shop button opens the standard medium pack (B0G548W3WP), and that it is still in stock.',
+                              'If you want the sensitive-skin medium pack, check B0G54CZM1F yourself. The button does not open it while that pack is out of stock.',
+                              'If you have a beard or stubble, open the beard pack (B0G54DFVX7) yourself.',
+                              'Do not buy any of these packs for a child.',
+                              'Patch-test on daytime skin, and do not use any mouth-closure product if your nose is blocked.',
+                            ]
+                          : buyerNotes[product.slug].checks!
+                        ).map((c) => (
                           <li key={c}>{c}</li>
                         ))}
                       </ul>
@@ -249,14 +298,22 @@ export default async function ProductReviewPage({ params }: Props) {
 
               <h2>Pros</h2>
               <ul>
-                {product.pros.map((pro, i) => (
+                {(product.slug === 'mytape' ? [
+                  'The listing describes an open-centre frame that sits around the lips rather than sealing across them',
+                  'On 2 January 2027 the standard medium 30-night pack was buyable on Amazon UK at £14.99',
+                  'A separate beard pack (B0G54DFVX7) was £14.99 and in stock that day',
+                ] : product.pros).map((pro, i) => (
                   <li key={i} className="flex gap-2"><Check className="mt-1 h-4 w-4 text-emerald-600 shrink-0" /> {pro}</li>
                 ))}
               </ul>
 
               <h2>Cons</h2>
               <ul>
-                {product.cons.map((con, i) => (
+                {(product.slug === 'mytape' ? [
+                  'The sensitive-skin medium pack said temporarily out of stock on 2 January 2027, so the shop button opens a different pack',
+                  'The standard pack showed only 5 left that day, and a bullet on that listing mentions children',
+                  'Not wear-tested by this site. Comfort and hold are listing descriptions only',
+                ] : product.cons).map((con, i) => (
                   <li key={i} className="flex gap-2"><X className="mt-1 h-4 w-4 text-rose-600 shrink-0" /> {con}</li>
                 ))}
               </ul>
@@ -327,14 +384,18 @@ export default async function ProductReviewPage({ params }: Props) {
                 <div className="mt-3">
                   <AffiliateDisclosure />
                 </div>
-                {product.linkNote && (
-                  <p className="text-xs text-muted-foreground mt-2">{product.linkNote}</p>
+                {(product.slug === 'mytape' || product.linkNote) && (
+                  <p className="text-xs text-muted-foreground mt-2">
+                    {product.slug === 'mytape'
+                      ? 'The shop button opens MyoTape standard medium, 30 nights (B0G548W3WP), not the sensitive-skin medium pack. On 2 January 2027 the sensitive-skin medium pack said temporarily out of stock. The standard pack showed £14.99 and only 5 left. A bullet on that listing mentions children. Do not buy mouth tape for a child. The beard pack is a separate listing (B0G54DFVX7).'
+                      : product.linkNote}
+                  </p>
                 )}
 
                 <Separator className="my-5" />
 
                 <div className="space-y-2 text-sm">
-                  <div className="flex justify-between"><span className="text-muted-foreground">Best For</span> <span className="font-medium text-right">{product.bestFor.join(', ')}</span></div>
+                  <div className="flex justify-between"><span className="text-muted-foreground">Best For</span> <span className="font-medium text-right">{(product.slug === 'mytape' ? ['Standard medium pack', 'Around the lips'] : product.bestFor).join(', ')}</span></div>
                 </div>
               </div>
 

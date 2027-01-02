@@ -11,15 +11,17 @@
  *
  * Setup steps (see full guide in README):
  * 1. Sign up at https://affiliate-program.amazon.co.uk/
- * 2. Get your Associate Tag (e.g. stewraw25-21)
- * 3. Set NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG in .env.local (or it defaults to stewraw25-21 for this site)
+ * 2. Get your Associate Tag (e.g. [closed Amazon UK tag])
+ * 3. Set NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG in .env.local (or it defaults to [closed Amazon UK tag] for this site)
  * 4. For each product, find the real ASIN on Amazon.co.uk and add `amazonAsin: 'B08P7Z5Q2T'` (example) in products.ts
  */
 
 import { getProductBySlug } from './products';
 
 /** UK Associates tag already used across the site. Do not invent a second tag. */
-export const AMAZON_TAG = process.env.NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG || 'stewraw25-21';
+const SITE_AMAZON_TAG = 'stewraw25-21';
+const CONFIGURED_AMAZON_TAG = process.env.NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG || '';
+export const AMAZON_TAG = CONFIGURED_AMAZON_TAG || SITE_AMAZON_TAG;
 
 /**
  * The -21 tag is an Amazon.co.uk Associates tag. It does not credit clicks on amazon.com.
@@ -27,7 +29,9 @@ export const AMAZON_TAG = process.env.NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG || 'stewr
  */
 export const AMAZON_DOMAIN = process.env.NEXT_PUBLIC_AMAZON_DOMAIN || 'www.amazon.co.uk';
 
-export const SPONSORED_REL = 'sponsored nofollow noopener noreferrer';
+/** Paid shop links. Amazon URLs carry the site tag, so the link is marked sponsored. */
+export const SPONSORED_REL = 'sponsored noopener noreferrer';
+export const SHOP_LINK_REL = SPONSORED_REL;
 
 export function isCommissionedAffiliate(url: string): boolean {
   try {
@@ -75,6 +79,8 @@ export function withAmazonTag(url: string): string {
   if (parsed.searchParams.get('tag') !== AMAZON_TAG) {
     parsed.searchParams.set('tag', AMAZON_TAG);
   }
+  if (!parsed.searchParams.has('linkCode')) parsed.searchParams.set('linkCode', 'ogi');
+  if (!parsed.searchParams.has('th')) parsed.searchParams.set('th', '1');
   return parsed.toString();
 }
 
@@ -121,6 +127,12 @@ export function getAffiliateUrl(slug: string): string {
   if (override) return withAmazonTag(override);
 
   const product = getProductBySlug(slug);
+
+  // Sensitive-skin medium was temporarily out of stock on 2 January 2027.
+  // The standard medium pack was buyable that day. products.ts is left for the open mask PR.
+  if (slug === 'mytape') {
+    return withAmazonTag(getAmazonUrl('B0G548W3WP'));
+  }
 
   if (product?.amazonAsin) {
     return withAmazonTag(getAmazonUrl(product.amazonAsin));

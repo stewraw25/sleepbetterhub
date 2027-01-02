@@ -228,9 +228,9 @@ export default function MouthTapeHub() {
                     <td className="text-right pr-4">
                       <Link 
                         href={`/reviews/${p.slug}`} 
-                        className="inline-flex items-center justify-center rounded-lg border border-border bg-background px-3 py-1 text-xs font-medium hover:bg-muted h-7"
+                        className="inline-flex min-h-11 items-center justify-center rounded-lg border border-border bg-background px-3 py-1 text-xs font-medium hover:bg-muted"
                       >
-                        Full Review
+                        Listing note
                       </Link>
                     </td>
                   </tr>

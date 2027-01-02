@@ -11,9 +11,9 @@ export const round13Posts: BlogPost[] = [
 
 The picture at the top is a dim bedroom. It is not a photograph of a January morning.
 
-**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). This page has no shop buttons of its own.
+**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). This page has no shop buttons of its own.
 
-If you are reading this in the United States, the routine advice still applies, but the UK sources below are written for UK readers. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over.
+If you are reading this in the United States, the routine advice still applies, but the UK sources below are written for UK readers.
 
 ## Why sleep feels harder in January
 
@@ -33,7 +33,7 @@ The Sleep Charity’s tips for adults, paraphrased:
 4. **Watch caffeine and alcohol.** Limit caffeine after early afternoon, and remember that alcohol can disrupt sleep quality even if it makes you feel sleepy at first.
 5. **Wind down.** Signal to the body that it is time to sleep by dimming lights, reducing screen use and doing something calming for the last hour before bed.
 
-The existing guides go further on each point: [a simple UK bedtime routine](/blog/bedtime-routine-uk), [caffeine and sleep](/blog/caffeine-and-sleep), [alcohol and sleep](/blog/alcohol-and-sleep), [sleep and screens](/blog/sleep-and-screens), and the [sleep hygiene checklist](/blog/sleep-hygiene-2026).
+The existing guides go further on each point: [a simple UK bedtime routine](/blog/bedtime-routine-uk), [caffeine and sleep](/blog/caffeine-and-sleep), [alcohol and sleep](/blog/alcohol-and-sleep), [sleep and screens](/blog/sleep-and-screens), and the [sleep hygiene checklist](/blog/bedtime-routine-uk).
 
 ## A simple week-by-week plan
 
@@ -77,7 +77,7 @@ The Sleep Charity lists the January signs that follow a shifted body clock: diff
 | Broken or poor-quality sleep | Look at alcohol, which can disrupt sleep quality even if it makes you sleepy at first | [Alcohol and sleep](/blog/alcohol-and-sleep) |
 | Needing more caffeine to get through the day | Limit caffeine after early afternoon | [Caffeine and sleep](/blog/caffeine-and-sleep) |
 | Dark mornings making it hard to feel awake | Get natural daylight soon after waking: open the curtains or step outside | [Sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk) |
-| A good week undone by a weekend lie-in | Keep weekend wake-up times within an hour of weekdays | [Sleep habits that stick](/blog/building-sleep-habits-that-stick) |
+| A good week undone by a weekend lie-in | Keep weekend wake-up times within an hour of weekdays | [Sleep habits that stick](/blog/bedtime-routine-uk) |
 
 ### A checklist for the first week back
 
@@ -99,10 +99,11 @@ The next UK clock change is on Sunday 28 March 2027, when the clocks go forward 
 
 If poor sleep lasts for weeks, if you are exhausted during the day, if you snore loudly with pauses in breathing, or if low mood or anxiety is part of the picture, speak to a GP. A routine reset is not a treatment for a sleep disorder.
 
-The picture of a healthy routine is repeated across the site; [how to build sleep habits that stick](/blog/building-sleep-habits-that-stick) covers travel, children and shift work.`,
+The picture of a healthy routine is repeated across the site; [how to build sleep habits that stick](/blog/bedtime-routine-uk) covers travel, children and shift work.`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-12-21',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a January morning.',
@@ -142,7 +143,7 @@ The picture of a healthy routine is repeated across the site; [how to build slee
 
 The picture at the top is a dim bedroom. It is not a photograph of a clock.
 
-**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). This page has no shop buttons of its own.
+**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). This page has no shop buttons of its own.
 
 ## When the clocks go forward in 2027
 
@@ -199,7 +200,7 @@ The plan above stops on Sunday 28 March. The days after matter too, because GOV.
 | Still sleepy when the alarm goes on Monday | Get up at your usual clock time and get outside in daylight during the day | [Sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk) |
 | Not sleepy at the new, earlier bedtime | Keep the routine steady and try relaxation such as deep breathing if winding down is hard | [How to fall asleep faster](/blog/how-to-fall-asleep-fast-naturally) |
 | Light evenings keeping the bedroom bright | Limit unwanted light in the bedroom, as Bupa suggests | [Blackout curtains and blinds](/blog/blackout-curtains-uk) |
-| A late weekend undoing the week | Keep the same sleep routine on weekdays and weekends | [Sleep habits that stick](/blog/building-sleep-habits-that-stick) |
+| A late weekend undoing the week | Keep the same sleep routine on weekdays and weekends | [Sleep habits that stick](/blog/bedtime-routine-uk) |
 | Leaning on coffee or a nightcap | Avoid caffeine at least six hours before bed and limit alcohol | [Caffeine and sleep](/blog/caffeine-and-sleep) |
 
 ### Checklist for the weekend of 27 and 28 March 2027
@@ -216,7 +217,7 @@ The plan above stops on Sunday 28 March. The days after matter too, because GOV.
 
 A sleep mask, blackout curtains or earplugs can make the room darker or quieter, but they do not move the body clock. See [how to choose a sleep mask in the UK](/blog/best-sleep-mask-uk) if light in the evening is the problem. This site has not tested any product for adjusting to the clock change.
 
-If you are coming back from a late-night festive season, the [January sleep routine guide](/blog/january-sleep-routine-uk) covers resetting after the holidays. Shift workers have a separate [daytime sleep guide](/blog/shift-worker-daytime-sleep).
+If you are coming back from a late-night festive season, the [January sleep routine guide](/blog/bedtime-routine-uk) covers resetting after the holidays. Shift workers have a separate [daytime sleep guide](/blog/shift-worker-daytime-sleep).
 
 ## When to speak to a GP
 
@@ -224,6 +225,7 @@ Bupa says that if you are struggling with your sleep and it is affecting your me
     category: 'Guides',
     readTime: '6 min',
     date: '2026-12-21',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a clock.',
@@ -263,7 +265,7 @@ Bupa says that if you are struggling with your sleep and it is affecting your me
 
 The picture at the top is a made bed. It is not a photograph of a pillow being tested.
 
-**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that still carry our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). This page has no shop buttons of its own and quotes no prices.
+**Affiliate disclosure.** This page links to other guides on this site. Some of those pages have Amazon UK buttons that go straight to Amazon UK with no affiliate tag (our Associates account was closed on 30 November 2026, so clicks do not earn a commission). This page has no shop buttons of its own and quotes no prices.
 
 If you sleep on your side, the longer guide is [best pillow for side sleepers](/blog/best-pillow-for-side-sleepers), because on your side the pillow has to fill the gap left by your shoulder.
 
@@ -329,7 +331,7 @@ This table turns the checks above into a short decision list. It uses the leafle
 
 ## Stomach sleeping
 
-Gloucestershire Hospitals says to try not to sleep face down, because it puts added strain on certain neck muscles. If you sleep on your front, turning onto your back or side is the position those leaflets prefer.
+Gloucestershire Hospitals says to try not to sleep face down, because it puts added strain on certain neck muscles. If you sleep on your front, turning onto your back or side is the position those leaflets prefer. If you sleep on your stomach anyway, see [best pillow for stomach sleepers](/blog/best-pillow-for-stomach-sleepers).
 
 ## When to get advice
 
@@ -337,6 +339,7 @@ If neck pain is severe, or you have altered vision, headaches, or weakness in th
     category: 'Guides',
     readTime: '6 min',
     date: '2026-12-21',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/mattress.jpg',
     imageAlt: 'A made bed. This is not a photograph of a pillow.',

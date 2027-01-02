@@ -1,0 +1,46 @@
+SleepBetterHub homepage hero video: media credits
+=================================================
+
+The homepage hero background video (public/hero/hero-sleep.mp4, hero-sleep.webm,
+hero-sleep-mobile.mp4, hero-sleep-mobile.webm and the poster images
+hero-poster.webp / hero-poster.jpg / hero-poster-mobile.webp /
+hero-poster-mobile.jpg) is edited from real stock footage. No AI-generated
+footage is used and no text is burned into the video. The clips were trimmed,
+scaled to 1280x720 (854x480 for the mobile versions), joined with 1 second
+crossfades, looped with a crossfade, and re-encoded for the web, with the
+audio removed.
+
+All clips are under licences that allow commercial use on a website with no
+attribution required. They are credited here anyway as a record of where the
+footage came from.
+
+Clips, in order of appearance:
+
+1. A woman resting in bed wearing a sleep mask, beside curtained windows
+   Source:  https://www.pexels.com/video/a-woman-sleeping-in-bed-7156553/
+   Author:  Yan Krukau
+   Licence: Pexels License (free to use, commercial use allowed, no attribution required)
+            https://www.pexels.com/license/
+   Changes: trimmed (0.2 s to 6.2 s, while she is asleep), scaled, crossfaded,
+            audio removed, re-encoded.
+
+2. Sheer curtains at a sunlit window
+   Source:  https://www.pexels.com/video/elegant-sunlit-window-with-sheer-curtains-38079197/
+   Author:  Melike
+   Licence: Pexels License (free to use, commercial use allowed, no attribution required)
+            https://www.pexels.com/license/
+   Changes: trimmed, scaled, crossfaded, audio removed, re-encoded.
+
+3. Woman sleeping with a sleep mask, top-down view
+   Source:  https://www.pexels.com/video/woman-sleeping-with-a-sleep-mask-9499405/
+   Author:  cottonbro studio
+   Licence: Pexels License (free to use, commercial use allowed, no attribution required)
+            https://www.pexels.com/license/
+   Changes: trimmed (first 4.2 s only), scaled, crossfaded, audio removed, re-encoded.
+
+4. Couple sleeping
+   Source:  https://mixkit.co/free-stock-video/couple-sleeping-3207/
+   Author:  Mixkit contributor
+   Licence: Mixkit Stock Video Free License (commercial use allowed, no attribution required)
+            https://mixkit.co/license/#videoFree
+   Changes: trimmed, scaled, crossfaded, audio removed, re-encoded.

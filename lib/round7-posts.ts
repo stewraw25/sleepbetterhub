@@ -9,7 +9,7 @@ export const round7Posts: BlogPost[] = [
       'Some mouth-tape makers say a strip can be used with a CPAP mask. Those are the makers’ claims, not a test. Talk to your sleep clinic or CPAP provider before you add a strip. Mouth tape is not a treatment for sleep apnoea.',
     content: `This page is not medical advice, and this site has not used mouth tape with a CPAP mask. It is a caution note for people who already have a prescribed mask and are wondering about a strip. Shop buttons, if you follow them, go to product pages already on this site. They are not a recommendation to add tape to a mask.
 
-If you are reading this in the United States, the same cautions apply. Shop buttons and prices on this site are Amazon UK or a UK brand site, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over.
+If you are reading this in the United States, the same cautions apply. Shop buttons and prices on this site are Amazon UK or a UK brand site, in pounds. This site has not checked Amazon.com prices.
 
 ## Talk to the clinic that looks after your mask
 
@@ -42,16 +42,38 @@ Amazon UK’s SomniFix listing (B076CQ1NR8) was re-opened later on 30 November 2
 
 This page does not promise better sleep, fewer leaks, or a replacement for a prescribed machine.
 
-This guide sits with the [mouth-tape hub](/mouth-tape). Related: [is mouth tape safe](/blog/is-mouth-tape-safe), [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring), and [mouth taping: benefits and risks](/blog/mouth-taping-benefits-risks).`,
+This guide sits with the [mouth-tape hub](/mouth-tape). Related: [is mouth tape safe](/blog/is-mouth-tape-safe), [mouth tape vs nasal strips for snoring](/blog/mouth-tape-vs-nasal-strips-for-snoring), and [mouth taping: benefits and risks](/blog/is-mouth-tape-safe). An eye mask is a different product from a CPAP mask: [sleep masks with CPAP](/blog/sleep-masks-with-cpap).
+## Questions to ask your sleep clinic or CPAP provider
+
+Only the clinic that looks after your mask can answer these for you. Taking the questions with you is easier than relying on a listing.
+
+1. Is a strip appropriate with the mask I have been given, whether it is a nasal mask or a full-face mask?
+2. Could a strip affect how the mask seals, or how air moves if my nose blocks overnight?
+3. The mask feels uncomfortable or leaks. What should be adjusted before anything is added?
+4. I wake with a dry mouth. What does the clinic suggest?
+5. Are there skin or allergy reasons I should avoid an adhesive on my face?
+
+The NHS sleep apnoea page says to tell your doctor if you find the machine uncomfortable or hard to use, and to try to keep using it.
+
+## What the listings on this site say about CPAP
+
+| Listing | Shape | CPAP wording on the listing | Status recorded |
+|---|---|---|---|
+| [Hostage Tape](/reviews/hostage-tape) | Strip over the lips | Bullets say PAP-friendly | Amazon UK title said “for Women” on 30 Nov 2026 |
+| [SomniFix](/reviews/somnifix) | Vented strip with a small hole in the centre | The brand’s UK page says it is designed to work with a CPAP mask and that a vented strip can help reduce mouth leaks | Amazon UK listing unavailable on 30 Nov 2026; shop button goes to the brand site |
+
+Those are the makers’ claims. This site has not used either product with a CPAP mask and does not rank a best mouth tape for CPAP. For strip types, beards and the safety notes, see the [mouth tape hub](/mouth-tape).
+`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a CPAP mask or mouth tape.',
-    seoTitle: 'Mouth Tape and CPAP: What to Know',
+    seoTitle: 'Mouth Tape for CPAP: What to Ask First',
     seoDescription:
-      'Some makers say a mouth strip can be used with a CPAP mask. Those are their claims, not a test. Ask your sleep clinic first. This is not a treatment guide.',
+      'Best mouth tape for CPAP? Some makers say a strip works with a CPAP mask. Those are their claims. Questions to ask your sleep clinic first.',
     tags: ['mouth tape', 'CPAP', 'sleep apnoea', 'safety'],
     faqs: [
       {
@@ -74,10 +96,10 @@ This guide sits with the [mouth-tape hub](/mouth-tape). Related: [is mouth tape 
   },
   {
     slug: 'sleep-headphones-uk',
-    title: 'Sleep Headphones and Sleep Buds: A UK Guide',
+    title: 'Sleep Headphones and Sleep Earbuds: A UK Guide',
     excerpt:
-      'How sleep headbands, mask headphones and sleep buds differ, and three Amazon UK listings rechecked on 26 December 2026. This site has not worn them, and they are not a treatment for insomnia or tinnitus.',
-    content: `**Affiliate disclosure.** The product links below go to Amazon UK with our Amazon UK Associates tag stewraw25-21. The Associates account is recorded as closed on 30 November 2026, so clicks may not currently earn a commission. Prices were read off those listings on 26 December 2026 and will change. We have not worn these headphones. This site does not publish star ratings for them.
+      'How sleep headbands, mask headphones and sleep buds differ, and three Amazon UK listings rechecked on 30 November 2026. This site has not worn them, and they are not a treatment for insomnia or tinnitus.',
+    content: `**Affiliate disclosure.** The product links below go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not worn these headphones. This site does not publish star ratings for them.
 
 The picture at the top is a dim bedroom. It is not a photograph of sleep headphones.
 
@@ -85,7 +107,19 @@ Sleep headphones are a way to play a sound at the ear without a bulky over-ear c
 
 They are not a treatment for insomnia, tinnitus, or a partner’s snoring. If noise is the problem, [NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/) lists [earplugs](/blog/best-earplugs-uk) first, and also mentions a steady background sound. A [white noise machine](/blog/white-noise-machines-uk) or an app can make that sound without anything in the ear. If you already have tinnitus, or ear pain, speak to a clinician before you add a speaker next to the ear.
 
-## Headband, mask, or buds
+## Which sleep headphones should you choose in the UK?
+
+Start with what you are trying to do. Sleep headphones, sleeping earbuds and sleep earphones are names for devices that play audio in bed; they do not all block outside noise.
+
+| What you want at bedtime | Where to start |
+| --- | --- |
+| Listen to audio without putting anything inside your ear | Consider a headband with flat speakers |
+| Listen to audio and cover your eyes with one product | Consider a sleep mask with speakers |
+| Listen to audio with nothing wrapped around your head | Consider in-ear sleep earbuds, if you are comfortable wearing them |
+| Reduce noise rather than play any sound | Consider [earplugs](/blog/best-earplugs-uk) |
+| Play a steady sound without wearing anything | Consider a [white noise machine](/blog/white-noise-machines-uk) |
+
+This is a guide to the different designs, based on published information. It is not a wear test.
 
 - **A sleep headband.** Fabric sits around the head, with thin speakers over the ears. It can work for a side sleeper if the speakers are flat enough that they do not press a sore spot. It will not block light.
 - **A mask with speakers.** This is a sleep mask and a headphone in one. If light is also the problem, start with the room: [blackout curtains](/blog/blackout-curtains-uk) come first, then a [sleep mask](/blog/best-sleep-mask-uk). A combined product is a convenience, not a better mask.
@@ -105,17 +139,64 @@ Confirm the buy box, the seller, and the fit before you pay. This site has not c
 
 If the problem is a snorer in the same room, see [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores). Headphones will not treat the snoring.
 
-This guide sits with the [sleep gadgets](/categories/gadgets) notes. Related: [white noise machines](/blog/white-noise-machines-uk), [how to choose earplugs](/blog/best-earplugs-uk), and [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk).`,
+This guide sits with the [sleep gadgets](/blog/sleep-trackers-what-they-mean) notes. Related: [white noise machines](/blog/white-noise-machines-uk), [how to choose earplugs](/blog/best-earplugs-uk), and [sunrise alarm clocks](/blog/sunrise-alarm-clocks-uk). If you also wear a sleep mask, the end of this guide explains how to use one with earplugs or headphones.
+
+## Sleep headband vs headphones mask vs sleep earbuds
+
+The three shapes do different jobs. This table uses only what the listings on this page said on 30 November 2026, plus ordinary design points. It is not a comfort or battery test.
+
+| | Sleep headband | Sleep mask with speakers | Sleep buds |
+|---|---|---|---|
+| Listing on this page | MUSICOZY sleep headphones headband | LC-dolida sleep mask headphones | Soundcore Sleep A20 by Anker |
+| Where the sound comes from | Thin speakers inside a fabric band over the ears | Speakers inside the eye cups of a 3D sleep mask | Small in-ear buds |
+| Blocks light? | No | Yes, because it is also a mask | No |
+| What sits on the pillow on your side | The band and its speaker, over the ear | The mask, its strap and the speaker in the cup | The bud in the ear, which the A20 title says is a small design for side sleepers (the maker’s claim) |
+| Listing claims recorded | Fabric headband | Bluetooth 5.4, up to 15 hours of play | 80 hours of playtime, Bluetooth 5.3, personal alarm |
+| Buy box, 30 Nov 2026 | £18.51 (list price £21.99) | £17.77 (list price £25.99) | £72.00 (list price £119.99) |
+
+The play-time figures are the makers’ claims. This site has not measured battery life on any of them.
+
+## Sleep headphones and earbuds for side sleepers
+
+On your side, one ear is on the pillow, so anything bulky over or in that ear can be pressed into it. A flatter speaker in a soft band is the usual reason people look at a headband. A mask with speakers adds the mask’s own strap and cups. A bud sits in the ear itself, so the question is how far it sticks out. Lie on your usual side for a few minutes before the return window closes, and stop if the ear or the side of your head hurts. If light is also a problem, a separate [sleep mask for side sleepers](/blog/best-sleep-mask-for-side-sleepers) can be paired with a headband or buds.
+
+## Sleep headphones battery, charging and washing
+
+- **Battery.** Check the listing for play time and whether the case recharges the buds. The LC-dolida title says up to 15 hours of play and the Soundcore A20 title says 80 hours of playtime. Those are maker claims, and play time is not the same as how many nights you get between charges.
+- **Charging.** A rechargeable band or bud needs charging. Keep the cable and charger away from the bed if you can, and follow the maker’s charging instructions.
+- **Washing.** A fabric band may have a removable, washable cover, or it may not. Read the care label before washing anything with electronics inside, and never wash the speaker module unless the maker says it is safe.
+
+## Bluetooth sleep headphones or playing sound without Bluetooth?
+
+All three listings above are Bluetooth products: the LC-dolida title says Bluetooth 5.4 and the A20 title says Bluetooth 5.3. Bluetooth means a phone or tablet is the source of the sound. If you use it, set the sound and a sleep timer first, then put the phone face down or out of reach, which follows the NHS advice to keep phones quiet and out of the way before bed. If you would rather not have a phone in the room at all, a [white noise machine](/blog/white-noise-machines-uk) plays a steady sound without one, and [earplugs](/blog/best-earplugs-uk) reduce noise without playing anything.
+
+## Is it safe to sleep with headphones or earbuds?
+
+Keep the volume low and use a sleep timer so the audio does not have to run all night. The [World Health Organization](https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening) explains that loud or prolonged listening can damage hearing and cause ringing in the ears. If your ears ring, feel painful or your hearing seems muffled, stop using the headphones and seek medical advice.
+
+Before relying on a personal alarm built into sleep earbuds, check that you can still hear your normal alarm and a smoke alarm from your bed. If you cannot, do not rely on that setup. Keep a separate alarm that you know will wake you.
+
+## What to check before buying sleep headphones in the UK
+
+- Check which plug or charging cable is supplied, and whether replacement ear tips or speaker modules are available.
+- Read the returns policy and the seller's conditions, especially for earbuds that go inside the ear, before opening the packaging.
+- Check whether the speaker positions in a headband can be adjusted, and whether the earbuds come with different sizes of tip.
+- Look for the meaning of any battery figure: some descriptions combine the time from the earbuds with extra charges from the case. If the listing is unclear, ask the seller.
+- Do not assume that "noise masking" means the device blocks sound. Check the manufacturer's description of what it does.
+
+## Sleep headphones or earplugs for noise?
+
+Earplugs reduce the sound that reaches the ear. Sleep headphones play a sound. NHS Every Mind Matters lists earplugs first if noise is the problem, and also mentions a steady background sound. If the noise is a partner snoring, see [sleeping next to someone who snores](/blog/sleeping-with-a-partner-who-snores). If you sleep on your side and want plugs, see [earplugs for side sleepers](/blog/best-earplugs-for-side-sleepers). This site has not tested which option is more comfortable.
+`,
     category: 'Guides',
-    readTime: '6 min',
+    readTime: '8 min',
     date: '2026-11-30',
-    updated: '2026-12-26',
+    updated: '2026-12-31',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of sleep headphones.',
-    seoTitle: 'Sleep Headphones and Sleep Buds',
-    seoDescription:
-      'How sleep headbands, mask headphones and sleep buds differ, with dated Amazon UK prices. This site has not worn them, and they are not a treatment.',
+    seoTitle: "Sleep Headphones UK: Earbuds & Headbands",
+    seoDescription: "Sleep headphones UK guide: compare sleep earbuds, headbands and headphone masks for side sleepers, with battery, safety and buying checks. Not a wear test.",
     tags: ['sleep headphones', 'sleep buds', 'noise', 'gadgets'],
     faqs: [
       {
@@ -130,6 +211,22 @@ This guide sits with the [sleep gadgets](/categories/gadgets) notes. Related: [w
         q: 'Will sleep headphones help tinnitus or insomnia?',
         a: 'This site does not make those claims. If you have tinnitus, ear pain, or you are awake for hours most nights, speak to a clinician. A gadget is not a treatment.',
       },
+      {
+        q: "Is it safe to sleep in headphones every night?",
+        a: "Prolonged or loud listening can damage hearing, according to the World Health Organization. Keep the volume low, use a timer, and stop if you notice pain, muffled hearing or ringing. This is research based on published advice, not a wear test.",
+      },
+      {
+        q: "What are the best headphones to sleep in if you sleep on your side?",
+        a: "Look for a flat speaker in a headband or an earbud that does not stick out far, and check the returns conditions in case either presses against your ear. This site has not worn the products to compare their comfort.",
+      },
+      {
+        q: "Do sleep earbuds block out a snoring partner?",
+        a: "Do not assume they will. Sleep earbuds mainly play sound, while earplugs are designed to reduce the sound reaching the ear. This site has not measured how much noise any of the listed products block.",
+      },
+      {
+        q: "Can I charge sleep headphones while wearing them?",
+        a: "Follow the manufacturer's instructions for the specific product. A simpler approach is to charge headphones before bed and keep the cable and charger away from the bed while you sleep.",
+      },
     ],
   },
   {
@@ -141,13 +238,32 @@ This guide sits with the [sleep gadgets](/categories/gadgets) notes. Related: [w
 
 The picture at the top is a dim bedroom. It is not a photograph of a sunrise alarm.
 
-**Affiliate disclosure.** The shop links go to Amazon UK with our Amazon UK Associates tag stewraw25-21. The Associates account is recorded as closed on 30 November 2026, so clicks may not currently earn a commission. Prices were read off those listings on 26 December 2026 and will change. We have not used these clocks. This site does not publish star ratings for them.
+**Affiliate disclosure.** The shop links go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 19 December 2026 and will change. We have not used these clocks. This site does not publish star ratings for them.
 
-If you are reading this in the United States, the choosing notes still apply, but the shop buttons and prices are Amazon UK, in pounds. This site has not checked Amazon.com prices. [Sleep guides for US readers](/blog/sleep-guides-for-us-readers) maps what carries over.
+If you are reading this in the United States, the choosing notes still apply, but the shop buttons and prices are Amazon UK, in pounds. This site has not checked Amazon.com prices.
 
 A sunrise alarm is a bedside lamp that brightens slowly before the alarm time. Some models also dim at bedtime, play a sound, or include a radio. The idea the makers describe is a gentler start than a sudden beep in a dark room. This site has not tested whether that helps anyone wake.
 
-If the room is still bright at night, start with [blackout curtains](/blog/blackout-curtains-uk) or a [sleep mask](/blog/best-sleep-mask-uk), not with a new alarm. For a regular get-up time, the [bedtime routine](/blog/bedtime-routine-uk) and [habits](/blog/building-sleep-habits-that-stick) guides follow NHS advice on keeping a similar schedule. Dark mornings after a night shift are a different problem: that is [daytime sleep for shift workers](/blog/shift-worker-daytime-sleep).
+If the room is still bright at night, start with [blackout curtains](/blog/blackout-curtains-uk) or a [sleep mask](/blog/best-sleep-mask-uk), not with a new alarm. If you already wear a sleep mask, the wake-up light cannot reach your eyes while the mask is on: [sleep mask and sunrise alarm](/blog/sunrise-alarm-clocks-uk). For a regular get-up time, the [bedtime routine](/blog/bedtime-routine-uk) and [habits](/blog/bedtime-routine-uk) guides follow NHS advice on keeping a similar schedule. Dark mornings after a night shift are a different problem: that is [daytime sleep for shift workers](/blog/shift-worker-daytime-sleep). For more on how much sleep matters, see [how much sleep do I need](/blog/how-much-sleep-do-i-need).
+
+## Sunrise alarm clock vs sunrise lamp vs SAD light box
+
+Shops use several names for similar or different products. Here is what each one usually means:
+
+- **Sunrise alarm clock / wake-up light / dawn simulator.** A bedside lamp that gradually brightens over 20–60 minutes before the alarm goes off. It is meant to make waking feel less abrupt on a dark morning. The brightness is typically lower than room lighting and much lower than daylight. This page covers these.
+- **Sunrise lamp.** Often another name for a wake-up light, but sometimes used loosely for any lamp that claims to mimic daylight. Check the listing to see whether it has an alarm and a timed sunrise, or whether it is just a lamp.
+- **SAD lamp / light box.** A bright light designed for light therapy, usually rated at 10,000 lux. The [NHS SAD page](https://www.nhs.uk/conditions/seasonal-affective-disorder-sad/) describes these. They are not the same as a wake-up light, and they are used differently — typically for 20–30 minutes in the morning while you sit in front of them, not as an alarm.
+- **Daylight alarm clock.** Marketing wording that could mean either a wake-up light or, less often, a clock with a 10,000-lux panel. Read the specs on the listing.
+
+If you are looking for a light-therapy lamp for SAD, that is a separate product. The NHS says to speak to a GP before trying light therapy. A sunrise alarm is a wake-up aid, not a SAD treatment.
+
+## SAD and winter mornings: what the NHS says
+
+This site does not claim a sunrise alarm treats seasonal affective disorder, depression, or insomnia. If you think you might have SAD, the [NHS SAD page](https://www.nhs.uk/conditions/seasonal-affective-disorder-sad/) is a starting point, and the advice is to see a GP.
+
+The NHS self-care list for SAD includes getting as much natural daylight as you can, regular exercise, staying in contact with people, keeping up usual activities, and going to bed and waking at the same time every day. A shop button is not on that list, and a wake-up light is not a substitute for clinical advice.
+
+Some wake-up light listings carry wording such as "proven to help treat SAD" or "certified medical device." Those are the makers' claims. This page does not repeat them as a finding, and it does not test those claims. If low mood in winter is the reason you are shopping, start with the NHS page and a GP.
 
 ## What is the best sunrise alarm clock in the UK?
 
@@ -233,17 +349,37 @@ A related Lumie, the Bodyclock Spark 100 (ASIN B07CN5P1RJ), was in stock on 19 D
 
 Some clocks also play a steady sound. That is not a second treatment. Keep volume comfortable, and do not put a speaker in a cot. For leftover noise, see [white noise machines](/blog/white-noise-machines-uk) and [sleep headphones](/blog/sleep-headphones-uk). For leftover light at night, see the [best sleep mask UK guide](/blog/best-sleep-mask-uk) and [blackout curtains](/blog/blackout-curtains-uk). For the wider bedroom, see the [bedroom environment](/guides/bedroom-environment) hub and [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).
 
-This guide sits with the [sleep gadgets](/categories/gadgets) notes. It is not medical advice.`,
+This guide sits with the [sleep gadgets](/blog/sleep-trackers-what-they-mean) notes. It is not medical advice.
+## Sunrise alarm clocks compared: what each listing states
+
+None of the three listings recorded on this page states a brightness in lux, so this table does not give a lux figure. It compares only what each listing said on 19 December 2026. This site has not measured brightness.
+
+| Listing | Sunrise length stated | Sounds stated | Alarms | Power | Display at night | Buy box, 19 Dec 2026 |
+|---|---|---|---|---|---|---|
+| Lumie Sunrise Alarm | 30 minutes | Beep or one of 5 natural sounds | One, with 5-minute snooze | Not stated on the notes recorded here | High, low or off | £29.99 |
+| Famgoods sunrise alarm clock | 10–60 minutes before the alarm | 30 nature sounds, sleep-sound timer | Two, with Daily, Weekdays and Weekends options | Needs a power outlet; no battery operation | Not stated on the notes recorded here | £35.99 |
+| Lumie Bodyclock Glow 150 | 20, 30 or 45 minutes | 10 sleep/wake sounds, including white noise | One, with tap-control snooze | Not stated on the notes recorded here | Light-sensitive auto-dimming | £84.79 |
+
+The Famgoods title also mentions Bluetooth, which can play music from a phone. A radio or app is not named on the notes recorded for the two Lumie listings.
+
+## Sunrise alarm clock or sunrise lamp?
+
+Shops use “sunrise lamp”, “wake-up light”, “light alarm clock” and “sunrise alarm clock” for a bedside light that brightens before a set alarm time. A sunrise lamp in that sense is the same kind of product as a sunrise alarm clock. A SAD lamp or light box is different: the NHS SAD page describes it as a bright light used for light therapy, says 10,000 lux is the standard brightness if you buy one, and says to speak to a GP before trying light therapy. Check whether a listing is a wake-up light with an alarm, or a light-therapy lamp, and do not treat a wake-up light as SAD treatment.
+
+## Dark UK winter mornings
+
+In winter, many UK mornings are dark at the time people get up. A sunrise alarm is a gradual light before the alarm, which is the job the makers describe. This site has not tested whether it makes waking easier. The NHS self-care list for SAD includes getting as much natural daylight as you can and going to bed and waking at the same time every day. Keeping a regular get-up time matters whichever clock you use. For the rest of the bedroom, see [blackout curtains and blinds](/blog/blackout-curtains-uk) for night-time darkness and [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).
+`,
     category: 'Guides',
     readTime: '11 min',
     date: '2026-11-30',
-    updated: '2026-12-26',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a sunrise alarm clock.',
-    seoTitle: 'Best Sunrise Alarm Clock & Lamp UK',
+    seoTitle: 'Best Sunrise Alarm Clock UK 2027',
     seoDescription:
-      'Best sunrise alarm clock UK: compare Lumie and Famgoods wake-up lights and sunrise lamps, with Amazon UK prices checked 26 Dec 2026. Not a SAD treatment.',
+      'Best sunrise alarm clocks UK 2027: wake-up lights, daylight alarm clocks and SAD alarm alternatives compared. Amazon UK prices checked 19 Dec 2026.',
     tags: ['sunrise alarm', 'wake-up light', 'SAD alarm clock', 'sunrise lamp', 'gadgets', 'UK'],
     faqs: [
       {
@@ -262,6 +398,10 @@ This guide sits with the [sleep gadgets](/categories/gadgets) notes. It is not m
         q: 'Do sunrise alarm clocks help you wake more gently?',
         a: 'That is the idea the makers describe. This site has not tested it and does not rank a model. A regular get-up time still matters; the habits guide follows NHS advice on that.',
       },
+      {
+        q: 'Can I wear a sleep mask and use a sunrise alarm?',
+        a: 'A sleep mask blocks light. If the mask is still on, the wake-up light cannot reach your eyes. Use a sound alarm, or take the mask off before the light comes up. See the sleep mask and sunrise alarm guide on this site.',
+      },
     ],
   },
   {
@@ -269,7 +409,7 @@ This guide sits with the [sleep gadgets](/categories/gadgets) notes. It is not m
     title: 'Weighted Blankets: A UK Guide',
     excerpt:
       'What a weighted blanket is, the safety notes on a published NHS children’s page, and two Silentnight adult listings rechecked on Amazon UK on 30 November 2026. This site has not tested them, and they are not a treatment.',
-    content: `**Affiliate disclosure.** The product links below go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not slept under these blankets. This site does not publish star ratings for them, and it does not repeat treatment claims that appear in some listing titles.
+    content: `**Affiliate disclosure.** The product links below go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not slept under these blankets. This site does not publish star ratings for them, and it does not repeat treatment claims that appear in some listing titles.
 
 The picture at the top is a dim bedroom. It is not a photograph of a weighted blanket.
 
@@ -300,16 +440,17 @@ Confirm the weight, the size, and the maker’s instructions against the person 
 
 If the room is simply cold, a suitable tog and a safe room temperature are the first job, not a heavier blanket.
 
-This guide sits with the [bedroom environment](/guides/bedroom-environment) notes. Related: [what tog duvet do I need](/blog/what-tog-duvet), [hot water bottle vs electric blanket](/blog/hot-water-bottle-vs-electric-blanket), and [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).`,
+This guide sits with the [bedroom environment](/categories) notes. Related: [what tog duvet do I need](/blog/what-tog-duvet), [hot water bottle vs electric blanket](/blog/hot-water-bottle-vs-electric-blanket), and [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).`,
     category: 'Guides',
     readTime: '7 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a weighted blanket.',
     seoTitle: 'Weighted Blankets: A UK Guide',
     seoDescription:
-      'Safety notes from a published NHS children’s page, and two dated Silentnight adult listings. This site has not tested weighted blankets and does not call them a treatment.',
+      'Weighted blankets: NHS children’s safety notes and two dated Silentnight listings. This site has not tested them and does not call them a treatment.',
     tags: ['weighted blanket', 'bedding', 'bedroom', 'safety'],
     faqs: [
       {
@@ -331,7 +472,7 @@ This guide sits with the [bedroom environment](/guides/bedroom-environment) note
     title: 'Hot Water Bottle vs Electric Blanket: UK Running Costs',
     excerpt:
       'Running costs worked from Ofgem’s 1 October to 31 December 2026 electricity cap and, for a full kettle, Energy Saving Trust’s 0.2 kWh figure. Safety notes are from Electrical Safety First. This site has not metered a kettle or a blanket.',
-    content: `**Affiliate disclosure.** The product links below go to Amazon UK with our legacy Amazon UK Associates tag (closed 30 November 2026, so clicks may not currently earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not used these products as a heat test.
+    content: `**Affiliate disclosure.** The product links below go to Amazon UK with no affiliate tag (our Amazon UK Associates account was closed on 30 November 2026, so clicks do not earn a commission). Prices were read off those listings on 30 November 2026 and will change. We have not used these products as a heat test.
 
 The picture at the top is a dim bedroom. It is not a photograph of a hot water bottle or an electric blanket.
 
@@ -375,16 +516,17 @@ Two 2-litre bottles were in stock on Amazon UK on 30 November 2026:
 
 Confirm the buy box before you pay. If the room is simply the wrong temperature all night, see [bedroom temperature](/blog/best-bedroom-temperature-uk) and [what tog duvet do I need](/blog/what-tog-duvet), rather than leaving an electric blanket on for hours as a substitute for a suitable duvet.
 
-This guide sits with the [bedroom environment](/guides/bedroom-environment) notes. Related: [what tog duvet do I need](/blog/what-tog-duvet), [weighted blankets](/blog/weighted-blankets-uk), and [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).`,
+This guide sits with the [bedroom environment](/categories) notes. Related: [what tog duvet do I need](/blog/what-tog-duvet), [weighted blankets](/blog/weighted-blankets-uk), and [best bedroom temperature in the UK](/blog/best-bedroom-temperature-uk).`,
     category: 'Guides',
     readTime: '8 min',
     date: '2026-11-30',
+    updated: '2026-12-29',
     author: 'SleepBetterHub Editorial Team',
     image: '/images/hero-bedroom.jpg',
     imageAlt: 'A dim bedroom. This is not a photograph of a hot water bottle or an electric blanket.',
     seoTitle: 'Hot Water Bottle vs Electric Blanket',
     seoDescription:
-      'UK running costs worked from Ofgem’s 26.32p cap and Energy Saving Trust’s 0.2 kWh kettle figure, plus Electrical Safety First advice. This site has not metered the appliances.',
+      'UK running costs from Ofgem’s 26.32p cap and Energy Saving Trust’s kettle figure, plus Electrical Safety First advice. Not a meter test.',
     tags: ['electric blanket', 'hot water bottle', 'running costs', 'bedroom'],
     faqs: [
       {

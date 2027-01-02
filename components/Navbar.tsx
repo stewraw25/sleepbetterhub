@@ -11,7 +11,7 @@ export function Navbar() {
           <Link href="/" className="flex items-center gap-2.5 font-semibold text-xl tracking-tight">
             <Image
               src="/images/logo.jpg"
-              alt=""
+              alt="SleepBetterHub"
               width={36}
               height={36}
               className="h-9 w-9 rounded-full object-cover ring-1 ring-border"

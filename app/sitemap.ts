@@ -2,6 +2,62 @@ import { MetadataRoute } from 'next';
 import { allProducts } from '@/lib/products';
 import { getPublishedPosts } from '@/lib/blog';
 import { getSiteUrl } from '@/lib/site';
+import { MERGED_REDIRECTS, NOINDEX_PATHS } from '@/lib/consolidation';
+import type { Product } from '@/lib/products';
+
+const MONTHS: Record<string, string> = {
+  January: '01',
+  February: '02',
+  March: '03',
+  April: '04',
+  May: '05',
+  June: '06',
+  July: '07',
+  August: '08',
+  September: '09',
+  October: '10',
+  November: '11',
+  December: '12',
+};
+
+/** Latest dated listing check already written on the product note. */
+function productLastModified(product: Product): Date {
+  const blob = [
+    product.description,
+    product.longDescription,
+    product.seoDescription,
+    product.linkNote,
+    ...product.pros,
+    ...product.cons,
+  ]
+    .filter(Boolean)
+    .join(' ');
+  const dates = [...blob.matchAll(/\b(\d{1,2}) (January|February|March|April|May|June|July|August|September|October|November|December) (2026)\b/g)].map(
+    (match) => `${match[3]}-${MONTHS[match[2]]}-${match[1].padStart(2, '0')}`,
+  );
+  const latest = dates.sort().at(-1) || '2026-12-22';
+  // Meta descriptions on these notes were rewritten on 29 December 2026.
+  const revised = new Set([
+    'somnifix',
+    'hostage-tape',
+    'zzztape',
+    'mytape',
+    'sayless',
+    'nasal-dilator-pro',
+    'oura-ring-4',
+    'eight-sleep-pod-6',
+    'silentnight-adjustable-pillow',
+    'slumberdown-memory-foam-pillow',
+    'manta-pro-sleep-mask',
+    'myhalos-3d-sleep-mask',
+    'umisleep-side-sleeper-mask',
+    'magnesium-glycinate-sleep',
+    'apigenin-50mg',
+    'l-theanine-200mg',
+  ]);
+  const pageChange = revised.has(product.slug) ? '2026-12-29' : latest;
+  return new Date(pageChange > latest ? pageChange : latest);
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = getSiteUrl();
@@ -17,34 +73,32 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/cookies', priority: 0.3, changeFrequency: 'yearly' as const },
     { path: '/terms', priority: 0.3, changeFrequency: 'yearly' as const },
     { path: '/categories', priority: 0.6, changeFrequency: 'weekly' as const },
-    { path: '/categories/nasal', priority: 0.75, changeFrequency: 'weekly' as const },
-    { path: '/categories/gadgets', priority: 0.7, changeFrequency: 'weekly' as const },
-    { path: '/categories/supplements', priority: 0.7, changeFrequency: 'weekly' as const },
     { path: '/categories/mattresses', priority: 0.6, changeFrequency: 'monthly' as const },
-    { path: '/categories/bedding', priority: 0.65, changeFrequency: 'monthly' as const },
-    { path: '/categories/sleep-masks', priority: 0.75, changeFrequency: 'weekly' as const },
-    { path: '/categories/earplugs', priority: 0.75, changeFrequency: 'weekly' as const },
-    { path: '/guides/eight-sleep-f1', priority: 0.55, changeFrequency: 'monthly' as const },
-    { path: '/guides/bedroom-environment', priority: 0.8, changeFrequency: 'weekly' as const },
+    { path: '/sleep-mask-selector', priority: 0.85, changeFrequency: 'weekly' as const },
+    { path: '/contact', priority: 0.4, changeFrequency: 'yearly' as const },
   ].map(({ path, priority, changeFrequency }) => ({
     url: `${baseUrl}${path}`,
-    lastModified: new Date('2026-12-22'),
+    lastModified: new Date('2026-12-30'),
     changeFrequency,
     priority,
   }));
 
-  const productPages: MetadataRoute.Sitemap = allProducts.map((product) => ({
+  const productPages: MetadataRoute.Sitemap = allProducts
+    .filter((product) => !(`/reviews/${product.slug}` in MERGED_REDIRECTS))
+    .map((product) => ({
     url: `${baseUrl}/reviews/${product.slug}`,
-    lastModified: new Date('2026-12-22'),
+    lastModified: productLastModified(product),
     changeFrequency: 'monthly',
     priority: 0.8,
   }));
 
-  const blogPages: MetadataRoute.Sitemap = getPublishedPosts().map((post) => ({
+  const blogPages: MetadataRoute.Sitemap = getPublishedPosts()
+    .filter((post) => !NOINDEX_PATHS.includes(`/blog/${post.slug}`))
+    .map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
     lastModified: new Date(post.updated || post.date),
     changeFrequency: 'monthly',
-    priority: ['mouth-tape-vs-nasal-strips-for-snoring', 'best-pillow-for-side-sleepers', 'best-mattress-topper-uk', 'best-mattress-protector-uk', 'what-tog-duvet', 'best-sleep-mask-for-side-sleepers', 'best-sleep-mask-uk', 'best-earplugs-for-side-sleepers', 'contoured-sleep-mask', 'silk-sleep-mask', 'best-sleep-mask-for-travel', 'best-earplugs-uk', 'white-noise-machines-uk', 'sunrise-alarm-clocks-uk', 'blackout-curtains-uk', 'is-mouth-tape-safe', 'bedtime-routine-uk', 'how-to-wash-a-sleep-mask', 'best-bedroom-temperature-uk', 'shift-worker-daytime-sleep', 'sleeping-with-a-partner-who-snores', 'kids-blackout-and-night-lights', 'sleep-guides-for-us-readers'].includes(post.slug) ? 0.9 : 0.7,
+    priority: ['mouth-tape-vs-nasal-strips-for-snoring', 'best-pillow-for-side-sleepers', 'best-mattress-topper-uk', 'best-mattress-protector-uk', 'what-tog-duvet', 'best-sleep-mask-for-side-sleepers', 'best-sleep-mask-uk', 'best-earplugs-for-side-sleepers', 'best-sleep-mask-for-travel', 'best-earplugs-uk', 'white-noise-machines-uk', 'sunrise-alarm-clocks-uk', 'blackout-curtains-uk', 'is-mouth-tape-safe', 'bedtime-routine-uk', 'how-to-wash-a-sleep-mask', 'best-bedroom-temperature-uk', 'shift-worker-daytime-sleep', 'sleeping-with-a-partner-who-snores', 'kids-blackout-and-night-lights', 'sleep-masks-and-dry-eyes', 'sleep-masks-with-cpap', 'sleep-masks-and-children', 'sleep-headphones-uk'].includes(post.slug) ? 0.9 : 0.7,
   }));
 
   return [...staticPages, ...productPages, ...blogPages];

@@ -31,7 +31,9 @@ export function fitTitle(title: string): string {
   const max = TITLE_LIMIT - TITLE_SUFFIX.length;
   const cut = title.slice(0, max);
   const space = cut.lastIndexOf(' ');
-  return (space > 18 ? cut.slice(0, space) : cut).replace(/[|:—–\-]+$/, '').trim();
+  const clipped = (space > 18 ? cut.slice(0, space) : cut).replace(/[|:—–\-]+$/, '').trim();
+  // A mid-phrase cut such as "Flat Silk vs" is worse than a shorter complete title.
+  return clipped.replace(/\s+(vs|and|or|for|the|a|of|&)$/i, '').trim();
 }
 
 /** Unique title, description, canonical, Open Graph, and Twitter tags for one URL. */

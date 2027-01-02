@@ -24,7 +24,7 @@ export default function PrivacyPage() {
         <h2>Who is responsible</h2>
         <p>
           The site is published as SleepBetterHub. The data controller is {DATA_CONTROLLER_NAME}. A street address is not published on this page.
-          To ask a privacy question, or to ask for your email to be deleted, use <ContactEmail className="underline" />.
+          To ask a privacy question, or to ask for your email to be deleted, use the <Link href="/contact" className="underline">Jobber request form</Link> or email <ContactEmail className="underline" />.
         </p>
 
         <h2>Email you type into the newsletter form</h2>
@@ -48,7 +48,7 @@ export default function PrivacyPage() {
 
         <h2>Shop links</h2>
         <p>
-          Product buttons go through <code>/go/[slug]</code>, which redirects to Amazon UK or to a brand site. Amazon links may still carry the legacy Associates tag <code>stewraw25-21</code> (the Amazon UK Associates account was closed on 30 November 2026, so those clicks may not currently earn a commission). Some brand links have no affiliate code. This site does not receive your Amazon account, your payment details, or what you bought. Amazon and the brand sites have their own privacy notices.
+          Product buttons go through <code>/go/[slug]</code>, which redirects to Amazon UK or to a brand site. Amazon links include this site’s affiliate tag. If you buy through one of those links, this site may earn a commission. Some brand links have no affiliate code. This site does not receive your Amazon account, your payment details, or what you bought. Amazon and the brand sites have their own privacy notices.
         </p>
 
         <h2>Cookies and the theme toggle</h2>

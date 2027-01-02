@@ -3,11 +3,12 @@ import Link from 'next/link';
 import { ContactEmail } from '@/components/ContactEmail';
 import { pageMeta } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { AUTHOR_NAME } from '@/lib/site';
 
 export const metadata: Metadata = pageMeta({
   title: 'Editorial policy',
   description:
-    'SleepBetterHub’s editorial rules: no invented tests, reviews, prices or credentials, sources must be pages we have opened, and corrections are made when we are shown to be wrong.',
+    'Editorial rules: no invented tests, reviews, prices or credentials. Sources must be pages we opened. Corrections are made when we are wrong.',
   path: '/editorial-policy',
 });
 
@@ -26,7 +27,7 @@ export default function EditorialPolicyPage() {
       <div className="prose prose-neutral dark:prose-invert mt-10 max-w-none text-[15px]">
         <h2>Who writes this</h2>
         <p>
-          Pages are written by the SleepBetterHub editorial team. There is no doctor, pharmacist, or sleep
+          Pages are published by {AUTHOR_NAME}. There is no doctor, pharmacist, or sleep
           clinician on staff to name, and no one here has a medical title to display. We do not invent
           credentials, a tester panel, or a “12-person trial”. Older bylines that implied otherwise were
           wrong and have been removed.
@@ -52,15 +53,14 @@ export default function EditorialPolicyPage() {
 
         <h2>Corrections</h2>
         <p>
-          If something is wrong, email <ContactEmail />. We will correct factual errors, typo’d prices, and
+          If something is wrong, use the <Link href="/contact">Jobber request form</Link> or email <ContactEmail />. We will correct factual errors, typo’d prices, and
           broken or drifted source links. When a guide’s body is meaningfully corrected after publication, the
           page should show an updated date. This policy does not promise a timed reply.
         </p>
 
         <h2>Shop links</h2>
         <p>
-          Some Amazon UK links still use an Associates tag. That account was closed on 30 November 2026, so
-          those clicks may not currently earn a commission. We do not claim that they do. Brand-site buttons
+          Amazon UK links include this site’s affiliate tag. If you buy through one of those links, this site may earn a commission. Brand-site buttons
           without a code are labelled as such. See the{' '}
           <Link href="/about#affiliate-disclosure">affiliate disclosure</Link>.
         </p>
@@ -72,7 +72,7 @@ export default function EditorialPolicyPage() {
           daytime sleepiness, that belongs with a GP.
         </p>
 
-        <p className="text-sm text-muted-foreground">This page was published on 30 November 2026.</p>
+        <p className="text-sm text-muted-foreground">This page was updated on 30 December 2026.</p>
       </div>
     </div>
   );

@@ -8,23 +8,65 @@ import { listedHubs, hubForPost } from '@/lib/content-hubs';
 
 export const metadata: Metadata = pageMeta({
   title: 'UK Sleep Guides',
-  description: 'UK guides on earplugs, sleep masks, mouth tape, snoring, side-sleeper pillows, and duvet tog. Prices are from the listings. This site does not lab-test products.',
+  description: 'UK guides on earplugs, sleep masks, mouth tape, snoring, pillows and duvet tog. Prices come from the listings. This site does not lab-test products.',
   path: '/blog',
 });
 
-type StartRow = { problem: string; start: { label: string; href: string }; also?: { label: string; href: string } };
+type StartRow = {
+  problem: string;
+  start: { label: string; href: string };
+  also?: { label: string; href: string };
+  extra?: { label: string; href: string };
+};
 
 /** “Where to start” shortcuts. Links only; no new claims, prices or tests. */
 const startRows: StartRow[] = [
   {
     problem: 'Light in the bedroom, or early summer mornings',
-    start: { label: 'How to choose a sleep mask in the UK', href: '/blog/best-sleep-mask-uk' },
-    also: { label: 'Blackout curtains and blinds', href: '/blog/blackout-curtains-uk' },
+    start: { label: 'Sleep mask selector', href: '/sleep-mask-selector' },
+    also: { label: 'Sleep mask vs blackout curtains', href: '/blog/blackout-curtains-uk' },
   },
   {
     problem: 'Noise, or a partner who snores',
     start: { label: 'How to choose earplugs for sleep', href: '/blog/best-earplugs-uk' },
     also: { label: 'Sleeping next to someone who snores', href: '/blog/sleeping-with-a-partner-who-snores' },
+  },
+  {
+    problem: 'Light and noise together',
+    start: { label: 'Sleep headphones and a mask', href: '/blog/sleep-headphones-uk' },
+    also: { label: 'How to choose earplugs', href: '/blog/best-earplugs-uk' },
+  },
+  {
+    problem: 'A child’s bedroom is too bright',
+    start: { label: 'Kids’ blackout and night lights', href: '/blog/kids-blackout-and-night-lights' },
+    also: { label: 'Sleep masks and children', href: '/blog/sleep-masks-and-children' },
+  },
+  {
+    problem: 'Contact lenses, hearing aids, or a sunrise alarm',
+    start: { label: 'Sleep masks and contact lenses', href: '/blog/sleep-masks-and-dry-eyes' },
+    also: { label: 'Sleep masks and hearing aids', href: '/blog/best-earplugs-uk' },
+    extra: { label: 'Sleep mask and sunrise alarm', href: '/blog/sunrise-alarm-clocks-uk' },
+  },
+  {
+    problem: 'A worn mask, a blocked nose, or a partner’s light',
+    start: { label: 'When to replace a sleep mask', href: '/blog/how-to-wash-a-sleep-mask' },
+    also: { label: 'Sleep masks and a blocked nose', href: '/blog/how-to-stop-mouth-breathing-at-night' },
+    extra: { label: 'Sleep mask and a partner’s light', href: '/blog/sleeping-with-a-partner-who-snores' },
+  },
+  {
+    problem: 'Red, sticky or gritty eyes',
+    start: { label: 'Sleep masks and eye cautions', href: '/blog/sleep-masks-and-dry-eyes' },
+    also: { label: 'How to wash a sleep mask', href: '/blog/how-to-wash-a-sleep-mask' },
+  },
+  {
+    problem: 'Cataract surgery, or a painful eyelid lump',
+    start: { label: 'Sleep masks and eye cautions', href: '/blog/sleep-masks-and-dry-eyes' },
+    also: { label: 'How to choose a sleep mask in the UK', href: '/blog/best-sleep-mask-uk' },
+  },
+  {
+    problem: 'Halls, a dormitory, or a shared house',
+    start: { label: 'Sleep masks for shared rooms and halls', href: '/blog/best-sleep-mask-for-travel' },
+    also: { label: 'Sleep mask with earplugs or headphones', href: '/blog/sleep-headphones-uk' },
   },
   {
     problem: 'Waking with a dry mouth or breathing through your mouth',
@@ -52,8 +94,8 @@ const startRows: StartRow[] = [
   },
   {
     problem: 'Getting back into a routine after Christmas',
-    start: { label: 'January sleep routine UK', href: '/blog/january-sleep-routine-uk' },
-    also: { label: 'A simple UK bedtime routine', href: '/blog/bedtime-routine-uk' },
+    start: { label: 'A simple UK bedtime routine', href: '/blog/bedtime-routine-uk' },
+    also: { label: 'How to fall asleep faster', href: '/blog/how-to-fall-asleep-fast-naturally' },
   },
   {
     problem: 'The spring clock change',
@@ -68,7 +110,7 @@ const startRows: StartRow[] = [
 
 function GuideLink({ link }: { link: { label: string; href: string } }) {
   return (
-    <Link href={link.href} className="font-medium text-primary underline underline-offset-2">
+    <Link href={link.href} className="inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-2">
       {link.label}
     </Link>
   );
@@ -98,13 +140,28 @@ export default function BlogIndex() {
           For how these guides are put together, see{' '}
           <GuideLink link={{ label: 'how we research', href: '/how-we-research' }} />.
         </p>
-        <div
-          role="region"
-          aria-label="Table, scroll sideways to see all columns"
-          tabIndex={0}
-          className="mt-6 overflow-x-auto rounded-xl border focus-visible:outline-2 focus-visible:outline-primary"
-        >
-          <table className="w-full min-w-[32rem] border-collapse text-left text-sm leading-relaxed">
+        <ul className="mt-6 space-y-3 md:hidden">
+          {startRows.map((row) => (
+            <li key={row.problem} className="rounded-xl border bg-card p-4">
+              <p className="font-medium text-foreground">{row.problem}</p>
+              <p className="mt-2 text-sm text-muted-foreground">
+                Start with <GuideLink link={row.start} />
+              </p>
+              {row.also ? (
+                <p className="mt-1 text-sm text-muted-foreground">
+                  Also useful: <GuideLink link={row.also} />
+                </p>
+              ) : null}
+              {row.extra ? (
+                <p className="mt-1 text-sm text-muted-foreground">
+                  Also useful: <GuideLink link={row.extra} />
+                </p>
+              ) : null}
+            </li>
+          ))}
+        </ul>
+        <div className="mt-6 hidden overflow-x-auto rounded-xl border md:block">
+          <table className="w-full border-collapse text-left text-sm leading-relaxed">
             <thead>
               <tr className="border-b bg-muted/40">
                 <th scope="col" className="px-4 py-2.5 align-bottom font-semibold text-foreground">If your problem is…</th>
@@ -117,7 +174,16 @@ export default function BlogIndex() {
                 <tr key={row.problem} className="border-b last:border-b-0 align-top even:bg-muted/15">
                   <th scope="row" className="px-4 py-3 text-left align-top font-medium text-foreground">{row.problem}</th>
                   <td className="px-4 py-3 align-top text-muted-foreground"><GuideLink link={row.start} /></td>
-                  <td className="px-4 py-3 align-top text-muted-foreground">{row.also ? <GuideLink link={row.also} /> : <span aria-hidden="true">—</span>}</td>
+                  <td className="px-4 py-3 align-top text-muted-foreground">
+                    {row.also || row.extra ? (
+                      <span className="flex flex-col gap-1">
+                        {row.also ? <GuideLink link={row.also} /> : null}
+                        {row.extra ? <GuideLink link={row.extra} /> : null}
+                      </span>
+                    ) : (
+                      <span aria-hidden="true">—</span>
+                    )}
+                  </td>
                 </tr>
               ))}
             </tbody>

@@ -1,6 +1,7 @@
 import { getPublishedPosts } from '@/lib/blog';
 import { allProducts } from '@/lib/products';
 import { getSiteUrl, SITE_NAME } from '@/lib/site';
+import { MERGED_REDIRECTS, NOINDEX_PATHS } from '@/lib/consolidation';
 
 /**
  * /llms.txt — a plain Markdown map of the site for AI assistants (llmstxt.org format).
@@ -15,14 +16,15 @@ function oneLine(text: string): string {
 
 export function GET() {
   const site = getSiteUrl();
-  const posts = getPublishedPosts();
+  const posts = getPublishedPosts().filter((post) => !NOINDEX_PATHS.includes(`/blog/${post.slug}`));
+  const products = allProducts.filter((product) => !(`/reviews/${product.slug}` in MERGED_REDIRECTS));
   const lines: string[] = [];
 
   lines.push(`# ${SITE_NAME}`);
   lines.push('');
   lines.push(
     '> UK guides to sleep products: mouth tape, nasal strips, sleep masks, earplugs, pillows, duvets, sleep trackers and sleep supplements. ' +
-      'Pages explain how to choose and link to shops with clear disclosures (the legacy Amazon UK Associates account was closed on 30 November 2026, so Amazon clicks may not currently earn a commission). The site has not run its own product tests and does not publish star ratings. ' +
+      'Pages explain how to choose and link to shops with clear disclosures (Amazon UK links include this site’s affiliate tag, and the site may earn a commission if a reader buys). The site has not run its own product tests and does not publish star ratings. ' +
       'Nothing here is medical advice. For snoring with pauses in breathing, choking or daytime sleepiness, the pages point readers to the NHS and a GP.',
   );
   lines.push('');
@@ -33,7 +35,7 @@ export function GET() {
   lines.push('- Method: listing notes restate what the manufacturer or retailer says (sizes, materials, care, subscriptions, safety cautions) and record the date a price was checked. They are research, not a wear test or a lab test, and they carry no star ratings.');
   lines.push('- Product notes are labelled as notes, not reviews. Where a listing contradicts itself, such as a title and a specification field that disagree, the note says so.');
   lines.push('- Supplements are not presented as treatments for insomnia. Pages tell readers to speak to a GP or pharmacist before taking one.');
-  lines.push('- Most shop buttons go to Amazon UK or a UK brand site, with prices in pounds. Advice for readers in the United States is on the US readers guide below.');
+  lines.push('- Most shop buttons go to Amazon UK or a UK brand site, with prices in pounds. Readers in the United States can use the same choosing advice, but the shop buttons and prices are UK ones.');
   lines.push('- Please cite the canonical URL of the page you use. The canonical URLs are the ones listed in this file and in the sitemap at ' + site + '/sitemap.xml.');
   lines.push('');
 
@@ -44,23 +46,23 @@ export function GET() {
   lines.push(`- [About](${site}/about): who writes the site, that products are not tested, the sources cited, and how shop links are labelled`);
   lines.push(`- [How we research](${site}/how-we-research): how listing notes are written, and that this site has not tested products`);
   lines.push(`- [Editorial policy](${site}/editorial-policy): no invented tests, reviews, prices or credentials, and how corrections are made`);
-  lines.push(`- [Bedroom environment](${site}/guides/bedroom-environment): UK guides to a darker, quieter, cooler room`);
   lines.push(`- [Bedroom temperature in the UK](${site}/blog/best-bedroom-temperature-uk): The Sleep Charity’s 16–18°C guide, and when a child’s room is different`);
   lines.push(`- [Daytime sleep for shift workers](${site}/blog/shift-worker-daytime-sleep): darken the room first, then a mask, noise and temperature`);
+  lines.push(`- [Sleep mask selector](${site}/sleep-mask-selector): two questions, then links to existing sleep-mask guides; it does not rank a product`);
+  lines.push(`- [How to choose a sleep mask in the UK](${site}/blog/best-sleep-mask-uk): room first, then shape; fit, light leaks, strap and fabric notes; listing notes, not a wear test`);
+  lines.push(`- [Blackout curtains and blinds](${site}/blog/blackout-curtains-uk): curtains darken the room first; a mask is the extra step`);
+  lines.push(`- [Sleep masks and eye cautions](${site}/blog/sleep-masks-and-dry-eyes): a mask is not a treatment for dry eyes, conjunctivitis, a stye, or cataract aftercare`);
+  lines.push(`- [Sleep masks with CPAP](${site}/blog/sleep-masks-with-cpap): ask the clinic before adding an eye mask to a prescribed CPAP mask`);
+  lines.push(`- [Sleep masks and children](${site}/blog/sleep-masks-and-children): do not put a sleep mask on a baby; darken a child’s room first`);
+  lines.push(`- [How to wash a sleep mask](${site}/blog/how-to-wash-a-sleep-mask): follow the pack; replace a mask when the strap, seal or foam has gone`);
+  lines.push(`- [Sleep headphones](${site}/blog/sleep-headphones-uk): light and noise are different jobs`);
+  lines.push(`- [Contact and corrections](${site}/contact): Jobber request form for corrections and enquiries`);
   lines.push(`- [Sleeping next to someone who snores](${site}/blog/sleeping-with-a-partner-who-snores): earplugs and sound for the listener; see a GP for warning signs`);
-  lines.push(`- [Sleep guides for US readers](${site}/blog/sleep-guides-for-us-readers): what carries over from the UK guides, and what does not`);
   lines.push('');
 
   lines.push('## Category hubs');
-  lines.push(`- [All sleep categories](${site}/categories): which category fits which sleep problem, what each category page checks, and links to listing notes`);
+  lines.push(`- [All sleep categories](${site}/categories): which category fits which sleep problem, UK guides to a darker, quieter, cooler room, and links to listing notes`);
   lines.push(`- [Mattresses and bedding](${site}/categories/mattresses): toppers, mattress protectors, pillows and duvet togs, matched to the job each one does`);
-  lines.push(`- [Sleep masks](${site}/categories/sleep-masks): mask listings compared by shape, material and care`);
-  lines.push(`- [Earplugs](${site}/categories/earplugs): earplug listings compared for fit, material and stated noise rating`);
-  lines.push(`- [Nasal strips and dilators](${site}/categories/nasal): external strips and internal dilators`);
-  lines.push(`- [Sleep trackers and gadgets](${site}/categories/gadgets): the Oura sizing kit and Eight Sleep Pod notes, including subscriptions`);
-  lines.push(`- [Supplements](${site}/categories/supplements): magnesium glycinate, L-theanine and apigenin listing notes with NHS amounts`);
-  lines.push(`- [Eight Sleep accessories](${site}/categories/bedding): Base, Blanket and Pillow Cover compatibility`);
-  lines.push(`- [Eight Sleep Pod system guide](${site}/guides/eight-sleep-f1): the Cover and its add-ons side by side`);
   lines.push('');
 
   lines.push('## Guides');
@@ -70,7 +72,7 @@ export function GET() {
   lines.push('');
 
   lines.push('## Product notes');
-  for (const product of allProducts) {
+  for (const product of products) {
     lines.push(`- [${oneLine(product.name)}](${site}/reviews/${product.slug}): ${oneLine(product.seoDescription || product.description)}`);
   }
   lines.push('');

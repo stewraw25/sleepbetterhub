@@ -1,9 +1,10 @@
 import type { ReactNode } from 'react';
 import Link from 'next/link';
-import { SPONSORED_REL } from '@/lib/affiliates';
+import { SPONSORED_REL, withAmazonTag } from '@/lib/affiliates';
 import { ListingNotesTable } from '@/components/ListingNotesTable';
 import type { ListingTableId } from '@/lib/listing-tables';
 import { listingTables } from '@/lib/listing-tables';
+import { headingIdsInOrder, plainHeadingText } from '@/lib/article-nav';
 
 export function renderInline(text: string) {
   const tokens = text.split(/(\*\*[\s\S]+?\*\*|\[[^\]]+\]\([^)]+\))/g);
@@ -28,9 +29,10 @@ export function renderInline(text: string) {
           </Link>
         );
       }
-      const rel = /amazon\.|[?&]tag=/.test(href) ? SPONSORED_REL : 'noopener noreferrer';
+      const tagged = withAmazonTag(href);
+      const rel = /amazon\.|[?&]tag=/.test(tagged) ? SPONSORED_REL : 'noopener noreferrer';
       return (
-        <a key={index} href={href} target="_blank" rel={rel} className="font-medium text-primary underline underline-offset-2">
+        <a key={index} href={tagged} target="_blank" rel={rel} className="font-medium text-primary underline underline-offset-2">
           {label}
         </a>
       );
@@ -81,51 +83,84 @@ function splitTableRow(line: string) {
 
 function MarkdownTable({ header, rows }: { header: string[]; rows: string[][] }) {
   return (
-    <div
-      role="region"
-      aria-label="Table, scroll sideways to see all columns"
-      tabIndex={0}
-      className="not-prose my-6 overflow-x-auto rounded-xl border focus-visible:outline-2 focus-visible:outline-primary"
-    >
-      <table className="w-full min-w-[32rem] border-collapse text-left text-sm leading-relaxed">
-        <thead>
-          <tr className="border-b bg-muted/40">
-            {header.map((cell, i) => (
-              <th key={i} scope="col" className="px-4 py-2.5 align-bottom font-semibold text-foreground">
-                {renderInline(cell)}
-              </th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map((row, r) => (
-            <tr key={r} className="border-b last:border-b-0 align-top even:bg-muted/15">
-              {header.map((_, c) =>
-                c === 0 ? (
-                  <th key={c} scope="row" className="px-4 py-3 text-left align-top font-medium text-foreground">
-                    {renderInline(row[c] ?? '')}
-                  </th>
-                ) : (
-                  <td key={c} className="px-4 py-3 align-top text-muted-foreground">
-                    {renderInline(row[c] ?? '')}
-                  </td>
-                )
-              )}
+    <div className="not-prose my-6">
+      <ul className="space-y-3 md:hidden">
+        {rows.map((row, r) => (
+          <li key={r} className="rounded-xl border bg-card p-4">
+            <p className="font-medium text-foreground">{renderInline(row[0] ?? '')}</p>
+            <dl className="mt-2 space-y-2">
+              {header.slice(1).map((label, c) => (
+                <div key={c}>
+                  <dt className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">{renderInline(label)}</dt>
+                  <dd className="mt-0.5 text-sm text-foreground">{renderInline(row[c + 1] ?? '')}</dd>
+                </div>
+              ))}
+            </dl>
+          </li>
+        ))}
+      </ul>
+      <div
+        role="region"
+        aria-label="Table"
+        className="hidden overflow-x-auto rounded-xl border focus-visible:outline-2 focus-visible:outline-primary md:block"
+        tabIndex={0}
+      >
+        <table className="w-full min-w-[32rem] border-collapse text-left text-sm leading-relaxed">
+          <thead>
+            <tr className="border-b bg-muted/40">
+              {header.map((cell, i) => (
+                <th key={i} scope="col" className="px-4 py-2.5 align-bottom font-semibold text-foreground">
+                  {renderInline(cell)}
+                </th>
+              ))}
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {rows.map((row, r) => (
+              <tr key={r} className="border-b last:border-b-0 align-top even:bg-muted/15">
+                {header.map((_, c) =>
+                  c === 0 ? (
+                    <th key={c} scope="row" className="px-4 py-3 text-left align-top font-medium text-foreground">
+                      {renderInline(row[c] ?? '')}
+                    </th>
+                  ) : (
+                    <td key={c} className="px-4 py-3 align-top text-muted-foreground">
+                      {renderInline(row[c] ?? '')}
+                    </td>
+                  )
+                )}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </div>
   );
 }
 
 export function BlogBody({ content }: { content: string }) {
   const blocks = content.trim().split(/\n\n+/);
+  const headingIds = headingIdsInOrder(content);
+  const headingIdsByBlock = blocks.map((block, blockIndex) => {
+    const previousHeadings = blocks
+      .slice(0, blockIndex)
+      .reduce((count, previous) => count + previous.split('\n').filter((line) => {
+        const trimmed = line.trim();
+        return trimmed.startsWith('## ') || trimmed.startsWith('### ');
+      }).length, 0);
+    const blockHeadings = block.split('\n').filter((line) => {
+      const trimmed = line.trim();
+      return trimmed.startsWith('## ') || trimmed.startsWith('### ');
+    }).length;
+    return headingIds.slice(previousHeadings, previousHeadings + blockHeadings);
+  });
 
   return (
     <div className="text-[15.5px] leading-relaxed text-foreground">
       {blocks.map((block, blockIndex) => {
         const lines = block.split('\n');
+        const blockHeadingIds = headingIdsByBlock[blockIndex] ?? [];
+        let blockHeadingIndex = 0;
         const nodes: ReactNode[] = [];
         let list: string[] = [];
         let listKind: ListKind | null = null;
@@ -166,8 +201,10 @@ export function BlogBody({ content }: { content: string }) {
 
           if (line.startsWith('### ')) {
             flushList();
+            const headingId = blockHeadingIds[blockHeadingIndex] ?? plainHeadingText(line.slice(4));
+            blockHeadingIndex += 1;
             nodes.push(
-              <h3 key={`h-${nodes.length}`} className="text-xl font-semibold tracking-tight mt-8 mb-2">
+              <h3 key={`h-${nodes.length}`} id={headingId} className="scroll-mt-24 text-xl font-semibold tracking-tight mt-8 mb-2">
                 {renderInline(line.slice(4))}
               </h3>
             );
@@ -175,8 +212,10 @@ export function BlogBody({ content }: { content: string }) {
           }
           if (line.startsWith('## ')) {
             flushList();
+            const headingId = blockHeadingIds[blockHeadingIndex] ?? plainHeadingText(line.slice(3));
+            blockHeadingIndex += 1;
             nodes.push(
-              <h2 key={`h-${nodes.length}`} className="text-2xl font-semibold tracking-tight mt-10 mb-3">
+              <h2 key={`h-${nodes.length}`} id={headingId} className="scroll-mt-24 text-2xl font-semibold tracking-tight mt-10 mb-3">
                 {renderInline(line.slice(3))}
               </h2>
             );

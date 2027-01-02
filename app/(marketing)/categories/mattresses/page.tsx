@@ -7,7 +7,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { EvaluationNote } from '@/components/EvaluationNote';
 
 export const metadata: Metadata = pageMeta({
-  title: 'Mattresses, Toppers and Duvets',
+  title: 'Best Mattresses UK 2027',
   description: 'UK mattress protector, topper, duvet tog and side-sleeper pillow guides, with Silentnight and TEMPUR prices read from Amazon on dated checks.',
   path: '/categories/mattresses',
 });
@@ -51,19 +51,19 @@ export default function MattressesCategory() {
               <tr>
                 <td className="py-3 px-4 font-medium">Soften a firm mattress that is still in good condition</td>
                 <td className="py-3 px-4 text-muted-foreground">
-                  <Link href="/reviews/silentnight-impress-25-topper" className="text-primary underline underline-offset-2">Silentnight Impress 2.5cm</Link>,{' '}
-                  <Link href="/reviews/silentnight-impress-5-topper" className="text-primary underline underline-offset-2">5cm</Link> and{' '}
-                  <Link href="/reviews/silentnight-impress-7-topper" className="text-primary underline underline-offset-2">7cm</Link> toppers, and the{' '}
-                  <Link href="/reviews/tempur-pedic-adapt" className="text-primary underline underline-offset-2">TEMPUR EASE 3cm topper</Link>
+                  <Link href="/blog/best-mattress-topper-uk" className="text-primary underline underline-offset-2">Silentnight Impress 2.5cm</Link>,{' '}
+                  <Link href="/blog/best-mattress-topper-uk" className="text-primary underline underline-offset-2">5cm</Link> and{' '}
+                  <Link href="/blog/best-mattress-topper-uk" className="text-primary underline underline-offset-2">7cm</Link> toppers, and the{' '}
+                  <Link href="/blog/best-mattress-topper-uk" className="text-primary underline underline-offset-2">TEMPUR EASE 3cm topper</Link>
                 </td>
                 <td className="py-3 px-4 text-muted-foreground">Depth against sleep position, and whether your fitted sheets are deep enough. The 7cm listing showed 5cm in one bullet on 5 December 2026.</td>
               </tr>
               <tr>
                 <td className="py-3 px-4 font-medium">Protect the mattress from spills, sweat or dust</td>
                 <td className="py-3 px-4 text-muted-foreground">
-                  <Link href="/reviews/silentnight-waterproof-protector" className="text-primary underline underline-offset-2">Silentnight Waterproof</Link>,{' '}
-                  <Link href="/reviews/silentnight-supersoft-protector" className="text-primary underline underline-offset-2">Supersoft</Link> and{' '}
-                  <Link href="/reviews/silentnight-anti-allergy-protector" className="text-primary underline underline-offset-2">Anti-Allergy</Link> protectors
+                  <Link href="/blog/best-mattress-protector-uk" className="text-primary underline underline-offset-2">Silentnight Waterproof</Link>,{' '}
+                  <Link href="/blog/best-mattress-protector-uk" className="text-primary underline underline-offset-2">Supersoft</Link> and{' '}
+                  <Link href="/blog/best-mattress-protector-uk" className="text-primary underline underline-offset-2">Anti-Allergy</Link> protectors
                 </td>
                 <td className="py-3 px-4 text-muted-foreground">The water-resistance field, not just the title. On 12 December 2026 the three read Waterproof, Water-Resistant and Water Repellent.</td>
               </tr>
@@ -79,9 +79,9 @@ export default function MattressesCategory() {
               <tr>
                 <td className="py-3 px-4 font-medium">Keep warm in winter or cool in summer</td>
                 <td className="py-3 px-4 text-muted-foreground">
-                  <Link href="/reviews/silentnight-45-tog-duvet" className="text-primary underline underline-offset-2">Silentnight 4.5 tog</Link>,{' '}
-                  <Link href="/reviews/silentnight-105-tog-duvet" className="text-primary underline underline-offset-2">10.5 tog</Link> and{' '}
-                  <Link href="/reviews/silentnight-135-tog-duvet" className="text-primary underline underline-offset-2">13.5 tog</Link> double duvets
+                  <Link href="/blog/what-tog-duvet" className="text-primary underline underline-offset-2">Silentnight 4.5 tog</Link>,{' '}
+                  <Link href="/blog/what-tog-duvet" className="text-primary underline underline-offset-2">10.5 tog</Link> and{' '}
+                  <Link href="/blog/what-tog-duvet" className="text-primary underline underline-offset-2">13.5 tog</Link> double duvets
                 </td>
                 <td className="py-3 px-4 text-muted-foreground">Tog against the room temperature and season, and the size menu. Guarantee wording differs between the bullets and the details table on the 10.5 and 13.5 tog pages.</td>
               </tr>
@@ -97,7 +97,7 @@ export default function MattressesCategory() {
         <h2 className="text-2xl font-semibold tracking-tight">UK bed sizes, sheets and care</h2>
         <p>
           Every Silentnight and TEMPUR listing note on this page is for a UK double, 135 × 190 cm. If you have a single, king or super king bed, check the size menu on the live listing rather than assuming the price or depth is the same.
-          US bed names such as Full or Queen do not match UK sizes, so a US review is not a reliable guide to fit. The <Link href="/blog/sleep-guides-for-us-readers" className="text-primary underline underline-offset-2">sleep guides for US readers</Link> page explains what carries over.
+          US bed names such as Full or Queen do not match UK sizes, so a US review is not a reliable guide to fit.
         </p>
         <p>
           A topper makes the bed deeper. The 5cm topper notes say to check that fitted sheets have at least 30cm pockets once the foam is added, and the 7cm notes say a typical 25–28cm UK mattress plus 7cm usually needs deep-pocket sheets of 35cm or more.
